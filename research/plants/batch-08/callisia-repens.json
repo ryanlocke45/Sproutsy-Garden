@@ -1,0 +1,931 @@
+{
+  "schema_version": "1.0",
+  "id": "callisia-repens",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Callisia repens",
+    "authorship": "(Jacq.) L.",
+    "family": "Commelinaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000343293",
+    "gbif_key": 5303420,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Hapalanthus repens Jacq.",
+        "sources": [
+          "ncsu",
+          "wfo-hap",
+          "gbif-hap"
+        ]
+      },
+      {
+        "name": "Tradescantia repens (Jacq.) Vand.",
+        "sources": [
+          "ncsu",
+          "wfo-trep",
+          "gbif-trep"
+        ]
+      },
+      {
+        "name": "Tradescantia callisia Sw.",
+        "sources": [
+          "ncsu",
+          "wfo-tcal",
+          "gbif-tcal"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Turtle vine",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Creeping inch plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Creeping basket plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Inch plant",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bianca'",
+      "description": {
+        "text": "NC State describes small, oval, glossy green leaves with white stripes that turn pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Gold'",
+      "description": {
+        "text": "NC State describes yellowish-green leaves with bronze undersides.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Pink Lady'",
+      "description": {
+        "text": "NC State describes green, pink or cream variegated leaves, burgundy underneath, with small white flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Pink Panther'",
+      "description": {
+        "text": "NC State describes small green and pink leaves with white stripes and reddish-purple undersides.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A low, trailing, mat-forming evergreen perennial with tiny, slightly fleshy leaves and purple stems that root at the nodes; grown in hanging baskets and containers.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Creeping, cascading and dense, with stems that root where they touch the ground.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State calls it fast growing, says it can smother weaker plants when used as a groundcover, and notes that it is regarded as an invasive species in South Africa, China and Cuba.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Small, ovate, slightly fleshy leaves with pointed tips.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Leaf size differs: NC State says up to about 1.5 inches (4 cm) long and 0.75 inch wide; the RHS says up to 4 cm.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the undersides are often purple, with hairy margins, and the colour varies with the cultivar.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Stems are purple and branching, ascending then trailing, and can reach 10 inches or more (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Small white (NC State: or pink) flowers in the leaf axils in late spring to early summer, followed by capsules of seed.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "No indoor figure is given. NC State gives 4 to 6 inches tall and 2 to 4 feet wide; the RHS gives 0.1 to 0.5 m tall and 0.5 to 1 m wide, reached in 5 to 10 years.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Tropical America, from the southern United States (Texas) south through Mexico, Central America and the Caribbean to northern and eastern South America.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Introduced in Florida, Louisiana, Bangladesh and south-east China (NC State), and also California (Kew).",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Tradescantia",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with Tradescantia but does not say how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect or filtered light and part shade.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says strong direct sun can scorch or discolour the leaves, and too much shade leaves the stems leggy and weak.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State prefers 60 to 80 °F (16 to 27 °C) and says it does not tolerate frost.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says it can grow outdoors only where winter temperatures stay above 10 °C, and rates it H1B.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "USDA zones 9 to 11 (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "RHS H1B.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "UMD's general advice: nearly all indoor plants benefit from extra humidity, for example from a pebble-and-water tray, grouping plants, or a humidifier.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": [
+      {
+        "text": "Well-drained, sandy or gritty mix: NC State suggests moist sandy soil or potting mix with perlite at pH 5.0 to 6.5, and the RHS two parts loam-based compost to one part grit.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "The RHS and NC State both describe it as a container or hanging-basket plant.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State says the soil should be moist and well drained.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely in the growing season.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No page used here gives winter watering advice for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State warns that excess water can bring on root rot or fungal problems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "The RHS says to feed with a liquid fertiliser monthly during growth.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "NC State says pruning controls its growth.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No page used here gives repotting advice.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "Stem cuttings are the recommended method; stems root easily at the nodes (NC State) and the RHS says to use softwood cuttings.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS suggests potting several cuttings together in a small pot for a dense effect.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Rooted offsets can be divided off.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "NC State names seed as an option.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "root cuttings",
+        "how": {
+          "text": "The RHS describes root cuttings taken in spring, using 6 to 7 cm of root tip.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "NC State says in cooler climates the plant must come indoors for winter.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites and aphids",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for spider mites and aphids.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the plant generally pest-free, while NC State lists spider mites, aphids and mealybugs.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links root rot and fungal disease to overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the plant generally disease-free, while NC State names root rot and fungal diseases after overwatering.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched or discoloured leaves",
+        "signs": {
+          "text": "Leaf discolouration or scorch.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Intense direct sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Keep it in bright, indirect or filtered light.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Leggy, weak stems",
+        "signs": {
+          "text": "Long, thin, weak stems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much shade; UMD also says too little light can leave growth thin and stretched.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-low-light"
+          ]
+        },
+        "action": [
+          {
+            "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "NC State says pruning controls growth.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ]
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, a fast-draining gritty mix and measured watering, and keep it away from frost.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "reasoning": "Inferred from the cited light, soil, root-rot and frost advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "listed_as": [],
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "Calcium oxalate crystals.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this plant, so it gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State rates the poison severity medium and names the flowers, leaves, sap and stems. It says that if eaten the plant can cause nausea, vomiting, diarrhoea, loss of appetite, throat swelling and trouble breathing or swallowing, that the oil in the leaves can irritate skin and mouth, and that the sap may irritate skin.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Callisia repens, its synonyms (Tradescantia repens, Tradescantia callisia, Hapalanthus repens) or its common names (turtle vine, creeping inch plant, creeping basket plant). Not listed is not the same as safe. NC State, however, calls the plant toxic to children and pets when swallowed, that the sap may irritate the skin of people and pets, and tags it a problem for cats and dogs. 'Inch plant' is also the ASPCA's name for Tradescantia fluminensis (Inch Plant, Variegated Inch Plant, Variegated Laurel), listed as toxic to dogs, cats and horses, and the ASPCA lists Tahitian Bridal Veil (Gibasis geniculata, filed as Tradescantia multiflora) as toxic to dogs and cats. The ASPCA's Giant White Inch Plant (Albiflora) is non-toxic to dogs, cats and horses.",
+      "sources": [
+        "ncsu",
+        "aspca-inch",
+        "aspca-var-inch",
+        "aspca-var-laurel",
+        "aspca-bridal",
+        "aspca-giant-inch"
+      ],
+      "resolution": "The ASPCA fields stay not-listed. The Tradescantia results are not carried over because WFO and GBIF place this plant in Callisia, a different genus. The app should show the NC State caution and must not show a safe label for this plant, and must look up by scientific name so 'inch plant' results are not mixed up."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Leaf length is up to about 1.5 inches (NC State) or 4 cm (RHS); the figures are close but not the same.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Height is 4 to 6 inches (NC State) or 10 to 50 cm (RHS); width is 2 to 4 feet (NC State) or 0.5 to 1 m (RHS).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are shown, labelled as general figures."
+    },
+    {
+      "field": "health.pests",
+      "description": "The RHS says generally pest-free; NC State lists spider mites, aphids and mealybugs.",
+      "sources": [
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "health.diseases",
+      "description": "The RHS says generally disease-free; NC State names root rot and fungal diseases after overwatering.",
+      "sources": [
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State prefers 60 to 80 °F (16 to 27 °C); the RHS says winter temperatures should stay above 10 °C.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the low end of NC State's preferred range and the higher of the two figures; the RHS 10 °C is recorded as stated. ideal_c is NC State's preferred range."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and its three former names are placed under it by both. The ASPCA has no entry (not-listed, not safe); NC State lists the plant as toxic (calcium oxalate, medium severity) and that remark is in a conflict, with the 'inch plant' name clash. Light, soil, stem cuttings and the habit are confirmed by NC State and the RHS. Weak points: only two species publishers, no Missouri Botanical Garden, UF or Penn State page; pests and diseases conflict between the RHS and NC State; winter watering, repotting and any indoor size have no source; and UMD supplies the general watering, humidity and pest detail."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Callisia repens (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/callisia-repens/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Callisia repens (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/2685/callisia-repens/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Callisia repens: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5303420/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Callisia repens (Jacq.) L. (wfo-0000343293): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Callisia%20repens",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Callisia repens, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5303420",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-hap",
+      "publisher": "World Flora Online",
+      "title": "Hapalanthus repens Jacq. (wfo-0000434800): WFO name matching service, placed under Callisia repens",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Hapalanthus%20repens",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-hap",
+      "publisher": "GBIF",
+      "title": "Hapalanthus repens, GBIF name match (synonym of Callisia repens)",
+      "url": "https://api.gbif.org/v1/species/match?name=Hapalanthus%20repens",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-trep",
+      "publisher": "World Flora Online",
+      "title": "Tradescantia repens (Jacq.) Vand. (wfo-0000589445): WFO name matching service, placed under Callisia repens",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Tradescantia%20repens",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-trep",
+      "publisher": "GBIF",
+      "title": "Tradescantia repens, GBIF name match (synonym of Callisia repens)",
+      "url": "https://api.gbif.org/v1/species/match?name=Tradescantia%20repens",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-tcal",
+      "publisher": "World Flora Online",
+      "title": "Tradescantia callisia Sw. (wfo-0000588932): WFO name matching service, placed under Callisia repens",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Tradescantia%20callisia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-tcal",
+      "publisher": "GBIF",
+      "title": "Tradescantia callisia, GBIF name match (synonym of Callisia repens)",
+      "url": "https://api.gbif.org/v1/species/match?name=Tradescantia%20callisia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-inch",
+      "publisher": "ASPCA",
+      "title": "Inch Plant (Speedy Henry; given as Tradescantia fluminensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/inch-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-var-inch",
+      "publisher": "ASPCA",
+      "title": "Variegated Inch Plant (given as Tradescantia fluminensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-inch-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-var-laurel",
+      "publisher": "ASPCA",
+      "title": "Variegated Laurel (given as Tradescantia fluminensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-laurel",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-giant-inch",
+      "publisher": "ASPCA",
+      "title": "Giant White Inch Plant (given as Albiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-white-inch-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bridal",
+      "publisher": "ASPCA",
+      "title": "Tahitian Bridal Veil (Gibasis geniculata, filed as Tradescantia multiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tahitian-bridal-veil",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

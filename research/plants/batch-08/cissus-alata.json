@@ -1,0 +1,1063 @@
+{
+  "schema_version": "1.0",
+  "id": "cissus-alata",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Cissus alata",
+    "authorship": "Jacq.",
+    "family": "Vitaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000605974",
+    "gbif_key": 7760485,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Cissus rhombifolia Vahl",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "wfo-rh",
+          "gbif-rh"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Grape ivy",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-grape-ivy"
+      ]
+    },
+    {
+      "name": "Venezuela treebine",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-grape-ivy"
+      ]
+    },
+    {
+      "name": "Grape leaf ivy",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Oak leaf ivy",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Ellen Danica'",
+      "description": [
+        {
+          "text": "NC State describes deeply lobed leaflets on a bushy plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS calls it a compact, bushy form suited to lightly shaded spots, with glossy, diamond-shaped leaflets in threes.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-ed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "'Mandianna'",
+      "description": {
+        "text": "NC State describes a climbing or trailing habit with thick stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A vigorous evergreen vine from tropical America that climbs by forked tendrils and carries glossy, dark green leaves split into three toothed leaflets; sold as a houseplant mostly under the name Cissus rhombifolia.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A climbing, cascading vine; it suits hanging baskets and trellises.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State rates its growth as rapid and its upkeep as low.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Compound leaves of three glossy, dark green, toothed leaflets that are ovate to diamond-shaped.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden say the undersides carry silky brownish hairs.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says a leaf is opposite a forked tendril or a gap where one has not formed, and calls the tendril the key identifier.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Young stems are yellowish with reddish hairs.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Small greenish flowers that are not showy and seldom appear on cultivated plants, sometimes followed by dark berries.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "No indoor figure is given. NC State says 4 to 10 feet tall and 3 to 6 feet wide; Missouri Botanical Garden 6 to 10 feet and 3 to 6 feet; the RHS 2.5 to 4 m tall and up to 0.5 m wide.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Tropical Central and South America.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Kew's rows run from Mexico through Central America to Colombia, Venezuela, Guyana, Ecuador, Peru and Bolivia, with Trinidad and Tobago.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden also names the West Indies.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Rhoicissus rhomboidea",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "The RHS lists a Rhoicissus rhomboidea synonym for the 'Ellen Danica' cultivar, and the two genera are mixed up in trade, but no page used here tells them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect or filtered light, though it tolerates a range of lighting.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden say it tolerates heavy shade; the RHS lists full sun or partial shade for the species outdoors and partial shade for 'Ellen Danica'.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "rhs-ed"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says not to let indoor temperatures fall below 50 °F (10 °C), and Missouri Botanical Garden gives 50 °F as the winter minimum.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it likes average to cool indoor temperatures.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates the species H1C: it can be grown outside in summer, with a minimum of about 5 to 10 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 12 (NC State, Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "RHS H1C for the species.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says it tolerates low relative humidity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to mist 'Ellen Danica' daily to raise the humidity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-ed"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A well-drained, peaty potting mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a peat-free, loam-based compost.",
+        "basis": "single-source",
+        "sources": [
+          "rhs",
+          "rhs-ed"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix consistently moist from spring to fall, letting it dry somewhat before watering again.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-ed"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "rhs-ed"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State and Missouri Botanical Garden say foliage may drop when the soil is too wet.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "NC State says leaves may also fall when the plant is too dry.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": [
+      {
+        "text": "A balanced liquid feed each month (RHS); NC State says four feeds a year in the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "rhs-ed"
+        ]
+      },
+      {
+        "text": "NC State says dark green leaves show the feeding level is adequate.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "Shape it at any time of year.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "repotting": [
+      {
+        "text": "The RHS says to move it to a bigger pot or refresh the top layer of mix in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "For 'Ellen Danica' the RHS says to pot on every two to three years.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-ed"
+        ]
+      }
+    ],
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "Stem cuttings are the recommended method.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS says to take hardwood or greenwood cuttings in summer, and semi-ripe cuttings of 'Ellen Danica' in summer.",
+            "basis": "single-source",
+            "sources": [
+              "rhs",
+              "rhs-ed"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Reduce watering in winter and keep the plant above 50 °F (10 °C).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Listed as a pest of this plant by NC State, Missouri Botanical Garden and the RHS (which names the glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this pest on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Listed as a pest of this plant by NC State, Missouri Botanical Garden and the RHS.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whitefly",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden and the RHS (glasshouse whitefly) list it.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this pest on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below; other signs are yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists scale among the pests of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Mildew",
+        "signs": {
+          "text": "UMD describes a white powdery coating on the surface of infected leaves and stems.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mildew"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both say mildews may occur.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy infected leaves, lower the humidity, and space plants so air can move between them.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mildew"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "UMD describes many tan, reddish-brown or black roughly round spots that can merge into large patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both say leaf spots may occur.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, improve air circulation, and water early in the day so leaves dry quickly.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden say stem or root rots may occur; NC State links leaf drop to a plant that is too wet.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the species generally disease-free, which conflicts with NC State and Missouri Botanical Garden listing mildew, leaf spots and rots.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf drop",
+        "signs": {
+          "text": "Leaves fall.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "A mix that is too wet, or (NC State) too dry.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Adjust watering: keep the mix steadily moist from spring to fall and cut back in winter.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Poor growth in low light",
+        "signs": {
+          "text": "UMD says too little light can leave growth thin and elongated, with the plant reaching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Insufficient light; NC State says this plant tolerates heavy shade, so this is UMD's general account.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-low-light",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, a well-drained mix, steady moisture in the growing season and less water in winter, and keep it above 10 °C.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "reasoning": "Inferred from the cited light, soil, watering and minimum-temperature advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Grape Ivy"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-grape-ivy"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-grape-ivy"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists the plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State's page has no poison section for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's Grape Ivy entry (also called Venezuela treebine) names Cissus rhombifolia, which WFO and GBIF place as a synonym of Cissus alata, so it is this plant. It lists dogs, cats and horses as non-toxic; NC State's tags agree. Several other 'ivy' names are toxic and unrelated: English Ivy and its cultivar names (Hedera helix), Devils Ivy (Epipremnum aureum) and Australian Ivy Palm (Schefflera) are each listed as toxic to dogs, cats and horses. Non-toxic ivy names include Kenilworth Ivy and Poison Ivy (listed with all three animals non-toxic). The ASPCA's entry for Cissus discolor (Climbing Begonia, Rex Begonia) is non-toxic, but a different species is not carried over.",
+      "sources": [
+        "aspca-grape-ivy",
+        "ncsu",
+        "aspca-english-ivy",
+        "aspca-devils-ivy",
+        "aspca-australian-ivy-palm",
+        "aspca-kenilworth",
+        "aspca-poison-ivy",
+        "aspca-begonia-climbing"
+      ],
+      "resolution": "The record uses only the Grape Ivy entry. The app must look the answer up by scientific name and never apply an English ivy or pothos result to this plant."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State and Missouri Botanical Garden list Rhoicissus rhombifolia as a former name, but neither WFO nor GBIF has that name (the nearest matches are the separate species Rhoicissus rhomboidea and the genus). The RHS lists Cissus rhomboidea as a synonym for the 'Ellen Danica' cultivar, but GBIF places Cissus rhomboidea under Rhoicissus rhomboidea, a different species. The RHS profile is filed under Cissus rhombifolia, which WFO and GBIF treat as a synonym of Cissus alata.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-ed",
+        "wfo-rhoic",
+        "gbif-rhoic",
+        "wfo-rhoid",
+        "gbif-rhoid",
+        "rhs",
+        "wfo-rh",
+        "gbif-rh"
+      ],
+      "resolution": "Only Cissus rhombifolia Vahl is recorded as a synonym. The Rhoicissus names are not recorded, and RHS facts for Cissus rhombifolia are used because WFO and GBIF place that name here."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Height of 4 to 10 feet (NC State), 6 to 10 feet (Missouri Botanical Garden) or 2.5 to 4 m (RHS), with a width of 3 to 6 feet or up to 0.5 m. None is an indoor figure.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are shown; the app must label them as general figures."
+    },
+    {
+      "field": "health.diseases",
+      "description": "The RHS calls the species generally disease-free; NC State and Missouri Botanical Garden list mildew, leaf spots and rots.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both views are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State and Missouri Botanical Garden give a minimum of 50 °F (10 °C), and the RHS band H1C implies 5 to 10 °C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 10, the highest minimum given. No day range is cited, so ideal_c is null."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA's Grape Ivy entry names the species through its synonym Cissus rhombifolia (non-toxic to dogs, cats and horses; toxic ivy names are recorded in a conflict). Light, soil, winter watering, cuttings, the growth habit, the leaf form and the pests are each confirmed by two or more publishers. Weak points: the trade name Cissus rhombifolia differs from the accepted name and its Rhoicissus synonyms cannot be verified in WFO or GBIF; no indoor size; watering and diseases partly conflict (the RHS says generally disease-free); there is no UF or Penn State page; and UMD supplies the general signs for pests, rot and low light."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Cissus alata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/cissus-alata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Cissus alata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287557&isprofile=1&basic=Cissus%20alata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cissus rhombifolia, Venezuela treebine (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/64602/cissus-rhombifolia/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-ed",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cissus rhombifolia 'Ellen Danica' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/72690/cissus-rhombifolia-ellen-danica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mildew",
+      "publisher": "University of Maryland Extension",
+      "title": "Powdery Mildew on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/powdery-mildew-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Cissus alata: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/7760485/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Cissus alata Jacq. (wfo-0000605974): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cissus%20alata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Cissus alata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7760485",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-rh",
+      "publisher": "World Flora Online",
+      "title": "Cissus rhombifolia Vahl (wfo-0000606766): WFO name matching service, placed under Cissus alata",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cissus%20rhombifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-rh",
+      "publisher": "GBIF",
+      "title": "Cissus rhombifolia, GBIF name match (synonym of Cissus alata)",
+      "url": "https://api.gbif.org/v1/species/match?name=Cissus%20rhombifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-rhoid",
+      "publisher": "World Flora Online",
+      "title": "Cissus rhomboidea E.Mey. ex Harv. (wfo-1200063031): WFO name matching service, placed under Rhoicissus rhomboidea",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cissus%20rhomboidea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-rhoid",
+      "publisher": "GBIF",
+      "title": "Cissus rhomboidea, GBIF name match (synonym of Rhoicissus rhomboidea)",
+      "url": "https://api.gbif.org/v1/species/match?name=Cissus%20rhomboidea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-rhoic",
+      "publisher": "World Flora Online",
+      "title": "Rhoicissus rhombifolia: WFO name matching service (no exact match)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Rhoicissus%20rhombifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-rhoic",
+      "publisher": "GBIF",
+      "title": "Rhoicissus rhombifolia, GBIF name match (matched the genus only)",
+      "url": "https://api.gbif.org/v1/species/match?name=Rhoicissus%20rhombifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-grape-ivy",
+      "publisher": "ASPCA",
+      "title": "Grape Ivy (given as Cissus rhombifolia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grape-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-begonia-climbing",
+      "publisher": "ASPCA",
+      "title": "Begonia, Climbing (Rex Begonia) (given as Cissus discolor) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia-climbing",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-english-ivy",
+      "publisher": "ASPCA",
+      "title": "English Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-devils-ivy",
+      "publisher": "ASPCA",
+      "title": "Devils Ivy (Epipremnum aureum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Schefflera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-poison-ivy",
+      "publisher": "ASPCA",
+      "title": "Poison Ivy (Toxicodendron) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poison-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-kenilworth",
+      "publisher": "ASPCA",
+      "title": "Kenilworth Ivy (Cymbalaria muralis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kenilworth-ivy",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

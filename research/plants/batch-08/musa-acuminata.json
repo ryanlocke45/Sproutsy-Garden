@@ -1,0 +1,1020 @@
+{
+  "schema_version": "1.0",
+  "id": "musa-acuminata",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Musa acuminata",
+    "authorship": "Colla",
+    "family": "Musaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000473834",
+    "gbif_key": 2762680,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Banana",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-banana"
+      ]
+    },
+    {
+      "name": "Banana plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Dwarf banana",
+      "sources": [
+        "rhs-dc"
+      ]
+    },
+    {
+      "name": "Chinese banana",
+      "sources": [
+        "rhs-dc"
+      ]
+    },
+    {
+      "name": "Edible banana",
+      "sources": [
+        "ncsu",
+        "aspca-edible-banana"
+      ]
+    },
+    {
+      "name": "Dessert banana",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Plantain",
+      "sources": [
+        "ncsu",
+        "aspca-banana"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Dwarf Cavendish' (AAA Group)",
+      "description": [
+        {
+          "text": "The RHS describes an evergreen perennial to about 3 m with oblong leaves to about 1.2 m, and drooping yellow flowers with purple bracts that open sporadically through the year.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-dc"
+          ]
+        },
+        {
+          "text": "The RHS lists Musa cavendishii and 'Chinese Cavendish' among its other names and treats Musa nana as a misapplied name.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-dc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "'Zebrina'",
+      "description": [
+        {
+          "text": "NC State calls it a dwarf selection about 5 to 6 feet (1.5 to 1.8 m) tall.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS describes burgundy-splashed leaves on a plant to about 2.5 m, with cream or yellow flowers from purple bracts in summer; its name status is unresolved.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-z"
+          ]
+        }
+      ]
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A fast-growing, suckering, evergreen perennial with huge paddle-shaped leaves whose overlapping bases form a trunk-like false stem; many of the ornamental bananas in garden centres derive from it, either as selections or as one parent of a hybrid.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-dc"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Erect and suckering; the false stem dies after fruiting while the roots send up new shoots.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden describe it as fast growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Very large, paddle-shaped, green leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "Leaf length differs. NC State and Missouri Botanical Garden say 6 to 10 feet (about 1.8 to 3 m); the RHS gives about 1.2 m for 'Dwarf Cavendish'.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "The leaves are easily damaged by strong wind.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "The leaf sheaths overlap to make a false stem (pseudostem), which dies after flowering and fruiting while the roots push up suckers that form new pseudostems.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Cream to yellow flowers, borne in summer on mature plants and followed by bananas.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Young plants often do not flower or fruit until their second or third year, and container plants cut to the ground each fall may never flower.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says the flowers of 'Dwarf Cavendish' are yellow with purple bracts.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-dc"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "No indoor figure is given. NC State and Missouri Botanical Garden give 12 to 20 feet tall and 6 to 10 feet wide (the species in the tropics); NC State lists the 'Zebrina' selection at 5 to 6 feet; the RHS gives 2.5 to 4 m tall and 1.5 to 2.5 m wide for 'Dwarf Cavendish' and 1.5 to 2.5 m for 'Zebrina'.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-dc",
+          "rhs-z"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says that even dwarf cultivars need a lot of space, indoors or out.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Southeast Asia.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden add Australia, and Missouri Botanical Garden eastern Africa; Kew's native rows run from India and Sri Lanka through mainland Southeast Asia and the Malay Archipelago to southern China and have none for Australia or eastern Africa (Tanzania is marked introduced).",
+        "basis": "conflicting",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Musa × paradisiaca",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State warns that the two get mixed up but gives no way to tell Musa x paradisiaca apart from this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Full sun to part shade; a little shade or screened sun during the hottest part of the day is tolerated and often welcomed.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "For 'Zebrina' under glass, the RHS wants bright light with shading against strong summer sun.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-z"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "UMD's general range for foliage houseplants is 70 to 80 °F (21 to 27 °C) by day and 60 to 68 °F (16 to 20 °C) at night.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        },
+        {
+          "text": "The RHS rates both cultivars H1B: they can be grown outside in summer, with a minimum of about 10 to 15 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-dc",
+            "rhs-z"
+          ]
+        },
+        {
+          "text": "Hardy outdoors only in USDA zones 10 to 11; in colder climates grow it in a container or as a houseplant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 11.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "RHS H1B for 'Dwarf Cavendish' and 'Zebrina'.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-dc",
+            "rhs-z"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "UMD's general advice: nearly all indoor plants benefit from extra humidity, for example from a pebble-and-water tray, grouping plants, or a humidifier.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": {
+      "text": "Organically rich, moist, well-drained soil; for containers, a well-drained potting mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-dc"
+      ]
+    },
+    "container_and_drainage": [
+      {
+        "text": "The RHS says to use a peat-free John Innes No 3 compost in a container.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the soil consistently moist, never allowed to dry out; Missouri Botanical Garden adds that container soil should be moist but not wet.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-z"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "Missouri Botanical Garden says a plant kept as a houseplant over winter gets reduced water and feeding.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to keep it just moist in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-dc",
+            "rhs-z"
+          ]
+        }
+      ],
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "Feed regularly, during the growing season (Missouri Botanical Garden).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS advises a balanced liquid feed each month for container plants.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-dc",
+          "rhs-z"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is needed under glass, and outdoors old leaves are removed at the end of the season.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "For overwintering, Missouri Botanical Garden describes cutting the foliage back to about 6 to 8 inches (15 to 20 cm) after the first frost when a plant is too big to bring in.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "The RHS says to repot every one or two years in spring.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-z"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": [
+          {
+            "text": "Detach suckers in early spring and strip off their older leaves.",
+            "basis": "single-source",
+            "sources": [
+              "rhs-dc",
+              "rhs-z"
+            ]
+          },
+          {
+            "text": "The RHS adds that an established clump can be divided every five years.",
+            "basis": "single-source",
+            "sources": [
+              "rhs-dc"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "seed",
+        "how": [
+          {
+            "text": "NC State names seed as the recommended method.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says to sow pre-soaked seed in spring, or as soon as it is ripe at 21 to 24 °C (70 to 75 °F).",
+            "basis": "single-source",
+            "sources": [
+              "rhs-dc",
+              "rhs-z"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden lists four ways to overwinter an outdoor plant: bring a container indoors as a houseplant in a sunny room with less water and feeding; cut the foliage back and keep the container cool, dark and frost-free with just a little moisture; or lift the plant and store it wrapped, cool and dark and frost-free.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says in colder climates the plant can be grown in containers and brought indoors, bearing in mind the size and the work of moving it.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, spider mites, mealybugs and scale",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Both NC State and Missouri Botanical Garden name aphids, spider mites, mealybugs and scale as things to look out for when it is grown indoors.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Listed as a pest of this plant by NC State, Missouri Botanical Garden and the RHS.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs-dc"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below; other signs are yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list scale as a pest to watch for.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Glasshouse red spider mite",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says this mite, along with mealybugs and aphids, can cause trouble, above all in a glasshouse.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-dc",
+            "rhs-z"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this pest on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Anthracnose, wilt and mosaic virus",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden say the plant is susceptible to anthracnose, wilt and mosaic virus; the RHS calls both cultivars generally disease-free.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs-dc",
+            "rhs-z"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names root rot for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Wind-torn leaves",
+        "signs": {
+          "text": "The large leaves are damaged by strong wind.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Exposed outdoor sites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Site plants where strong wind cannot reach them.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "No flowers or fruit",
+        "signs": {
+          "text": "The plant grows but does not flower.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "The plant is young (flowering often waits until its second or third year), or a container plant is cut to the ground each fall.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the soil evenly moist but not wet, use a well-drained mix, give it plenty of room and shelter from wind.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "umd-root-rot"
+      ],
+      "reasoning": "Inferred from the cited moisture, drainage, space and wind advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Banana",
+        "Edible Banana",
+        "Musa Paradisiaca"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-banana",
+        "aspca-edible-banana",
+        "aspca-musa-par"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-musa-par",
+        "aspca-edible-banana"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists the plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State and Missouri Botanical Garden describe the fruit as edible, and the RHS calls the fruit of 'Dwarf Cavendish' edible. None of these pages has a poison section for this plant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-dc"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "'Plantain' is also the start of the ASPCA's names for Hosta (Plantain Lily), which is listed as toxic to dogs, cats and horses; 'banana' is also in the name of Banana Squash (Cucurbita maxima var. banana), listed as non-toxic. The ASPCA's three entries for this plant (Banana, Edible Banana, Musa Paradisiaca, all given as Musa acuminata) are non-toxic to dogs, cats and horses. NC State's tags agree (non-toxic for cats, dogs and horses). Musa x paradisiaca, a separate accepted species in GBIF, has no ASPCA entry of its own; the ASPCA's Musa Paradisiaca page names Musa acuminata as its scientific name.",
+      "sources": [
+        "aspca-hosta",
+        "aspca-plantain-lily",
+        "aspca-banana-squash",
+        "aspca-banana",
+        "aspca-edible-banana",
+        "aspca-musa-par",
+        "ncsu",
+        "gbif-par"
+      ],
+      "resolution": "The record uses only the three Musa acuminata entries. Look up by scientific name, and never show the Hosta result under this plant or this plant's result under Hosta."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State lists 'Musa paradisiaca' among this plant's common names, but GBIF treats Musa x paradisiaca as its own accepted species, and NC State says the two are often confused.",
+      "sources": [
+        "ncsu",
+        "gbif-par"
+      ],
+      "resolution": "Musa x paradisiaca is not recorded as a synonym; no care fact is taken from sources about it."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Leaf length is 6 to 10 feet (NC State, Missouri Botanical Garden) against about 1.2 m for 'Dwarf Cavendish' (RHS).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-dc"
+      ],
+      "resolution": "Both are shown; the larger figure is for the species and the smaller for a dwarf cultivar."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Tropical-species sizes (12 to 20 feet), a 5 to 6 foot 'Zebrina' (NC State), and RHS sizes of 2.5 to 4 m and 1.5 to 2.5 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-dc",
+        "rhs-z"
+      ],
+      "resolution": "All are shown. None is an indoor measurement; the app must label them as general."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State and Missouri Botanical Garden include Australia, and Missouri Botanical Garden adds eastern Africa; Kew's rows show native records from India to southern China and the Malay Archipelago only, with Tanzania marked introduced.",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Southeast Asia is the confirmed part; the rest is recorded as disputed."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State and Missouri Botanical Garden list anthracnose, wilt and mosaic virus; the RHS calls both cultivars generally disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-dc",
+        "rhs-z"
+      ],
+      "resolution": "Both views are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "No species page gives an indoor night minimum. UMD's general foliage range has a night low of 60 °F (16 °C); the RHS band H1B implies 10 to 15 °C.",
+      "sources": [
+        "umd-temp",
+        "rhs-dc",
+        "rhs-z"
+      ],
+      "resolution": "minimum_c is 16, the higher figure, from the low end of UMD's night range (safety first). ideal_c 21 to 27 °C is UMD's daytime range. Both are general foliage figures, not measured for this plant."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the species directly in three entries as non-toxic to dogs, cats and horses (a Hosta name clash is recorded). Light, soil, moisture, feeding, suckers and the pests are each stated by two or more publishers. Weak points: no species page gives an indoor temperature, so minimum_c and ideal_c are UMD's general foliage figures; leaf and plant sizes differ and none is an indoor size; the native range differs between pages; the RHS pages cover only two cultivars; no UF or Penn State page; and UMD supplies the general watering signs and pest detail."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Musa acuminata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Musa acuminata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282778&isprofile=1&basic=Musa%20acuminata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-dc",
+      "publisher": "Royal Horticultural Society",
+      "title": "Musa acuminata 'Dwarf Cavendish' (AAA Group) (F), dwarf banana (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/56394/musa-acuminata-dwarf-cavendish-aaa-group-f/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-z",
+      "publisher": "Royal Horticultural Society",
+      "title": "Musa acuminata 'Zebrina', stripe-leaved banana (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/122265/musa-acuminata-zebrina/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Musa acuminata: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2762680/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Musa acuminata Colla (wfo-0000473834): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Musa%20acuminata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Musa acuminata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2762680",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-par",
+      "publisher": "GBIF",
+      "title": "Musa x paradisiaca, GBIF name match (accepted as its own species)",
+      "url": "https://api.gbif.org/v1/species/match?name=Musa%20x%20paradisiaca",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-banana",
+      "publisher": "ASPCA",
+      "title": "Banana (Musa acuminata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-edible-banana",
+      "publisher": "ASPCA",
+      "title": "Edible Banana (Musa acuminata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/edible-banana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-musa-par",
+      "publisher": "ASPCA",
+      "title": "Musa Paradisiaca (given as Musa acuminata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/musa-paradisiaca",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hosta",
+      "publisher": "ASPCA",
+      "title": "Hosta (Plantain Lily) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hosta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-plantain-lily",
+      "publisher": "ASPCA",
+      "title": "Plantain Lily (Hosta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plantain-lily",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-banana-squash",
+      "publisher": "ASPCA",
+      "title": "Banana Squash (Cucurbita maxima var. banana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana-squash",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

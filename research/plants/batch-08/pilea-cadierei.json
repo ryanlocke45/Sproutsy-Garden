@@ -1,0 +1,993 @@
+{
+  "schema_version": "1.0",
+  "id": "pilea-cadierei",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Pilea cadierei",
+    "authorship": "Gagnep. & Guillaumin",
+    "family": "Urticaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000472993",
+    "gbif_key": 5671157,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Aluminum plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "psu",
+        "aspca-aluminum"
+      ]
+    },
+    {
+      "name": "Watermelon pilea",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-watermelon-pilea"
+      ]
+    },
+    {
+      "name": "Watermelon plant",
+      "sources": [
+        "ncsu",
+        "psu",
+        "aspca-aluminum"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Ellen'",
+      "description": {
+        "text": "NC State describes a bushy habit with metallic-looking silver leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Minima'",
+      "description": {
+        "text": "NC State describes a dwarf form that reaches about 6 inches (15 cm).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A compact, upright, clumping evergreen perennial from the forests of China and Vietnam, grown for dark green leaves marked with raised silver patches.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "psu"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "An upright, shrubby clump.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      },
+      {
+        "text": "The RHS says it is bushy and its stems turn woody at the base.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Dark green leaves, oval to egg-shaped with serrated edges, each marked by four lines of raised silver patches; this look explains the name aluminum plant.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      },
+      {
+        "text": "Leaf length differs a little: NC State says 2 to 4 inches and Missouri Botanical Garden says up to 3 inches.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State describes a green stem of medium thickness.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Tiny green or pinkish flowers in small clusters; they are insignificant and rarely appear on houseplants.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "psu"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "About 6 to 12 inches (15 to 30 cm) tall: NC State, Missouri Botanical Garden and Penn State agree; Penn State gives 6 to 9 inches wide.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      },
+      {
+        "text": "The RHS gives a height and spread up to 30 cm.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "China and Vietnam.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "psu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden names only Vietnam.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "Kew's native rows are south-central China and Vietnam; many places, including Hawaii, Brazil, Cuba and Mexico, are marked introduced.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Peperomia argyreia (watermelon peperomia)",
+        "id": "peperomia-argyraea",
+        "how_to_tell_apart": {
+          "text": "NC State says the two are often confused but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect light; avoid full sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      },
+      {
+        "text": "The RHS lists full to partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "Penn State's genus-level article says daytime temperatures of 65 to 75 °F (18 to 24 °C) and nights above 55 °F (13 °C) suit most pileas, and warns against drafts and vents.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        {
+          "text": "NC State and Missouri Botanical Garden say it needs a warm environment.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: it can be grown outside in summer, with a minimum of about 5 to 10 °C, and wants frost-free conditions.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 13,
+      "hardiness": [
+        {
+          "text": "USDA zones 11 to 12.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "RHS H1C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "High humidity: NC State and Missouri Botanical Garden suggest a humidified room or a bed of wet pebbles, and the RHS says it requires high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "soil": [
+      {
+        "text": "A peaty, soil-based potting mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Penn State says a well-drained houseplant mix suits most pileas.",
+        "basis": "single-source",
+        "sources": [
+          "psu"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "The RHS says it suits terrariums and bottle gardens.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water moderately in the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Reduce watering from fall through late winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says overwatering or poor drainage commonly causes root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general houseplant advice: feed from March through September, with a diluted liquid fertiliser about monthly in summer, and skip fertiliser in winter, when growth slows.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Pinch stem tips to keep the plant compact.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is needed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "Penn State's genus-level advice is to choose a pot about 2 inches (5 cm) wider than the root ball.",
+      "basis": "single-source",
+      "sources": [
+        "psu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "Stem tip cuttings: NC State and Missouri Botanical Garden say take them in early spring (Missouri Botanical Garden adds spring or summer), and the RHS names stem tips too.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State and Missouri Botanical Garden say the best foliage is on young plants, so some growers replace plants with new cuttings each year.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "The RHS says to grow it under glass or in a frost-free place.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list mealybugs; Penn State lists them among typical houseplant pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden say to watch for spider mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this pest on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below; other signs are yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists scale among the pests to monitor.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for aphids.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this pest on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the plant generally pest-free; NC State, Missouri Botanical Garden and Penn State list common houseplant pests.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu",
+            "mbg",
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering or poor drainage commonly causes root rot; Missouri Botanical Garden also says stem rot may occur.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Powdery mildew",
+        "signs": {
+          "text": "UMD describes a white powdery coating on the surface of infected leaves and stems.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mildew"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says it can occur in high humidity or poor air circulation.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy infected leaves, lower the humidity, and space plants so air can move between them.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mildew"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "Penn State's genus-level article describes brown to black spots that turn mushy (bacterial leaf spot).",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says leaf spots may occur; Penn State links bacterial leaf spot to overly high humidity.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "psu"
+          ]
+        },
+        "action": [
+          {
+            "text": "Penn State says to remove and throw away affected leaves promptly, lower the humidity and improve air circulation.",
+            "basis": "single-source",
+            "sources": [
+              "psu"
+            ]
+          },
+          {
+            "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, improve air circulation, and water early in the day so leaves dry quickly.",
+            "basis": "single-source",
+            "sources": [
+              "umd-leaf-spot"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the plant generally disease-free; NC State, Missouri Botanical Garden and Penn State describe several diseases.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu",
+            "mbg",
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leggy growth",
+        "signs": {
+          "text": "Penn State says some pileas get leggy, with long stems and fewer leaves, in poor light.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Inadequate light.",
+          "basis": "confirmed",
+          "sources": [
+            "psu",
+            "umd-low-light"
+          ]
+        },
+        "action": [
+          {
+            "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "NC State and Missouri Botanical Garden say pinching stem tips keeps the plant compact.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tired foliage on older plants",
+        "signs": {
+          "text": "No source describes the signs, only that younger plants look best.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden say foliage is best on young plants.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Take cuttings to start fresh plants.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light and high humidity with good air flow, avoid wet soil, and pinch tips to keep it compact.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "psu"
+      ],
+      "reasoning": "Inferred from the cited light, humidity, drainage and pinching advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Aluminum Plant",
+        "Watermelon Pilea"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-aluminum",
+        "aspca-watermelon-pilea"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-aluminum"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists the plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": [
+      {
+        "text": "NC State's page for this plant has no poison section.",
+        "basis": "unknown",
+        "sources": []
+      },
+      {
+        "text": "Penn State's genus-level article says Pilea, unlike stinging nettle in the same family, has no stinging hairs.",
+        "basis": "single-source",
+        "sources": [
+          "psu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA files this plant under the misspelling 'Pilea cadieri'; GBIF's fuzzy match maps that spelling to Pilea cadierei. Its Aluminum Plant entry lists dogs, cats and horses as non-toxic, and its Watermelon Pilea entry lists dogs and cats as non-toxic and says nothing about horses. 'Watermelon' also names other non-toxic plants in the ASPCA list: Watermelon Peperomia and Watermelon Begonia (Peperomia argyreia, another record in this database) and Trailing Watermelon Begonia (Pellionia daveauana), all non-toxic. NC State's tag list for this plant carries both 'non-toxic' tags for cats, dogs and horses and a bare 'poisonous' tag, although its page has no poison section.",
+      "sources": [
+        "aspca-aluminum",
+        "aspca-watermelon-pilea",
+        "gbif-cadieri",
+        "aspca-watermelon-pep",
+        "aspca-watermelon-begonia",
+        "aspca-begonia-trailing",
+        "ncsu"
+      ],
+      "resolution": "The record follows the ASPCA entries (non-toxic for all three animals, horses from the Aluminum Plant entry). The stray NC State tag is noted and not used."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State gives leaves 2 to 4 inches long; Missouri Botanical Garden says up to 3 inches.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "health.pests",
+      "description": "The RHS says generally pest-free; NC State, Missouri Botanical Garden and Penn State list typical houseplant pests.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg",
+        "psu"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "health.diseases",
+      "description": "The RHS says generally disease-free; NC State, Missouri Botanical Garden and Penn State name root rot, mildew, leaf spots or stem rot.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg",
+        "psu"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "Penn State's genus-level range is 65 to 75 °F by day and above 55 °F at night; the RHS band H1C implies 5 to 10 °C. No species page gives an indoor night minimum.",
+      "sources": [
+        "psu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 13, the night figure of 55 °F (the higher of the two minimums), and ideal_c 18 to 24 °C is Penn State's day range, per the day-and-night ruling. They are genus-level figures for Pilea."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the plant, under a misspelling, as non-toxic to dogs, cats and horses (two entries; the misspelling is recorded in a conflict). Light, humidity, soil, watering, pinching, cuttings, size and the habit are confirmed by two or more publishers. Weak points: the temperature figures are Penn State's genus-level Pilea advice; the RHS says generally pest- and disease-free while the other pages list several; fertiliser, repotting and the clinical signs have no species source; and UMD supplies the general signs for watering, scale and mealybugs."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Pilea cadierei (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/pilea-cadierei/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Pilea cadierei (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287430&isprofile=1&basic=Pilea%20cadierei",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Pilea cadierei, aluminum plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/13012/pilea-cadierei/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "psu",
+      "publisher": "Penn State Extension",
+      "title": "Pilea as a Houseplant (Penn State Extension), a genus-level article that names this species",
+      "url": "https://extension.psu.edu/pilea-as-a-houseplant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mildew",
+      "publisher": "University of Maryland Extension",
+      "title": "Powdery Mildew on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/powdery-mildew-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Pilea cadierei: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5671157/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Pilea cadierei Gagnep. & Guillaumin (wfo-0000472993): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pilea%20cadierei",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Pilea cadierei, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5671157",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-cadieri",
+      "publisher": "GBIF",
+      "title": "Pilea cadieri (the ASPCA's spelling), GBIF fuzzy name match to Pilea cadierei",
+      "url": "https://api.gbif.org/v1/species/match?name=Pilea%20cadieri",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-aluminum",
+      "publisher": "ASPCA",
+      "title": "Aluminum Plant (given as Pilea cadieri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aluminum-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-watermelon-pilea",
+      "publisher": "ASPCA",
+      "title": "Watermelon Pilea (given as Pilea cadieri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/watermelon-pilea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-watermelon-pep",
+      "publisher": "ASPCA",
+      "title": "Watermelon Peperomia (Peperomia argyreia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/watermelon-peperomia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-watermelon-begonia",
+      "publisher": "ASPCA",
+      "title": "Watermelon Begonia (Peperomia argyreia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/watermelon-begonia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-begonia-trailing",
+      "publisher": "ASPCA",
+      "title": "Begonia, Trailing (Trailing Watermelon Begonia) (Pellionia daveauana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia-trailing",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

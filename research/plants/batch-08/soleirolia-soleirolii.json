@@ -1,0 +1,1059 @@
+{
+  "schema_version": "1.0",
+  "id": "soleirolia-soleirolii",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Soleirolia soleirolii",
+    "authorship": "(Req.) Dandy",
+    "family": "Urticaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000502122",
+    "gbif_key": 2984366,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Helxine soleirolii Req.",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "wfo-hel",
+          "gbif-hel"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Baby's tears",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Angel's tears",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Mind-your-own-business",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Corsican carpet",
+      "sources": [
+        "ncsu",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Irish moss",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Japanese moss",
+      "sources": [
+        "ncsu",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Paddy's wig",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Peace-in-the-home",
+      "sources": [
+        "ncsu",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Pollyanna vine",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-paddys-wig"
+      ]
+    },
+    {
+      "name": "Corsican creeper",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Corsican curse",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Bits and pieces",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Bread and cheese",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Mother of thousands",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Friendship plant",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Aurea'",
+      "description": {
+        "text": "Golden leaves (NC State); Missouri Botanical Garden calls it a popular golden-leaved selection.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    {
+      "name": "'Golden Queen'",
+      "description": {
+        "text": "NC State describes yellowish leaf margins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver Queen'",
+      "description": {
+        "text": "NC State describes silvery-grey foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "NC State describes silvery-green variegated foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tiny-leaved, creeping, mat-forming evergreen perennial from the western Mediterranean that makes a dense, moss-like carpet and is used as a houseplant, in terrariums and as ground cover.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Creeping and spreading by slender, fragile stems that root as they go; it spreads fast and can become a nuisance outdoors, because any left-behind stem piece can regrow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State notes that container growing limits its spread, that trimming is an option, and that it may smother neighbours in a terrarium.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Tiny, rounded, bright to lime green leaves (about 1/4 inch across, per Missouri Botanical Garden).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Slender, rooting stems, pink or green (RHS), that are fragile and branching (Missouri Botanical Garden).",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Tiny flowers without petals that are not showy.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Colour and timing differ: NC State and Missouri Botanical Garden say creamy white, in spring and summer (NC State) or May to June (Missouri Botanical Garden); the RHS says pinkish-white in summer.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "No indoor figure is given. NC State says 3 to 6 inches tall and 3 to 6 feet wide, Missouri Botanical Garden 3 to 6 inches (sometimes taller) and 3 to 6 feet wide, and the RHS up to 10 cm tall and 0.5 to 1 m wide.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "The western Mediterranean: Corsica and Sardinia.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Kew's native rows are the Balearic Islands, Corsica, Italy and Sardinia; many countries from Great Britain to Chile are marked introduced.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Selaginella kraussiana (spikemoss, also sold as Irish moss)",
+        "id": "selaginella-kraussiana",
+        "how_to_tell_apart": {
+          "text": "Both are called Irish moss, but no page used here compares the plants.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright but indirect light; direct sun can scorch the leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says part to full shade and that it does well indoors in low light.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says full light shaded from hot sun, or partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden says it does best in climates with days of 60 to 65 °F (16 to 18 °C) and nights of 50 to 55 °F (10 to 13 °C), and does not tolerate frost or high temperatures.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it likes moderate temperatures and is frost tender.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS gives hardiness rating H4, tied to a minimum of about -10 to -5 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        18
+      ],
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "USDA zones 9 to 11 (NC State, Missouri Botanical Garden); evergreen in zones 10 and 11 and deciduous in zone 9 in frost.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "RHS H4.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "High humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": [
+      {
+        "text": "Rich, consistently moist, well-drained soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS recommends a loam-type compost without peat, with some grit mixed in.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says a wide, shallow pot suits it.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix consistently moist but not wet; it dislikes both drought and soggy soil.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water as needed in summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter but keep it just moist.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "None of the species pages used here gives feeding advice.",
+        "basis": "unknown",
+        "sources": []
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "NC State says it can be trimmed as needed to limit its spread.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No page used here gives repotting advice.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": [
+          {
+            "text": "NC State names division as the recommended method, and the RHS lists division too.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State and Missouri Botanical Garden say pieces of stem left behind can regrow.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed as an option.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says it can be grown as an annual where winters are cold, and the RHS says it turns deciduous in frost-prone areas.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, whiteflies and scale",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says these are possible problems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below; other signs are yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists scale among the possible problems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says generally pest-free and NC State and Missouri Botanical Garden say no serious insect problems, but NC State lists aphids, whiteflies and scale as possible.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names a disease for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all report no serious disease problems.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "Leaves scorch.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun; Missouri Botanical Garden adds high temperatures and drought.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep it in bright indirect light or shade.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Frost damage and leaf loss",
+        "signs": {
+          "text": "Leaves are lost in winter in the colder part of its range.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Frost; Missouri Botanical Garden says it does not tolerate frost.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source gives a remedy beyond keeping it frost-free.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thin growth in poor light",
+        "signs": {
+          "text": "UMD says too little light can leave growth thin and elongated, with the plant reaching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Insufficient light; Missouri Botanical Garden says this plant copes with low light, so this is UMD's general account.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-low-light",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, high humidity and evenly moist but free-draining mix, and keep it away from frost and hot sun.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "reasoning": "Inferred from the cited light, humidity, moisture and frost advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Paddys Wig"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-paddys-wig"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-paddys-wig"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists the plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State, Missouri Botanical Garden and the RHS give no poison information for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Several of this plant's names are also used for other plants in the ASPCA list. The toxic ones come first: 'Mother of Millions' (a different name from the RHS's 'mother of thousands') is the ASPCA's name for Kalanchoe tubiflora, toxic to dogs and cats (Kalanchoe spp. is listed as toxic to dogs and cats). The ASPCA's own 'Mother of Thousands' is Tolmiea menziesii (Piggy Back Plant), non-toxic to dogs and cats. Non-toxic clashes: 'Baby's Tears' is the ASPCA's name for Hypoestes phyllostachya (Polka Dot Plant), non-toxic to dogs, cats and horses, with mild vomiting and diarrhoea noted; 'Purple Baby Tears' is Frithia pulchra, non-toxic; 'Irish Moss' and 'Japanese Moss' are Selaginella kraussiana, non-toxic; 'Friendship Plant' is Pilea involucrata, non-toxic. The ASPCA's entry for this plant is Paddys Wig (Soleirolia soleirolii), which lists baby tears, angel's tears, Irish moss, Japanese moss, Corsican carpet, mind-your-own-business, peace-in-the-home and Pollyanna vine as names, and lists dogs, cats and horses as non-toxic.",
+      "sources": [
+        "aspca-paddys-wig",
+        "aspca-mother-millions",
+        "aspca-kalanchoe",
+        "aspca-piggy-back",
+        "aspca-babys-tears",
+        "aspca-polka-dot",
+        "aspca-purple-baby-tears",
+        "aspca-irish-moss",
+        "aspca-japanese-moss",
+        "aspca-friendship"
+      ],
+      "resolution": "The record uses only the Paddys Wig entry. The app must look the answer up by scientific name and never show a Kalanchoe result under this plant, or this plant's result under Kalanchoe."
+    },
+    {
+      "field": "common_names",
+      "description": "The RHS gives 'friendship plant' and 'mother of thousands' as names for this plant. 'Friendship plant' is the usual name of Pilea involucrata (another record in this database), and Hypoestes phyllostachya and Selaginella kraussiana (also in this database) share 'baby's tears' and 'Irish moss'.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "aspca-friendship",
+        "aspca-babys-tears",
+        "aspca-irish-moss"
+      ],
+      "resolution": "All names are kept because publishers use them, but search must not treat them as unique to this plant."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The RHS lists 'Soleirolia green' as a synonym. Neither WFO nor GBIF has that name (both fall back to the genus or another name), so it cannot be checked.",
+      "sources": [
+        "rhs",
+        "wfo-green",
+        "gbif-green"
+      ],
+      "resolution": "Not recorded as a synonym."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Flower colour is creamy white (NC State, Missouri Botanical Garden) or pinkish-white (RHS); bloom time is spring and summer (NC State), May to June (Missouri Botanical Garden) or summer (RHS).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Not reconciled."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Height is 3 to 6 inches (NC State, Missouri Botanical Garden) or up to 10 cm (RHS); spread is 3 to 6 feet or 0.5 to 1 m. These are ground-cover figures, not indoor ones.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are shown; the app must label them as general figures."
+    },
+    {
+      "field": "health.pests",
+      "description": "The RHS says generally pest-free, NC State and Missouri Botanical Garden say no serious insect problems, and NC State also lists aphids, whiteflies and scale as possible.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both views are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "Missouri Botanical Garden gives 60 to 65 °F by day and 50 to 55 °F at night; the RHS band H4 implies a much lower outdoor minimum; NC State gives no figure.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 10, the low end of the night range, and ideal_c 16 to 18 °C is the daytime range, per the day-and-night ruling. The RHS hardiness band is recorded as stated, for outdoor use."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the species (Paddys Wig) as non-toxic to dogs, cats and horses; the many shared names ('baby's tears', 'Irish moss', 'mother of millions' and others) are recorded in conflicts. Light, humidity, soil, winter watering and the habit are stated by two or more publishers. Weak points: no indoor size, feeding or repotting source; temperature rests on Missouri Botanical Garden alone, with the RHS hardiness band disagreeing; bloom colour and timing differ; no UF or Penn State page; and UMD supplies the general signs for watering, rot and light."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Soleirolia soleirolii (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/soleirolia-soleirolii/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Soleirolia soleirolii (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287425&isprofile=1&basic=Soleirolia%20soleirolii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Soleirolia soleirolii, mind-your-own-business (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/17471/soleirolia-soleirolii/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Soleirolia soleirolii: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2984366/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Soleirolia soleirolii (Req.) Dandy (wfo-0000502122): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Soleirolia%20soleirolii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Soleirolia soleirolii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2984366",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-hel",
+      "publisher": "World Flora Online",
+      "title": "Helxine soleirolii Req. (wfo-0000719319): WFO name matching service, placed under Soleirolia soleirolii",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Helxine%20soleirolii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-hel",
+      "publisher": "GBIF",
+      "title": "Helxine soleirolii, GBIF name match (synonym of Soleirolia soleirolii)",
+      "url": "https://api.gbif.org/v1/species/match?name=Helxine%20soleirolii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-green",
+      "publisher": "World Flora Online",
+      "title": "Soleirolia green: WFO name matching service (no exact match)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Soleirolia%20green",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-green",
+      "publisher": "GBIF",
+      "title": "Soleirolia green, GBIF name match (matched the genus only)",
+      "url": "https://api.gbif.org/v1/species/match?name=Soleirolia%20green",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-paddys-wig",
+      "publisher": "ASPCA",
+      "title": "Paddys Wig (Soleirolia soleirolii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/paddys-wig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-babys-tears",
+      "publisher": "ASPCA",
+      "title": "Baby's Tears (given as Hypoestes phyllostachya) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/babys-tears",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-polka-dot",
+      "publisher": "ASPCA",
+      "title": "Polka Dot Plant (Hypoestes phyllostachya) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/polka-dot-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-purple-baby-tears",
+      "publisher": "ASPCA",
+      "title": "Purple Baby Tears (Frithia pulchra) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/purple-baby-tears",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-irish-moss",
+      "publisher": "ASPCA",
+      "title": "Irish Moss (given as Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/irish-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-japanese-moss",
+      "publisher": "ASPCA",
+      "title": "Japanese Moss (given as Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-mother-millions",
+      "publisher": "ASPCA",
+      "title": "Mother of Millions (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-millions",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-kalanchoe",
+      "publisher": "ASPCA",
+      "title": "Kalanchoe (Kalanchoe spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-piggy-back",
+      "publisher": "ASPCA",
+      "title": "Piggy Back Plant (Tolmiea menziesii; Mother of Thousands) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/piggy-back-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-friendship",
+      "publisher": "ASPCA",
+      "title": "Friendship Plant (Pilea involucrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/friendship-plant",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

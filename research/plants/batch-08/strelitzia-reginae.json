@@ -1,0 +1,1090 @@
+{
+  "schema_version": "1.0",
+  "id": "strelitzia-reginae",
+  "group": "flowering",
+  "taxonomy": {
+    "scientific_name": "Strelitzia reginae",
+    "authorship": "Banks",
+    "family": "Strelitziaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000562066",
+    "gbif_key": 2763116,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Strelitzia regalis Salisb.",
+        "sources": [
+          "ncsu",
+          "wfo-regalis",
+          "gbif-regalis"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Bird of paradise",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    {
+      "name": "Bird of paradise flower",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-bop-flower"
+      ]
+    },
+    {
+      "name": "Crane flower",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-bop-flower"
+      ]
+    },
+    {
+      "name": "Bird's tongue flower",
+      "sources": [
+        "ncsu",
+        "aspca-birds-tongue"
+      ]
+    },
+    {
+      "name": "Canna-leaved strelitzia",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Mandela's Gold' (also listed by the RHS as 'Kirstenbosch Gold')",
+      "description": [
+        {
+          "text": "Yellow and purple flowers.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-kg"
+          ]
+        },
+        {
+          "text": "NC State describes grey-green leaves and a grey-and-pink beak-like spathe.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS lists 'Mandela's Gold' as a synonym of 'Kirstenbosch Gold' and says its flowers open in winter and spring on a clump up to about 1.5 m tall.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-kg"
+          ]
+        }
+      ]
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clump-forming evergreen perennial from South Africa with big, banana-like, long-stalked leaves and orange-and-blue flower heads that look like a bird's head.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Forms clumps of upright stems. Missouri Botanical Garden calls it a bold, structural plant, and UF says mature plants make clumps.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "leaves": [
+      {
+        "text": "Large leaves that look like banana leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Oblong leaves on long, stiff stalks.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "uf"
+        ]
+      },
+      {
+        "text": "Leaf colour, shape and length differ between pages. NC State, Missouri Botanical Garden and the RHS say grey-green; UF says blue or blue-green. NC State's attribute list gives an ovate leaf, while the RHS and UF say oblong. NC State puts the leaves at 3.5 to 4 feet (about 1.1 to 1.2 m) long and Missouri Botanical Garden gives about the same figure; UF gives 12 to 18 inches (30 to 45 cm).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State says the leaves rise from underground rhizomes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS and UF describe the clump spreading by suckers or new shoots, which can be divided off.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "uf"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Orange and blue flowers open one after another from a hard, beak-like spathe, giving the look of a bird's head.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Two of the blue petals join into an arrow-shaped structure that holds the nectar.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "UF explains that the colourful parts are really sepals and bracts, and that a mature plant can produce many flower spikes in a year.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      {
+        "text": "Bloom timing differs. NC State's text says flowers appear on and off through the year, but its attribute list gives summer and fall; UF says periodically through the year; Missouri Botanical Garden says seasonal bloomer; the RHS colour chart shows flowers in spring and winter.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      },
+      {
+        "text": "The RHS says flowering needs enough light and feeding, that plants can take a few years to start, and that they tend to bloom better when slightly pot-bound.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "Sizes differ and none is an indoor figure. Height is given as 3 to 4 feet (NC State), 3.5 to 4 feet (Missouri Botanical Garden), 3 to 5 feet (UF) and 1 to 1.5 m (RHS). Spread is 3 to 4 feet (NC State and Missouri Botanical Garden), 2 to 4 feet (UF) and 0.5 to 1 m (RHS).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "South Africa.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The Cape Provinces and KwaZulu-Natal.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Musa basjoo",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Strelitzia nicolai",
+        "id": "strelitzia-nicolai",
+        "how_to_tell_apart": {
+          "text": "UF describes the white bird of paradise as a larger relative reaching 20 to 30 feet, with white flowers and a blue tongue, whereas this plant stays at roughly 3 to 5 feet with orange and blue blooms.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "A well-lit, bright position, with shade from the strongest summer sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says plants grown in part shade grow taller and carry larger flowers than those in full sun (a landscape observation).",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "Moderate temperatures, around 55 to 65 °F (13 to 18 °C) at night.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says the plant is sensitive to cold and needs shelter where frost occurs; frost damages leaves and flowers.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS advises ventilating a glasshouse when temperatures pass 20 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 13,
+      "hardiness": [
+        {
+          "text": "The RHS rates it H1B: it can be grown outside in summer, with a minimum of about 10 to 15 °C. The record's minimum of 13 °C is the low end of the night range given by NC State and Missouri Botanical Garden.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "USDA zones 10 to 12 (NC State, Missouri Botanical Garden) and 10 to 11 (UF).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No source used here gives humidity advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "Fertile, loam-based soil that drains well.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "container_and_drainage": [
+      {
+        "text": "The RHS says to grow it in a large container.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water generously while the plant is growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "Water less in winter: NC State and Missouri Botanical Garden say keep it drier, and the RHS says water sparingly.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "UF (landscape advice) says an established plant needs frequent water only in the warm growing season, and winter irrigation only if the soil is dry.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      ],
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says root rot can follow overwatering or poorly drained soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "Feed regularly in spring and summer, the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS advises a balanced liquid feed monthly during growth.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF (landscape advice) suggests feeding about every three months in the growing season, following the label.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "Remove dead leaves and spent flower stalks as they appear; UF adds that this helps prevent fungal problems.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "uf"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is needed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "The RHS says to top-dress each year and repot every second year.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": [
+          {
+            "text": "Divide the clump in spring (RHS) or late spring to early summer (UF); pull it into single stems and replant at the same depth (UF).",
+            "basis": "confirmed",
+            "sources": [
+              "rhs",
+              "uf"
+            ]
+          },
+          {
+            "text": "NC State names division as the recommended method.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "UF advises keeping the divisions' soil moist until they root, then starting to feed.",
+            "basis": "single-source",
+            "sources": [
+              "uf"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow in March to April; the seed coat is very thick, so the seed is soaked before sowing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Where frost occurs, grow it in a container and bring it indoors when freezing weather is expected.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "uf"
+        ]
+      },
+      {
+        "text": "Once outdoor temperatures pass about 70 °F (21 °C) the plant can stand outside in a spot with some shade and good air circulation.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says plants moved outside for summer can come back inside in the fall.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below; other signs are yellowing, early leaf drop and stunting. UMD names bird-of-paradise (Strelitzia reginae) among the hosts of brown soft scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "NC State, Missouri Botanical Garden and the RHS all list scale as a pest of this plant.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State names fern scale in particular.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Listed as a pest by NC State, Missouri Botanical Garden and the RHS.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Listed as a pest by NC State and by the RHS (which names the glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this pest on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Other pests listed by UF (landscape)",
+        "signs": {
+          "text": "UF names the pests but does not describe their signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "UF lists aphids, caterpillars, grasshoppers, snails and leaf borers as occasional pests.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UF suggests contacting the county Extension office when a pest or disease problem appears.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "NC State says yellow or brown spots can appear on the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and UF both list leaf spot as a possible disease; UF calls it a fungal leaf spot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "action": [
+          {
+            "text": "UF advises removing dead leaves and spent flower stalks to prevent fungal problems.",
+            "basis": "single-source",
+            "sources": [
+              "uf"
+            ]
+          },
+          {
+            "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, improve air circulation, and water early in the day so leaves dry quickly.",
+            "basis": "single-source",
+            "sources": [
+              "umd-leaf-spot"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links root rot to overwatering and poorly drained soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Frost or cold damage",
+        "signs": {
+          "text": "Missouri Botanical Garden says frost often damages the leaves and flowers.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Exposure to freezing weather; Missouri Botanical Garden calls the plant sensitive to cold.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move container plants indoors when freezing temperatures are expected.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "uf"
+          ]
+        }
+      },
+      {
+        "name": "Few or no flowers",
+        "signs": {
+          "text": "The plant grows but does not bloom.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "Too little light: the RHS says adequate light is needed to bloom, and UMD says low light can mean few or no flowers.",
+            "basis": "confirmed",
+            "sources": [
+              "rhs",
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "The RHS also names too little feeding and a young plant (a few years may pass before the first bloom).",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "The RHS says plants flower better when slightly pot-bound.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "prevention": {
+      "text": "Use a well-drained mix, ease off watering in winter, keep the plant out of frost and keep it well lit.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "reasoning": "Inferred from the cited soil, winter-watering, frost and flowering advice and from NC State's note that root rot follows wet, poorly drained soil. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Bird of Paradise Flower",
+        "Bird's Tongue Flower"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-bop-flower",
+        "aspca-birds-tongue"
+      ]
+    },
+    "toxic_principles": {
+      "text": "GI irritants.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-bop-flower",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Mild nausea, vomiting and drowsiness; the ASPCA says these come mainly from the fruit and seeds.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-bop-flower",
+        "aspca-birds-tongue"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity low and lists mild nausea, vomiting and drowsiness, mainly from the fruit and seeds; it says the plant does not cause contact dermatitis.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "'Bird of paradise' is also the ASPCA's name for a different plant, Caesalpinia gilliesii (also filed as Poinciana gilliesii, with the names Poinciana, Brazilwood, Barbados Pride and Pride of Barbados). Those entries list dogs and cats as toxic (the 'Poinciana' entry adds horses) and describe oral irritation, burning of the mouth, drooling, vomiting, diarrhoea and incoordination, with deaths in rabbits reported. The ASPCA's own Strelitzia entries say it must not be confused with that plant, which is more toxic. Strelitzia reginae is listed as toxic to dogs, cats and horses, with mild signs.",
+      "sources": [
+        "aspca-bop-flower",
+        "aspca-birds-tongue",
+        "aspca-bop-caesalpinia",
+        "aspca-bop-2",
+        "aspca-poinciana",
+        "aspca-barbados-2",
+        "aspca-brazilwood"
+      ],
+      "resolution": "The record uses only the two Strelitzia reginae entries. The app must look the answer up by scientific name and must never show the Caesalpinia result under this plant, or this plant's milder signs under Caesalpinia."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Grey-green (NC State, Missouri Botanical Garden, RHS) against blue or blue-green (UF); ovate (NC State attributes) against oblong (RHS, UF); leaf length 3.5 to 4 feet (NC State, Missouri Botanical Garden) against 12 to 18 inches (UF).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "Both views are recorded. UF's page is written for Florida landscapes; the other three pages are the ones that describe pot or houseplant growing."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Bloom time is on and off all year (NC State text, UF), summer to fall (NC State attributes), a seasonal bloomer (Missouri Botanical Garden) and spring and winter (RHS colour chart).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "Not reconciled; the record says flowering time varies with the source and gives no single season."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Height 3 to 5 feet or 1 to 1.5 m, and spread 0.5 to 4 feet depending on the page. All are outdoor or glasshouse figures, not measured indoors.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "All ranges are shown. The app must label them as general figures."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State and Missouri Botanical Garden give 55 to 65 °F (13 to 18 °C) at night. The RHS rating H1B implies a minimum of about 10 to 15 °C. Missouri Botanical Garden's page writes the night range as '65-55'.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 13, the low end of the night range given by NC State and Missouri Botanical Garden, the higher of the two minimums cited as figures. The RHS band is shown as hardiness."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA names the species (two entries, toxic to dogs, cats and horses; a different plant, Caesalpinia gilliesii, shares the name 'bird of paradise' and is recorded in a conflict). Light, watering approach, winter watering, soil, pests, division and native range are each confirmed by two or more publishers. Weak points: leaf colour and length, size and bloom time differ between pages; humidity has no source; feeding intervals, repotting and seed sowing rest on one publisher each; UF's page is for outdoor landscapes; no UF or Penn State houseplant page exists for this plant, and UMD supplies the general signs for watering, pests and rot."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Strelitzia reginae (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Strelitzia reginae (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282766&isprofile=1&basic=Strelitzia%20reginae",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Strelitzia reginae, bird of paradise (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/17807/strelitzia-reginae/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-kg",
+      "publisher": "Royal Horticultural Society",
+      "title": "Strelitzia reginae 'Kirstenbosch Gold' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/115143/strelitzia-reginae-kirstenbosch-gold/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf",
+      "publisher": "University of Florida IFAS",
+      "title": "Bird of Paradise (UF/IFAS Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/bird-of-paradise/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Strelitzia reginae: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2763116/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Strelitzia reginae Banks (wfo-0000562066): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Strelitzia%20reginae",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Strelitzia reginae, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2763116",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-regalis",
+      "publisher": "World Flora Online",
+      "title": "Strelitzia regalis Salisb. (wfo-0000562056): WFO name matching service, placed under Strelitzia reginae",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Strelitzia%20regalis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-regalis",
+      "publisher": "GBIF",
+      "title": "Strelitzia regalis, GBIF name match (synonym of Strelitzia reginae)",
+      "url": "https://api.gbif.org/v1/species/match?name=Strelitzia%20regalis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bop-flower",
+      "publisher": "ASPCA",
+      "title": "Bird of Paradise Flower (Strelitzia reginae) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-birds-tongue",
+      "publisher": "ASPCA",
+      "title": "Bird's Tongue Flower (Strelitzia reginae) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/birds-tongue-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bop-caesalpinia",
+      "publisher": "ASPCA",
+      "title": "Bird of Paradise (given as Caesalpinia gilliesii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bop-2",
+      "publisher": "ASPCA",
+      "title": "Bird of Paradise 2 (given as Poinciana gilliesii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-2",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-poinciana",
+      "publisher": "ASPCA",
+      "title": "Poinciana (given as Caesalpinia gilliessi) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinciana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-barbados-2",
+      "publisher": "ASPCA",
+      "title": "Barbados Pride 2 (given as Poinciana gilliesii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-pride-2",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-brazilwood",
+      "publisher": "ASPCA",
+      "title": "Brazilwood (given as Poinciana gilliesii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brazilwood",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

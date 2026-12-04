@@ -1,0 +1,982 @@
+{
+  "schema_version": "1.0",
+  "id": "oxalis-triangularis",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Oxalis triangularis",
+    "authorship": "A.St.-Hil.",
+    "family": "Oxalidaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001089468",
+    "gbif_key": 7156971,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Oxalis regnellii Miq.",
+        "sources": [
+          "ncsu",
+          "wfo-reg",
+          "gbif-reg"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Purple shamrock",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "False shamrock",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-m"
+      ]
+    },
+    {
+      "name": "Purple wood sorrel",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Love plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Purpleleaf false shamrock",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Atropurpurea'",
+      "description": {
+        "text": "NC State describes deep purple leaves with a broad black border and light pink summer flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Charmed Wine'",
+      "description": {
+        "text": "NC State describes deep purple, shamrock-like leaves and white flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Ebony'",
+      "description": {
+        "text": "NC State describes purple-black leaves and white flowers that turn pink as they age.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Fanny'",
+      "description": {
+        "text": "NC State describes olive-green leaves with a silver mark in the centre and soft pink flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Francis'",
+      "description": {
+        "text": "NC State describes bright purple leaves and light lavender flowers in the fall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Mijke'",
+      "description": [
+        {
+          "text": "NC State describes deep purple leaves and mauve flowers in spring and summer.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS describes bright purple leaves, about 20 cm tall in flower, with pale whitish-purple flowers in summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-m"
+          ]
+        }
+      ]
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clump-forming, bulb-like perennial from South America with clover-like leaves of three triangular leaflets, usually deep purple, and small white to pale pink flowers.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clumping and spreading, from underground rhizomes or corms with scale leaves, in a low, nearly stemless clump.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": [
+      {
+        "text": "Each leaf has three triangular leaflets on long, slender stalks; the leaflets fold down at night or when touched.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The leaves range from green to variegated to deep maroon or purple.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS lists the foliage as deciduous.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Fleshy underground rhizomes or corms with scale leaves; NC State says they store water and nutrients and compares them to an elongated bulb.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Clusters of white to pale pink, five-petalled, funnel-shaped flowers held on slender stalks; NC State says they close at night.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Bloom timing differs: NC State's text says spring to summer and its attribute list summer and fall; Missouri Botanical Garden says spring with repeat blooming as the weather cools in fall; the RHS says summer.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "NC State and Missouri Botanical Garden give 0.5 to 1.5 feet (about 15 to 45 cm) tall and 1 to 2 feet (30 to 60 cm) wide; these are garden figures, not indoor ones.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives 15 to 30 cm tall in flower.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "South America.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Kew's native rows are Argentina, Bolivia, Brazil, Paraguay and Peru; it is introduced in Arkansas, Florida and Louisiana.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden names Brazil and Paraguay for its subspecies page, and the RHS gives Peru to Brazil and northern Argentina.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Clover (Trifolium)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "Missouri Botanical Garden says the common names refer to a likeness to clover-leaved plants such as shamrocks, but it gives no way to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Full sun to part shade.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "UMD's general range for foliage houseplants is 70 to 80 °F (21 to 27 °C) by day and 60 to 68 °F (16 to 20 °C) at night.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        },
+        {
+          "text": "NC State says heat or dryness can push the plant into dormancy.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Outdoors it is hardy in USDA zones 8 to 11 (NC State, Missouri Botanical Garden), and the RHS rates it H3, tolerating about -5 to 1 °C.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "USDA zones 8 to 11 (NC State lists 8a to 11b; Missouri Botanical Garden 8 to 11).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "RHS H3.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "UMD's general advice: nearly all indoor plants benefit from extra humidity, for example from a pebble-and-water tray, grouping plants, or a humidifier.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": [
+      {
+        "text": "A free-draining mix: NC State suggests a loam-based potting soil that drains well, and the RHS sandy or humus-rich ground.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says it grows equally well in containers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State says to let the surface of the mix dry between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS describes the ground as moist but well drained.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State says to reduce watering during dormancy and wait for regrowth.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": [
+        {
+          "text": "NC State says a plant that gets too dry can die back into dormancy.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": [
+      {
+        "text": "None of the species pages used here gives feeding advice.",
+        "basis": "unknown",
+        "sources": []
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is needed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to prune off and discard foliage with rust.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No page used here gives repotting advice.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": [
+          {
+            "text": "Divide the rhizome (NC State) or the clump (RHS).",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State adds that scale leaves broken off the rhizome will also grow into new plants.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Seed is a method listed by NC State and the RHS.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "NC State says the plant can rest for a while in autumn, and that heat or dryness can also trigger a rest; it then advises reducing water and waiting for fresh growth. For plants in the ground, it says they rest through winter and reappear in spring.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Where winters are colder than zone 8, NC State says to grow it as a houseplant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says that in colder regions it is treated as an annual or kept indoors.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible outdoors.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State reports no serious insect problems; Missouri Botanical Garden says deer and rabbits tend to avoid it.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Oxalis rust",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says rust can be a problem and the RHS says it may be susceptible to rust diseases.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden says to prune off and remove diseased foliage.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names root rot for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State reports no serious insect or disease problems, while Missouri Botanical Garden and the RHS name rust.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaves die back",
+        "signs": {
+          "text": "The foliage dies down and the plant seems to disappear.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says autumn, heat or dryness can send the plant into a resting phase.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State advises giving less water and waiting for the plant to regrow.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Poor growth in low light",
+        "signs": {
+          "text": "UMD says too little light can leave growth thin and elongated, with the plant reaching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Insufficient light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a well-drained mix, give bright light, avoid soggy soil and remove foliage showing rust.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "reasoning": "Inferred from the cited soil, light, watering and rust advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Shamrock Plant",
+        "Good Luck Plant"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-shamrock",
+        "aspca-goodluck"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Soluble calcium oxalates.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-shamrock",
+        "aspca-goodluck",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": [
+      {
+        "text": "From the ASPCA's genus-level entries for Oxalis (no entry names this species): kidney failure (rare in dogs and cats), tremors and drooling.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-shamrock"
+        ]
+      },
+      {
+        "text": "From the other genus-level entry: all parts carry toxic potential, though serious effects usually need a large amount eaten; horses can get colic, and kidney failure is possible with a significant amount.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-goodluck"
+        ]
+      }
+    ],
+    "people": [
+      {
+        "text": "NC State rates the poison severity low and lists every plant part (flowers, fruits, leaves, roots, sap, seeds and stems); it says the same calcium oxalate principle applies, that serious effects usually need a large amount, and that it does not cause contact dermatitis.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State also says the leaves and flowers are edible in moderation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Oxalis triangularis or its names. Its two entries for Oxalis spp. (Shamrock Plant, Good Luck Plant) list dogs, cats and horses as toxic, so the result is carried over as a genus match; NC State's tags (problem for cats, dogs and horses) agree. Other ASPCA entries use names that overlap with this plant's: 'Good Luck Plant' is also used for Cordyline terminalis (Baby Doll Ti Plant) and Sansevieria trifasciata (Snake Plant), toxic to dogs and cats (the Ti plant also horses), and for the non-toxic Good Luck Palm (Chamaedorea elegans); 'Sorrel' is also the ASPCA's name for Rumex (Dock, Sorrel), toxic to dogs, cats and horses; Alsike Clover (Trifolium hybridum), the plant that 'shamrock' sometimes means, is listed as toxic to horses only.",
+      "sources": [
+        "aspca-shamrock",
+        "aspca-goodluck",
+        "ncsu",
+        "aspca-ti",
+        "aspca-snake",
+        "aspca-goodluck-palm",
+        "aspca-dock",
+        "aspca-sorrel",
+        "aspca-alsike"
+      ],
+      "resolution": "Toxic to dogs, cats and horses stands, flagged as a genus-level result. Look up by scientific name; never show the Rumex, Cordyline, Sansevieria or Chamaedorea results under this plant."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Bloom time is spring to summer (NC State text), summer and fall (NC State attributes), spring with a repeat in fall (Missouri Botanical Garden) or summer (RHS).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Not reconciled; no single season is given."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State reports no serious problems; Missouri Botanical Garden and the RHS name rust.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "No species page gives an indoor minimum. The hardiness figures (USDA zones 8 to 11, RHS H3) are for plants grown outside, and UMD's general foliage range has a night low of 60 °F (16 °C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range (the highest minimum cited); ideal_c 21 to 27 °C is UMD's daytime range. Both are general foliage figures, not measured for this plant."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no species entry but lists the genus (Oxalis spp.) as toxic to dogs, cats and horses, which carries over, and NC State agrees; other 'good luck' and 'sorrel' name clashes are recorded. Light, soil, division and the leaf form are confirmed by two or more publishers. Weak points: no indoor temperature, feeding or repotting source (UMD's general foliage range is used for temperature); bloom time differs between pages; dormancy rests on NC State alone and is described as that page describes it; there is no UF or Penn State page; and UMD supplies the general signs for watering and rot."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Oxalis triangularis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/oxalis-triangularis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Oxalis triangularis subsp. triangularis (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291690&isprofile=1&basic=Oxalis%20triangularis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Oxalis triangularis, purpleleaf false shamrock (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/50979/oxalis-triangularis/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-m",
+      "publisher": "Royal Horticultural Society",
+      "title": "Oxalis triangularis 'Mijke' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/195422/oxalis-triangularis-mijke/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Oxalis triangularis: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/7156971/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Oxalis triangularis A.St.-Hil. (wfo-0001089468): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Oxalis%20triangularis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Oxalis triangularis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7156971",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-reg",
+      "publisher": "World Flora Online",
+      "title": "Oxalis regnellii Miq. (wfo-0001089442): WFO name matching service, placed under Oxalis triangularis",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Oxalis%20regnellii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-reg",
+      "publisher": "GBIF",
+      "title": "Oxalis regnellii, GBIF name match (synonym of Oxalis triangularis)",
+      "url": "https://api.gbif.org/v1/species/match?name=Oxalis%20regnellii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-shamrock",
+      "publisher": "ASPCA",
+      "title": "Shamrock Plant (Oxalis spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/shamrock-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-goodluck",
+      "publisher": "ASPCA",
+      "title": "Good Luck Plant (Oxalis spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/good-luck-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dock",
+      "publisher": "ASPCA",
+      "title": "Dock (Sorrel) (Rumex) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dock",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-sorrel",
+      "publisher": "ASPCA",
+      "title": "Sorrel (Rumex scutatus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sorrel",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ti",
+      "publisher": "ASPCA",
+      "title": "Baby Doll Ti Plant (Cordyline terminalis; Good-Luck Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/baby-doll-ti-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-snake",
+      "publisher": "ASPCA",
+      "title": "Snake Plant (Sansevieria trifasciata; Good Luck Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-goodluck-palm",
+      "publisher": "ASPCA",
+      "title": "Good Luck Palm (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/good-luck-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-alsike",
+      "publisher": "ASPCA",
+      "title": "Alsike Clover (Trifolium hybridum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alsike-clover",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,955 @@
+{
+  "schema_version": "1.0",
+  "id": "pilea-involucrata",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Pilea involucrata",
+    "authorship": "(Sims) C.H.Wright & Dewar",
+    "family": "Urticaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000510037",
+    "gbif_key": null,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Urtica involucrata Sims",
+        "sources": [
+          "ncsu",
+          "wfo-urt"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Friendship plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "psu",
+        "aspca-friendship"
+      ]
+    },
+    {
+      "name": "Panamiga",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-panamiga"
+      ]
+    },
+    {
+      "name": "Panamigo",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Panamica",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Moon Valley'",
+      "description": [
+        {
+          "text": "NC State describes puckered, multicoloured leaves in bronze, burgundy and green; the RHS describes strongly puckered, bronze-purple, toothed leaves, often with light green margins, on a plant to about 30 cm.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-mv"
+          ]
+        },
+        {
+          "text": "Penn State, quoting Missouri Botanical Garden, says it is also sold as a cultivar of Pilea mollis and that its identity has not been settled.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "'Norfolk'",
+      "description": {
+        "text": "NC State describes new leaves that are reddish-pink and turn metallic silver with grey-green veins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Liner'",
+      "description": {
+        "text": "NC State describes bronze-red to almost black leaves with silver markings.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver'",
+      "description": {
+        "text": "NC State describes silver leaves with bright green edges and a dark purplish-silver centre.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A small, bushy, trailing evergreen perennial from the tropical Americas with crinkled, bronze-green leaves that have red undersides; popular as a houseplant and for terrariums.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "psu"
+      ]
+    },
+    "growth_habit": {
+      "text": "Bushy and trailing, staying low and dense.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": [
+      {
+        "text": "Ovate, toothed, textured leaves, dark green with bronze tones and often lighter green edges.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "psu"
+        ]
+      },
+      {
+        "text": "The undersides are usually dark red.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      },
+      {
+        "text": "Leaves reach about 3 inches (7 to 8 cm) long (Missouri Botanical Garden).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Missouri Botanical Garden says the stems are fragile and break easily.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Tiny pinkish-green flowers in branched clusters in summer; they are not showy and houseplants rarely flower.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "NC State and Missouri Botanical Garden both give 0.25 to 1 foot (3 to 12 inches) in height and spread; the RHS gives up to 25 cm.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Central and South America.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "psu"
+        ]
+      },
+      {
+        "text": "NC State lists Costa Rica, Panama, El Salvador, Colombia, Venezuela, Ecuador, Peru, Trinidad and Tobago and the Windward Islands as native.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Pilea mollis 'Moon Valley'",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "Penn State says the 'Moon Valley' plant is sold both as a Pilea mollis and as a Pilea involucrata selection, and that nobody has settled which; no page says how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect light; avoid full sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "psu"
+        ]
+      },
+      {
+        "text": "Part shade.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "Penn State's genus-level article says daytime temperatures of 65 to 75 °F (18 to 24 °C) and nights above 55 °F (13 °C) suit most pileas.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        {
+          "text": "NC State and Missouri Botanical Garden say it needs a warm environment, and the RHS adds protection from draughts.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1A, meaning it is grown under glass all year, above about 15 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 15,
+      "hardiness": [
+        {
+          "text": "USDA zones 11 to 12.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "RHS H1A.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "High humidity: NC State and Missouri Botanical Garden suggest a humidified room or wet pebbles, and the RHS says high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "soil": [
+      {
+        "text": "A peaty, soil-based potting mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests standard houseplant compost; Penn State, a well-drained houseplant mix.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "psu"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "The RHS and Missouri Botanical Garden say it suits terrariums and bottle gardens.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water moderately in the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Give less water from fall through late winter (NC State, Missouri Botanical Garden); the RHS says to water sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "The RHS advises a balanced liquid feed each month during the growing season.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "Pinch out the growing tips for a bushier, more compact plant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "Penn State's genus-level advice is to choose a pot about 2 inches (5 cm) wider than the root ball.",
+      "basis": "single-source",
+      "sources": [
+        "psu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "Stem cuttings root easily, which gives the plant its name; the RHS says to use softwood cuttings.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "The RHS rates it as a plant to keep under glass all year, which for most homes means indoors all year.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list mealybugs; Penn State lists them among typical houseplant pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites and aphids",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "NC State and Missouri Botanical Garden list spider mites.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "NC State also lists aphids.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No source used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the species and its 'Moon Valley' cultivar generally pest-free, and NC State says there are no serious pest problems, yet each also lists some common pests.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "rhs-mv",
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spots and stem rot",
+        "signs": {
+          "text": "Penn State's genus-level article describes brown to black spots that turn mushy (bacterial leaf spot).",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "Both NC State and Missouri Botanical Garden warn that spotting of the leaves and rotting stems are possible.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "Penn State links bacterial leaf spot to overly high humidity.",
+            "basis": "single-source",
+            "sources": [
+              "psu"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "text": "Penn State says to remove and throw away affected leaves promptly, lower humidity and improve air circulation.",
+            "basis": "single-source",
+            "sources": [
+              "psu"
+            ]
+          },
+          {
+            "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, improve air circulation, and water early in the day so leaves dry quickly.",
+            "basis": "single-source",
+            "sources": [
+              "umd-leaf-spot"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names root rot for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the species generally disease-free, while NC State and Missouri Botanical Garden name leaf spots and stem rot.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Broken stems",
+        "signs": {
+          "text": "Stems snap off.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says the stems are fragile.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Leggy growth",
+        "signs": {
+          "text": "Penn State says some pileas get leggy, with long stems and fewer leaves, in poor light.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Inadequate light.",
+          "basis": "confirmed",
+          "sources": [
+            "psu",
+            "umd-low-light"
+          ]
+        },
+        "action": [
+          {
+            "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "Pinching the growing tips keeps the plant compact.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, high humidity with good air flow, a free-draining mix and measured watering, and handle the brittle stems gently.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "psu"
+      ],
+      "reasoning": "Inferred from the cited light, humidity, drainage and stem-fragility advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Friendship Plant",
+        "Panamiga"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-friendship",
+        "aspca-panamiga"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-friendship"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists the plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": [
+      {
+        "text": "NC State's page for this plant has no poison section.",
+        "basis": "unknown",
+        "sources": []
+      },
+      {
+        "text": "Penn State's genus-level article says Pilea, unlike stinging nettle in the same family, has no stinging hairs.",
+        "basis": "single-source",
+        "sources": [
+          "psu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "taxonomy.name_check",
+      "description": "WFO accepts Pilea involucrata, authored by Sims and then Wright and Dewar (wfo-0000510037), but GBIF has no accepted species of that name: its match falls back to the genus Pilea, and the only GBIF species record with this name, Pilea involucrata Urb. (key 5361843), is a heterotypic synonym of Pilea pubescens. GBIF also places Pilea pubescens var. involucrata, which WFO places under this plant, under Pilea ovalis. The RHS marks its name status for this species as unresolved. The catalogue's GBIF key is the genus key, so none is recorded here.",
+      "sources": [
+        "wfo",
+        "gbif",
+        "gbif-urb",
+        "gbif-var",
+        "wfo-var",
+        "rhs"
+      ],
+      "resolution": "Provisional ruling (tools/name-decisions.tsv): use Pilea involucrata, a single-list confirmation from WFO. gbif_key is null. Only Urtica involucrata Sims is recorded as a synonym; Pilea pubescens var. involucrata is not, because GBIF places it elsewhere. A human reviewer should confirm the name."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's Friendship Plant entry (family given as Pilaceae) lists dogs, cats and horses as non-toxic; its Panamiga entry lists dogs and cats only. NC State's tags agree. No other ASPCA entry uses 'friendship plant' or 'panamiga'.",
+      "sources": [
+        "aspca-friendship",
+        "aspca-panamiga",
+        "ncsu"
+      ],
+      "resolution": "Non-toxic for all three animals is taken from the Friendship Plant entry. The family misprint does not change the result."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and Missouri Botanical Garden give 0.25 to 1 foot for height and spread, and the RHS up to 25 cm.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are shown, as general figures."
+    },
+    {
+      "field": "health.pests",
+      "description": "The RHS says generally pest-free and NC State says no serious pests, but both pages also list common pests.",
+      "sources": [
+        "rhs",
+        "rhs-mv",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both views are recorded."
+    },
+    {
+      "field": "health.diseases",
+      "description": "The RHS says generally disease-free; NC State and Missouri Botanical Garden name leaf spots and stem rot.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both views are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "The RHS rating H1A implies a minimum of about 15 °C; Penn State's genus-level article gives nights above 55 °F (13 °C) and days of 65 to 75 °F. NC State and Missouri Botanical Garden give no figure.",
+      "sources": [
+        "rhs",
+        "psu"
+      ],
+      "resolution": "minimum_c is 15, the higher figure. ideal_c 18 to 24 °C is Penn State's day range, per the day-and-night ruling; it is a genus-level figure."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name rests on a provisional ruling: WFO accepts Pilea involucrata, but GBIF has no species record, so only one list confirms it, and the RHS marks the name unresolved. The ASPCA lists the species directly (Friendship Plant and Panamiga: non-toxic to dogs, cats and horses). Light, humidity, soil, watering, pinching, cuttings and the leaf form are confirmed by two or more publishers. Weak points: temperature uses Penn State's genus-level Pilea figures and the RHS band; pests and diseases are partly disputed; there is no Kew range, and UMD supplies the general signs for watering, rot and pests."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Pilea involucrata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/pilea-involucrata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Pilea involucrata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287427&isprofile=1&basic=Pilea%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Pilea involucrata, friendship plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/47637/pilea-involucrata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-mv",
+      "publisher": "Royal Horticultural Society",
+      "title": "Pilea involucrata 'Moon Valley' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/49384/pilea-involucrata-moon-valley/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "psu",
+      "publisher": "Penn State Extension",
+      "title": "Pilea as a Houseplant (Penn State Extension), a genus-level article that names this species",
+      "url": "https://extension.psu.edu/pilea-as-a-houseplant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Pilea involucrata (Sims) C.H.Wright & Dewar (wfo-0000510037): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pilea%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Pilea involucrata, GBIF name match (matched the genus Pilea only; no accepted species record)",
+      "url": "https://api.gbif.org/v1/species/match?name=Pilea%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-urt",
+      "publisher": "World Flora Online",
+      "title": "Urtica involucrata Sims (wfo-0000417042): WFO name matching service, placed under Pilea involucrata",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Urtica%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-var",
+      "publisher": "World Flora Online",
+      "title": "Pilea pubescens var. involucrata (Sims) Wedd. (wfo-0000477099): WFO name matching service, placed under Pilea involucrata",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pilea%20pubescens%20var.%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-var",
+      "publisher": "GBIF",
+      "title": "Pilea pubescens var. involucrata, GBIF name match (synonym of Pilea ovalis)",
+      "url": "https://api.gbif.org/v1/species/match?name=Pilea%20pubescens%20var.%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-urb",
+      "publisher": "GBIF",
+      "title": "Pilea involucrata Urb., GBIF record 5361843 (heterotypic synonym of Pilea pubescens)",
+      "url": "https://api.gbif.org/v1/species/5361843",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-friendship",
+      "publisher": "ASPCA",
+      "title": "Friendship Plant (Pilea involucrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/friendship-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-panamiga",
+      "publisher": "ASPCA",
+      "title": "Panamiga (Pilea involucrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/panamiga",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

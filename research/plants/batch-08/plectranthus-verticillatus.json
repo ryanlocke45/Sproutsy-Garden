@@ -1,0 +1,868 @@
+{
+  "schema_version": "1.0",
+  "id": "plectranthus-verticillatus",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Plectranthus verticillatus",
+    "authorship": "(L.f.) Druce",
+    "family": "Lamiaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000275918",
+    "gbif_key": 2926638,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Swedish ivy",
+      "sources": [
+        "rhs",
+        "uf"
+      ]
+    },
+    {
+      "name": "Whorled plectranthus",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Barberton'",
+      "description": {
+        "text": "The RHS describes a mat-forming, trailing selection with waxy, heart-shaped, toothed green leaves that are pinkish-red underneath.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-b"
+        ]
+      }
+    },
+    {
+      "name": "'Pink Surprise'",
+      "description": {
+        "text": "The RHS has a profile page, but its text does not describe how the cultivar differs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A low, trailing, mat-forming evergreen perennial from southern Africa, with rounded, coarsely toothed leaves that are purple underneath, grown as a foliage plant in baskets and containers.",
+      "basis": "single-source",
+      "sources": [
+        "rhs",
+        "rhs-b"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "The RHS calls it mat-forming and trailing.",
+        "basis": "single-source",
+        "sources": [
+          "rhs",
+          "rhs-b"
+        ]
+      },
+      {
+        "text": "UF says it looks best in a hanging basket, where the trailing stems hang down.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Rounded, coarsely toothed leaves, purple on the underside (RHS).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF describes the plant it calls Swedish ivy as having glossy green, scalloped leaves; the page names it Plectranthus australis, which the RHS calls a misapplied name for this plant, so the description may not be of this species.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "No page used here describes the stems or roots.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": [
+      {
+        "text": "The RHS describes loose spikes of white flowers dotted with purple, about 2 cm long, in summer.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says white or light purple flowers appear on and off all year, for the plant it names Plectranthus australis; the RHS gives summer.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs",
+          "uf"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "The RHS gives up to 10 cm tall and a spread of 0.5 to 1 m, reached in one to two years; these are bed figures, not indoor ones.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Southern Africa: Kew's native rows are the Cape Provinces, KwaZulu-Natal, the Northern Provinces, Eswatini and Mozambique.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Kew marks many other places as introduced, including parts of the Caribbean, India, Java and Ethiopia.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Plectranthus australis (the plant often sold under that name)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "The RHS says Plectranthus australis is a misapplied name for this plant, and WFO places the real P. australis under Coleus australis. No page used here explains how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "The RHS says partial shade, and shade from hot sun under glass.",
+        "basis": "single-source",
+        "sources": [
+          "rhs",
+          "rhs-b"
+        ]
+      },
+      {
+        "text": "UF says indoors it prefers bright light but outdoors needs shade because direct sun burns the leaves, and that dull, drooping leaves mean too much light.",
+        "basis": "conflicting",
+        "sources": [
+          "uf",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "UF says it does best at average temperatures, tolerates 40 °F (4 °C) and above for short winter spells, and must be protected from freezing.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2, tolerant of cold but not of being frozen, with a minimum of about 1 to 5 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 5,
+      "hardiness": {
+        "text": "RHS H2 for the species and 'Barberton'.",
+        "basis": "single-source",
+        "sources": [
+          "rhs",
+          "rhs-b"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "UMD's general advice: nearly all indoor plants benefit from extra humidity, for example from a pebble-and-water tray, grouping plants, or a humidifier.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": [
+      {
+        "text": "Free-draining soil: the RHS suggests loam and sand; UF says any good-quality, well-drained potting mix.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "uf"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "UF says it does well in a hanging basket and should never sit in water.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice: use a pot with a drainage hole, do not fill the bottom with gravel, and empty any water that collects in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "UF says to water well when the top inch of the mix has dried, and not to leave the plant standing in water.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No page used here gives winter watering advice for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "UF says an entire plant that wilts and does not recover after watering probably has root rot.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "UF links poor flowering to too much nitrogen and suggests a high-phosphorus, low-nitrogen feed in spring.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      {
+        "text": "UMD's general houseplant advice is to skip fertiliser in winter, when growth slows.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "The RHS says to prune young plants so they grow bushy.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says to pinch stems back after the flowers fade to encourage branching, that stems can be pruned at any time, and that the plant tolerates severe pruning.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UF says to repot each year in spring or midsummer.",
+      "basis": "single-source",
+      "sources": [
+        "uf"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "Stem-tip cuttings: the RHS says they can be taken at any time of year; UF says they root within about a month in clean rooting mix.",
+            "basis": "confirmed",
+            "sources": [
+              "rhs",
+              "uf"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow ripe seed at 19 to 24 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "UF says plants kept outside must come indoors before freezing weather.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes powdery wax coverings and cottony white wax as the first sign; feeding can cause yellowing, stunting and dieback, and honeydew supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "UF says this plant tends to be the first in a room to pick up the pests, showing as white fluff on stems and leaf undersides.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "UF describes pale leaves with webbing on the undersides.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "likely_causes": {
+          "text": "UF names spider mites as a possible cause.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UF suggests two applications of insecticidal soap, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      },
+      {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the species and 'Barberton' generally pest-free, while UF lists mealybugs and spider mites for the plant it calls Swedish ivy.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "rhs-b",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, poor growth, wilting, and a crown or roots that turn brown or black.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "UF links a wilting plant that does not recover after watering to root rot; UF suggests rooting cuttings from healthy stems and discarding the parent.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS calls the species and 'Barberton' generally disease-free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs",
+            "rhs-b"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Dull, drooping leaves",
+        "signs": {
+          "text": "UF describes dull, drooping leaves.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "likely_causes": {
+          "text": "UF says too much light; direct sun also burns the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UF says to move the plant to a shadier place.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      },
+      {
+        "name": "Not flowering",
+        "signs": {
+          "text": "The plant grows but produces few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "UF names too much nitrogen fertiliser or too little light.",
+            "basis": "single-source",
+            "sources": [
+              "uf"
+            ]
+          },
+          {
+            "text": "UMD says low light can mean few or no flowers.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "text": "UF suggests a high-phosphorus, low-nitrogen feed in spring and a spot with more natural light.",
+            "basis": "single-source",
+            "sources": [
+              "uf"
+            ]
+          },
+          {
+            "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          }
+        ]
+      }
+    ],
+    "prevention": {
+      "text": "Use a free-draining mix, let the top of the mix dry before watering, avoid direct sun and protect the plant from freezing.",
+      "basis": "estimated",
+      "sources": [
+        "uf",
+        "rhs"
+      ],
+      "reasoning": "Inferred from the cited soil, watering, light and cold advice. No page lists these as one prevention list."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Swedish Ivy",
+        "White Edged Swedish Ivy",
+        "Prostrate Coleus"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-swedish-ivy",
+        "aspca-white-edged",
+        "aspca-prostrate-coleus"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entries for related plants say non-toxic, and none is for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No ASPCA entry for this species or its genus gives clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here has a poison section for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Plectranthus verticillatus. Its Swedish Ivy and White Edged Swedish Ivy entries name Plectranthus australis (non-toxic to dogs, cats and horses); the RHS calls P. australis a misapplied name for this plant, and WFO places the real P. australis under Coleus australis. Its Prostrate Coleus entry (Plectranthus oertendahlii, the same genus) and Candle Plant entry (Plectranthus coleoides, placed under Coleus paniculatus in WFO) are also non-toxic. A non-toxic result for a relative is never carried over, so each animal is not-stated. The ASPCA also lists Coleus ampoinicus (whose entries also go by Indian Borage, Spanish Thyme and Bread and Butter Plant) as toxic to dogs, cats and horses. WFO and GBIF place that plant in Coleus, where Plectranthus amboinicus is a synonym, and place this plant in Plectranthus, so the toxic result was not carried over as a genus match. 'Creeping Charlie' and 'Swedish Ivy (Plectranthus)' are also given in ASPCA entries for Pilea nummulariifolia, listed as non-toxic.",
+      "sources": [
+        "aspca-swedish-ivy",
+        "aspca-white-edged",
+        "aspca-prostrate-coleus",
+        "aspca-candle-plant",
+        "aspca-coleus",
+        "aspca-bread-butter",
+        "aspca-indian-borage",
+        "aspca-spanish-thyme",
+        "aspca-creeping-charlie",
+        "aspca-creeping-pilea",
+        "rhs",
+        "wfo-aus",
+        "wfo-amb",
+        "gbif-amb"
+      ],
+      "resolution": "Every animal stays not-stated, which is not a statement that the plant is safe. Whether the toxic Coleus entries should apply to Plectranthus plants, which are close relatives and were long classed together, is a judgement for the human reviewer. Until then, the app should show 'not listed for this species' with a caution, not a safe label."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The RHS lists 'Plectranthus australis' as a misapplied name for this plant, and UF's Swedish ivy page uses that name. WFO places Plectranthus australis R.Br. under Coleus australis, a different species.",
+      "sources": [
+        "rhs",
+        "uf",
+        "wfo-aus"
+      ],
+      "resolution": "Not recorded as a synonym. UF's facts are kept as single-source claims with this doubt."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "The RHS says partial shade; UF says bright light indoors, shade outdoors, for a plant it names P. australis.",
+      "sources": [
+        "rhs",
+        "uf"
+      ],
+      "resolution": "Both are recorded; the plants may not be the same."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "The RHS says summer flowers; UF says white or light purple flowers on and off throughout the year, for the plant it names P. australis.",
+      "sources": [
+        "rhs",
+        "uf"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "health.pests",
+      "description": "The RHS calls the species generally pest-free; UF lists mealybugs and spider mites for the plant it names P. australis.",
+      "sources": [
+        "rhs",
+        "rhs-b",
+        "uf"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "RHS H2 implies a minimum of about 1 to 5 °C, UF tolerates 40 °F (about 4 °C). NC State has no page for this species, and its page for P. parviflorus (which it also files under Plectranthus australis) is not used.",
+      "sources": [
+        "rhs",
+        "uf"
+      ],
+      "resolution": "minimum_c is 5, the highest minimum given. No day range is cited, so ideal_c is null."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF, but the rest rests on thin pages. NC State and Missouri Botanical Garden have no page for this species, the RHS gives a short profile, and UF's Swedish ivy page names Plectranthus australis, which the RHS calls misapplied here, so its facts are single-source and doubted. The ASPCA has no entry for this species (related-species match, non-toxic results not carried over, every animal not-stated), and the toxic Coleus entries are described in a conflict for the reviewer. Water, winter care, humidity and fertiliser rest on UF or UMD general pages."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Plectranthus verticillatus, Swedish ivy (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/13263/plectranthus-verticillatus/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-b",
+      "publisher": "Royal Horticultural Society",
+      "title": "Plectranthus verticillatus 'Barberton' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/268723/plectranthus-verticillatus-barberton/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf",
+      "publisher": "University of Florida IFAS",
+      "title": "Swedish Ivy (UF/IFAS Gardening Solutions), a page that names the plant Plectranthus australis",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/swedish-ivy/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Plectranthus verticillatus: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2926638/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Plectranthus verticillatus (L.f.) Druce (wfo-0000275918): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Plectranthus%20verticillatus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Plectranthus verticillatus, GBIF Backbone Taxonomy (vernacular name Whorled Plectranthus)",
+      "url": "https://api.gbif.org/v1/species/2926638",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-aus",
+      "publisher": "World Flora Online",
+      "title": "Plectranthus australis R.Br. (wfo-0000275250): WFO name matching service, placed under Coleus australis",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Plectranthus%20australis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-amb",
+      "publisher": "World Flora Online",
+      "title": "Plectranthus amboinicus: WFO name matching service, placed under Coleus amboinicus",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Plectranthus%20amboinicus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-amb",
+      "publisher": "GBIF",
+      "title": "Plectranthus amboinicus, GBIF name match (synonym of Coleus amboinicus)",
+      "url": "https://api.gbif.org/v1/species/match?name=Plectranthus%20amboinicus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-swedish-ivy",
+      "publisher": "ASPCA",
+      "title": "Swedish Ivy (given as Plectranthus australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swedish-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-white-edged",
+      "publisher": "ASPCA",
+      "title": "White Edged Swedish Ivy (given as Plectranthus australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/white-edged-swedish-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prostrate-coleus",
+      "publisher": "ASPCA",
+      "title": "Prostrate Coleus (Plectranthus oetendahlii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prostrate-coleus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-candle-plant",
+      "publisher": "ASPCA",
+      "title": "Candle Plant (Plectranthus coleoides) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/candle-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-creeping-charlie",
+      "publisher": "ASPCA",
+      "title": "Creeping Charlie (given as Pilea nummulariifolia, with Swedish Ivy (Plectranthus) as a name) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/creeping-charlie",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-creeping-pilea",
+      "publisher": "ASPCA",
+      "title": "Creeping Pilea (given as Pilea nummulariifolia, with Swedish Ivy (Plectranthus) as a name) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/creeping-pilea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-coleus",
+      "publisher": "ASPCA",
+      "title": "Coleus (given as Coleus ampoinicus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coleus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bread-butter",
+      "publisher": "ASPCA",
+      "title": "Bread and Butter Plant (given as Coleus ampoinicus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bread-and-butter-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-indian-borage",
+      "publisher": "ASPCA",
+      "title": "Indian Borage (given as Coleus ampoinicus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-borage",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spanish-thyme",
+      "publisher": "ASPCA",
+      "title": "Spanish Thyme (given as Coleus ampoinicus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spanish-thyme",
+      "accessed": "2026-12-04"
+    }
+  ]
+}
