@@ -77,3 +77,11 @@ and a date.
   - A photo row or a watering could be sent ahead of its plant or its file, use up its attempts and be held (KI-5).
   - A plant added offline to a room deleted on another phone meanwhile was held; it now goes to the first remaining
     room and the person is told where (KI-19).
+- Task 9 review, fix round 1:
+  - A change saved while a join or leave was on its way to the server could be wiped with the old garden; it is now
+    refused in plain words, and saved again once a failed join is over (KI-24).
+  - A watering no longer waits behind a held change to a plant already in the cloud, or behind its photos.
+  - The camera keeps keyboard focus inside it, and a frame it can't draw is refused instead of saved as a blank photo.
+  - A missing or impossible acquisition year (before 1900 or after this year) has its own message.
+  - A plant can't be saved with no one signed in.
+  - Camera and photo failures log their kind (for example NotAllowedError), never their text.

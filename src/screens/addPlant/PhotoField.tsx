@@ -21,7 +21,7 @@ export const PhotoField = forwardRef<HTMLButtonElement, { photo: Blob | null; na
         <h2 id="photo-heading" className="font-display text-name font-medium">{copy.add.photoHeading}</h2>
         {url ? (
           <div className="flex items-center gap-3">
-            {/* Shown whole, in proportion; it is made upright and resized when saved. */}
+            {/* A square thumbnail, cropped to fill (never stretched); the whole photo is kept, made upright and resized when saved. */}
             <img src={url} alt={copy.add.photoAlt(name)} data-testid="photo-preview" className="h-28 w-28 flex-none rounded-md bg-leaf-50 object-cover" />
             <div className="flex flex-col gap-1">
               <Button ref={ref} variant="soft" icon={<RefreshCw size={18} aria-hidden="true" />} onClick={() => setCamera(true)}>{copy.add.retake}</Button>

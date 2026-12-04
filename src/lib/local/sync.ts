@@ -1,7 +1,7 @@
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { realRemote, supabase } from '../supabase';
 import { blobGet, emit, localReplaceHousehold, wipeGeneration, type Snapshot } from './db';
-import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, waitsFor, type OutboxEntry, type OutboxOp, type Table } from './outbox';
+import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, blocks, waitsFor, type OutboxEntry, type OutboxOp, type Table } from './outbox';
 import { finishWithNotice, type NewRoomNotice } from './notices';
 import { isPlantUpsert, moveToRemainingRoom, type RoomsResult } from './rehome';
 
@@ -50,16 +50,18 @@ export function drainOutbox(remote: Remote): Promise<{ sent: number; held: numbe
 async function drainNow(remote: Remote): Promise<{ sent: number; held: number }> {
   const generation = wipeGeneration(); // a notice made by this drain is only kept if the phone copy wasn't wiped meanwhile
   let sent = 0;
-  const blocked = new Set<string>(); // rows with a held or just-refused entry: their later ops wait
+  const blocked = new Set<string>(); // what held, refused or waiting entries hold back: their rows, a plant's insert, a file
+  // An entry not sent in this drain holds back later ops on its row and what it `blocks` (outbox.ts).
+  const block = (e: OutboxEntry) => { if (e.rowId) blocked.add(e.rowId); for (const k of blocks(e.op)) blocked.add(k); };
   const rehomed = new Set<number>(); // plants moved to another room in this drain (once each)
   const ids = (await allEntries()).sort((a, b) => a.id - b.id).map((e) => e.id);
   for (let i = 0; i < ids.length; i++) {
     const e = await getEntry(ids[i]); // re-read: it may have been dropped or discarded since the list was made
     if (!e) continue;
-    if (e.held) { if (e.rowId) blocked.add(e.rowId); continue; }
-    if (e.rowId && blocked.has(e.rowId)) continue;
-    // It needs other rows sent first: while one of them waits, so does this op, and so do later ops on its own row.
-    if (waitsFor(e.op).some((k) => blocked.has(k))) { if (e.rowId) blocked.add(e.rowId); continue; }
+    if (e.held) { block(e); continue; }
+    if (e.rowId && blocked.has(e.rowId)) { block(e); continue; }
+    // It needs other changes sent first: while one of them waits, so does this op, and so do later ops on its own row.
+    if (waitsFor(e.op).some((k) => blocked.has(k))) { block(e); continue; }
     const result = await send(remote, e);
     if (result.sent) {
       if (result.notice !== undefined) await finishWithNotice(e.id, result.notice, generation);
@@ -79,7 +81,7 @@ async function drainNow(remote: Remote): Promise<{ sent: number; held: number }>
       const attempts = cur.attempts + 1;
       return { ...cur, attempts, held: attempts >= MAX_ATTEMPTS };
     });
-    if (e.rowId) blocked.add(e.rowId);
+    block(e);
   }
   const held = (await allEntries()).filter((e) => e.held).length;
   return { sent, held };

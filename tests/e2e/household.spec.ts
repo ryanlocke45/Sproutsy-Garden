@@ -493,11 +493,11 @@ test('removed with a change still waiting: a lasting notice says how many change
   await expect(b.getByText(copy.household.removedLost(1))).toBeVisible({ timeout: 15_000 });
   await expect.poll(async () => (await localGarden(b)).householdId).not.toBe(owner.householdId);
   // The notice survives a reload until it is dismissed.
-  await b.reload();
+  await pageGoesAway(b, async () => { await b.reload(); }); // a reload right after loading may close realtime while it connects
   await expect(b.getByText(copy.household.removedLost(1))).toBeVisible();
   await b.getByRole('button', { name: copy.common.close }).click();
   await expect(b.getByText(copy.household.removedLost(1))).toHaveCount(0);
-  await b.reload();
+  await pageGoesAway(b, async () => { await b.reload(); }); // a reload right after loading may close realtime while it connects
   await expect(b.getByRole('heading', { name: copy.household.title, level: 1 })).toBeVisible();
   await expect(b.getByText(copy.household.removedLost(1))).toHaveCount(0);
   allow(b, OFFLINE_NOISE);
@@ -590,6 +590,43 @@ test('a join that fails shows a message, and a join answered with the household 
   await openHousehold(page);
   await expect(page.getByText(copy.household.joinedNote)).toHaveCount(0);
   expect((await localGarden(page)).householdId).toBe(own);
+});
+
+test('KI-24: a plant saved while the join call is on its way is refused in plain words, and saved once the join has failed', async ({ page }, info) => {
+  onlyPixel(info);
+  watch(page, 'page'); pageNames.set(page, 'page');
+  const owner = await apiPerson('ki24-owner', 'Olive');
+  const code = await inviteCode(owner.client);
+  await signUp(page, uniqueEmail('ki24'), 'Kit');
+  await openHousehold(page);
+
+  // The join call is held on its way to the server.
+  let release!: () => void;
+  const hold = new Promise<void>((r) => { release = r; });
+  let arrived = false;
+  await page.route('**/rpc/join_household_with_code', async (route) => { arrived = true; await hold; await route.abort('failed'); });
+  await joinWith(page, code);
+  await expect.poll(() => arrived).toBe(true);
+
+  // Meanwhile the person adds a plant: it is refused with the plain message, and the form stays as typed.
+  await page.getByRole('navigation', { name: copy.nav.label }).getByRole('link', { name: copy.nav.add }).click();
+  await page.getByLabel(copy.add.searchLabel).fill('pothos');
+  await page.getByRole('list', { name: copy.add.resultsLabel }).getByRole('button', { name: /^Pothos/ }).first().click();
+  await page.getByRole('button', { name: copy.add.save }).click();
+  await expect(page.getByRole('alert')).toHaveText(copy.add.errors.wiped);
+  await expect(page.getByTestId('chosen-name')).toHaveText('Pothos');
+  expect((await localGarden(page)).plants).toEqual([]);
+
+  // The join fails (no answer): changes are saved again, and the same Save works.
+  release();
+  await expect.poll(async () => page.evaluate(async () => {
+    const load = (path: string) => import(/* @vite-ignore */ path);
+    return (await load('/src/lib/local/db.ts')).writesOpen() as boolean;
+  })).toBe(true);
+  await page.getByRole('button', { name: copy.add.save }).click();
+  await expect(page.getByTestId('add-status')).toHaveText(copy.add.added('Pothos', 'Living Room'));
+  await expect.poll(async () => (await localGarden(page)).plants.length).toBe(1);
+  allow(page, /Failed to load resource|ERR_FAILED/);
 });
 
 test('every dialog, the member list and the invite fit phones and tablets, portrait and landscape', async ({ browser }, info) => {

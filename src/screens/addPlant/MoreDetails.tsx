@@ -4,8 +4,6 @@ import type { Day } from '@/lib/types';
 import type { Details } from './details';
 import { INPUT, LABEL } from '@/ui/form';
 
-const MONTHS = Array.from({ length: 12 }, (_, i) => new Date(2000, i, 1).toLocaleDateString('en-US', { month: 'long' }));
-
 /** Nickname, when it was acquired (to the day, month or year), last watered, how often to check, notes. */
 export function MoreDetails({ open, onToggle, value, onChange, today }: {
   open: boolean; onToggle: (open: boolean) => void; value: Details; onChange: (d: Details) => void; today: Day;
@@ -44,7 +42,7 @@ export function MoreDetails({ open, onToggle, value, onChange, today }: {
                 <div className="flex-1">
                   <label htmlFor="plant-acquired-month" className="sr-only">{copy.add.acquiredMonth}</label>
                   <select id="plant-acquired-month" className={INPUT} value={value.acquiredMonth} onChange={(e) => set('acquiredMonth', e.target.value)}>
-                    {MONTHS.map((m, i) => <option key={m} value={String(i + 1)}>{m}</option>)}
+                    {copy.add.months.map((m, i) => <option key={m} value={String(i + 1)}>{m}</option>)}
                   </select>
                 </div>
               )}

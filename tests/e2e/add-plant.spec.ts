@@ -1,6 +1,5 @@
-import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { devices, expect, test, type Browser, type BrowserContext, type Page, type TestInfo } from '@playwright/test';
+import { devices, expect, test as base, type Browser, type BrowserContext, type Page, type TestInfo } from '@playwright/test';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { copy } from '../../src/copy';
 import { TEST_EMAIL_DOMAIN, createConfirmedUser, deleteTestUsers, stack } from './stack';
@@ -10,8 +9,16 @@ import { TEST_EMAIL_DOMAIN, createConfirmedUser, deleteTestUsers, stack } from '
 // Task 10, so a saved plant is checked on this screen ("Just added", with its photo from the phone copy), on the
 // Calendar, in the phone's outbox and on the server.
 
-const CHROMIUM = '/opt/pw-browsers/chromium';
-test.use({ launchOptions: { ...(existsSync(CHROMIUM) ? { executablePath: CHROMIUM } : {}), args: ['--use-fake-device-for-media-stream'] } });
+// Chromium's fake camera is added to each project's own launch options (the browser stays as the project sets it).
+// Other browsers have no fake camera: there, the camera tests are skipped and the Pothos test takes its photo from the
+// library.
+const test = base.extend({
+  launchOptions: [async ({ launchOptions, browserName }, use) => {
+    await use(browserName === 'chromium' ? { ...launchOptions, args: [...(launchOptions.args ?? []), '--use-fake-device-for-media-stream'] } : launchOptions);
+  }, { scope: 'worker' }],
+});
+const cameraAllowed = { permissions: async ({ browserName }: { browserName: string }, provide: (p: string[]) => Promise<void>) => { await provide(browserName === 'chromium' ? ['camera'] : []); } };
+const onlyFakeCamera = (browserName: string) => test.skip(browserName !== 'chromium', 'needs Chromium\'s fake camera and its camera permission answers');
 
 const PASSWORD = 'Sproutsy-2026';
 const FIXTURE = fileURLToPath(new URL('../fixtures/orientation-6.jpg', import.meta.url));
@@ -49,6 +56,25 @@ function allowExpected(page: Page, pattern: RegExp, count: number) {
   expect(matching, 'expected refusals').toHaveLength(count);
   w.problems.splice(0, w.problems.length, ...w.problems.filter((p) => !pattern.test(p)));
 }
+/**
+ * Keeps every camera stream the app is given, to read its tracks' state. `held`: streams still live now; `taken`: all
+ * ever opened. (React's development mode mounts the camera twice on purpose, so the first is taken and let go at once:
+ * counts, not a fixed list.)
+ */
+async function trackStreams(page: Page) {
+  await page.addInitScript(() => {
+    const w = window as unknown as { streams: MediaStream[] };
+    w.streams = [];
+    const real = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+    navigator.mediaDevices.getUserMedia = async (c) => { const s = await real(c); w.streams.push(s); return s; };
+  });
+  return {
+    held: () => page.evaluate(() => (window as unknown as { streams: MediaStream[] }).streams.filter((s) => s.getTracks().some((t) => t.readyState === 'live')).length),
+    taken: () => page.evaluate(() => (window as unknown as { streams: MediaStream[] }).streams.length),
+  };
+}
+/** Whether focus is inside `el`. */
+const focusInside = (page: Page, testId: string) => page.evaluate((id) => !!document.querySelector(`[data-testid="${id}"]`)?.contains(document.activeElement), testId);
 const onlyPixel = (info: TestInfo) => test.skip(info.project.name !== 'pixel', 'a flow that only needs one phone size: run once, on the Pixel project');
 
 async function signUp(page: Page, email: string, name: string) {
@@ -120,10 +146,11 @@ async function checkFits(page: Page, label: string, within = page.locator('main'
 }
 
 test.describe('with the camera allowed', () => {
-  test.use({ permissions: ['camera'] });
+  test.use(cameraAllowed);
 
-  test('add "Pothos" in Kitchen with a photo, offline: it is shown at once; back online the outbox empties and it is in the cloud', async ({ page, context }) => {
+  test('add "Pothos" in Kitchen with a photo, offline: it is shown at once; back online the outbox empties and it is in the cloud', async ({ page, context, browserName }) => {
     watch(page, 'page');
+    const cameras = await trackStreams(page);
     const email = uniqueEmail('offline');
     await signUp(page, email, 'Pia');
     await nav(page, copy.nav.add);
@@ -134,26 +161,32 @@ test.describe('with the camera allowed', () => {
     await expect(page.getByTestId('add-connection')).toHaveText(copy.add.offlineNote);
     await pickSpecies(page, 'pothos', 'Pothos');
 
-    // The camera: a live view, then the shutter gives a JPEG.
+    // The camera: a live view, then the shutter gives a JPEG (other browsers: the library).
     await page.getByRole('button', { name: copy.add.addPhoto }).click();
     const camera = page.getByRole('dialog', { name: copy.camera.label });
     await expect(camera).toBeVisible();
-    const shutter = camera.getByRole('button', { name: copy.camera.shutter });
-    await expect(shutter).toBeEnabled();
-    await checkFits(page, 'camera', camera);
-    await expect(camera.getByRole('button', { name: copy.camera.library })).toBeVisible();
     const vp = page.viewportSize()!;
     expect(await camera.boundingBox(), 'the camera covers the whole screen').toEqual({ x: 0, y: 0, width: vp.width, height: vp.height });
-    const box = (await shutter.boundingBox())!;
-    expect(box.y + box.height, 'shutter on screen').toBeLessThanOrEqual(vp.height);
-    expect(box.x + box.width, 'shutter on screen').toBeLessThanOrEqual(vp.width);
-    await shutter.click();
+    if (browserName === 'chromium') {
+      const shutter = camera.getByRole('button', { name: copy.camera.shutter });
+      await expect(shutter).toBeEnabled();
+      await checkFits(page, 'camera', camera);
+      await expect(camera.getByRole('button', { name: copy.camera.library })).toBeVisible();
+      const box = (await shutter.boundingBox())!;
+      expect(box.y + box.height, 'shutter on screen').toBeLessThanOrEqual(vp.height);
+      expect(box.x + box.width, 'shutter on screen').toBeLessThanOrEqual(vp.width);
+      await shutter.click();
+    } else {
+      const chooser = page.waitForEvent('filechooser');
+      await camera.getByRole('button', { name: copy.camera.library }).click();
+      await (await chooser).setFiles(FIXTURE);
+    }
     await expect(camera).toHaveCount(0);
     const preview = page.getByTestId('photo-preview');
     await expect(preview).toBeVisible();
     expect(await preview.evaluate(async (img: HTMLImageElement) => (await (await fetch(img.src)).blob()).type)).toBe('image/jpeg');
     // The camera was let go when it closed.
-    expect(await page.evaluate(() => [...document.querySelectorAll('video')].length)).toBe(0);
+    await expect.poll(cameras.held).toBe(0);
 
     await page.getByRole('radio', { name: 'Kitchen' }).check();
     await checkFits(page, 'details');
@@ -187,23 +220,14 @@ test.describe('with the camera allowed', () => {
   });
 });
 
-test.describe('the camera is let go', () => {
-  test.use({ permissions: ['camera'] });
+test.describe('the live camera', () => {
+  test.use(cameraAllowed);
 
-  test('when the app goes to the background (taken again on return) and when it closes; no flash switch without a torch', async ({ page }, info) => {
+  test('is let go when the app goes to the background (taken again on return) and when it closes; no flash switch without a torch', async ({ page, browserName }, info) => {
     onlyPixel(info);
+    onlyFakeCamera(browserName);
     watch(page, 'page');
-    // Keep every stream the app is given, to read its tracks' state.
-    await page.addInitScript(() => {
-      const w = window as unknown as { streams: MediaStream[] };
-      w.streams = [];
-      const real = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
-      navigator.mediaDevices.getUserMedia = async (c) => { const s = await real(c); w.streams.push(s); return s; };
-    });
-    // How many cameras are held now, and how many were ever taken. (React's development mode mounts the camera twice on
-    // purpose, so the first one is taken and let go at once: counts, not a fixed list.)
-    const held = () => page.evaluate(() => (window as unknown as { streams: MediaStream[] }).streams.filter((s) => s.getTracks().some((t) => t.readyState === 'live')).length);
-    const taken = () => page.evaluate(() => (window as unknown as { streams: MediaStream[] }).streams.length);
+    const { held, taken } = await trackStreams(page);
     const setVisibility = (state: 'hidden' | 'visible') => page.evaluate((v) => {
       Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => v });
       document.dispatchEvent(new Event('visibilitychange'));
@@ -233,10 +257,37 @@ test.describe('the camera is let go', () => {
     await expect.poll(held).toBe(0);
     await expect(page.getByRole('button', { name: copy.add.addPhoto })).toBeFocused();
   });
+
+  test('keeps Tab and Shift+Tab inside; a frame that cannot be drawn says so and gives no blank photo', async ({ page, browserName }, info) => {
+    onlyPixel(info);
+    onlyFakeCamera(browserName);
+    watch(page, 'page');
+    await signUp(page, uniqueEmail('trap'), 'Tia');
+    await nav(page, copy.nav.add);
+    await pickSpecies(page, 'aloe', 'Aloe');
+    await page.getByRole('button', { name: copy.add.addPhoto }).click();
+    const camera = page.getByRole('dialog', { name: copy.camera.label });
+    await expect(camera.getByRole('button', { name: copy.camera.shutter })).toBeEnabled();
+    for (const key of ['Tab', 'Shift+Tab']) {
+      for (let i = 0; i < 6; i++) {
+        await page.keyboard.press(key);
+        expect(await focusInside(page, 'camera'), `${key} #${i + 1} stays in the camera`).toBe(true);
+      }
+    }
+
+    // The browser can't give a drawing surface: the photo is refused (never a blank JPEG), and the camera stays open.
+    await page.evaluate(() => { HTMLCanvasElement.prototype.getContext = () => null; });
+    await camera.getByRole('button', { name: copy.camera.shutter }).click();
+    await expect(camera.getByRole('alert')).toHaveText(copy.camera.captureFailed);
+    await expect(camera).toBeVisible();
+    await expect(page.getByTestId('photo-preview')).toHaveCount(0);
+    allowExpected(page, /^warning: camera: capture: CanvasUnavailable @/, 1);
+  });
 });
 
-test('camera refused: the message and Choose from library appear, and a library photo is saved upright', async ({ page }, info) => {
+test('camera refused: the message and Choose from library appear, and a library photo is saved upright', async ({ page, browserName }, info) => {
   onlyPixel(info);
+  onlyFakeCamera(browserName);
   watch(page, 'page');
   const email = uniqueEmail('denied');
   await signUp(page, email, 'Dan');
@@ -247,6 +298,7 @@ test('camera refused: the message and Choose from library appear, and a library 
   const camera = page.getByRole('dialog', { name: copy.camera.label });
   await expect(camera.getByRole('alert')).toHaveText(copy.camera.denied);
   await expect(camera.getByRole('button', { name: copy.camera.shutter })).toHaveCount(0);
+  allowExpected(page, /^warning: camera: start: NotAllowedError @/, 1); // the kind only
   const chooser = page.waitForEvent('filechooser');
   await camera.getByRole('button', { name: copy.camera.library }).click();
   await (await chooser).setFiles(FIXTURE);
@@ -274,6 +326,12 @@ test('no camera on the device: says so, and the library is still there', async (
   const camera = page.getByRole('dialog', { name: copy.camera.label });
   await expect(camera.getByRole('alert')).toHaveText(copy.camera.none);
   await expect(camera.getByRole('button', { name: copy.camera.library })).toBeVisible();
+  allowExpected(page, /^warning: camera: start: NotFoundError @/, 1);
+  // Focus stays in the dialog here too (close and Choose from library).
+  for (const key of ['Tab', 'Tab', 'Tab', 'Shift+Tab', 'Shift+Tab', 'Shift+Tab']) {
+    await page.keyboard.press(key);
+    expect(await focusInside(page, 'camera'), `${key} stays in the camera`).toBe(true);
+  }
   await page.keyboard.press('Escape');
   await expect(camera).toHaveCount(0);
   await expect(page.getByRole('button', { name: copy.add.addPhoto })).toBeFocused();

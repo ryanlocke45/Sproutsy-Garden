@@ -1,11 +1,12 @@
 import 'fake-indexeddb/auto';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { copy } from '../../src/copy';
 import { blobGet, forgetAll, localAll, localPut, resumeWrites, stopWrites } from '../../src/lib/local/db';
-import { allEntries, heldEntries, type OutboxOp } from '../../src/lib/local/outbox';
+import { allEntries, enqueue, heldEntries, type OutboxOp } from '../../src/lib/local/outbox';
 import { drainOutbox } from '../../src/lib/local/sync';
 import { PlantError, createGardenActions } from '../../src/lib/gardenActions';
 import { today as todayOf } from '../../src/lib/dates';
-import type { PreparedPhoto } from '../../src/lib/photos';
+import { PhotoError, type PreparedPhoto } from '../../src/lib/photos';
 import type { Category } from '../../src/lib/types';
 import { FakeRemote } from './fakeRemote';
 
@@ -19,7 +20,7 @@ let drains = 0;
 let prepared = 0;
 const fakePrepare = async (file: Blob): Promise<PreparedPhoto> => {
   prepared++;
-  if (file.size === 0) throw new Error('unreadable');
+  if (file.size === 0) throw new PhotoError('unreadable');
   return { full: new Blob(['full'], { type: 'image/jpeg' }), thumb: new Blob(['thumb'], { type: 'image/jpeg' }), width: 1500, height: 2000 };
 };
 const actions = () => createGardenActions(H, async () => { drains++; }, { userId: ME, preparePhoto: fakePrepare });
@@ -137,6 +138,52 @@ describe('addPlant', () => {
     expect(await attempt({ ...base, nickname: '🌿'.repeat(60) })).toBe('saved');
   });
 
+  it('a year outside 1900 to this year, or none, gets its own message; a day before 1900 is refused too', async () => {
+    await seedRooms();
+    const a = actions();
+    const attempt = async (input: Parameters<typeof a.addPlant>[0]) => {
+      try { await a.addPlant(input); return 'saved'; } catch (e) { return e instanceof PlantError ? e.kind : String(e); }
+    };
+    const base = { speciesId: null, customSpecies: 'Fern', categoryId: 'c1' };
+    const thisYear = Number(todayOf().slice(0, 4));
+    for (const acquiredOn of ['1899-01-01', `${thisYear + 1}-01-01`, '-01-01', 'abcd-01-01', '20-01-01']) {
+      expect(await attempt({ ...base, acquiredPrecision: 'year', acquiredOn }), acquiredOn).toBe('acquired_year');
+    }
+    expect(await attempt({ ...base, acquiredPrecision: 'month', acquiredOn: '1899-05-01' })).toBe('acquired_year');
+    expect(await attempt({ ...base, acquiredPrecision: 'month', acquiredOn: '-05-01' })).toBe('acquired_year');
+    expect(await attempt({ ...base, acquiredPrecision: 'day', acquiredOn: '1899-12-31' })).toBe('acquired_date');
+    expect(await ops()).toEqual([]);
+    expect(await attempt({ ...base, acquiredPrecision: 'year', acquiredOn: '1900-01-01' })).toBe('saved');
+    expect(await attempt({ ...base, acquiredPrecision: 'year', acquiredOn: `${thisYear}-01-01` })).toBe('saved');
+    // Its own words: not the "in the future" message.
+    expect(copy.add.errors.acquired_year).not.toBe(copy.add.errors.acquired_date);
+    expect(copy.add.errors.acquired_year).not.toMatch(/future/i);
+  });
+
+  it('a photo problem keeps its kind and logs only that; any other failure is not called a bad photo', async () => {
+    await seedRooms();
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    try {
+      const failing = (err: Error) => createGardenActions(H, async () => undefined, { userId: ME, preparePhoto: async () => { throw err; } });
+      const input = { speciesId: 'epipremnum-aureum', customSpecies: null, categoryId: 'c1', photo: photo() };
+      const refused = await failing(new PhotoError('encode')).addPlant(input).catch((e: unknown) => e);
+      expect(refused).toBeInstanceOf(PlantError);
+      expect(refused).toMatchObject({ kind: 'photo', photo: 'encode' });
+      expect(warn.mock.calls).toEqual([['add plant: photo: encode']]);
+      const bug = new TypeError('cannot read properties of undefined');
+      expect(await failing(bug).addPlant(input).catch((e: unknown) => e)).toBe(bug);
+      expect(await ops()).toEqual([]);
+    } finally { warn.mockRestore(); }
+  });
+
+  it('with no one signed in, a plant is refused (never saved with no author)', async () => {
+    await seedRooms();
+    const anonymous = createGardenActions(H, async () => undefined, {});
+    await expect(anonymous.addPlant({ speciesId: 'epipremnum-aureum', customSpecies: null, categoryId: 'c1' })).rejects.toMatchObject({ kind: 'signed_out' });
+    expect(await ops()).toEqual([]);
+    expect(copy.add.errors.signed_out).toMatch(/sign in/i);
+  });
+
   it('a household switch or sign-out that stops writes while the photo is prepared: refused, nothing written (KI-21)', async () => {
     await seedRooms();
     let release!: () => void;
@@ -170,20 +217,53 @@ describe('addPlant', () => {
     expect(await drainOutbox(remote)).toEqual({ sent: 5, held: 0 });
   });
 
-  it('a photo row waits for its own file: a refused upload sends no photo row ahead of it (KI-5)', async () => {
+  it('a photo row waits for its own file: a refused upload sends no photo row ahead of it, but the watering goes (KI-5)', async () => {
     await seedRooms();
-    const id = await actions().addPlant({ speciesId: 'epipremnum-aureum', customSpecies: null, categoryId: 'c2', photo: photo() });
+    const id = await actions().addPlant({ speciesId: 'epipremnum-aureum', customSpecies: null, categoryId: 'c2', photo: photo(), lastWateredOn: todayOf() });
     const plant = (await localAll(H)).plants.find((p) => p.id === id)!;
     const full = `${id}/${plant.coverPhotoId}.jpg`;
     remote.refusePaths.add(full);
-    expect(await drainOutbox(remote)).toEqual({ sent: 2, held: 0 }); // the plant and the thumbnail
-    expect(remote.calls.map((c) => c.kind)).toEqual(['upsert', 'upload', 'upload']);
+    expect(await drainOutbox(remote)).toEqual({ sent: 3, held: 0 }); // the plant, the thumbnail and the watering
+    expect(remote.calls.map((c) => c.kind)).toEqual(['upsert', 'upload', 'upload', 'upsert']);
     expect(remote.rows.plant_photos.size).toBe(0);
+    expect(remote.rows.care_events.size).toBe(1); // a watering needs the plant, not its photo
     const waiting = (await allEntries()).map((e) => [e.op.kind, e.attempts]);
     expect(waiting).toEqual([['upload', 1], ['upsert', 0]]); // the photo row used no attempt
     remote.refusePaths.delete(full);
     expect(await drainOutbox(remote)).toEqual({ sent: 2, held: 0 });
     expect(remote.objects.has(full)).toBe(true);
     expect(remote.rows.plant_photos.size).toBe(1);
+  });
+
+  it('a photo row never goes before its file, even when the file waits behind a held change to its plant', async () => {
+    await seedRooms();
+    const id = await actions().addPlant({ speciesId: 'epipremnum-aureum', customSpecies: null, categoryId: 'c2' });
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
+    remote.refuseIds.add(id);
+    await enqueue([
+      { kind: 'update', table: 'plants', id, householdId: H, patch: { nickname: 'Sprout' } },
+      { kind: 'upload', path: `${id}/ph1.jpg` },
+      { kind: 'upsert', table: 'plant_photos', row: { id: 'ph1', household_id: H, plant_id: id, path: `${id}/ph1.jpg`, thumb_path: null, taken_at: new Date().toISOString(), caption: null } },
+    ]);
+    remote.calls.length = 0;
+    expect(await drainOutbox(remote)).toEqual({ sent: 0, held: 0 });
+    expect(remote.calls.map((c) => c.kind)).toEqual(['update']); // the upload waits behind the plant's change, the photo row behind the upload
+    expect(remote.rows.plant_photos.size).toBe(0);
+  });
+
+  it('a watering does not wait behind a held change to a plant that is already on the server', async () => {
+    await seedRooms();
+    const id = await actions().addPlant({ speciesId: 'epipremnum-aureum', customSpecies: null, categoryId: 'c2' });
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 }); // the plant is on the server
+    remote.refuseIds.add(id); // a later change to it is refused
+    await enqueue([
+      { kind: 'update', table: 'plants', id, householdId: H, patch: { nickname: 'Sprout' } },
+      { kind: 'upsert', table: 'care_events', row: { id: 'e1', household_id: H, plant_id: id, kind: 'watered', occurred_on: todayOf(), note: null } },
+    ]);
+    remote.calls.length = 0;
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
+    expect(remote.calls.map((c) => c.kind)).toEqual(['update', 'upsert']);
+    expect(remote.rows.care_events.has('e1')).toBe(true);
+    expect((await allEntries()).map((e) => [e.op.kind, e.attempts])).toEqual([['update', 1]]);
   });
 });

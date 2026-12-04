@@ -1,8 +1,9 @@
 import { localAll, wipeGeneration } from './local/db';
 import { WipedError, commitChange, type LocalChange, type OutboxOp } from './local/outbox';
 import { logKind } from './safeLog';
-import { today as todayOf } from './dates';
-import { preparePhoto as realPreparePhoto, type PreparedPhoto } from './photos';
+import { isDay, periodStart, today as todayOf } from './dates';
+import { byCodePoint } from './order';
+import { PhotoError, preparePhoto as realPreparePhoto, type PreparedPhoto } from './photos';
 import { speciesById } from '@/data/species';
 import { copy } from '@/copy';
 import type { CareEvent, Category, Day, Plant, PlantPhoto, Precision } from './types';
@@ -85,27 +86,18 @@ export function categoryNameProblem(name: string, categories: Category[], except
 export const PLANT_LIMITS = { customSpecies: 80, nickname: 60, notes: 2000, everyMin: 1, everyMax: 365 } as const;
 export const DEFAULT_WATER_EVERY = 7;
 export type PlantErrorKind =
-  | 'no_name' | 'name_long' | 'nickname_long' | 'notes_long' | 'frequency' | 'acquired_date' | 'watered_date' | 'room' | 'photo'
-  | 'no_household' | 'wiped';
+  | 'no_name' | 'name_long' | 'nickname_long' | 'notes_long' | 'frequency' | 'acquired_year' | 'acquired_date' | 'watered_date'
+  | 'room' | 'photo' | 'no_household' | 'signed_out' | 'wiped';
+
+/** The oldest acquisition year accepted (the database takes any date; nobody's houseplant is older). */
+export const FIRST_YEAR = 1900;
 
 export class PlantError extends Error {
-  constructor(readonly kind: PlantErrorKind) { super(kind); this.name = 'PlantError'; }
+  /** `photo`: what was wrong with the photo, for a 'photo' refusal. */
+  constructor(readonly kind: PlantErrorKind, readonly photo?: PhotoError['kind']) { super(kind); this.name = 'PlantError'; }
 }
 
 const chars = (s: string) => [...s].length;
-
-/** A real calendar day written YYYY-MM-DD (2026-02-30 is not one). */
-export function isDay(d: string): boolean {
-  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d);
-  if (!m) return false;
-  const t = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
-  return t.getUTCFullYear() === +m[1] && t.getUTCMonth() === +m[2] - 1 && t.getUTCDate() === +m[3];
-}
-
-/** An approximate acquisition date is stored as the start of its month or year (R4). */
-export function periodStart(d: Day, precision: Precision): Day {
-  return precision === 'year' ? `${d.slice(0, 4)}-01-01` : precision === 'month' ? `${d.slice(0, 7)}-01` : d;
-}
 
 /** The new plant's own fields, checked and tidied (names trimmed, dates as stored), or the first problem. */
 export function checkNewPlant(input: NewPlantInput, today: Day): Pick<Plant,
@@ -122,7 +114,11 @@ export function checkNewPlant(input: NewPlantInput, today: Day): Pick<Plant,
   if (!Number.isInteger(every) || every < PLANT_LIMITS.everyMin || every > PLANT_LIMITS.everyMax) throw new PlantError('frequency');
   const precision = input.acquiredPrecision ?? 'day';
   const acquired = input.acquiredOn ?? today;
-  if (!isDay(acquired) || periodStart(acquired, precision) > today) throw new PlantError('acquired_date');
+  const year = /^\d{4}-/.test(acquired) ? Number(acquired.slice(0, 4)) : Number.NaN;
+  const yearOk = year >= FIRST_YEAR && year <= Number(today.slice(0, 4));
+  // Only a year (or a month and year) typed: a missing or impossible year has its own words.
+  if (precision !== 'day' && !yearOk) throw new PlantError('acquired_year');
+  if (!isDay(acquired) || !yearOk || periodStart(acquired, precision) > today) throw new PlantError('acquired_date');
   if (input.lastWateredOn !== undefined && (!isDay(input.lastWateredOn) || input.lastWateredOn > today)) throw new PlantError('watered_date');
   return {
     speciesId, customSpecies: custom, nickname, acquiredOn: periodStart(acquired, precision), acquiredPrecision: precision,
@@ -166,7 +162,10 @@ export function createGardenActions(
 
     async addPlant(input) {
       if (!householdId) throw new PlantError('no_household');
+      // The author is recorded on every row (created_by is also set by the database); never saved without one.
+      if (!deps.userId) throw new PlantError('signed_out');
       const hid = householdId;
+      const author = deps.userId;
       const day = todayOf();
       const plant = checkNewPlant(input, day); // refused here, before anything is read or written
       const generation = wipeGeneration();
@@ -174,7 +173,13 @@ export function createGardenActions(
       if (!categories.some((c) => c.id === input.categoryId)) throw new PlantError('room');
       let photo: PreparedPhoto | null = null;
       if (input.photo) {
-        try { photo = await prepare(input.photo); } catch { throw new PlantError('photo'); }
+        try {
+          photo = await prepare(input.photo);
+        } catch (e) {
+          if (!(e instanceof PhotoError)) throw e; // a bug is not a bad photo: it is reported as a failed save
+          logKind('add plant: photo', { code: e.kind });
+          throw new PlantError('photo', e.kind);
+        }
       }
 
       const now = new Date().toISOString();
@@ -182,7 +187,7 @@ export function createGardenActions(
       const photoId = photo ? crypto.randomUUID() : null;
       const row: Plant = {
         id, householdId: hid, categoryId: input.categoryId, ...plant, snoozedUntil: null, coverPhotoId: photoId,
-        archivedAt: null, createdBy: deps.userId ?? '', createdAt: now, updatedAt: now,
+        archivedAt: null, createdBy: author, createdAt: now, updatedAt: now,
       };
       const put: NonNullable<LocalChange['put']> = [{ table: 'plants', row }];
       const blobs: NonNullable<LocalChange['blobs']> = [];
@@ -296,14 +301,6 @@ export function createGardenActions(
       }], generation);
     },
   };
-}
-
-/** Unicode code-point order (as Postgres's "C" collation orders UTF-8 text); `<` on strings compares UTF-16 units instead. */
-export function byCodePoint(a: string, b: string): number {
-  const x = Array.from(a, (c) => c.codePointAt(0)!);
-  const y = Array.from(b, (c) => c.codePointAt(0)!);
-  for (let i = 0; i < Math.min(x.length, y.length); i++) if (x[i] !== y[i]) return x[i] - y[i];
-  return x.length - y.length;
 }
 
 /**

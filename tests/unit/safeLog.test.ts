@@ -11,6 +11,10 @@ describe('errorKind', () => {
     expect(errorKind('ann@example.com')).toBe('string');
     expect(errorKind(null)).toBe('null');
   });
+  it('a DOMException (camera, storage) gives its name, not its old numeric code', () => {
+    expect(errorKind(new DOMException('Permission denied by ann', 'NotAllowedError'))).toBe('NotAllowedError');
+    expect(errorKind(new DOMException('no camera', 'NotFoundError'))).toBe('NotFoundError');
+  });
   it('ignores a code that is long or has odd characters', () => {
     expect(errorKind({ code: 'a b c@example.com' })).toBe('unknown');
   });

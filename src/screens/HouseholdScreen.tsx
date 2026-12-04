@@ -9,7 +9,8 @@ import {
   clearNotice,
   type ActionError, type JoinError, type Notice,
 } from '@/lib/household';
-import { localAll } from '@/lib/local/db';
+import { stopWritesAround } from '@/lib/householdSwitch';
+import { localAll, resumeWrites, stopWrites, wipeGeneration } from '@/lib/local/db';
 import { allEntries, heldEntries } from '@/lib/local/outbox';
 import { pullHousehold } from '@/lib/local/sync';
 import { hrefFor } from '@/lib/route';
@@ -24,6 +25,7 @@ import { Sheet } from '@/ui/Sheet';
 import { INPUT, LABEL } from '@/ui/form';
 
 
+const WRITES = { stop: stopWrites, resume: resumeWrites, generation: wipeGeneration };
 const errorText = (kind: ActionError | JoinError | 'invite_full'): string => copy.household.errors[kind];
 const kindOf = (err: unknown): ActionError => (err instanceof HouseholdActionError ? err.kind : 'failed');
 
@@ -137,12 +139,18 @@ function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, whyUnsent,
     setAsking(false); setBusy(true); setError(null);
     try {
       if (!(await (sent ? nothingQueued() : ensureAllSent()))) return setError(await whyUnsent());
-      const result = await joinWithCode(code, bring);
-      if (!result.ok) return setError(errorText(result.error));
-      setNotice('joined');
-      const moved = await onJoined(result.householdId);
-      // No switch: nothing will show the note. A failed switch replaces this screen with the app's Try again screen.
-      if (moved !== 'switched') clearNotice();
+      // From here no change is saved until the switch's wipe (or until the join fails): KI-24.
+      const out = await stopWritesAround(WRITES, nothingQueued, async () => {
+        const result = await joinWithCode(code, bring);
+        if (!result.ok) return { value: errorText(result.error), switched: false };
+        setNotice('joined');
+        const moved = await onJoined(result.householdId);
+        // No switch: nothing will show the note. A failed switch replaces this screen with the app's Try again screen.
+        if (moved !== 'switched') clearNotice();
+        return { value: null, switched: moved === 'switched' };
+      });
+      if (out.unsent) return setError(await whyUnsent());
+      if (out.value) setError(out.value);
     } finally { setBusy(false); }
   };
 
@@ -250,10 +258,15 @@ export default function HouseholdScreen() {
     setLeaving(false); setError(null); setLeaveBusy(true);
     if (!(await ensureAllSent())) { setLeaveBusy(false); return setError(await whyUnsent()); }
     try {
-      const id = await leaveHousehold();
-      setNotice('left');
-      const moved = await refreshHousehold(id);
-      if (moved !== 'switched') clearNotice(); // a failed switch replaces this screen with the app's Try again screen
+      // As for a join: no change is saved from the leave call until the switch's wipe (KI-24).
+      const out = await stopWritesAround(WRITES, nothingQueued, async () => {
+        const id = await leaveHousehold();
+        setNotice('left');
+        const moved = await refreshHousehold(id);
+        if (moved !== 'switched') clearNotice(); // a failed switch replaces this screen with the app's Try again screen
+        return { value: null, switched: moved === 'switched' };
+      });
+      if (out.unsent) setError(await whyUnsent());
     } catch (err) { setError(errorText(kindOf(err))); }
     finally { setLeaveBusy(false); }
   };

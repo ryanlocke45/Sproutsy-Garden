@@ -391,6 +391,9 @@ test("if the garden can't be found, say so and offer Try again; it also retries 
   await expect(page.getByText(copy.app.loadFailed)).toBeVisible();
   await expect(page.getByText(copy.home.empty)).toHaveCount(0); // not an empty garden
   await page.getByRole('button', { name: copy.app.tryAgain }).click(); // still failing (second call)
+  // Wait for that second call: going online before it starts would merge both retries into one (a test race, seen
+  // in Task 9 fix round 1: only two calls were made and the page stayed on the failure screen).
+  await expect.poll(() => calls).toBe(2);
   await expect(page.getByText(copy.app.loadFailed)).toBeVisible();
   await page.evaluate(() => window.dispatchEvent(new Event('online'))); // back online: tried again by itself
   await expect(page.getByText(copy.home.empty)).toBeVisible();

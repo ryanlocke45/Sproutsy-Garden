@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { addDays, dayOf, diffDays, today } from '../../src/lib/dates';
+import { addDays, dayOf, diffDays, isDay, periodStart, today } from '../../src/lib/dates';
 import { ZONES, useZone } from './factories';
 
 describe.each(ZONES)('dates in %s', (zone) => {
@@ -42,5 +42,18 @@ describe.each(ZONES)('dates in %s', (zone) => {
   it('dayOf of a Z timestamp just after UTC midnight is the local day', () => {
     const expected = zone === 'America/Toronto' ? '2026-12-04' : '2026-12-05';
     expect(dayOf('2026-12-05T02:30:00Z')).toBe(expected);
+  });
+});
+
+describe('isDay and periodStart', () => {
+  it('isDay: a real calendar day written YYYY-MM-DD', () => {
+    for (const d of ['2026-12-04', '2024-02-29', '1900-01-01']) expect(isDay(d), d).toBe(true);
+    for (const d of ['2026-02-30', '2025-02-29', '2026-13-01', '2026-00-10', '2026-1-01', '-01-01', 'abcd-01-01', '2026-12-04T00:00', '']) expect(isDay(d), d).toBe(false);
+  });
+
+  it('periodStart: a month or year acquisition is stored as the first day of that period (R4)', () => {
+    expect(periodStart('2024-03-17', 'day')).toBe('2024-03-17');
+    expect(periodStart('2024-03-17', 'month')).toBe('2024-03-01');
+    expect(periodStart('2024-03-17', 'year')).toBe('2024-01-01');
   });
 });

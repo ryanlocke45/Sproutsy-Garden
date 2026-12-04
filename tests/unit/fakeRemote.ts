@@ -1,7 +1,7 @@
 import type { DeleteCategoryResult, Remote, RemoteResult } from '../../src/lib/local/sync';
 import type { RoomsResult } from '../../src/lib/local/rehome';
 import type { Snapshot } from '../../src/lib/local/db';
-import { byCodePoint } from '../../src/lib/gardenActions';
+import { byCodePoint } from '../../src/lib/order';
 
 export type SentCall = { kind: string; table?: string; row?: Record<string, unknown>; id?: string; path?: string; from?: string; to?: string };
 

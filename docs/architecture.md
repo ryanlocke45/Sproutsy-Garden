@@ -76,6 +76,8 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
   `forgetAll()` wipes it all on sign-out and on a household switch. A wipe "generation" counter stops any sync still
   running from writing back afterwards. A household switch, and sign-out after its one send, first call `stopWrites()`:
   from then until the wipe, every change is refused, so nothing is saved after the unsent changes were counted (KI-21).
+  Joining or leaving a household stops writes earlier, before the server call (`stopWritesAround` in
+  `householdSwitch.ts`, KI-24, R32): a join or leave that doesn't end in a switch reopens them.
   The wipe reopens writes; so does `resumeWrites()` when the person stays signed in or a switch fails (the old copy is
   then still whole, because the wipe is one transaction).
   `meta` also holds the room notices (`notices.ts`): what the person is told when a room delete sent from this phone
@@ -102,9 +104,10 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
   - **Adding a plant** (`gardenActions.addPlant`, Task 9): checked first (`checkNewPlant`), then the photo is prepared
     (`preparePhoto`), then one transaction writes the plant (and the photo row and watering, if any), puts both JPEGs
     in `photo_blobs` (so the photo shows offline at once), and queues, in this order: the plant upsert, the thumbnail
-    upload, the full upload, the photo row upsert, the watering upsert. A photo row or a watering waits, using no
-    attempts, while its plant's upsert or one of its uploads is held or was just refused (`waitsFor`; uploads are keyed
-    by the plant's folder), so neither runs ahead of the plant or its file (KI-5).
+    upload, the full upload, the photo row upsert, the watering upsert. It is refused with no one signed in (no
+    author). A watering waits, using no attempts, while its plant's insert is held or was just refused; a photo row
+    waits for its plant's insert and its own two files (`waitsFor` and `blocks`, R31), so neither runs ahead of what
+    the database or the storage rule needs (KI-5). Uploads are keyed by the plant's folder.
   - The species list (`src/data/species.ts`, R25) and the nine default pictures (R6, built in as `data:` URLs, R27) are
     part of the app. The room picked last is remembered on the device per household (`localStorage`,
     `plant_last_room_{householdId}`: a room id only).

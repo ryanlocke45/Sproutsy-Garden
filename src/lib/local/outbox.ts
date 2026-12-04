@@ -30,14 +30,30 @@ function rowIdOf(op: OutboxOp): string | null {
 }
 
 /**
- * Rows whose queued changes must be sent before this op (it waits, without using attempts, while one is held or was
- * just refused). A room delete waits for the plants it moved and the room they go to. A photo row or a watering waits
- * for its plant: the database refuses it until the plant is there, and the plant's photo uploads are keyed by the
- * plant too (the storage rule needs the plant row first), so it also waits for those (KI-5).
+ * What a held or just-refused op holds back, besides later ops on its own row: a new plant's insert, or one file. An
+ * upsert of a plant is always its insert (changes are `update` ops, R22).
+ */
+export function blocks(op: OutboxOp): string[] {
+  if (op.kind === 'upsert' && op.table === 'plants' && typeof op.row.id === 'string') return [`plant-insert:${op.row.id}`];
+  if (op.kind === 'upload') return [`file:${op.path}`];
+  return [];
+}
+
+/**
+ * What must be sent before this op (it waits, without using attempts, while one is held or was just refused). A room
+ * delete waits for the plants it moved and the room they go to (their rows). A watering waits for its plant's insert
+ * (the database refuses it until the plant is there), not for a later change to the plant or for its photos. A photo
+ * row waits for its plant's insert and for its own two files, so it never arrives before them (KI-5).
  */
 export function waitsFor(op: OutboxOp): string[] {
   if (op.kind === 'delete_category') return op.after;
-  if (op.kind === 'upsert' && (op.table === 'plant_photos' || op.table === 'care_events') && typeof op.row.plant_id === 'string') return [op.row.plant_id];
+  if (op.kind !== 'upsert' || typeof op.row.plant_id !== 'string') return [];
+  const plant = `plant-insert:${op.row.plant_id}`;
+  if (op.table === 'care_events') return [plant];
+  if (op.table === 'plant_photos') {
+    const files = [op.row.path, op.row.thumb_path].filter((p): p is string => typeof p === 'string').map((p) => `file:${p}`);
+    return [plant, ...files];
+  }
   return [];
 }
 

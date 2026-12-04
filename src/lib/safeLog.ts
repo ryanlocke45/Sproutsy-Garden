@@ -9,6 +9,8 @@ export function errorKind(err: unknown): string {
   if (err === null) return 'null';
   if (typeof err !== 'object') return typeof err;
   const { code, status, name } = err as { code?: unknown; status?: unknown; name?: unknown };
+  // A DOMException's `code` is a legacy number (8, 0) that says little; its name (NotAllowedError) is the kind.
+  if (typeof DOMException !== 'undefined' && err instanceof DOMException && SHORT_CODE.test(err.name)) return err.name;
   if ((typeof code === 'string' || typeof code === 'number') && SHORT_CODE.test(String(code))) return String(code);
   if (typeof status === 'number') return `HTTP ${status}`;
   if (err instanceof Error) return typeof name === 'string' && SHORT_CODE.test(name) ? name : 'Error';

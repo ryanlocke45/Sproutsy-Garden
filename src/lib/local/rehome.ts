@@ -1,5 +1,5 @@
 import { displayName } from '@/data/species';
-import { byCodePoint } from '../gardenActions';
+import { byCodePoint } from '../order';
 import type { Plant } from '../types';
 import { done, emit, inTx, wipeGeneration } from './db';
 import { keepNotice, ROOM_NOTICES_CHANGED } from './notices';

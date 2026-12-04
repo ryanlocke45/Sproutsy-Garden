@@ -1,4 +1,4 @@
-import type { Day } from './types';
+import type { Day, Precision } from './types';
 
 const MS_PER_DAY = 86_400_000;
 
@@ -34,4 +34,17 @@ export function addDays(d: Day, n: number): Day {
 
 export function diffDays(from: Day, to: Day): number {
   return Math.round((toUtc(to) - toUtc(from)) / MS_PER_DAY);
+}
+
+/** A real calendar day written YYYY-MM-DD (2026-02-30 is not one). */
+export function isDay(d: string): boolean {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d);
+  if (!m) return false;
+  const t = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+  return t.getUTCFullYear() === +m[1] && t.getUTCMonth() === +m[2] - 1 && t.getUTCDate() === +m[3];
+}
+
+/** An approximate acquisition date is stored as the start of its month or year (R4). */
+export function periodStart(d: Day, precision: Precision): Day {
+  return precision === 'year' ? `${d.slice(0, 4)}-01-01` : precision === 'month' ? `${d.slice(0, 7)}-01` : d;
 }

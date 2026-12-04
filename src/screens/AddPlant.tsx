@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { CloudOff } from 'lucide-react';
 import { copy } from '@/copy';
-import { groupPicture, speciesById } from '@/data/species';
+import { displayName, groupPicture, speciesById } from '@/data/species';
 import { useAuth } from '@/lib/auth';
 import { useGarden } from '@/lib/garden';
 import { PlantError, type PlantErrorKind } from '@/lib/gardenActions';
@@ -18,7 +18,8 @@ import { RoomPicker } from './addPlant/RoomPicker';
 
 // Where focus goes after a refusal: the field to fix. Fields in "More details" open it first.
 const FIELD: Partial<Record<PlantErrorKind, string>> = {
-  nickname_long: 'plant-nickname', notes_long: 'plant-notes', frequency: 'plant-every', acquired_date: 'plant-acquired', watered_date: 'plant-watered',
+  nickname_long: 'plant-nickname', notes_long: 'plant-notes', frequency: 'plant-every', acquired_year: 'plant-acquired', acquired_date: 'plant-acquired',
+  watered_date: 'plant-watered',
 };
 
 /**
@@ -56,7 +57,7 @@ export default function AddPlant() {
   // Moving to the second step puts focus at its top, so a screen reader starts there.
   useEffect(() => { if (choice) heading.current?.focus(); }, [choice]);
 
-  const name = useMemo(() => (choice ? (choice.speciesId ? speciesById(choice.speciesId)?.common ?? '' : choice.custom ?? '') : ''), [choice]);
+  const name = useMemo(() => (choice ? displayName({ nickname: null, speciesId: choice.speciesId, customSpecies: choice.custom }) : ''), [choice]);
   const roomName = categories.find((c) => c.id === room)?.name ?? '';
 
   const pick = (c: Choice) => { setChoice(c); setError(null); };
@@ -81,7 +82,7 @@ export default function AddPlant() {
         speciesId: choice.speciesId, customSpecies: choice.custom, categoryId: room, photo: photo ?? undefined, ...detailsInput(details),
       });
       rememberRoom(householdId, room);
-      setStatus(copy.add.added(details.nickname.trim() || name, roomName));
+      setStatus(copy.add.added(displayName({ nickname: details.nickname, speciesId: choice.speciesId, customSpecies: choice.custom }), roomName));
       setAdded(id);
       // Ready for the next plant, in the same room. The form is kept as typed when the save is refused.
       setChoice(null); setPhoto(null); setDetails(freshDetails(today)); setDetailsOpen(false);

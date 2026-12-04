@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { Flashlight, FlashlightOff, ImageUp, X } from 'lucide-react';
 import { copy } from '@/copy';
 import { cameraProblem, hasTorchSoon, setTorch, type CameraProblem } from '@/lib/camera';
+import { logKind } from '@/lib/safeLog';
 
 const ROUND = 'grid h-12 w-12 flex-none place-items-center rounded-full bg-white/15 text-white backdrop-blur hover:bg-white/25';
 
@@ -51,7 +52,9 @@ export function CameraCapture({ onPhoto, onCancel }: { onPhoto(blob: Blob): void
       const track = s.getVideoTracks()[0] ?? null;
       void hasTorchSoon(track, () => stream.current === s).then((ok) => { if (stream.current === s) setFlash({ available: ok, on: false }); });
     } catch (err) {
-      if (mine === attempt.current) setState(cameraProblem(err));
+      if (mine !== attempt.current) return;
+      logKind('camera: start', err);
+      setState(cameraProblem(err));
     }
   }, [stop]);
 
@@ -69,8 +72,18 @@ export function CameraCapture({ onPhoto, onCancel }: { onPhoto(blob: Blob): void
     };
   }, [start, stop]);
 
+  // Escape closes it. Tab and Shift+Tab go round the dialog's own buttons and never reach the page behind (aria-modal).
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onCancel(); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') { onCancel(); return; }
+      if (e.key !== 'Tab' || !panel.current) return;
+      const stops = Array.from(panel.current.querySelectorAll<HTMLElement>('button:not([disabled])'));
+      const at = stops.indexOf(document.activeElement as HTMLElement);
+      e.preventDefault();
+      if (stops.length === 0) { panel.current.focus(); return; }
+      const next = at === -1 ? (e.shiftKey ? stops.length - 1 : 0) : (at + (e.shiftKey ? -1 : 1) + stops.length) % stops.length;
+      stops[next].focus();
+    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [onCancel]);
@@ -84,11 +97,15 @@ export function CameraCapture({ onPhoto, onCancel }: { onPhoto(blob: Blob): void
       const canvas = document.createElement('canvas');
       canvas.width = v.videoWidth;
       canvas.height = v.videoHeight;
-      canvas.getContext('2d')?.drawImage(v, 0, 0);
+      const ctx = canvas.getContext('2d');
+      // Without a drawing surface the frame would be a blank JPEG: refuse it instead.
+      if (!ctx) throw Object.assign(new Error('no 2d context'), { name: 'CanvasUnavailable' });
+      ctx.drawImage(v, 0, 0);
       const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/jpeg', 0.92));
-      if (!blob) throw new Error('encode');
+      if (!blob) throw Object.assign(new Error('no JPEG'), { name: 'EncodeFailed' });
       onPhoto(blob);
-    } catch {
+    } catch (err) {
+      logKind('camera: capture', err);
       setCaptureFailed(true);
     } finally {
       setBusy(false);
@@ -112,7 +129,7 @@ export function CameraCapture({ onPhoto, onCancel }: { onPhoto(blob: Blob): void
 
   // Rendered at the end of the page, so no parent's spacing, transform or form can shift it or catch its keys.
   return createPortal(
-    <div ref={panel} role="dialog" aria-modal="true" aria-label={copy.camera.label} tabIndex={-1}
+    <div ref={panel} role="dialog" aria-modal="true" aria-label={copy.camera.label} tabIndex={-1} data-testid="camera"
       className="fixed inset-0 z-[60] flex flex-col bg-black text-white outline-none landscape:flex-row"
       style={{ padding: 'env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)' }}>
       <div className="flex items-center justify-between p-3 landscape:flex-col landscape:justify-start landscape:gap-3">

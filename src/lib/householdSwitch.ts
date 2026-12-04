@@ -90,3 +90,31 @@ export function createSwitcher() {
     },
   };
 }
+
+/**
+ * Joining or leaving a household (KI-24). The caller has already sent the unsent changes and checked that none is left.
+ * From then on, every change is refused (`stop`) until the household switch's wipe, so nothing saved while the server
+ * call is on its way can be wiped uncounted. Then, in order: the queue is checked again (a change saved just before the
+ * stop is never lost: the call doesn't start, `{ unsent: true }`), and `act` makes the call and, if it worked, the
+ * switch. `act` says whether it handed over to a switch (`switched`): the switch then owns the stop and its wipe lifts
+ * it. In every other case (refused, failed, the same household, an error) changes are saved again (`resume`), unless
+ * a sign-out or another switch stopped them meanwhile (the wipe generation moved on).
+ */
+export async function stopWritesAround<T>(
+  writes: { stop(): void; resume(): void; generation(): number },
+  nothingQueued: () => Promise<boolean>,
+  act: () => Promise<{ value: T; switched: boolean }>,
+): Promise<{ unsent: true } | { unsent: false; value: T }> {
+  writes.stop();
+  const mine = writes.generation();
+  let handedOver = false;
+  try {
+    if (!(await nothingQueued())) return { unsent: true };
+    const { value, switched } = await act();
+    handedOver = switched;
+    return { unsent: false, value };
+  } finally {
+    // Only this stop is lifted: a sign-out or switch that stopped writes (or a wipe) since then owns them now.
+    if (!handedOver && writes.generation() === mine) writes.resume();
+  }
+}
