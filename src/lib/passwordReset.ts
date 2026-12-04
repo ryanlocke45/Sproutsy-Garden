@@ -23,3 +23,14 @@ export function isRefusedLink(href: string): boolean {
   if (!p) return false;
   return Boolean(p.hash.get('error') ?? p.hash.get('error_code') ?? p.query.get('error') ?? p.query.get('error_code'));
 }
+
+/**
+ * True when the address carries a session or a one-time code from any email link (sign-up confirmation, email
+ * change, invite, magic link or reset): access/refresh tokens, or a token_hash or code. None of these may be left
+ * in the address bar or the history.
+ */
+export function hasAuthParams(href: string): boolean {
+  const p = paramsOf(href);
+  if (!p) return false;
+  return ['access_token', 'refresh_token', 'token_hash', 'code'].some((k) => p.hash.has(k) || p.query.has(k));
+}

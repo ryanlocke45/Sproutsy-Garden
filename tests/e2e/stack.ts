@@ -81,3 +81,14 @@ export async function memberDisplayName(email: string): Promise<string | null> {
   if (row.error) throw new Error(`membership read failed: ${row.error.message}`);
   return (row.data?.display_name as string | undefined) ?? null;
 }
+
+/** A real sign-up confirmation link (type=signup) for a new account, with its origin swapped like recoveryHref. */
+export async function signupHref(email: string, password: string, origin: string): Promise<string> {
+  const { data, error } = await admin().auth.admin.generateLink({ type: 'signup', email, password });
+  if (error || !data.properties?.action_link) throw new Error(`generateLink failed: ${error?.message}`);
+  const res = await fetch(data.properties.action_link, { redirect: 'manual' });
+  const location = res.headers.get('location');
+  if (!location) throw new Error(`verify gave no redirect (HTTP ${res.status})`);
+  const url = new URL(location);
+  return `${origin}/${url.hash}${url.search}`;
+}

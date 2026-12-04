@@ -46,7 +46,7 @@ function applyResetLink(): Promise<boolean> {
   linkApplied ??= resetLink.tokens
     ? supabase.auth.setSession(resetLink.tokens).then(({ data, error }) => {
       if (error || !data.session) { logKind('reset link', error); return false; }
-      setRecoveryPending(true);
+      if (resetLink.recovery) setRecoveryPending(true); // only a password reset asks for a new password
       return true;
     }, (e: unknown) => { logKind('reset link', e); return false; })
     : Promise.resolve(true);
@@ -87,7 +87,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const goodLink = await applyResetLink();
       if (!alive) return;
       if (!goodLink) setLinkProblem(true);
-      else if (resetLink.tokens) setRecovery(true);
+      else if (resetLink.tokens && resetLink.recovery) setRecovery(true);
       const { data } = await supabase.auth.getSession();
       if (!alive) return;
       setUser(data.session?.user ?? null);

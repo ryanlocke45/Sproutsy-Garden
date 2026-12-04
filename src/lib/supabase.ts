@@ -3,7 +3,7 @@ import type { Remote } from './local/sync';
 import type { Snapshot } from './local/db';
 import { classify, classifyStorage } from './local/classify';
 import { fetchAllPages } from './local/paging';
-import { isRecoveryLink, isRefusedLink } from './passwordReset';
+import { hasAuthParams, isRecoveryLink, isRefusedLink } from './passwordReset';
 
 /**
  * A password-reset link comes back with the person's session in the address (#access_token=...&type=recovery).
@@ -12,25 +12,32 @@ import { isRecoveryLink, isRefusedLink } from './passwordReset';
  * told not to read the address itself; the app sets the session from these tokens (see AuthProvider).
  * A link Supabase refused (expired, used, not real) is read the same way and cleaned out of the address.
  */
-export type ResetLink = { tokens: { access_token: string; refresh_token: string } | null; refused: boolean };
+export type ResetLink = {
+  tokens: { access_token: string; refresh_token: string } | null;
+  /** The link is a password reset (type=recovery); any other link with tokens just signs the person in. */
+  recovery: boolean;
+  /** A link that gave nothing usable (refused, no tokens, or a code this app can't exchange). */
+  refused: boolean;
+};
 
 function cleanAddress(): void {
   try { window.history.replaceState(window.history.state, '', window.location.pathname); } catch { /* ignore */ }
 }
 
 export function takeResetLink(): ResetLink {
-  if (typeof window === 'undefined') return { tokens: null, refused: false };
+  const none: ResetLink = { tokens: null, recovery: false, refused: false };
+  if (typeof window === 'undefined') return none;
   const href = window.location.href;
-  if (isRefusedLink(href)) { cleanAddress(); return { tokens: null, refused: true }; }
-  if (isRecoveryLink(href)) {
-    const params = new URLSearchParams(window.location.hash.replace(/^#\/?/, '').replace(/^\?/, ''));
-    const access = params.get('access_token') ?? new URLSearchParams(window.location.search).get('access_token');
-    const refresh = params.get('refresh_token') ?? new URLSearchParams(window.location.search).get('refresh_token');
-    cleanAddress();
-    // A recovery link with no usable tokens is a failed link.
-    return access && refresh ? { tokens: { access_token: access, refresh_token: refresh }, refused: false } : { tokens: null, refused: true };
-  }
-  return { tokens: null, refused: false };
+  if (isRefusedLink(href)) { cleanAddress(); return { ...none, refused: true }; }
+  if (!hasAuthParams(href) && !isRecoveryLink(href)) return none;
+  const hash = new URLSearchParams(window.location.hash.replace(/^#\/?/, '').replace(/^\?/, ''));
+  const query = new URLSearchParams(window.location.search);
+  const access = hash.get('access_token') ?? query.get('access_token');
+  const refresh = hash.get('refresh_token') ?? query.get('refresh_token');
+  const recovery = isRecoveryLink(href);
+  cleanAddress(); // whatever the link was, its tokens and codes never stay in the address or history
+  // A link with no usable tokens (including a token_hash or code, which this app doesn't exchange) is a failed link.
+  return access && refresh ? { tokens: { access_token: access, refresh_token: refresh }, recovery, refused: false } : { ...none, recovery, refused: true };
 }
 
 export const resetLink: ResetLink = takeResetLink();
@@ -39,7 +46,8 @@ export const resetLink: ResetLink = takeResetLink();
 // the page is loaded again so the link is read as above.
 if (typeof window !== 'undefined') {
   window.addEventListener('hashchange', () => {
-    if (isRecoveryLink(window.location.href) || isRefusedLink(window.location.href)) window.location.reload();
+    const href = window.location.href;
+    if (hasAuthParams(href) || isRecoveryLink(href) || isRefusedLink(href)) window.location.reload();
   });
 }
 

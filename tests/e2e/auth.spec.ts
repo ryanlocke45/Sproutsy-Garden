@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { copy } from '../../src/copy';
-import { TEST_EMAIL_DOMAIN, createConfirmedUser, deleteTestUsers, memberDisplayName, recoveryHref, stack } from './stack';
+import { TEST_EMAIL_DOMAIN, createConfirmedUser, deleteTestUsers, memberDisplayName, recoveryHref, signupHref, stack } from './stack';
 
 const PASSWORD = 'Sproutsy-2026';
 const NEW_PASSWORD = 'Greenhouse-2027';
@@ -387,4 +387,22 @@ test("if the garden can't be found, say so and offer Try again; it also retries 
   await expect(page.getByText(copy.home.empty)).toBeVisible();
   allow(/^error: .*status of 500.* @ .*ensure_household/);
   allow(/^warning: auth: ensure household/);
+});
+
+test('a sign-up confirmation link signs the person in and leaves no token in the address or history', async ({ page, baseURL }) => {
+  const email = uniqueEmail('confirm');
+  const href = await signupHref(email, PASSWORD, baseURL!);
+  expect(href).toContain('type=signup');
+  await page.goto('/');
+  await page.goto(href); // opened in a tab where the app is already open
+  await expect(page.getByText(copy.home.empty)).toBeVisible();
+  await expect(page.getByRole('heading', { name: copy.auth.resetTitle })).toHaveCount(0); // not a password reset
+  expect(page.url()).not.toContain('access_token');
+  expect(page.url()).not.toContain('refresh_token');
+  await page.goBack();
+  expect(page.url()).not.toContain('access_token');
+  await page.goForward();
+  expect(page.url()).not.toContain('access_token');
+  await page.reload();
+  await expect(page.getByText(copy.home.empty)).toBeVisible(); // the session was kept
 });

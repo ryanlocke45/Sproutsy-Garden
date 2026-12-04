@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isRecoveryLink, isRefusedLink } from '@/lib/passwordReset';
+import { hasAuthParams, isRecoveryLink, isRefusedLink } from '@/lib/passwordReset';
 
 describe('reset link in the address', () => {
   it('recognises a recovery link', () => {
@@ -12,5 +12,12 @@ describe('reset link in the address', () => {
     expect(isRefusedLink('http://localhost:5173/#error=access_denied&error_code=otp_expired&error_description=x')).toBe(true);
     expect(isRefusedLink('http://localhost:5173/?error_code=otp_expired')).toBe(true);
     expect(isRefusedLink('http://localhost:5173/#/home')).toBe(false);
+  });
+
+  it('sees tokens or codes from any email link', () => {
+    expect(hasAuthParams('http://localhost:5173/#access_token=a&refresh_token=b&type=signup')).toBe(true);
+    expect(hasAuthParams('http://localhost:5173/?token_hash=abc&type=email')).toBe(true);
+    expect(hasAuthParams('http://localhost:5173/?code=abc')).toBe(true);
+    expect(hasAuthParams('http://localhost:5173/#/calendar')).toBe(false);
   });
 });
