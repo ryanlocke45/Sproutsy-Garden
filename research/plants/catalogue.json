@@ -43,6 +43,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -81,6 +82,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -119,6 +121,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -157,6 +160,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -195,6 +199,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -233,6 +238,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -271,6 +277,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -312,6 +319,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -350,6 +358,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -388,6 +397,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -426,6 +436,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -464,6 +475,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -485,24 +497,50 @@
       "duplicate_of_input": null,
       "note": null,
       "wfo": {
-        "matched": false,
-        "candidates": [
-          "Dracaena marginata Lam.",
-          "Dracaena marginata Aiton",
-          "Dracaena marginata hort."
-        ]
+        "matched": true,
+        "wfo_id": "wfo-0000765907",
+        "matched_name": "Dracaena reflexa var. angustifolia Baker",
+        "status": "accepted",
+        "accepted_wfo_id": "wfo-0000765907",
+        "accepted_name": "Dracaena reflexa var. angustifolia",
+        "accepted_authors": "Baker",
+        "accepted_rank": "variety",
+        "family": "Asparagaceae",
+        "homonyms": null
       },
       "gbif": {
         "matched": true,
-        "usage_key": 10818704,
-        "accepted_usage_key": 10818704,
-        "matched_name": "Dracaena marginata Lem.",
-        "rank": "SPECIES",
+        "usage_key": 5304437,
+        "accepted_usage_key": 5304437,
+        "matched_name": "Dracaena reflexa var. angustifolia Baker",
+        "rank": "VARIETY",
         "status": "accepted",
-        "accepted_name": "Dracaena marginata",
+        "accepted_name": "Dracaena reflexa angustifolia",
         "family": "Asparagaceae",
         "match_type": "EXACT",
-        "confidence": 99
+        "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": false,
+          "candidates": [
+            "Dracaena marginata Lam.",
+            "Dracaena marginata Aiton",
+            "Dracaena marginata hort."
+          ]
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 10818704,
+          "accepted_usage_key": 10818704,
+          "matched_name": "Dracaena marginata Lem.",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Dracaena marginata",
+          "family": "Asparagaceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -542,6 +580,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -580,6 +619,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -618,6 +658,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -659,6 +700,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -681,9 +723,9 @@
       "note": null,
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000478317",
-        "matched_name": "Peperomia argyreia É.Morren",
-        "status": "synonym",
+        "wfo_id": "wfo-0000478316",
+        "matched_name": "Peperomia argyraea Hott.",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0000478316",
         "accepted_name": "Peperomia argyraea",
         "accepted_authors": "Hott.",
@@ -693,15 +735,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 4189296,
-        "accepted_usage_key": 4189296,
-        "matched_name": "Peperomia argyreia (Miq.) É.Morren",
+        "usage_key": 12251984,
+        "accepted_usage_key": 12251984,
+        "matched_name": "Peperomia argyraea W.Bull",
         "rank": "SPECIES",
         "status": "accepted",
-        "accepted_name": "Peperomia argyreia",
+        "accepted_name": "Peperomia argyraea",
         "family": "Piperaceae",
         "match_type": "EXACT",
-        "confidence": 100
+        "confidence": 99
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000478317",
+          "matched_name": "Peperomia argyreia É.Morren",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0000478316",
+          "accepted_name": "Peperomia argyraea",
+          "accepted_authors": "Hott.",
+          "accepted_rank": "species",
+          "family": "Piperaceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 4189296,
+          "accepted_usage_key": 4189296,
+          "matched_name": "Peperomia argyreia (Miq.) É.Morren",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Peperomia argyreia",
+          "family": "Piperaceae",
+          "match_type": "EXACT",
+          "confidence": 100
+        }
       },
       "checked": "2026-12-04"
     },
@@ -741,6 +809,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -779,6 +848,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -817,6 +887,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -839,9 +910,9 @@
       "note": null,
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000598572",
-        "matched_name": "Ceropegia woodii Schltr.",
-        "status": "synonym",
+        "wfo_id": "wfo-0000598288",
+        "matched_name": "Ceropegia linearis subsp. woodii (Schltr.) H.Huber",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0000598288",
         "accepted_name": "Ceropegia linearis subsp. woodii",
         "accepted_authors": "(Schltr.) H.Huber",
@@ -851,15 +922,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 3572767,
+        "usage_key": 5829493,
         "accepted_usage_key": 3572767,
-        "matched_name": "Ceropegia woodii Schltr.",
-        "rank": "SPECIES",
-        "status": "accepted",
+        "matched_name": "Ceropegia linearis subsp. woodii (Schltr.) H.Huber",
+        "rank": "SUBSPECIES",
+        "status": "synonym",
         "accepted_name": "Ceropegia woodii",
         "family": "Apocynaceae",
         "match_type": "EXACT",
         "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000598572",
+          "matched_name": "Ceropegia woodii Schltr.",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0000598288",
+          "accepted_name": "Ceropegia linearis subsp. woodii",
+          "accepted_authors": "(Schltr.) H.Huber",
+          "accepted_rank": "subspecies",
+          "family": "Apocynaceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 3572767,
+          "accepted_usage_key": 3572767,
+          "matched_name": "Ceropegia woodii Schltr.",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Ceropegia woodii",
+          "family": "Apocynaceae",
+          "match_type": "EXACT",
+          "confidence": 100
+        }
       },
       "checked": "2026-12-04"
     },
@@ -902,6 +999,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -944,6 +1042,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -982,6 +1081,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1020,6 +1120,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1058,6 +1159,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1096,6 +1198,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1134,6 +1237,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1172,6 +1276,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1210,6 +1315,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1251,6 +1357,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1289,6 +1396,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1327,6 +1435,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1349,9 +1458,9 @@
       "note": "may be a cultivar of P. hederaceum",
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000268815",
-        "matched_name": "Philodendron micans K.Koch",
-        "status": "synonym",
+        "wfo_id": "wfo-0000268685",
+        "matched_name": "Philodendron hederaceum var. hederaceum ",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0000268685",
         "accepted_name": "Philodendron hederaceum var. hederaceum",
         "accepted_authors": null,
@@ -1361,15 +1470,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 2871010,
+        "usage_key": 7228286,
         "accepted_usage_key": 7228286,
-        "matched_name": "Philodendron micans Klotzsch ex K.Koch",
-        "rank": "SPECIES",
-        "status": "synonym",
-        "accepted_name": "Philodendron hederaceum",
+        "matched_name": "Philodendron hederaceum var. hederaceum",
+        "rank": "VARIETY",
+        "status": "accepted",
+        "accepted_name": "Philodendron hederaceum hederaceum",
         "family": "Araceae",
         "match_type": "EXACT",
-        "confidence": 99
+        "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000268815",
+          "matched_name": "Philodendron micans K.Koch",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0000268685",
+          "accepted_name": "Philodendron hederaceum var. hederaceum",
+          "accepted_authors": null,
+          "accepted_rank": "variety",
+          "family": "Araceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 2871010,
+          "accepted_usage_key": 7228286,
+          "matched_name": "Philodendron micans Klotzsch ex K.Koch",
+          "rank": "SPECIES",
+          "status": "synonym",
+          "accepted_name": "Philodendron hederaceum",
+          "family": "Araceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -1409,6 +1544,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1447,6 +1583,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1485,6 +1622,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1523,6 +1661,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1561,6 +1700,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1599,6 +1739,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1637,6 +1778,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1675,6 +1817,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1697,8 +1840,8 @@
       "note": "a hybrid, Alocasia × amazonica",
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000839475",
-        "matched_name": "Alocasia amazonica Reark",
+        "wfo_id": "wfo-0000949596",
+        "matched_name": "Alocasia mortfontanensis André",
         "status": "unplaced",
         "accepted_wfo_id": null,
         "accepted_name": null,
@@ -1709,15 +1852,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 7412524,
+        "usage_key": 5532250,
         "accepted_usage_key": 5532250,
-        "matched_name": "Alocasia × amazonica André",
+        "matched_name": "Alocasia × mortfontanensis André",
         "rank": "SPECIES",
-        "status": "synonym",
+        "status": "accepted",
         "accepted_name": "Alocasia mortfontanensis",
         "family": "Araceae",
         "match_type": "EXACT",
-        "confidence": 99
+        "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000839475",
+          "matched_name": "Alocasia amazonica Reark",
+          "status": "unplaced",
+          "accepted_wfo_id": null,
+          "accepted_name": null,
+          "accepted_authors": null,
+          "accepted_rank": null,
+          "family": null,
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 7412524,
+          "accepted_usage_key": 5532250,
+          "matched_name": "Alocasia × amazonica André",
+          "rank": "SPECIES",
+          "status": "synonym",
+          "accepted_name": "Alocasia mortfontanensis",
+          "family": "Araceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -1757,6 +1926,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1798,6 +1968,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1836,6 +2007,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1874,6 +2046,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1912,6 +2085,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1950,6 +2124,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -1988,6 +2163,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2026,6 +2202,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2064,6 +2241,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2105,6 +2283,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2143,6 +2322,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2158,16 +2338,16 @@
         "id": "dracaena-braunii",
         "name": "Dracaena braunii",
         "status": "provisional",
-        "rationale": "WFO accepts D. braunii, with D. sanderiana as a synonym; GBIF still accepts D. sanderiana."
+        "rationale": "WFO accepts D. braunii, with D. sanderiana as a synonym; GBIF holds both as accepted (D. braunii Engl., key 5304712, lists D. sanderiana Sander as a synonym; D. sanderiana Mast., key 7431653, is also accepted)."
       },
       "in_scope": true,
       "duplicate_of_input": null,
       "note": null,
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000765929",
-        "matched_name": "Dracaena sanderiana Sander",
-        "status": "synonym",
+        "wfo_id": "wfo-0000765694",
+        "matched_name": "Dracaena braunii Engl.",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0000765694",
         "accepted_name": "Dracaena braunii",
         "accepted_authors": "Engl.",
@@ -2177,15 +2357,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 7431653,
-        "accepted_usage_key": 7431653,
-        "matched_name": "Dracaena sanderiana Mast.",
+        "usage_key": 5304712,
+        "accepted_usage_key": 5304712,
+        "matched_name": "Dracaena braunii Engl.",
         "rank": "SPECIES",
         "status": "accepted",
-        "accepted_name": "Dracaena sanderiana",
+        "accepted_name": "Dracaena braunii",
         "family": "Asparagaceae",
         "match_type": "EXACT",
-        "confidence": 99
+        "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000765929",
+          "matched_name": "Dracaena sanderiana Sander",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0000765694",
+          "accepted_name": "Dracaena braunii",
+          "accepted_authors": "Engl.",
+          "accepted_rank": "species",
+          "family": "Asparagaceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 7431653,
+          "accepted_usage_key": 7431653,
+          "matched_name": "Dracaena sanderiana Mast.",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Dracaena sanderiana",
+          "family": "Asparagaceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -2225,6 +2431,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2263,6 +2470,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2301,6 +2509,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2316,16 +2525,16 @@
         "id": "heptapleurum-arboricola",
         "name": "Heptapleurum arboricola",
         "status": "provisional",
-        "rationale": "WFO moved the Asian scheffleras to Heptapleurum (as it did for S. actinophylla, where GBIF agrees); GBIF still accepts Schefflera arboricola here."
+        "rationale": "WFO moved the Asian scheffleras to Heptapleurum (as it did for S. actinophylla, where GBIF agrees); GBIF holds both as accepted (Heptapleurum arboricola Hayata, key 3038724; Schefflera arboricola Hayata, key 8322892)."
       },
       "in_scope": true,
       "duplicate_of_input": null,
       "note": "may be Heptapleurum arboricola",
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000305642",
-        "matched_name": "Schefflera arboricola (Hayata) Merr.",
-        "status": "synonym",
+        "wfo_id": "wfo-0000981504",
+        "matched_name": "Heptapleurum arboricola Hayata",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0000981504",
         "accepted_name": "Heptapleurum arboricola",
         "accepted_authors": "Hayata",
@@ -2335,15 +2544,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 8322892,
-        "accepted_usage_key": 8322892,
-        "matched_name": "Schefflera arboricola Hayata, 1916",
+        "usage_key": 3038724,
+        "accepted_usage_key": 3038724,
+        "matched_name": "Heptapleurum arboricola Hayata",
         "rank": "SPECIES",
         "status": "accepted",
-        "accepted_name": "Schefflera arboricola",
+        "accepted_name": "Heptapleurum arboricola",
         "family": "Araliaceae",
         "match_type": "EXACT",
-        "confidence": 99
+        "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000305642",
+          "matched_name": "Schefflera arboricola (Hayata) Merr.",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0000981504",
+          "accepted_name": "Heptapleurum arboricola",
+          "accepted_authors": "Hayata",
+          "accepted_rank": "species",
+          "family": "Araliaceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 8322892,
+          "accepted_usage_key": 8322892,
+          "matched_name": "Schefflera arboricola Hayata, 1916",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Schefflera arboricola",
+          "family": "Araliaceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -2383,6 +2618,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2421,6 +2657,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2462,6 +2699,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2500,6 +2738,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2542,6 +2781,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2583,6 +2823,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2621,6 +2862,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2659,6 +2901,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2697,6 +2940,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2735,6 +2979,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2773,6 +3018,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2811,6 +3057,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2852,6 +3099,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2890,6 +3138,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2928,6 +3177,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -2966,6 +3216,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3004,6 +3255,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3042,6 +3294,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3080,6 +3333,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3127,6 +3381,7 @@
         "match_type": "HIGHERRANK",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3165,6 +3420,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3203,6 +3459,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3241,6 +3498,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3279,6 +3537,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3320,6 +3579,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3358,6 +3618,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3399,6 +3660,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3437,6 +3699,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3475,6 +3738,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3513,6 +3777,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3551,6 +3816,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3589,6 +3855,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3627,6 +3894,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3665,6 +3933,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3703,6 +3972,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3725,9 +3995,9 @@
       "note": null,
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0000947094",
-        "matched_name": "Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.",
-        "status": "synonym",
+        "wfo_id": "wfo-0000853077",
+        "matched_name": "Chrysalidocarpus lutescens H.Wendl.",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0000853077",
         "accepted_name": "Chrysalidocarpus lutescens",
         "accepted_authors": "H.Wendl.",
@@ -3737,15 +4007,41 @@
       },
       "gbif": {
         "matched": true,
-        "usage_key": 2735935,
+        "usage_key": 2735936,
         "accepted_usage_key": 2735935,
-        "matched_name": "Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.",
+        "matched_name": "Chrysalidocarpus lutescens H.Wendl.",
         "rank": "SPECIES",
-        "status": "accepted",
+        "status": "synonym",
         "accepted_name": "Dypsis lutescens",
         "family": "Arecaceae",
         "match_type": "EXACT",
-        "confidence": 99
+        "confidence": 100
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0000947094",
+          "matched_name": "Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0000853077",
+          "accepted_name": "Chrysalidocarpus lutescens",
+          "accepted_authors": "H.Wendl.",
+          "accepted_rank": "species",
+          "family": "Arecaceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 2735935,
+          "accepted_usage_key": 2735935,
+          "matched_name": "Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Dypsis lutescens",
+          "family": "Arecaceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -3785,6 +4081,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3823,6 +4120,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3861,6 +4159,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3899,6 +4198,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3937,6 +4237,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -3975,6 +4276,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4013,6 +4315,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4054,6 +4357,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4095,6 +4399,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4133,6 +4438,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4174,6 +4480,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4215,6 +4522,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4256,6 +4564,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4297,6 +4606,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4335,6 +4645,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4373,6 +4684,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4411,6 +4723,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4449,6 +4762,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4487,11 +4801,12 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
-      "id": "curio-radicans",
-      "accepted_name": "Curio radicans",
+      "id": "senecio-radicans",
+      "accepted_name": "Senecio radicans",
       "input_name": "Senecio radicans",
       "common_name": "String of bananas",
       "group": "trailing",
@@ -4499,10 +4814,10 @@
       "taxonomy_check": "conflict",
       "ruling": {
         "action": "use",
-        "id": "curio-radicans",
-        "name": "Curio radicans",
+        "id": "senecio-radicans",
+        "name": "Senecio radicans",
         "status": "provisional",
-        "rationale": "CONFLICT: WFO accepts Senecio radicans but places the string of pearls in Curio (C. rowleyanus); GBIF accepts Curio radicans. Curio chosen for consistency with the closely related string of pearls; needs botanist review."
+        "rationale": "CONFLICT: WFO accepts Senecio radicans; GBIF accepts Curio radicans. Rule 7 follows WFO, so the id is senecio-radicans and Curio radicans is a synonym. (Corrected 4 Dec 2026: an earlier note said WFO places string of pearls in Curio; WFO accepts Senecio rowleyanus, with Kleinia rowleyana also returned.) Needs botanist review together with senecio-rowleyanus."
       },
       "in_scope": true,
       "duplicate_of_input": null,
@@ -4531,6 +4846,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4569,6 +4885,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4607,6 +4924,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4645,6 +4963,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4683,6 +5002,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4721,6 +5041,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4763,6 +5084,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4801,6 +5123,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4839,6 +5162,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4877,6 +5201,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4899,27 +5224,56 @@
       "note": "may be Schlumbergera gaertneri",
       "wfo": {
         "matched": true,
-        "wfo_id": "wfo-0001239336",
-        "matched_name": "Hatiora gaertneri (Regel) Barthlott",
-        "status": "synonym",
+        "wfo_id": "wfo-0001433963",
+        "matched_name": "Rhipsalidopsis gaertneri (Regel) Linding.",
+        "status": "accepted",
         "accepted_wfo_id": "wfo-0001433963",
         "accepted_name": "Rhipsalidopsis gaertneri",
         "accepted_authors": "(Regel) Linding.",
         "accepted_rank": "species",
         "family": "Cactaceae",
-        "homonyms": null
+        "homonyms": [
+          "Rhipsalidopsis gaertneri (Regel) Moran",
+          "Rhipsalidopsis gaertneri (Regel) Linding."
+        ]
       },
       "gbif": {
         "matched": true,
-        "usage_key": 7280947,
+        "usage_key": 7281287,
         "accepted_usage_key": 7280947,
-        "matched_name": "Hatiora gaertneri (Regel) Barthlott",
+        "matched_name": "Rhipsalidopsis gaertneri (Regel) Moran",
         "rank": "SPECIES",
-        "status": "accepted",
+        "status": "synonym",
         "accepted_name": "Hatiora gaertneri",
         "family": "Cactaceae",
         "match_type": "EXACT",
-        "confidence": 100
+        "confidence": 99
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": true,
+          "wfo_id": "wfo-0001239336",
+          "matched_name": "Hatiora gaertneri (Regel) Barthlott",
+          "status": "synonym",
+          "accepted_wfo_id": "wfo-0001433963",
+          "accepted_name": "Rhipsalidopsis gaertneri",
+          "accepted_authors": "(Regel) Linding.",
+          "accepted_rank": "species",
+          "family": "Cactaceae",
+          "homonyms": null
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 7280947,
+          "accepted_usage_key": 7280947,
+          "matched_name": "Hatiora gaertneri (Regel) Barthlott",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Hatiora gaertneri",
+          "family": "Cactaceae",
+          "match_type": "EXACT",
+          "confidence": 100
+        }
       },
       "checked": "2026-12-04"
     },
@@ -4959,6 +5313,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -4997,6 +5352,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5035,6 +5391,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5073,6 +5430,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5111,6 +5469,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5152,6 +5511,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5190,6 +5550,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5228,6 +5589,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5266,6 +5628,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5289,24 +5652,45 @@
       "wfo": {
         "matched": false,
         "candidates": [
-          "Streptocarpus hybrid ",
-          "Streptocarpus hybridus Kaven",
-          "Streptocarpus haygarthii N.E.Br. ex C.B.Clarke",
-          "Streptocarpus heckmannianus (Engl.) I.Darbysh.",
-          "Streptocarpus heckmannianus subsp. gracilis (E.A.Bruce) I.Darbysh."
+          "Streptocarpus Lindl.",
+          "Streptocarpus Poech"
         ]
       },
       "gbif": {
         "matched": true,
-        "usage_key": 10873450,
-        "accepted_usage_key": 10873450,
-        "matched_name": "Streptocarpus hybridus W.Watson, 1891",
-        "rank": "SPECIES",
+        "usage_key": 6,
+        "accepted_usage_key": 6,
+        "matched_name": "Plantae",
+        "rank": "KINGDOM",
         "status": "accepted",
-        "accepted_name": "Streptocarpus hybridus",
-        "family": "Gesneriaceae",
-        "match_type": "FUZZY",
+        "accepted_name": "Plantae",
+        "family": null,
+        "match_type": "HIGHERRANK",
         "confidence": 95
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": false,
+          "candidates": [
+            "Streptocarpus hybrid ",
+            "Streptocarpus hybridus Kaven",
+            "Streptocarpus haygarthii N.E.Br. ex C.B.Clarke",
+            "Streptocarpus heckmannianus (Engl.) I.Darbysh.",
+            "Streptocarpus heckmannianus subsp. gracilis (E.A.Bruce) I.Darbysh."
+          ]
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 10873450,
+          "accepted_usage_key": 10873450,
+          "matched_name": "Streptocarpus hybridus W.Watson, 1891",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Streptocarpus hybridus",
+          "family": "Gesneriaceae",
+          "match_type": "FUZZY",
+          "confidence": 95
+        }
       },
       "checked": "2026-12-04"
     },
@@ -5346,6 +5730,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5384,6 +5769,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5422,6 +5808,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5460,6 +5847,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5498,6 +5886,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5536,6 +5925,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5577,6 +5967,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5618,6 +6009,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5656,6 +6048,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5679,24 +6072,44 @@
       "wfo": {
         "matched": false,
         "candidates": [
-          "Begonia semperflorens Link & Otto",
-          "Begonia semperflorens Hook.",
-          "Begonia semperflorens f. flavescens C.DC.",
-          "Begonia semperflorens var. hookeri A.DC.",
-          "Begonia semperflorens var. sellowii (Klotzsch) A.DC."
+          "Begonia L."
         ]
       },
       "gbif": {
         "matched": true,
-        "usage_key": 9657969,
-        "accepted_usage_key": 9657969,
-        "matched_name": "Begonia × semperflorens-cultorum H.K.Krauss",
-        "rank": "SPECIES",
+        "usage_key": 2874710,
+        "accepted_usage_key": 2874710,
+        "matched_name": "Begonia L.",
+        "rank": "GENUS",
         "status": "accepted",
-        "accepted_name": "Begonia semperflorens-cultorum",
+        "accepted_name": "Begonia",
         "family": "Begoniaceae",
-        "match_type": "EXACT",
-        "confidence": 99
+        "match_type": "HIGHERRANK",
+        "confidence": 96
+      },
+      "input_lookup": {
+        "wfo": {
+          "matched": false,
+          "candidates": [
+            "Begonia semperflorens Link & Otto",
+            "Begonia semperflorens Hook.",
+            "Begonia semperflorens f. flavescens C.DC.",
+            "Begonia semperflorens var. hookeri A.DC.",
+            "Begonia semperflorens var. sellowii (Klotzsch) A.DC."
+          ]
+        },
+        "gbif": {
+          "matched": true,
+          "usage_key": 9657969,
+          "accepted_usage_key": 9657969,
+          "matched_name": "Begonia × semperflorens-cultorum H.K.Krauss",
+          "rank": "SPECIES",
+          "status": "accepted",
+          "accepted_name": "Begonia semperflorens-cultorum",
+          "family": "Begoniaceae",
+          "match_type": "EXACT",
+          "confidence": 99
+        }
       },
       "checked": "2026-12-04"
     },
@@ -5736,6 +6149,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5774,6 +6188,7 @@
         "match_type": "HIGHERRANK",
         "confidence": 95
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5815,6 +6230,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5853,6 +6269,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5891,6 +6308,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5929,6 +6347,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -5967,6 +6386,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6005,6 +6425,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6043,6 +6464,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6081,6 +6503,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6119,6 +6542,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6157,6 +6581,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6195,6 +6620,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6233,6 +6659,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6271,6 +6698,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6312,6 +6740,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6356,6 +6785,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6394,6 +6824,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6432,6 +6863,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6470,6 +6902,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6508,6 +6941,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6552,6 +6986,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6590,6 +7025,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6628,6 +7064,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6667,6 +7104,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6705,6 +7143,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6743,6 +7182,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6784,6 +7224,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6822,6 +7263,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6860,6 +7302,7 @@
         "match_type": "EXACT",
         "confidence": 96
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6898,6 +7341,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6936,6 +7380,7 @@
         "match_type": "EXACT",
         "confidence": 85
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -6975,6 +7420,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7013,6 +7459,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7051,6 +7498,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7089,6 +7537,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7130,6 +7579,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7168,6 +7618,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7206,6 +7657,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7244,6 +7696,7 @@
         "match_type": "EXACT",
         "confidence": 99
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     },
     {
@@ -7282,6 +7735,7 @@
         "match_type": "EXACT",
         "confidence": 100
       },
+      "input_lookup": null,
       "checked": "2026-12-04"
     }
   ]

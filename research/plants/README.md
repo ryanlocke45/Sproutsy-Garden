@@ -138,9 +138,10 @@ as `epipremnum-aureum`). The import step, not built yet, will:
 
 ## Not done yet
 
-- Batches 6 to 19 (batches 1-4 checked, fixed, re-checked and fixed again; batch 5 fixed once and awaiting its re-check).
-- Regenerate catalogue.json (WFO answers again). It still holds `curio-radicans` (batch 12, now `senecio-radicans`), and
-  `alocasia-mortfontanensis` carries the WFO id of the input name "Alocasia amazonica" (wfo-0000839475) instead of
-  the id for A. × mortfontanensis (wfo-0000949596). For a ruled name, the WFO result should be looked up by the
-  ruling's name.
+- Batches 8 to 19 (batches 1-5 checked, fixed, re-checked and fixed again; batch 6 being re-checked; batch 7 being checked).
+- Two batch-2 records cite the GBIF key of the sale name rather than the ruled name: dracaena-reflexa-var-angustifolia
+  cites 10818704 (Dracaena marginata Lem.) where the catalogue now has 5304437 (D. reflexa var. angustifolia Baker), and
+  peperomia-argyraea cites 4189296 (P. argyreia (Miq.) É.Morren) where the catalogue has 12251984 (P. argyraea W.Bull).
+  GBIF accepts both names in each pair. Settle which key each record uses, citing the GBIF page, when batch 2 is next
+  touched or at the botanist's review.
 - A botanist's review of the name rulings and of each record.
