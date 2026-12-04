@@ -138,7 +138,7 @@ as `epipremnum-aureum`). The import step, not built yet, will:
 
 ## Not done yet
 
-- Batches 8 to 19 (batches 1-5 checked, fixed, re-checked and fixed again; batch 6 being re-checked; batch 7 being checked).
+- Batches 8 to 19 (batches 1-7 checked, fixed, re-checked and fixed again; batches 8 and 9 being researched).
 - Two batch-2 records cite the GBIF key of the sale name rather than the ruled name: dracaena-reflexa-var-angustifolia
   cites 10818704 (Dracaena marginata Lem.) where the catalogue now has 5304437 (D. reflexa var. angustifolia Baker), and
   peperomia-argyraea cites 4189296 (P. argyreia (Miq.) É.Morren) where the catalogue has 12251984 (P. argyraea W.Bull).
