@@ -6,18 +6,35 @@ import { fetchAllPages } from './local/paging';
 import { isRecoveryLink, isRefusedLink } from './passwordReset';
 
 /**
- * Read before the client is created: the client takes the sign-in tokens out of the address as soon as it reads
- * them, which can happen before the app renders, and its PASSWORD_RECOVERY event can fire before the app listens.
- * Missing both would sign the person in without asking for a new password.
+ * A password-reset link comes back with the person's session in the address (#access_token=...&type=recovery).
+ * It is read here, before the client is created, and taken out of the address (this history entry is replaced)
+ * so the tokens never stay in the browser's history and a reload or Back can't use them again. The client is
+ * told not to read the address itself; the app sets the session from these tokens (see AuthProvider).
+ * A link Supabase refused (expired, used, not real) is read the same way and cleaned out of the address.
  */
-export const openedFromResetLink = typeof window !== 'undefined' && isRecoveryLink(window.location.href);
-/** A refused link (expired, used, not real): read once and the address cleaned so a reload doesn't repeat it. */
-export const openedFromRefusedLink: boolean = (() => {
-  if (typeof window === 'undefined') return false;
-  const refused = isRefusedLink(window.location.href);
-  if (refused) { try { window.history.replaceState(window.history.state, '', window.location.pathname); } catch { /* ignore */ } }
-  return refused;
-})();
+export type ResetLink = { tokens: { access_token: string; refresh_token: string } | null; refused: boolean };
+
+function cleanAddress(): void {
+  try { window.history.replaceState(window.history.state, '', window.location.pathname); } catch { /* ignore */ }
+}
+
+export function takeResetLink(): ResetLink {
+  if (typeof window === 'undefined') return { tokens: null, refused: false };
+  const href = window.location.href;
+  if (isRefusedLink(href)) { cleanAddress(); return { tokens: null, refused: true }; }
+  if (isRecoveryLink(href)) {
+    const params = new URLSearchParams(window.location.hash.replace(/^#\/?/, '').replace(/^\?/, ''));
+    const access = params.get('access_token') ?? new URLSearchParams(window.location.search).get('access_token');
+    const refresh = params.get('refresh_token') ?? new URLSearchParams(window.location.search).get('refresh_token');
+    cleanAddress();
+    // A recovery link with no usable tokens is a failed link.
+    return access && refresh ? { tokens: { access_token: access, refresh_token: refresh }, refused: false } : { tokens: null, refused: true };
+  }
+  return { tokens: null, refused: false };
+}
+
+export const resetLink: ResetLink = takeResetLink();
+
 // A link opened in a tab where the app is already open changes only the part after the #, which loads nothing:
 // the page is loaded again so the link is read as above.
 if (typeof window !== 'undefined') {
@@ -43,7 +60,7 @@ const rememberAwareStorage = {
 export const supabase = createClient(
   import.meta.env.VITE_SUPABASE_URL as string,
   import.meta.env.VITE_SUPABASE_ANON_KEY as string,
-  { auth: { storage: rememberAwareStorage } },
+  { auth: { storage: rememberAwareStorage, detectSessionInUrl: false } },
 );
 
 export const PHOTO_BUCKET = 'plant-photos';

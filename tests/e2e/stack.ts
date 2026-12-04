@@ -69,3 +69,15 @@ export async function recoveryHref(email: string, origin: string): Promise<strin
   const url = new URL(location);
   return `${origin}/${url.hash}${url.search}`;
 }
+
+/** The display name stored on the person's household membership, or null when they have no membership. */
+export async function memberDisplayName(email: string): Promise<string | null> {
+  const db = admin();
+  const { data, error } = await db.auth.admin.listUsers({ page: 1, perPage: 200 });
+  if (error) throw new Error(`listUsers failed: ${error.message}`);
+  const u = data.users.find((x) => x.email?.toLowerCase() === email.toLowerCase());
+  if (!u) return null;
+  const row = await db.from('household_members').select('display_name').eq('user_id', u.id).maybeSingle();
+  if (row.error) throw new Error(`membership read failed: ${row.error.message}`);
+  return (row.data?.display_name as string | undefined) ?? null;
+}

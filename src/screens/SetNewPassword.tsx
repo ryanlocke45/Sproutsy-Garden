@@ -14,7 +14,7 @@ const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
 
 /** Shown after a password-reset link: the person is signed in by the link only to choose a new password. */
 export default function SetNewPassword() {
-  const { endRecovery } = useAuth();
+  const { endRecovery, cancelRecovery } = useAuth();
   const [next, setNext] = useState('');
   const [confirm, setConfirm] = useState('');
   const [show, setShow] = useState(false);
@@ -77,6 +77,7 @@ export default function SetNewPassword() {
           <Button type="submit" block disabled={!canSubmit} icon={busy ? <Loader2 size={18} className="animate-spin" aria-hidden="true" /> : undefined}>
             {copy.auth.setPassword}
           </Button>
+          <Button variant="text" block className="mt-1" onClick={() => void cancelRecovery()}>{copy.auth.cancelReset}</Button>
         </form>
       </div>
     </main>

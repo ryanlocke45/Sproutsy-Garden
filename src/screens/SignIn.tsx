@@ -10,6 +10,8 @@ const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 
 const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
 
 type Failure = 'wrong' | 'exists' | 'offline' | 'other';
+// Asked to sign up with an email that already has an account, the answer is the same as for a new one:
+// the screen never says whether an email has an account.
 
 function failureOf(error: { code?: string; status?: number; message?: string; name?: string }): Failure {
   if (error.code === 'invalid_credentials') return 'wrong';
@@ -54,7 +56,6 @@ export default function SignIn({ linkProblem = false }: { linkProblem?: boolean 
 
   const message = (f: Failure): string => {
     if (f === 'wrong') return copy.auth.wrongPassword;
-    if (f === 'exists') return copy.auth.alreadyRegistered;
     if (f === 'offline') return copy.auth.needsNetwork;
     return signUp ? copy.auth.signUpProblem : copy.auth.problem;
   };
@@ -67,7 +68,9 @@ export default function SignIn({ linkProblem = false }: { linkProblem?: boolean 
     try {
       if (signUp) {
         const { data, error: err } = await supabase.auth.signUp({ email: email.trim(), password, options: { data: { display_name: name.trim() } } });
-        if (err) { setError(message(failureOf(err))); logKind('sign-up', err); }
+        const failure = err ? failureOf(err) : null;
+        if (failure === 'exists') setNotice(copy.auth.checkEmail);
+        else if (err && failure) { setError(message(failure)); logKind('sign-up', err); }
         else if (!data.session) setNotice(copy.auth.checkEmail);
       } else {
         const { error: err } = await supabase.auth.signInWithPassword({ email: email.trim(), password });

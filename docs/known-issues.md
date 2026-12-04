@@ -22,6 +22,9 @@ This is the register of known bugs, gaps, accepted risks and questions for the o
 | KI-9 | Low | Realtime | Accepted residual (R9): a subscriber without a filter sees the row id and household id of another household's deletions. | Re-check before the store launch. |
 | KI-10 | Low | Local store | IndexedDB `open()` doesn't handle `onblocked` or `onversionchange`, so a future upgrade could hang with two tabs open. | Handle both before the first schema version 2. |
 | KI-11 | Low | Tests | The join-race tests rely on a 3 s lock hold and may be flaky on slow machines. The two-phones sync test uses a hand-built snapshot. "One waters, the other skips" isn't tested. | Strengthen in the final stage 1 review. |
+| KI-12 | Medium | Testing | Safe areas (notch, home indicator, landscape edges) are written in CSS (`env(safe-area-inset-*)`) but Chromium reports 0, so non-zero insets have not been seen on any screen. | Check on a Pixel debug build and an iPhone (with KI-4). |
+| KI-13 | Medium | Accounts | A password-reset link opens the website. Returning from it into the phone apps (Capacitor) is not built or tested. The link also uses Supabase's direct link, which an email scanner can use up; SpendFolio's token_hash and verifyOtp approach needs a custom email template. | Decide the app link handling in Task 14. Add the custom recovery template before the first real users. |
+| KI-14 | Low | Accounts | With email confirmation off (the local stack), signing up shows the neutral answer for an existing email, but a new email signs in at once, so the two can still be told apart. Production should have confirmation on. | Turn confirmation on in the hosted project. |
 
 ## Questions for the owner
 

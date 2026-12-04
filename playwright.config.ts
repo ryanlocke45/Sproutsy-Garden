@@ -22,6 +22,8 @@ export default defineConfig({
   projects: [
     { name: 'pixel', use: { ...devices['Pixel 7'], launchOptions } },
     { name: 'iphone', use: { ...devices['iPhone 14'], ...(webkit ? {} : { defaultBrowserType: 'chromium' as const }), launchOptions: webkit ? {} : launchOptions } },
+    // 360 px is the narrowest phone width the app supports (the Pixel 7 is 412, the iPhone 14 390).
+    { name: 'small', use: { ...devices['Pixel 7'], viewport: { width: 360, height: 740 }, launchOptions } },
     { name: 'tablet', use: { ...devices['Galaxy Tab S9'], launchOptions } },
     { name: 'pixel-landscape', use: { ...devices['Pixel 7 landscape'], launchOptions } },
   ],

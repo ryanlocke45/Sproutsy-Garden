@@ -6,6 +6,7 @@ import { supabase } from '@/lib/supabase';
 import { passwordProblem } from '@/lib/passwordRules';
 import { hrefFor } from '@/lib/route';
 import { logKind } from '@/lib/safeLog';
+import { unsentBeforeSignOut } from '@/lib/signOutCheck';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { ConfirmHold } from '@/ui/ConfirmHold';
@@ -92,7 +93,7 @@ function ChangePassword() {
 export default function Profile() {
   const { user, displayName, signOut, pendingChanges } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
-  const [unsent, setUnsent] = useState<number | null>(null);
+  const [unsent, setUnsent] = useState<number | 'unknown' | null>(null);
 
   const finish = async () => {
     setUnsent(null);
@@ -102,10 +103,9 @@ export default function Profile() {
   // One send first; if anything is still unsent or held (offline included), ask before wiping this phone.
   const out = async () => {
     setSigningOut(true);
-    try {
-      const n = await pendingChanges();
-      if (n > 0) { setUnsent(n); setSigningOut(false); return; }
-    } catch (err) { logKind('sign out: count unsent', err); }
+    // If the changes can't be counted, ask anyway rather than wipe the phone unasked.
+    const n = await unsentBeforeSignOut(pendingChanges);
+    if (n === 'unknown' || n > 0) { setUnsent(n); setSigningOut(false); return; }
     await finish();
   };
 
@@ -127,7 +127,8 @@ export default function Profile() {
       </Card>
       {unsent !== null && (
         <ConfirmHold
-          title={copy.profile.unsentTitle(unsent)} body={copy.profile.unsentBody(unsent)}
+          title={unsent === 'unknown' ? copy.profile.unsentUnknownTitle : copy.profile.unsentTitle(unsent)}
+          body={unsent === 'unknown' ? copy.profile.unsentUnknownBody : copy.profile.unsentBody(unsent)}
           confirmLabel={copy.profile.signOutAnyway} cancelLabel={copy.profile.stay}
           onConfirm={() => void finish()} onCancel={() => setUnsent(null)}
         />

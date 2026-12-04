@@ -19,6 +19,12 @@ and a date.
   - a private photo bucket;
   - realtime as in SpendFolio.
 - The offline store: a copy of the garden on the device, an outbox of changes, household sync, and held changes.
+- Sign-in and the app shell:
+  - email and password sign-in and sign-up with the password rules, Remember me, Forgot password with a Set a new
+    password screen, and Change password in Profile;
+  - the tab bar (Home, My Garden, Add, Calendar, Profile) in a centred column that fits phones and tablets, with safe areas;
+  - Calendar (the next 14 days), and a notice for changes held on the device with Try again and Discard;
+  - sign-out that asks before it would lose unsent changes, and a phone copy that is wiped when someone else signs in.
 - Permanent project standards and documentation:
   - `CLAUDE.md`;
   - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;

@@ -1,10 +1,9 @@
-import { Droplets, Plus, Sprout } from 'lucide-react';
+import { CloudOff, Droplets, Plus, Sprout } from 'lucide-react';
 import { copy } from '@/copy';
-import { useEffect, useRef, useState } from 'react';
 import { AuthProvider, useAuth } from '@/lib/auth';
-import { openedFromRefusedLink, openedFromResetLink } from '@/lib/supabase';
 import { GardenProvider, useGarden } from '@/lib/garden';
 import { useRoute } from '@/lib/route';
+import { Button } from '@/ui/Button';
 import { EmptyState } from '@/ui/EmptyState';
 import { TabBar } from '@/ui/TabBar';
 import Calendar from '@/screens/Calendar';
@@ -46,20 +45,21 @@ function Shell() {
 }
 
 function Gate() {
-  const { user, loading, recovery } = useAuth();
-  // A reset link that gave no session (expired, used, malformed) is told so once, on the sign-in screen.
-  const [linkProblem, setLinkProblem] = useState(false);
-  const checked = useRef(false);
-  useEffect(() => {
-    if (loading || checked.current) return;
-    checked.current = true;
-    if (!user && (openedFromRefusedLink || openedFromResetLink)) setLinkProblem(true);
-  }, [loading, user]);
+  const { user, loading, recovery, linkProblem, householdFailed, householdId, retryHousehold } = useAuth();
   if (loading) {
     return <div role="status" className="grid min-h-dvh place-items-center bg-cream text-small text-muted">{copy.app.loading}</div>;
   }
   if (!user) return <SignIn linkProblem={linkProblem} />;
   if (recovery) return <SetNewPassword />;
+  if (householdFailed && !householdId) {
+    return (
+      <div className="grid min-h-dvh place-items-center bg-cream px-5">
+        <EmptyState icon={<CloudOff size={28} />} title={copy.app.loadFailed} hint={copy.app.loadFailedHint}>
+          <Button className="mt-5" onClick={retryHousehold}>{copy.app.tryAgain}</Button>
+        </EmptyState>
+      </div>
+    );
+  }
   return <GardenProvider><Shell /></GardenProvider>;
 }
 
