@@ -1,0 +1,74 @@
+# Writing a plant record: the researcher's guide
+
+Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape and the standard of
+`../batch-01/epipremnum-aureum.json`, the reference record.
+
+## For each plant
+
+1. **Identity.** Take the id, the accepted name, the group and the WFO and GBIF results from `../catalogue.json`. Never
+   change the id or the group. If the entry has a `ruling`, follow it, and say in `research_confidence.reason` that the
+   name rests on a provisional ruling.
+2. **Toxicity.** Run `python3 -I tools/aspca_lookup.py "<accepted name>" "<old name>" "<common name>"`. Open every
+   matching entry with `tools/fetch_text.py` and read its Toxicity, Toxic Principles and Clinical Signs lines.
+   - Cite every entry you used.
+   - An animal is `toxic` if any entry says so.
+   - With no match under any name, write `listed: false` and every animal `not-listed`.
+   - Genus entries ("Senecio species", "Oxalis spp.") are not species listings. Mention them in `safety.toxic_principles`
+     as genus-level information, with basis `single-source` and the ASPCA as the source, but don't set `listed: true`
+     from them alone.
+3. **Care and identification sources.** Try each of these. A page that doesn't exist is fine, but never guess a URL into
+   the record: cite only pages you fetched and read.
+   - NC State Plant Toolbox: `https://plants.ces.ncsu.edu/plants/<genus>-<species>/`. Old names often still work, and the
+     page says "Previously known as". Its "Cultivars / Varieties" and "Poison" sections are especially useful.
+   - Penn State Extension: try `https://extension.psu.edu/<common-name>-as-a-houseplant`. Pages found through links on
+     other Penn State pages also count.
+   - UF IFAS Gardening Solutions: the 22 houseplant pages are under
+     `https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/<slug>/` (list in the README's source table).
+   - University of Maryland Extension: problem pages, used for health and diagnosis, at
+     `https://extension.umd.edu/resource/<slug>`. Useful slugs:
+     - watering and light: `watering-indoor-plants`, `overwatered-indoor-plants`, `drought-stress-indoor-plants`,
+       `low-light-impacts-indoor-plants`, `excess-light-indoor-plants`;
+     - roots and soil: `root-rots-indoor-plants`, `pot-bound-indoor-plants`,
+       `fertilizer-toxicity-or-high-soluble-salts-indoor-plants`;
+     - leaves: `yellowing-leaves-indoor-plants`, `edema-indoor-plants`, `fungal-leaf-spots-indoor-plants`,
+       `bacterial-leaf-spots-indoor-plants`, `powdery-mildew-indoor-plants`, `gray-mold-or-botrytis-blight-indoor-plants`;
+     - pests: `mealybugs-indoor-plants`, `scale-insects-indoor-plants`, `whiteflies-indoor-plants`, `fungus-gnats`;
+     - general: `temperature-and-humidity-indoor-plants`, `potting-and-repotting-indoor-plants`,
+       `fertilizer-indoor-plants`, `winter-indoor-plant-problems`.
+
+     A general UMD page is about houseplants in general. Say so in the claim text ("UMD's general guidance for
+     houseplants") unless it names the plant.
+   - Native range: `https://api.gbif.org/v1/species/<gbif accepted_usage_key>/distributions?limit=300`. Use only the
+     rows whose source is "The World Checklist of Vascular Plants" and whose establishmentMeans is NATIVE or empty.
+     Cite them as publisher "Royal Botanic Gardens, Kew (WCVP, via GBIF)".
+   - Missouri Botanical Garden and POWO can't be reached. The RHS can't be searched. Don't cite them.
+4. **Fetch pages** with `python3 -I tools/fetch_text.py URL --max 20000`, running it from any directory with the
+   script's absolute path. Read the text. Never cite what you didn't read.
+5. **Write each claim in your own words.** Copy no sentences. Short factual phrases such as "bright, indirect light"
+   are fine. Give a basis to every claim:
+   - `confirmed` needs two *different publishers* saying the same thing;
+   - one publisher, uncontradicted, is `single-source`;
+   - disagreement is `conflicting`, plus a `conflicts` entry;
+   - your own reasoning is `estimated`, plus `reasoning`;
+   - nothing found is `unknown`, with no sources. Don't pad it.
+6. **Watering:** how to check, the seasonal change and the signs. Never an interval.
+7. **Temperatures** go in °C in `ideal_c` and `minimum_c`, converted from the source's °F and rounded to whole degrees.
+   Use `null` when no source gives a number.
+8. **Cultivars:** only those a source describes.
+9. **Look-alikes:** NC State's "often confused with" list is a good start. Give a `how_to_tell_apart` claim only from a
+   source. Otherwise say that no source used describes the difference.
+10. **Confidence:** set `research_confidence` using the README's table. The reason says what is weak.
+11. Set `last_verified` and every `accessed` to the date you read the pages. Set `provenance.human_reviewed: false`.
+12. Run `python3 -I tools/validate.py batch-NN/<id>.json` until it passes. A validator error is fixed in the record,
+    never by loosening the validator.
+
+## What to report back
+
+For each plant, report:
+
+- the sources used;
+- the claim counts by basis;
+- any conflicts;
+- the confidence;
+- anything odd, such as a source error (a page whose numbers contradict its own text), a name problem, or an ASPCA
+  entry that disagrees with another.

@@ -1,0 +1,671 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ryanlocke45/Sproutsy-Garden/research/plants/schema.json",
+  "title": "Sproutsy Garden houseplant research record",
+  "description": "One plant (species, hybrid or genus of garden hybrids). Every statement is a Claim that names its sources and its basis. tools/validate.py checks these rules plus the cross-field ones JSON Schema cannot express.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "group",
+    "taxonomy",
+    "common_names",
+    "cultivars",
+    "identification",
+    "growing_conditions",
+    "care",
+    "health",
+    "safety",
+    "conflicts",
+    "sources",
+    "research_confidence",
+    "last_verified",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Slug of the accepted scientific name; the same id as catalogue.json and the app's species list"
+    },
+    "group": {
+      "enum": [
+        "trailing",
+        "upright-foliage",
+        "succulents-cacti",
+        "ferns",
+        "palms",
+        "flowering",
+        "herbs-edibles",
+        "trees-large"
+      ]
+    },
+    "taxonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scientific_name",
+        "authorship",
+        "family",
+        "rank",
+        "wfo_id",
+        "gbif_key",
+        "name_check",
+        "synonyms",
+        "sources"
+      ],
+      "properties": {
+        "scientific_name": {
+          "type": "string"
+        },
+        "authorship": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "family": {
+          "type": "string"
+        },
+        "rank": {
+          "enum": [
+            "species",
+            "subspecies",
+            "variety",
+            "hybrid",
+            "cultivar-group",
+            "genus"
+          ]
+        },
+        "wfo_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^wfo-[0-9]{10}$"
+        },
+        "gbif_key": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "name_check": {
+          "enum": [
+            "verified",
+            "conflict",
+            "unmatched"
+          ],
+          "description": "verified = WFO and GBIF agree; otherwise see the ruling in tools/name-decisions.tsv"
+        },
+        "synonyms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        }
+      }
+    },
+    "common_names": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/name"
+      }
+    },
+    "cultivars": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "$ref": "#/$defs/claim"
+          }
+        }
+      }
+    },
+    "identification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "growth_habit",
+        "leaves",
+        "stems_and_roots",
+        "flowers",
+        "mature_size_indoors",
+        "native_range",
+        "look_alikes"
+      ],
+      "properties": {
+        "summary": {
+          "$ref": "#/$defs/claim"
+        },
+        "growth_habit": {
+          "$ref": "#/$defs/claim"
+        },
+        "leaves": {
+          "$ref": "#/$defs/claim"
+        },
+        "stems_and_roots": {
+          "$ref": "#/$defs/claim"
+        },
+        "flowers": {
+          "$ref": "#/$defs/claim"
+        },
+        "mature_size_indoors": {
+          "$ref": "#/$defs/claim"
+        },
+        "native_range": {
+          "$ref": "#/$defs/claim"
+        },
+        "look_alikes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "how_to_tell_apart"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "how_to_tell_apart": {
+                "$ref": "#/$defs/claim"
+              }
+            }
+          }
+        }
+      }
+    },
+    "growing_conditions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "light",
+        "temperature",
+        "humidity",
+        "soil",
+        "container_and_drainage"
+      ],
+      "properties": {
+        "light": {
+          "$ref": "#/$defs/claim"
+        },
+        "temperature": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "summary",
+            "ideal_c",
+            "minimum_c"
+          ],
+          "properties": {
+            "summary": {
+              "$ref": "#/$defs/claim"
+            },
+            "ideal_c": {
+              "type": [
+                "array",
+                "null"
+              ],
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "[low, high] in °C, from the summary's sources; the app shows °F too"
+            },
+            "minimum_c": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Lowest tolerated, °C, from the summary's sources"
+            }
+          }
+        },
+        "humidity": {
+          "$ref": "#/$defs/claim"
+        },
+        "soil": {
+          "$ref": "#/$defs/claim"
+        },
+        "container_and_drainage": {
+          "$ref": "#/$defs/claim"
+        }
+      }
+    },
+    "care": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "watering",
+        "fertilising",
+        "pruning",
+        "repotting",
+        "propagation",
+        "seasonal_care"
+      ],
+      "properties": {
+        "watering": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "approach",
+            "check_before_watering",
+            "seasonal_adjustment",
+            "signs_of_overwatering",
+            "signs_of_underwatering"
+          ],
+          "description": "Never a fixed schedule: when to water depends on light, temperature, pot and season. tools/validate.py rejects 'every N days/weeks'.",
+          "properties": {
+            "approach": {
+              "$ref": "#/$defs/claim"
+            },
+            "check_before_watering": {
+              "$ref": "#/$defs/claim"
+            },
+            "seasonal_adjustment": {
+              "$ref": "#/$defs/claim"
+            },
+            "signs_of_overwatering": {
+              "$ref": "#/$defs/claim"
+            },
+            "signs_of_underwatering": {
+              "$ref": "#/$defs/claim"
+            }
+          }
+        },
+        "fertilising": {
+          "$ref": "#/$defs/claim"
+        },
+        "pruning": {
+          "$ref": "#/$defs/claim"
+        },
+        "repotting": {
+          "$ref": "#/$defs/claim"
+        },
+        "propagation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "method",
+              "how"
+            ],
+            "properties": {
+              "method": {
+                "enum": [
+                  "stem cuttings",
+                  "leaf cuttings",
+                  "leaf-petiole cuttings",
+                  "division",
+                  "offsets",
+                  "air layering",
+                  "layering",
+                  "seed",
+                  "plantlets",
+                  "rhizome division",
+                  "tubers",
+                  "bulb offsets",
+                  "keiki",
+                  "spores"
+                ]
+              },
+              "how": {
+                "$ref": "#/$defs/claim"
+              }
+            }
+          }
+        },
+        "seasonal_care": {
+          "$ref": "#/$defs/claim"
+        }
+      }
+    },
+    "health": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pests",
+        "diseases",
+        "disorders",
+        "prevention"
+      ],
+      "properties": {
+        "pests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/problem"
+          }
+        },
+        "diseases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/problem"
+          }
+        },
+        "disorders": {
+          "type": "array",
+          "description": "Care and environment problems (not pests or disease): symptom, likely cause, how to confirm, what to do",
+          "items": {
+            "$ref": "#/$defs/problem"
+          }
+        },
+        "prevention": {
+          "$ref": "#/$defs/claim"
+        }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aspca",
+        "toxic_principles",
+        "clinical_signs",
+        "people"
+      ],
+      "properties": {
+        "aspca": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "listed",
+            "dogs",
+            "cats",
+            "horses",
+            "sources"
+          ],
+          "description": "Exactly what the ASPCA list says, across all its entries for the plant. 'not-listed': the plant isn't on the list (never means safe). 'not-stated': the plant is listed but no entry says anything about that animal.",
+          "properties": {
+            "listed": {
+              "type": "boolean"
+            },
+            "listed_as": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Every name the plant is listed under (the ASPCA lists one plant under several names; tools/aspca_lookup.py finds them)"
+            },
+            "dogs": {
+              "enum": [
+                "toxic",
+                "non-toxic",
+                "not-stated",
+                "not-listed"
+              ]
+            },
+            "cats": {
+              "enum": [
+                "toxic",
+                "non-toxic",
+                "not-stated",
+                "not-listed"
+              ]
+            },
+            "horses": {
+              "enum": [
+                "toxic",
+                "non-toxic",
+                "not-stated",
+                "not-listed"
+              ]
+            },
+            "sources": {
+              "$ref": "#/$defs/sourceIds",
+              "description": "The ASPCA entries used. An animal counts as toxic if any entry for the plant lists it as toxic"
+            }
+          }
+        },
+        "toxic_principles": {
+          "$ref": "#/$defs/claim"
+        },
+        "clinical_signs": {
+          "$ref": "#/$defs/claim"
+        },
+        "people": {
+          "$ref": "#/$defs/claim"
+        }
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "description",
+          "sources",
+          "resolution"
+        ],
+        "properties": {
+          "field": {
+            "type": "string",
+            "description": "Dotted path of the claim it concerns"
+          },
+          "description": {
+            "type": "string",
+            "description": "What each source says"
+          },
+          "sources": {
+            "$ref": "#/$defs/sourceIds"
+          },
+          "resolution": {
+            "type": "string",
+            "description": "What the record does about it (for example: gives the safer range and names both)"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "publisher",
+          "title",
+          "url",
+          "accessed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "publisher": {
+            "enum": [
+              "Royal Botanic Gardens, Kew (POWO)",
+              "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+              "Missouri Botanical Garden",
+              "NC State Extension",
+              "Royal Horticultural Society",
+              "University of Florida IFAS",
+              "Penn State Extension",
+              "University of Maryland Extension",
+              "World Flora Online",
+              "GBIF",
+              "ASPCA"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "accessed": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "research_confidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "reason"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "compiled_by",
+        "human_reviewed",
+        "reviewer",
+        "reviewed_on"
+      ],
+      "properties": {
+        "compiled_by": {
+          "type": "string"
+        },
+        "human_reviewed": {
+          "type": "boolean",
+          "description": "false until a qualified person has checked the record against its sources. The app must not present an unreviewed record as verified."
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "sources"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "basis",
+        "sources"
+      ],
+      "description": "One statement in our own words. basis: confirmed = two or more independent publishers agree; single-source = one publisher, not contradicted; conflicting = publishers disagree (see conflicts); estimated = our inference, with reasoning, never shown as fact; unknown = no source covers it.",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "basis": {
+          "enum": [
+            "confirmed",
+            "single-source",
+            "conflicting",
+            "estimated",
+            "unknown"
+          ]
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "reasoning": {
+          "type": "string",
+          "description": "Required when basis is estimated"
+        }
+      }
+    },
+    "problem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "signs",
+        "action"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "signs": {
+          "$ref": "#/$defs/claim"
+        },
+        "likely_causes": {
+          "$ref": "#/$defs/claim"
+        },
+        "action": {
+          "$ref": "#/$defs/claim"
+        }
+      }
+    }
+  }
+}

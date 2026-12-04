@@ -1,0 +1,125 @@
+# Sproutsy Garden houseplant research database
+
+This folder is the research behind Sproutsy Garden's own care guide (design §5.12) and the species list shared with the
+recogniser (§5.13). It holds research only. Nothing here is app code, and the app doesn't read it yet. A later build step
+will turn reviewed records into the app's care guide.
+
+**Status:** research in progress. Every record is **compiled by an AI research assistant from the cited sources** and
+is marked `"human_reviewed": false`. Rule 2 of the brief: AI output is never verified data. A record counts as verified
+only once a qualified person has checked it against its sources and filled in `provenance.reviewer`. Until then, the
+app must not present it as verified.
+
+## What is here
+
+| Path | What it is |
+|---|---|
+| `catalogue.json` | Every plant in scope: its id, the accepted name, the main common name, the browse group and the batch. It also records the name check against World Flora Online and GBIF. Generated, so don't edit it by hand. |
+| `tools/candidates.tsv` | The input list: the names plants are sold under, common names and groups. Edit this, then regenerate. |
+| `tools/name-decisions.tsv` | A provisional ruling for every name where WFO and GBIF disagree, or where a sold name isn't a species (hybrids, cultivar groups, genera). |
+| `schema.json` | The JSON Schema for one plant record. |
+| `batch-NN/<id>.json` | One record per plant, ten plants per batch. |
+| `tools/taxonomy.py` | Checks every candidate against WFO and GBIF, then writes `catalogue.json`. |
+| `tools/validate.py` | Checks records against the schema and the research rules below. |
+| `tools/aspca_lookup.py` | Finds every ASPCA list entry for a plant (cat, dog and horse lists). |
+| `tools/fetch_text.py` | Fetches a source page as readable text for a researcher. Copies are cached outside the repository and never committed. |
+
+All tools use only the Python standard library (no dependencies). Run them from this folder:
+
+```bash
+python3 -I tools/taxonomy.py > /dev/null    # re-check names, rewrite catalogue.json
+python3 -I tools/validate.py                # check every record
+```
+
+## Sources and whether they can be reached (checked 4 Dec 2026)
+
+| # | Source | Used for | Status from the build environment |
+|---|---|---|---|
+| 1 | Royal Botanic Gardens, Kew: Plants of the World Online | Names, native range | **Blocked** (HTTP 403, bot protection). Kew's World Checklist of Vascular Plants is reached instead through GBIF's distribution data, cited as "Royal Botanic Gardens, Kew (WCVP, via GBIF)". |
+| 2 | Missouri Botanical Garden Plant Finder | Care, identification | **Not reachable.** The site sends an incomplete certificate chain (the GeoTrust intermediate is missing), so the secure connection can't be verified, and the host that supplies the intermediate is blocked. TLS checks are never switched off. |
+| 3 | NC State Extension Plant Toolbox | Identification, care, toxicity, cultivars | Working |
+| 4 | Royal Horticultural Society | Care, cultivars | **Partly reachable.** Plant pages load, but the search runs on a separate RHS server this environment blocks, so pages can't be found by name. |
+| 5 | University of Florida IFAS | Care | Gardening Solutions works (22 houseplant pages). EDIS publications redirect to a blocked host. |
+| 6 | Penn State Extension | Care | Working |
+| 7 | University of Maryland Extension | Problems and diagnosis, general care | Working (98 indoor-plant and pest pages) |
+| 8 | World Flora Online | Accepted names, synonyms | Working (name matching and GraphQL services) |
+| 9 | GBIF | Names, common names, Kew's checklist ranges | Working (API) |
+| 10 | ASPCA Toxic and Non-Toxic Plant List | Pet toxicity | Working |
+
+Grove Plant Care (an installed plugin) is used only to find primary sources. It is never cited or copied
+(`docs/decisions.md`).
+
+## The rules every record follows
+
+1. **Nothing invented.** Every statement is a *claim* with `text`, `basis` and `sources`. A missing fact is written as
+   `basis: "unknown"` with no sources. It is never filled in.
+2. **Text is in our own words.** Sources are paraphrased, never copied, and every claim keeps its source ids. Each
+   source carries a URL and the date it was accessed.
+3. **The basis of every claim:**
+   - `confirmed`: two or more *different publishers* agree. Two pages from one publisher count once.
+   - `single-source`: one publisher says it, and no other source used contradicts it.
+   - `conflicting`: publishers disagree. The record has a `conflicts` entry saying what each one says and what the
+     record does about it.
+   - `estimated`: our own inference, with `reasoning`. The app must label it as general guidance, never as fact.
+   - `unknown`: no source used covers it.
+4. **No watering schedules.** Watering is described by how to check (the finger test, pot weight), seasonal
+   adjustments and the signs of over- and underwatering. `validate.py` rejects "every 7 days", "once a week" and the
+   like. Feeding intervals from a source are allowed, but are recorded as the source's advice.
+5. **Pet toxicity comes from the ASPCA**, exactly as listed:
+   - The ASPCA often lists one plant under several names, and the entries don't always agree. For example, pothos's
+     "Devils Ivy" entry includes horses, while its "Golden Pothos" entry doesn't.
+   - `tools/aspca_lookup.py` finds every entry. The record cites all of them, and an animal counts as toxic if any entry
+     says so.
+   - `not-listed` means the plant isn't on the list, which is **not** the same as safe.
+   - `not-stated` means no entry says anything about that animal.
+
+   Other sources' toxicity notes are added as claims, and any disagreement is a conflict.
+6. **No duplicates from alternative names.**
+   - One record per accepted name. The id is the accepted scientific name, lowercase and hyphenated: `epipremnum-aureum`.
+   - Old names and trade names go in `taxonomy.synonyms`, so search finds them.
+   - A cultivar or form sold as if it were a species (for example *Philodendron* 'Micans') is merged into its species
+     record as a cultivar.
+7. **Names are checked against two independent lists**, World Flora Online and GBIF:
+   - Where they agree, `name_check` is `verified`.
+   - Where they disagree, the record follows WFO (whose flowering-plant backbone is shared with Kew's Plants of the
+     World Online). GBIF's name becomes a synonym, and a provisional ruling is written in `tools/name-decisions.tsv`
+     for a botanist to review.
+8. **Cultivars** are included where an extension service or botanical garden describes them.
+
+## Research confidence
+
+| Level | Meaning |
+|---|---|
+| `high` | The name is verified. Toxicity comes from the ASPCA. Light, watering, soil and the main problems are each `confirmed`. Any conflicts are minor and recorded. |
+| `medium` | The name is verified or ruled on. Several core care claims are `single-source`, or a core claim conflicts. |
+| `low` | Most care claims are single-source or estimated, or the name is unresolved. Not for use in the app until improved. |
+
+`research_confidence.reason` always says what is weak.
+
+## Catalogue (generated 4 Dec 2026)
+
+- **187 candidates**, of which **184 are in scope**:
+  - Meyer lemon and calamondin are deferred until their names are settled;
+  - *Philodendron* 'Micans' is merged into *P. hederaceum*.
+- **169 names verified** (WFO and GBIF agree). **18 have a provisional ruling.**
+- **19 batches of up to 10.** Batch 1 holds the ten most common houseplants.
+- Groups follow the app's browse groups: trailing, upright-foliage, succulents-cacti, ferns, palms, flowering,
+  herbs-edibles and trees-large.
+
+## Importing into the app (later)
+
+Each record's `id` is the same id the app's species list uses (`src/data/species.ts`, Task 9: scientific-name slugs such
+as `epipremnum-aureum`). The import step, not built yet, will:
+
+1. take only records with `provenance.human_reviewed: true`;
+2. map each claim to a care-guide section (Watering, Sunlight, Temperature in °C and °F, Humidity, Soil, Fertiliser,
+   Growth, Propagation, Toxicity and Problems);
+3. show `estimated` claims as general guidance and `conflicting` claims with both views;
+4. keep each section's source links.
+
+## Not done yet
+
+- Batches 2 to 19.
+- Missouri Botanical Garden and RHS checks, which need network changes the owner can approve:
+  - for Missouri Botanical Garden, `cacerts.digicert.com`, to fetch the missing intermediate certificate;
+  - for the RHS, its search service host.
+- A botanist's review of the name rulings and of each record.

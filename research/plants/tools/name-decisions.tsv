@@ -1,0 +1,23 @@
+# Provisional rulings for names where WFO and GBIF disagree, or where a sold name is not a species.
+# Policy: follow World Flora Online (the international consensus list, whose flowering-plant backbone is shared with
+# Kew's Plants of the World Online) when it has an accepted name; keep GBIF's name as a synonym. Every row here is
+# PROVISIONAL until a botanist reviews it (status column). action: use | merge | defer
+# input_name	action	id	name used	status	rationale
+Dracaena marginata	use	dracaena-reflexa-var-angustifolia	Dracaena reflexa var. angustifolia	provisional	WFO treats D. marginata Lam. as a synonym of this variety; GBIF still accepts D. marginata. Kept separate from D. reflexa (song of India) because the two are sold and grown as different plants.
+Peperomia argyreia	use	peperomia-argyraea	Peperomia argyraea	provisional	WFO accepts the original spelling argyraea; argyreia is a later spelling variant still used by GBIF, NC State and the ASPCA. Both spellings are searchable.
+Ceropegia woodii	use	ceropegia-linearis-subsp-woodii	Ceropegia linearis subsp. woodii	provisional	WFO treats string of hearts as a subspecies of C. linearis; GBIF keeps C. woodii as a species. Sources disagree; flagged as a conflict in the record.
+Philodendron micans	merge	philodendron-hederaceum	Philodendron hederaceum var. hederaceum	provisional	'Micans' is a cultivar or form, not a species: WFO and GBIF both place it in P. hederaceum. Covered as a cultivar in the P. hederaceum record, never as its own plant.
+Alocasia amazonica	use	alocasia-mortfontanensis	Alocasia × mortfontanensis	provisional	'Amazonica' plants are a garden hybrid; GBIF resolves the name to the hybrid A. × mortfontanensis, and WFO holds 'amazonica' unplaced. Many sellers also use 'Polly' for a compact form.
+Dracaena sanderiana	use	dracaena-braunii	Dracaena braunii	provisional	WFO accepts D. braunii, with D. sanderiana as a synonym; GBIF still accepts D. sanderiana.
+Schefflera arboricola	use	heptapleurum-arboricola	Heptapleurum arboricola	provisional	WFO moved the Asian scheffleras to Heptapleurum (as it did for S. actinophylla, where GBIF agrees); GBIF still accepts Schefflera arboricola here.
+Pilea involucrata	use	pilea-involucrata	Pilea involucrata	provisional	WFO accepts the species; GBIF matched only the genus (no species record found). Single-list confirmation.
+Dypsis lutescens	use	chrysalidocarpus-lutescens	Chrysalidocarpus lutescens	provisional	The genus Chrysalidocarpus was restored for the areca palm (2020); WFO follows it, GBIF still uses Dypsis.
+Senecio radicans	use	curio-radicans	Curio radicans	provisional	CONFLICT: WFO accepts Senecio radicans but places the string of pearls in Curio (C. rowleyanus); GBIF accepts Curio radicans. Curio chosen for consistency with the closely related string of pearls; needs botanist review.
+Hatiora gaertneri	use	rhipsalidopsis-gaertneri	Rhipsalidopsis gaertneri	provisional	WFO accepts Rhipsalidopsis gaertneri; GBIF keeps Hatiora; some sources use Schlumbergera gaertneri. Three names in use.
+Columnea gloriosa	use	columnea-gloriosa	Columnea gloriosa	provisional	CONFLICT: WFO accepts C. gloriosa; GBIF treats it as a synonym of C. microcalyx. Needs botanist review.
+Streptocarpus hybrids	use	streptocarpus	Streptocarpus (garden hybrids)	provisional	Cape primroses are sold as hybrids with no species name; the record covers the genus's garden hybrids.
+Begonia × semperflorens-cultorum	use	begonia-semperflorens-cultorum-group	Begonia Semperflorens Cultorum Group	provisional	A cultivated group of hybrids, not a species; WFO maps B. semperflorens to B. cucullata, which is not what is sold.
+Pelargonium × hortorum	use	pelargonium-hortorum	Pelargonium × hortorum	provisional	A garden hybrid; WFO lists the name unplaced, GBIF accepts it.
+Chrysanthemum × morifolium	use	chrysanthemum-morifolium	Chrysanthemum × morifolium	provisional	WFO lists C. × morifolium (Ramat.) Hemsl. as accepted; the matcher could not pick between two spellings.
+Citrus × limon 'Meyer'	defer			unresolved	Meyer lemon is a lemon hybrid sold under several names (Citrus × meyeri, C. × limon 'Meyer'); neither list has a clear accepted name. Deferred to a later batch.
+Citrus × microcarpa	defer			unresolved	WFO treats C. microcarpa as a synonym of C. japonica (kumquat); calamondin is usually treated as a kumquat × mandarin hybrid. Deferred until the name is settled.

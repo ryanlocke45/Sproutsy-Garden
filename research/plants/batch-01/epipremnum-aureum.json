@@ -1,0 +1,770 @@
+{
+  "schema_version": "1.0",
+  "id": "epipremnum-aureum",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Epipremnum aureum",
+    "authorship": "(Linden & André) G.S.Bunting",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000952367",
+    "gbif_key": 2868323,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Scindapsus aureus",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Epipremnum pinnatum 'Aureum'",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Pothos",
+      "sources": [
+        "ncsu",
+        "psu",
+        "aspca"
+      ]
+    },
+    {
+      "name": "Golden pothos",
+      "sources": [
+        "ncsu",
+        "aspca"
+      ]
+    },
+    {
+      "name": "Devil's ivy",
+      "sources": [
+        "ncsu",
+        "psu",
+        "aspca"
+      ]
+    },
+    {
+      "name": "Taro vine",
+      "sources": [
+        "ncsu",
+        "aspca"
+      ]
+    },
+    {
+      "name": "Ivy arum",
+      "sources": [
+        "ncsu",
+        "aspca"
+      ]
+    },
+    {
+      "name": "Devil's vine",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Golden'",
+      "description": {
+        "text": "Green leaves splashed and streaked with yellow; the form most often sold.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Marble Queen'",
+      "description": {
+        "text": "Green leaves and stems heavily marbled with white.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Jade'",
+      "description": {
+        "text": "Plain dark green leaves with no variegation. NC State notes it does well in low light.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Neon'",
+      "description": {
+        "text": "Bright chartreuse to yellow leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Lime'",
+      "description": {
+        "text": "Yellow-green leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Tricolor'",
+      "description": {
+        "text": "Green leaves variegated with white, on off-white stems.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Pearls and Jade'",
+      "description": {
+        "text": "Green leaves with white variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Snow Queen'",
+      "description": {
+        "text": "Heavily variegated green and white leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Njoy' (sold as Beautifall)",
+      "description": {
+        "text": "Smaller, thinner green leaves with cream variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen climbing and trailing vine in the arum family, grown for glossy, heart-shaped leaves that are plain green or variegated in yellow, white or chartreuse.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "growth_habit": {
+      "text": "A vine that trails from a pot or climbs a support using roots that form at each stem node. Grown in a pot it keeps its small juvenile leaves; given something to climb and enough light, it can start producing much larger mature leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "leaves": {
+      "text": "Alternate, simple, heart-shaped to oval with a pointed tip, smooth-edged, leathery and glossy, usually 3–6 inches (8–15 cm) long indoors. The leaf stalks are grooved where they clasp the stem.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Slender green stems, often striped with yellow or white in variegated forms, with brown aerial roots at the nodes.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "flowers": {
+      "text": "Flowers very rarely, even in the wild, and practically never indoors. When it does, the flower is a spadix inside a boat-shaped spathe.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Trailing stems commonly reach 8–10 feet (2.5–3 m) or more indoors and can be cut back to any length. Outdoors in the tropics the vine can climb as much as 40 feet (12 m).",
+      "basis": "confirmed",
+      "sources": [
+        "psu",
+        "ncsu"
+      ]
+    },
+    "native_range": {
+      "text": "Native to the Society Islands (French Polynesia). It has naturalised widely in the tropics outside that range.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "psu"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Heartleaf philodendron (Philodendron hederaceum)",
+        "id": "philodendron-hederaceum",
+        "how_to_tell_apart": {
+          "text": "A pothos leaf stalk has a groove where it grips the stem, and new pothos leaves unfurl cleanly. A new philodendron leaf comes out of a papery sheath (cataphyll) that browns and falls off.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        }
+      },
+      {
+        "name": "Arrowhead plant (Syngonium podophyllum)",
+        "id": "syngonium-podophyllum",
+        "how_to_tell_apart": {
+          "text": "NC State lists arrowhead plant as often confused with pothos, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Satin pothos (Scindapsus)",
+        "id": "scindapsus-pictus",
+        "how_to_tell_apart": {
+          "text": "NC State lists a Scindapsus species as often confused with pothos, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light suits it best. It tolerates low light for a long time, but it slowly loses its variegation or leaf colour there. Direct sun can turn the leaves yellow.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Average room temperatures of about 60–80 °F (16–27 °C).",
+        "basis": "single-source",
+        "sources": [
+          "psu"
+        ]
+      },
+      "ideal_c": [
+        16,
+        27
+      ],
+      "minimum_c": null
+    },
+    "humidity": {
+      "text": "NC State suggests raising humidity with a humidifier or a tray of wet pebbles. The other sources here give no humidity need.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A good-quality, well-drained, soilless potting mix with plenty of organic matter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Use a pot that lets water drain out freely, and empty saucers after watering. Pothos is well suited to hanging baskets, high shelves or a moss-covered pole it can climb.",
+      "basis": "confirmed",
+      "sources": [
+        "psu",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water when the potting mix has dried, not on a schedule, and water thoroughly so the excess runs out of the drainage hole. Pothos copes with being kept too dry far better than too wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu",
+          "umd-watering"
+        ]
+      },
+      "check_before_watering": {
+        "text": "Push a finger about 2 inches (5 cm) into the mix: water if it feels dry at that depth. Lifting the pot also works, because a dry pot is noticeably lighter. This is UMD's general method for houseplants rather than a pothos-specific instruction.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Expect to water less often in winter.",
+        "basis": "estimated",
+        "sources": [
+          "ncsu",
+          "umd-watering"
+        ],
+        "reasoning": "NC State describes pothos as dormant in winter, and UMD says watering needs change with growth stage and temperature. A plant that is growing slowly in cooler rooms dries out more slowly, so the dryness check will call for water less often. No source states this for pothos directly."
+      },
+      "signs_of_overwatering": {
+        "text": "Lower and inner leaves yellow or wilt even though the mix is wet, and leaf edges may blacken. If it continues, the roots rot.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "Leaves droop or wilt and can turn dull grey-green. They usually recover after a thorough watering.",
+        "basis": "confirmed",
+        "sources": [
+          "psu",
+          "umd-watering"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Feed with a balanced houseplant fertiliser while the plant is actively growing. The sources disagree on how often and whether to feed in winter (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "pruning": {
+      "text": "Cut stems back with clean scissors just above a node to keep the plant full and bushy, or remove a whole stem, leaving a short stub. Older stems tend to lose their lower leaves, so trimming encourages new growth nearer the pot.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    },
+    "repotting": {
+      "text": "Move up to a slightly larger pot in spring when it outgrows its container. To keep a large plant in the same pot, trim some roots, shorten the vines by up to a third and add fresh mix. Water sparingly straight after repotting.",
+      "basis": "single-source",
+      "sources": [
+        "psu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Take stem cuttings with at least one node. They root readily in water or mix, most reliably in spring and summer.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the root ball when repotting.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "Pin a stem onto moist mix so a node with aerial roots touches it; once it has rooted, cut it from the parent.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Leaves grow towards the light, so turning the pot now and then keeps growth even. Wipe the leaves occasionally to remove dust. Growth slows in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "psu",
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems, leaf undersides and in leaf joints; sticky honeydew and black sooty mould; yellowing and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names mealybugs as a pest to watch for on pothos. They often arrive on a newly bought plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For more, use an insecticidal soap or another product labelled for houseplants, repeating as the label directs. Throw out a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects (such as brown soft scale)",
+        "signs": {
+          "text": "Small oval, tan to brown bumps along stems and leaf veins; sticky honeydew on leaves or the surface below; yellowing leaves and early leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Brown soft scale lives on hundreds of plant genera, pothos among them, and spreads on new plants.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-scale",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant and inspect new plants before bringing them near it. Indoors, use only treatments labelled for houseplants. Throw out heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Banded greenhouse thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on pothos.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips as a common insect problem of pothos.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for pothos.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant wilts or yellows even in moist mix. The roots are brown to black and soft, and their outer layer slips off.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-root-rot",
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering or poorly draining mix. Pothos's sources name root rot as one of its few serious problems.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot into fresh, sterile mix in a clean pot. A badly rotted plant is best restarted from cuttings taken from healthy stems.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Loss of variegation",
+        "signs": {
+          "text": "New leaves come in greener and less patterned.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Move it to brighter, indirect light or add a grow light. Existing leaves won't change, but new ones should.",
+          "basis": "estimated",
+          "sources": [
+            "umd-low-light"
+          ],
+          "reasoning": "UMD's general remedy for low light is moving plants closer to a light source or adding artificial light. That new leaves regain colour while old ones don't is our inference, not stated by the sources."
+        }
+      },
+      {
+        "name": "Yellow, scorched leaves in sun",
+        "signs": {
+          "text": "Leaves turn yellow when the plant sits in direct sun.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun into bright, indirect light.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        }
+      },
+      {
+        "name": "Bare stems with leaves only at the tips",
+        "signs": {
+          "text": "Over time, older leaves yellow and fall, leaving leaves mostly at the ends of long stems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Cut stems back to encourage branching nearer the pot, and root the cut tips to fill out the pot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Water only when the mix is dry, use a free-draining pot and mix, empty saucers, give bright indirect light, and check new plants for pests before putting them with others.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "umd-watering",
+        "umd-root-rot"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Golden Pothos",
+        "Devils Ivy",
+        "Ivy Arum",
+        "Taro Vine"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca",
+        "aspca-devils-ivy"
+      ]
+    },
+    "toxic_principles": {
+      "text": "All parts contain insoluble calcium oxalate crystals.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca",
+        "ncsu",
+        "psu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Chewing causes intense burning and irritation of the mouth, tongue and lips, heavy drooling, vomiting and difficulty swallowing. NC State rates the poison severity as medium.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca",
+        "ncsu"
+      ]
+    },
+    "people": {
+      "text": "Irritating, but not considered deadly, if eaten: it can cause mouth pain and swelling, drooling and stomach upset. The sap can also cause skin irritation (contact dermatitis). Keep it away from small children.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "Kew's World Checklist (via GBIF) and NC State give the native range as the Society Islands. Penn State says the Solomon Islands.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "psu"
+      ],
+      "resolution": "The record follows Kew's checklist and NC State. Penn State's statement is reported as a disagreement. One common name for the plant is 'Solomon Islands ivy', which may explain the difference, but that is our guess."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "NC State: feed every other month, and not in winter while the plant is dormant. Penn State: for best growth, feed monthly through winter and every two weeks for the rest of the year.",
+      "sources": [
+        "ncsu",
+        "psu"
+      ],
+      "resolution": "The app shows the feeding advice as a range with both sources named, and doesn't present either schedule as settled. Flagged for review."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Epipremnum aureum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "psu",
+      "publisher": "Penn State Extension",
+      "title": "Pothos as a Houseplant (updated 29 Sep 2025)",
+      "url": "https://extension.psu.edu/pothos-as-a-houseplant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca",
+      "publisher": "ASPCA",
+      "title": "Golden Pothos (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-devils-ivy",
+      "publisher": "ASPCA",
+      "title": "Devils Ivy (Toxic and Non-Toxic Plant List; the entry that lists horses)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Epipremnum aureum (Linden & André) G.S.Bunting, wfo-0000952367 (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/wfo-0000952367",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Epipremnum aureum, GBIF Backbone Taxonomy",
+      "url": "https://www.gbif.org/species/2868323",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Epipremnum aureum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2868323/distributions",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "high",
+    "reason": "The name is verified in WFO and GBIF, and the native range comes from Kew's checklist. Toxicity is from the ASPCA and agrees with two extension services. Light, watering, soil, propagation and the main problems are each confirmed by two or more publishers. Open points: feeding frequency (conflict); temperature and repotting (single source); humidity (single source); thrips with no description. Missouri Botanical Garden and the RHS were not reachable for this record."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
