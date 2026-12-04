@@ -70,6 +70,15 @@ Grove Plant Care (an installed plugin) is used only to find primary sources. It 
      "Devils Ivy" entry includes horses, while its "Golden Pothos" entry doesn't.
    - `tools/aspca_lookup.py` finds every entry. The record cites all of them, and an animal counts as toxic if any entry
      says so.
+   - `match` says how the ASPCA covers the plant:
+     - `species`: an entry names the plant or one of its synonyms;
+     - `genus`: an entry covers the whole genus, such as peace lilies listed as *Spathiphyllum*;
+     - `related-species`: an entry names only a relative (its "Chinese Evergreen" is *Aglaonema modestum*);
+     - `none`: no entry at all.
+
+     With `genus` or `related-species`, a **toxic** finding carries over, for safety, and a conflicts entry explains
+     it. A **non-toxic** finding never carries over: only an entry for the species itself can make a plant
+     non-toxic. `validate.py` enforces both.
    - `not-listed` means the plant isn't on the list, which is **not** the same as safe.
    - `not-stated` means no entry says anything about that animal.
 

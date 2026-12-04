@@ -401,12 +401,13 @@
           "additionalProperties": false,
           "required": [
             "listed",
+            "match",
             "dogs",
             "cats",
             "horses",
             "sources"
           ],
-          "description": "Exactly what the ASPCA list says, across all its entries for the plant. 'not-listed': the plant isn't on the list (never means safe). 'not-stated': the plant is listed but no entry says anything about that animal.",
+          "description": "What the ASPCA list says, across all its entries for the plant, its genus or a close relative. 'not-listed': no entry at all (never means safe). 'not-stated': an entry exists but says nothing about that animal, or only a relative is listed as non-toxic.",
           "properties": {
             "listed": {
               "type": "boolean"
@@ -445,6 +446,15 @@
             "sources": {
               "$ref": "#/$defs/sourceIds",
               "description": "The ASPCA entries used. An animal counts as toxic if any entry for the plant lists it as toxic"
+            },
+            "match": {
+              "enum": [
+                "species",
+                "genus",
+                "related-species",
+                "none"
+              ],
+              "description": "species: an entry names this plant (or a synonym). genus: an entry covers its whole genus (e.g. 'Spathiphyllum', 'Ficus sp.'). related-species: entries name only another species of the genus. none: no entry for the plant or its genus. With genus or related-species, toxic findings carry over (safety first) but non-toxic ones never do."
             }
           }
         },

@@ -125,7 +125,15 @@ def rules(rec, errors):
     for sid in aspca["sources"]:
         if src.get(sid, {}).get("publisher") != "ASPCA":
             errors.append(f"safety.aspca.sources: {sid} is not an ASPCA source")
-    if aspca["listed"] and "not-listed" in (aspca["dogs"], aspca["cats"], aspca["horses"]):
+    animals = (aspca["dogs"], aspca["cats"], aspca["horses"])
+    if aspca["listed"] != (aspca["match"] != "none"):
+        errors.append("safety.aspca: listed must be true exactly when match is not 'none'")
+    if aspca["match"] in ("genus", "related-species") and "non-toxic" in animals:
+        errors.append("safety.aspca: a genus or related-species entry can't make a plant 'non-toxic' (only a species entry can)")
+    if aspca["match"] != "none" and "toxic" in animals and not any(
+            c["field"].startswith("safety") for c in rec.get("conflicts", [])) and aspca["match"] != "species":
+        errors.append("safety.aspca: a genus or related-species match needs a conflicts entry explaining what the ASPCA actually lists")
+    if aspca["listed"] and "not-listed" in animals:
         errors.append("safety.aspca: listed, but an animal is 'not-listed'")
     if not aspca["listed"] and aspca.get("listed_as"):
         errors.append("safety.aspca: not listed, so listed_as must be empty")

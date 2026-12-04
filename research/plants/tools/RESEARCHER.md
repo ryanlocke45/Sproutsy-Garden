@@ -13,9 +13,14 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
    - Cite every entry you used.
    - An animal is `toxic` if any entry says so.
    - With no match under any name, write `listed: false` and every animal `not-listed`.
-   - Genus entries ("Senecio species", "Oxalis spp.") are not species listings. Mention them in `safety.toxic_principles`
-     as genus-level information, with basis `single-source` and the ASPCA as the source, but don't set `listed: true`
-     from them alone.
+   - Set `match`:
+     - `species`: an entry names the plant or one of its synonyms;
+     - `genus`: an entry covers the genus ("Senecio species", "Oxalis spp.", "Ficus sp.", "Spathiphyllum");
+     - `related-species`: only another species of the genus is listed;
+     - `none`: no entry at all.
+   - With `genus` or `related-species`, set an animal to `toxic` if the entry says so. Never set one to `non-toxic`
+     from such an entry: use `not-stated`. Add a `safety.aspca` conflicts entry saying exactly what the ASPCA lists
+     and that the app must say so ("the ASPCA lists figs (Ficus) as toxic"). See `batch-01/ficus-elastica.json`.
 3. **Care and identification sources.** Try each of these. A page that doesn't exist is fine, but never guess a URL into
    the record: cite only pages you fetched and read.
    - NC State Plant Toolbox: `https://plants.ces.ncsu.edu/plants/<genus>-<species>/`. Old names often still work, and the

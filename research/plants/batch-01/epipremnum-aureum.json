@@ -724,6 +724,7 @@
   "safety": {
     "aspca": {
       "listed": true,
+      "match": "species",
       "listed_as": [
         "Golden Pothos",
         "Devils Ivy",
@@ -935,8 +936,8 @@
     {
       "id": "wfo",
       "publisher": "World Flora Online",
-      "title": "Epipremnum aureum (Linden & André) G.S.Bunting, wfo-0000952367 (classification 2026-06)",
-      "url": "https://list.worldfloraonline.org/wfo-0000952367",
+      "title": "Epipremnum aureum (Linden & André) G.S.Bunting, wfo-0000952367: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Epipremnum%20aureum",
       "accessed": "2026-12-04"
     },
     {
