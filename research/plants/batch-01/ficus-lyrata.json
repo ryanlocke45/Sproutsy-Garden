@@ -1,0 +1,671 @@
+{
+  "schema_version": "1.0",
+  "id": "ficus-lyrata",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Ficus lyrata",
+    "authorship": "Warb.",
+    "family": "Moraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001084874",
+    "gbif_key": 5361899,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Ficus pandurata",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Fiddle-leaf fig",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-fin",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Banjo fig",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bambino'",
+      "description": {
+        "text": "A dwarf form that grows a few feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Compacta'",
+      "description": {
+        "text": "Grows up to about 5 feet tall and has smaller leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Little Sunshine'",
+      "description": {
+        "text": "A small plant with bright green, violin-shaped leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Leaves marked green and cream; an uncommon variety.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A small tropical evergreen tree grown as a houseplant for its very large, lyre-shaped leaves. It is a tree of tropical Africa in the wild.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-fin",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A woody, upright tree. Young plants are scarcely branched, stiff and sturdy. Indoors it stays much smaller than the 60 to 100 foot tree it becomes in its native habitat.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Very large, leathery, lyre or fiddle-shaped leaves up to about 18 inches (45 cm) long, with prominent veins. Sources disagree on shine: the RHS says glossy dark green, while NC State says dull green and not glossy. NC State's own leaf description is also inconsistent about size (12 inches long in one place, a blade of 8 to 15 inches in another).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-fin",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Woody stems with milky sap.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers or fruits as a houseplant; the flowers are tiny and enclosed inside a fig.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Typically 2 to 10 feet (0.6 to 3 m) tall as a houseplant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-fin"
+      ]
+    },
+    "native_range": {
+      "text": "Tropical western and central Africa. Kew's checklist lists Benin, Cameroon, Gabon, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Liberia, Nigeria, Sierra Leone and Togo. NC State's and Missouri Botanical Garden's wording is almost identical, so they may not be independent.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Ficus benjamina",
+        "id": "ficus-benjamina",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ficus elastica",
+        "id": "ficus-elastica",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Sources disagree. NC State, Missouri Botanical Garden and UF say bright indirect light (or part shade) for a houseplant, protected from direct and afternoon sun. The RHS, advising on outdoor and glasshouse growing in the UK, gives full sun or partial shade outdoors, and full or filtered light under glass.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-fin",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "UF says it prefers 65 to 75 °F (18 to 24 °C) and is sensitive to temperature changes. NC State says it does best above 55 °F (13 °C).",
+        "basis": "confirmed",
+        "sources": [
+          "uf-fin",
+          "ncsu"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 13,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can be grown outside in summer, with a minimum temperature of about 10 to 15 °C. This agrees roughly with NC State's 55 °F (13 °C) figure, which minimum_c uses.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "At least moderate humidity. UF says to keep house humidity above 40%, and NC State says it does best in medium humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "uf-fin",
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained, soil-based (loam) potting mix: NC State says moist, well-drained and loamy, Missouri Botanical Garden says soil-based, and the RHS says loam-based for container growing.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UF says to empty any water that collects in the run-off dish.",
+      "basis": "single-source",
+      "sources": [
+        "uf-fin"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Avoid overwatering. NC State, Missouri Botanical Garden and UF all name it as a risk, and NC State says the plant does not tolerate wet soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-fin"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UF says to water only once the top inch (about 2.5 cm) of the mix feels dry.",
+        "basis": "single-source",
+        "sources": [
+          "uf-fin"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Missouri Botanical Garden says to water regularly during the growing season and reduce watering from fall to late winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says leaf drop can come from too much or too little water.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says leaf drop can come from too much or too little water.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives fertiliser advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "NC State says it can be pruned as needed, and recommends gloves when pruning because of the sap.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "repotting": {
+      "text": "No source used here gives repotting advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS lists leaf-bud or semi-hardwood cuttings, and NC State recommends stem cutting; both are stem-based. NC State advises gloves when propagating because of the sap.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS also lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says the container can go outside to a sheltered deck or patio in summer, and should come back indoors as outdoor temperatures start to fall.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Fern scale (an armoured scale)",
+        "signs": {
+          "text": "UMD describes fern scale as producing white flecking or snowy flocking from the male covers, then yellow spotting on leaves and possibly early leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists fern scale as a common insect problem on this plant, and Missouri Botanical Garden and the RHS list scale insects.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, and use houseplant insecticidal soap or a registered houseplant spray for heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids, spider mites and thrips",
+        "signs": {
+          "text": "None of the sources used here describes the signs of these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list aphids, spider mites and thrips, and the RHS lists red spider mite and thrips under glass.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "None of the sources used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Bacterial or fungal disease",
+        "signs": {
+          "text": "NC State says bacterial or fungal diseases are possible but does not describe them.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for these diseases on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Honey fungus",
+        "signs": {
+          "text": "The RHS says the plant may be susceptible to honey fungus; it does not describe the signs.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this disease.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "NC State says scorch can occur when the plant gets too much direct sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much direct sunlight.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Brown spots",
+        "signs": {
+          "text": "NC State says brown spots may follow swings in room temperature near heating or cooling vents.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Temperature fluctuation.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it away from vents.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Leaf drop",
+        "signs": {
+          "text": "Leaves fall.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much or too little water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State gives no detail on what to do.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Avoid overwatering, keep it in bright indirect light away from direct afternoon sun, and avoid temperature swings.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-fin",
+        "mbg"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Weeping Fig (listed as Ficus sp.)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-weeping"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Sources disagree. The ASPCA has no entry for Ficus lyrata; its Weeping Fig entry is filed under 'Ficus sp.' (genus-level) and names a protein-digesting enzyme (ficin) and a psoralen (ficusin), reporting it toxic to dogs, cats and horses. NC State names insoluble calcium oxalates for this species, rates the poison severity low, and says it is a problem for cats, dogs and horses.",
+      "basis": "conflicting",
+      "sources": [
+        "aspca-weeping",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "NC State lists oral irritation, a burning mouth, tongue and lips, drooling, vomiting and difficulty swallowing.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "people": {
+      "text": "Toxic if eaten (NC State, UF), and the milky sap can irritate skin, according to NC State and UF; the RHS calls it a skin allergen and advises gloves. NC State's data table says it does not cause contact dermatitis, which contradicts its own text.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-fin",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State, Missouri Botanical Garden and UF advise a houseplant spot with bright, indirect light, or part shade, kept out of the afternoon sun. The RHS, writing about UK outdoor and glasshouse growing, advises full sun or partial shade outdoors and full or filtered light under glass.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-fin",
+        "rhs"
+      ],
+      "resolution": "The app follows the houseplant sources for indoor use and does not apply the RHS outdoor and glasshouse advice."
+    },
+    {
+      "field": "safety.toxic_principles",
+      "description": "The ASPCA's genus-level Weeping Fig entry names ficin and ficusin. NC State names insoluble calcium oxalates.",
+      "sources": [
+        "aspca-weeping",
+        "ncsu"
+      ],
+      "resolution": "The app says the plant is harmful to pets if eaten and does not name a single toxic principle."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no fiddle-leaf fig entry. Its 'Weeping Fig' entry is given as Ficus sp. (the whole genus) and lists dogs, cats and horses as toxic (ficin, a protein-digesting enzyme, and ficusin, a psoralen).",
+      "sources": [
+        "aspca-weeping"
+      ],
+      "resolution": "For safety, the genus listing is applied: the app says the ASPCA lists figs (Ficus) as toxic to dogs, cats and horses, and doesn't claim F. lyrata is listed by name."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "The RHS describes the leaves as glossy and dark green; NC State says they are dull green and not glossy. NC State also gives two different leaf sizes.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app calls the leaves large and leathery and does not say whether they are glossy; flagged for review."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Identification, size, native range, soil, overwatering and the pest list are confirmed by two to four publishers. The ASPCA has no entry for Ficus lyrata, and its Weeping Fig entry covers the whole genus (Ficus sp.), so the record is listed with a genus match and its toxic findings carry over; NC State, UF and the RHS also warn about sap and ingestion. The toxic principle is a conflict between the ASPCA genus entry and NC State. The RHS light advice is for outdoor and glasshouse growing and conflicts with the houseplant sources. NC State's and Missouri Botanical Garden's text is very similar, so they may not be independent. NC State is inconsistent about leaf size and about contact dermatitis. There is no source for fertilising or repotting, and no Penn State page exists for this plant."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Ficus lyrata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-lyrata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-fin",
+      "publisher": "University of Florida IFAS",
+      "title": "Keeping Finicky Houseplants Healthy (Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/keeping-finicky-houseplants-healthy/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Ficus lyrata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282753&isprofile=1&basic=Ficus%20lyrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus lyrata, fiddle-leaf fig (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/7207/ficus-lyrata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ficus lyrata Warb. (wfo-0001084874): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20lyrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ficus lyrata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5361899",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ficus lyrata distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/5361899/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-weeping",
+      "publisher": "ASPCA",
+      "title": "Weeping Fig (Ficus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

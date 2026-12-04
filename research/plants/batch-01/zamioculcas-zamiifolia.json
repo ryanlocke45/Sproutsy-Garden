@@ -1,0 +1,596 @@
+{
+  "schema_version": "1.0",
+  "id": "zamioculcas-zamiifolia",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Zamioculcas zamiifolia",
+    "authorship": "(G.Lodd.) Engl.",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000335147",
+    "gbif_key": 2869014,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Caladium zamiifolium",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Zamioculcas lanceolata",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Zamioculcas loddigesii",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "ZZ plant",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Zanzibar gem",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Aroid palm",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Emerald palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Eternity plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Zuzu plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Fern arum",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Chameleon'",
+      "description": {
+        "text": "Leaves emerge golden-yellow and turn dark green as they mature.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Lucky'",
+      "description": {
+        "text": "Wide green leaves with rounded tips.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Raven ('Dowon')",
+      "description": {
+        "text": "Lime-green new growth that ages to a dramatic purple-black.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A stemless, evergreen aroid with glossy, pinnate leaves rising from thick underground rhizomes. It is valued as a tough, low-maintenance houseplant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "An upright to arching plant with leaves rising straight from the rhizome and no above-ground stem. It grows slowly indoors.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, deep green, pinnate leaves with six to eight pairs of elliptic leaflets (NC State, Missouri Botanical Garden and the RHS). NC State's own leaf entry disagrees, giving around 25 leaflets, each 1 to 2 inches (2.5 to 5 cm) long.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Thick, fleshy underground rhizomes that store water, which is what makes the plant drought tolerant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers. The flower is a spadix inside a green, sheath-like spathe, produced among the leaf bases.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Roughly 2 to 4 feet (60 to 120 cm) tall, and about as wide, taking years to get there. Sources range from 2 to 3 feet (Missouri Botanical Garden) to 3 to 4 feet (UF).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Eastern and south-eastern Africa: Kenya, Tanzania, Malawi, Mozambique, Zimbabwe and KwaZulu-Natal (Kew's checklist). Missouri Botanical Garden says eastern and southern tropical Africa. The RHS says only East Tropical Africa, which leaves out KwaZulu-Natal.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Zamia (cycads)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "The two look alike, but ZZ plant is an aroid and Zamia is an unrelated genus; ZZ's name means 'with leaves like Zamia'. Neither source describes visible differences.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf-zz"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Sources differ on direct sun. NC State, UF, Missouri Botanical Garden and the RHS agree on bright, indirect light or shade, and NC State and UF say it tolerates deep shade and fluorescent-only rooms. NC State's text says direct sun scalds the leaves, but its site attributes allow 2 to 6 hours of direct sun and Missouri Botanical Garden allows morning sun with afternoon shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State and Missouri Botanical Garden both say a plant kept outside should come indoors once temperatures fall below 60 °F (16 °C). No source used gives an indoor temperature range.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can only be outside in summer, where temperatures stay above about 10 to 15 °C (50 to 59 °F). minimum_c does not use this band: it uses the warmer 16 °C figure from NC State and Missouri Botanical Garden (see conflicts).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No source used here gives a humidity need.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A well-drained potting mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Use a pot that drains freely and never let the roots stand in water.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Drought tolerant. Let the mix dry between waterings and avoid wet soil. The RHS calls it tolerant of neglect.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf-zz",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State says to water much less in winter, when the plant is not actively growing.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Wet mix is not tolerated (NC State), and roots sitting in water can rot the plant (UF). Neither source describes the leaf symptoms.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf-zz"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "The RHS says Zamioculcas plants are evergreen but become deciduous if they dry out (a genus-level statement).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "NC State suggests a balanced liquid houseplant fertiliser once or twice a year.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "pruning": {
+      "text": "No pruning is needed; remove faded leaves and flowers at soil level.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No source used here gives repotting advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Root single leaflets or leaves taken from the plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf-zz",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the rhizomes.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The pot can stand outdoors in warm weather, but bring it indoors once temperatures fall below 60 °F (16 °C).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scales leave honeydew on leaves or on surfaces underneath, with yellowing, early leaf drop and stunting; armoured scales such as fern scale show white flecking or covers and yellow spotting. NC State links to its page on armoured scale for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for scale insects.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Wilting or yellowing even when the mix is moist; roots are brown to black and soft.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Roots sitting in wet mix, which UF says can rot the plant.",
+          "basis": "single-source",
+          "sources": [
+            "uf-zz"
+          ]
+        },
+        "action": {
+          "text": "Avoid excess water, use clean pots and sterile mix, and discard severely affected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched, browning leaves",
+        "signs": {
+          "text": "NC State says leaves scald and brown in direct sunlight.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun to bright indirect light.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a well-drained mix, let it dry between waterings, never leave it in standing water, and keep it out of strong direct sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "NC State names calcium oxalate. The ASPCA list has no entry for this plant under any of its names, which is not the same as safe.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "NC State tags it as a problem for cats and dogs and rates its toxicity to them as medium, and the RHS says it is harmful to pets if eaten. Neither describes pet symptoms.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "people": {
+      "text": "UF says all parts are toxic if eaten, and NC State and the RHS agree it is harmful if eaten. NC State lists diarrhoea and vomiting if the leaves are eaten in quantity, and rates the poison severity medium. The RHS also calls it a skin and eye irritant and advises gloves, while NC State says it does not cause contact dermatitis (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "uf-zz",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.people",
+      "description": "The RHS says the sap is a skin and eye irritant and advises gloves. NC State says it does not cause contact dermatitis.",
+      "sources": [
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The app advises washing hands after handling and keeping sap away from the eyes, and flags the disagreement for review."
+    },
+    {
+      "field": "health.pests",
+      "description": "NC State says to watch for scale insects. Missouri Botanical Garden says it has no serious insect or disease problems, and the RHS says it is generally pest-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app lists scale as the one pest to watch for and treats the other two statements as meaning pests are uncommon."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says direct sun scalds the leaves, but its site attributes allow 2 to 6 hours of direct sun, and Missouri Botanical Garden allows morning sun with afternoon shade.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The app advises bright indirect light and protection from strong direct sun, and flags the difference for review."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden say to bring it in below 60 °F (16 °C), while the RHS H1B rating implies about 10 to 15 °C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app uses the warmer 16 °C (safety first)."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Identification, soil, drainage, drought tolerance and propagation are confirmed by two to four publishers. The ASPCA list has no entry for this plant under any name, so toxicity rests on NC State, UF and the RHS, all of which call it harmful if eaten. Open points: light (direct sun) and minimum temperature are recorded as conflicts; skin irritation conflicts (NC State vs RHS); humidity and repotting have no source; temperature is only a cue to bring a plant indoors. NC State's native-range list matches Kew's, so they may not be independent. Both NC State and UF give fixed watering timings that differ from each other; these are deliberately not recorded."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Zamioculcas zamiifolia (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-zz",
+      "publisher": "University of Florida IFAS",
+      "title": "ZZ Plant (Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/zz-plant/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Zamioculcas zamiifolia (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276468&isprofile=1&basic=Zamioculcas%20zamiifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Zamioculcas zamiifolia, Zanzibar gem (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/19185/zamioculcas-zamiifolia/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Zamioculcas zamiifolia (G.Lodd.) Engl. (wfo-0000335147): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Zamioculcas%20zamiifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Zamioculcas zamiifolia, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2869014",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Zamioculcas zamiifolia distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2869014/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

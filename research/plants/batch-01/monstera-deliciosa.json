@@ -1,0 +1,858 @@
+{
+  "schema_version": "1.0",
+  "id": "monstera-deliciosa",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Monstera deliciosa",
+    "authorship": "Liebm.",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000245734",
+    "gbif_key": 2868241,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Philodendron pertusum",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Swiss cheese plant",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "rhs",
+        "aspca-swiss"
+      ]
+    },
+    {
+      "name": "Split-leaf philodendron",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "aspca-cutleaf"
+      ]
+    },
+    {
+      "name": "Cutleaf philodendron",
+      "sources": [
+        "ncsu",
+        "psu",
+        "aspca-cutleaf"
+      ]
+    },
+    {
+      "name": "Hurricane plant",
+      "sources": [
+        "ncsu",
+        "aspca-hurricane"
+      ]
+    },
+    {
+      "name": "Mexican breadfruit",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-breadfruit"
+      ]
+    },
+    {
+      "name": "Ceriman",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-ceriman"
+      ]
+    },
+    {
+      "name": "Window leaf plant",
+      "sources": [
+        "aspca-cutleaf"
+      ]
+    },
+    {
+      "name": "Custard plant",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Fruit salad plant",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Albo Variegata'",
+      "description": {
+        "text": "A variegated form with white-and-green leaves. NC State calls it rare and expensive, and Penn State calls it coveted (Penn State prints the name as 'Ablo Variegata', which looks like a typo).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    },
+    {
+      "name": "'Thai Constellation'",
+      "description": {
+        "text": "A variegated form with creamy-white marbling and speckles on green leaves. Penn State adds that it is fuller and more compact than the plain species because its leaves are set closer together.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, woody climbing vine in the arum family, grown for very large, glossy, heart-shaped leaves that become deeply cut and perforated as the plant matures. It is not a true philodendron.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg"
+      ]
+    },
+    "growth_habit": {
+      "text": "A climber that starts life on the ground and then climbs up trees, becoming epiphytic. Indoors it needs a sturdy support such as a moss pole or trellis; Missouri Botanical Garden says that without one it tends to grow sideways.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Heart-shaped, glossy, dark green and leathery. Young leaves are small and mostly uncut. Mature leaves can reach a foot or more across and develop holes and deep splits, and only mature leaves have them.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Long aerial roots grow from the stems and cling to supports. Missouri Botanical Garden says lower aerial roots can be rooted into the mix, and upper ones tied to a pole or removed.",
+      "basis": "confirmed",
+      "sources": [
+        "psu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Like other arums, the flower is a spadix inside a white spathe. It rarely flowers or fruits indoors. The ripe fruit is edible; unripe fruit and the rest of the plant are not.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Usually about 6 to 8 feet (1.8 to 2.4 m) tall indoors. In the wild it climbs to 70 feet (21 m) or more.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Southern Mexico and Central America. Sources differ on exactly which countries (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Adanson's monstera (Monstera adansonii)",
+        "id": "monstera-adansonii",
+        "how_to_tell_apart": {
+          "text": "Penn State says it has much smaller leaves with oval holes, and is a denser, more vigorous plant.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        }
+      },
+      {
+        "name": "Rhaphidophora tetrasperma",
+        "id": "rhaphidophora-tetrasperma",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Sources disagree on direct sun. Penn State, Missouri Botanical Garden and the RHS cultivation text say bright, indirect light, and NC State's text says no direct sunlight. NC State's site attributes allow 2 to 6 hours of direct sun a day, and the RHS position field says partial shade, south-facing. In lower light the plant gets leggy.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Warm room temperatures of about 60 to 85 °F (16 to 29 °C). Penn State says it dislikes cold drafts. The RHS says that if kept outdoors it needs temperatures of at least 18 °C.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "psu",
+          "rhs"
+        ]
+      },
+      "ideal_c": [
+        16,
+        29
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1B: a tender plant that can only be outside in summer, where temperatures stay above roughly 10 to 15 °C (50 to 59 °F). minimum_c does not use this band: it uses the RHS's warmer 18 °C figure for keeping the plant outdoors (see conflicts).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Likes high humidity, preferably above 50 percent. A humidifier or a pebble tray can help in dry rooms.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "A well-draining mix rich in organic matter. The sources disagree about the type: soilless (Penn State), soil-based or peaty (NC State attributes, Missouri Botanical Garden) or peat-free and loam-based (RHS). Penn State gives a neutral pH of 6.0 to 8.0.",
+      "basis": "conflicting",
+      "sources": [
+        "psu",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Use a pot that drains freely and empty any saucer. Provide a sturdy support in the pot, such as a moss pole, trellis or stake.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water thoroughly, then let the top part of the mix dry before watering again. Overwatering can lead to root rot.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "psu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "Penn State says to wait until the top 1 to 2 inches (2.5 to 5 cm) of mix is dry; NC State says the top quarter to third. UMD's general houseplant advice is to push a finger about 2 inches into the mix, or to lift the pot and feel how light it is.",
+        "basis": "confirmed",
+        "sources": [
+          "psu",
+          "ncsu",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less from autumn to late winter, keeping the mix just moist.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance: lower and inner leaves wilt or yellow while the mix is wet. If the excess continues, leaves scorch and drop and the plant can die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance: leaves wilt and turn grey-green, and leaves can curl. Prolonged dryness brings yellowing, browning, leaf drop and stunting.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Feed with a balanced houseplant fertiliser while the plant is growing. The sources disagree on how often, and on feeding in winter (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "psu",
+        "rhs",
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "Prune in spring if needed. Wipe dust from the leaves regularly.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "repotting": {
+      "text": "Repot in spring if needed, using a well-draining mix.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Take stem cuttings; the RHS also mentions root-tip cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "air layering",
+        "how": {
+          "text": "Penn State names air layering as one of the easiest ways.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "NC State recommends layering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says to prune or repot, if needed, in the spring.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Fern scale (an armoured scale)",
+        "signs": {
+          "text": "UMD describes fern scale as producing white flecking or snowy flocking as male covers build up, then yellow spotting on the leaves and possibly early leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names fern scale as a common problem on this plant, Penn State and Missouri Botanical Garden list scale, and UMD names Monstera among the hosts of fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu",
+            "mbg",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Rarely noticed until damage shows. Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, sticky honeydew with black sooty mould, yellowing and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Penn State and Missouri Botanical Garden both list mealybugs as pests to watch for.",
+          "basis": "confirmed",
+          "sources": [
+            "psu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use insecticidal soap or another product labelled for houseplants, repeating as the label says. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids, spider mites and thrips",
+        "signs": {
+          "text": "No source used here describes the damage these cause on Monstera.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Penn State and Missouri Botanical Garden both name them as pests to watch for.",
+          "basis": "confirmed",
+          "sources": [
+            "psu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for these pests on Monstera.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "Tiny dark flies around windows and lamps. UMD says they are annoying but do not significantly damage plants; the larvae live in damp potting mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungus-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "Penn State lists fungus gnats as a pest to watch for.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry out, which kills the larvae, and adjust watering so the mix does not stay wet. Yellow sticky traps help monitor them.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungus-gnats"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Wilting or yellowing even when the mix is moist. Roots are brown to black and soft, and their outer layer slips off.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Penn State says overwatering can result in root rot.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        "action": {
+          "text": "Avoid excess water, use clean pots and sterile mix, isolate affected plants, and discard severely infected ones. Take cuttings only from healthy tissue.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leggy growth",
+        "signs": {
+          "text": "Long gaps between leaves and a stretched, sprawling plant.",
+          "basis": "estimated",
+          "sources": [
+            "psu",
+            "umd-low-light"
+          ],
+          "reasoning": "Inferred from the sources' words 'leggy' (Penn State) and 'spindly, lanky growth' (UMD); no source lists these signs in this form."
+        },
+        "likely_causes": {
+          "text": "Too little light; UMD describes spindly, lanky growth in low light, and Penn State says monstera gets leggy in lower light.",
+          "basis": "confirmed",
+          "sources": [
+            "psu",
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "Move it to brighter light, or add artificial light, and stake or train it up a support.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-low-light",
+            "psu"
+          ]
+        }
+      },
+      {
+        "name": "Stems bending or breaking",
+        "signs": {
+          "text": "Stems of a large, heavy plant lean or snap.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "No source used here says more about the cause.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "Give it a sturdy support before it gets large.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, warmth and humidity, a well-draining mix and a sturdy support. Water only once the top of the mix has dried, and check new plants for pests before putting them near others.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "umd-root-rot",
+        "umd-scale"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Ceriman",
+        "Cutleaf Philodendron",
+        "Hurricane Plant",
+        "Mexican Breadfruit",
+        "Mother-in-Law",
+        "Swiss Cheese Plant"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-ceriman",
+        "aspca-cutleaf",
+        "aspca-hurricane",
+        "aspca-breadfruit",
+        "aspca-mother",
+        "aspca-swiss"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Insoluble calcium oxalate crystals, according to the ASPCA and NC State. Penn State says all parts are toxic if eaten, with the fully ripe fruit as the one exception for people, and NC State adds that other, unidentified toxins are possible. The ASPCA entries make no exception for pets.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-ceriman",
+        "ncsu",
+        "psu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Burning and irritation of the mouth, tongue and lips, swelling, heavy drooling, vomiting and difficulty swallowing. Only the Ceriman entry lists horses, and it says horses do not vomit.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-ceriman",
+        "aspca-cutleaf"
+      ]
+    },
+    "people": {
+      "text": "Harmful if eaten, and the sap can irritate skin and eyes; wear gloves when handling. NC State rates the poison severity low and lists a burning mouth, nausea, vomiting, difficulty swallowing, drooling and diarrhoea, but only if a large quantity is eaten. Only the fully ripe fruit is edible, and some people are allergic.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "NC State and the RHS say Mexico to Panama. Kew's World Checklist (via GBIF) lists southern Mexico and Guatemala as native and marks Costa Rica, Honduras and Nicaragua as introduced, with no entry for Panama. Missouri Botanical Garden says Mexico and Central America (its description paragraph says Central America only), and Penn State says Central America only.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg",
+        "psu"
+      ],
+      "resolution": "The record gives the safe common ground, southern Mexico and Central America, and reports the disagreement. Kew's checklist is the most conservative list."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "Penn State: a soilless mix. NC State's site attributes: a high-organic-matter loam with pH 6 to 8 and good drainage. Missouri Botanical Garden: a soil-based, peaty mix. The RHS: a peat-free, loam-based compost. All agree on good drainage and plenty of organic matter.",
+      "sources": [
+        "psu",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends a well-draining, organic-rich houseplant mix and mentions that the RHS advises peat-free."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "Penn State: feed every two weeks while growing and monthly through winter. The RHS: monthly while in growth. UMD (general houseplant advice): feed from March to September, with none in winter, and monthly in summer.",
+      "sources": [
+        "psu",
+        "rhs",
+        "umd-fertilizer"
+      ],
+      "resolution": "Two of the three sources (the RHS and UMD) say not to feed in winter, so the app shows growing-season feeding and names Penn State's winter feeding as the outlier. Flagged for review."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Penn State, Missouri Botanical Garden, the RHS cultivation text and NC State's text say bright indirect light and no direct sun. NC State's site attributes list 'partial shade' with 2 to 6 hours of direct sun, and the RHS position field says partial shade, south-facing.",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app advises bright, indirect light and no strong direct sun, and notes that the outdoor-oriented fields allow some direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "The RHS says that kept outdoors it needs at least 18 °C, while its H1B rating implies about 10 to 15 °C, and Penn State and NC State give 60 to 85 °F (16 to 29 °C).",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "psu"
+      ],
+      "resolution": "The app uses the warmest minimum, 18 °C (safety first), and shows the others."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and toxicity comes from six ASPCA entries, which agree with NC State, Penn State and the RHS. Humidity, watering approach, propagation and the main pests are confirmed by two or more publishers. Open points: light (direct sun), minimum temperature, soil type, feeding and the native-range countries are recorded as conflicts; repotting and pruning are single-source; the sources do not describe aphid, mite or thrips damage. The RHS and UMD pages are general or glasshouse advice and are labelled as such."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungus-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Monstera deliciosa (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "psu",
+      "publisher": "Penn State Extension",
+      "title": "Monstera as a Houseplant (updated 13 Dec 2024)",
+      "url": "https://extension.psu.edu/monstera-as-a-houseplant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Monstera deliciosa (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276378&isprofile=1&basic=Monstera%20deliciosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Monstera deliciosa (F), Swiss cheese plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/11192/monstera-deliciosa-f/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ceriman",
+      "publisher": "ASPCA",
+      "title": "Ceriman (the entry that lists horses) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ceriman",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-cutleaf",
+      "publisher": "ASPCA",
+      "title": "Cutleaf Philodendron (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cutleaf-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hurricane",
+      "publisher": "ASPCA",
+      "title": "Hurricane Plant (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hurricane-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-breadfruit",
+      "publisher": "ASPCA",
+      "title": "Mexican Breadfruit (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mexican-breadfruit",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-mother",
+      "publisher": "ASPCA",
+      "title": "Mother-in-Law (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-law",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-swiss",
+      "publisher": "ASPCA",
+      "title": "Swiss Cheese Plant (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Monstera deliciosa Liebm. (wfo-0000245734): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Monstera%20deliciosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Monstera deliciosa, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2868241",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Monstera deliciosa distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2868241/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

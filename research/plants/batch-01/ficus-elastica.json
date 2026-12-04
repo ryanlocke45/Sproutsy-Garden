@@ -1,0 +1,669 @@
+{
+  "schema_version": "1.0",
+  "id": "ficus-elastica",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Ficus elastica",
+    "authorship": "Roxb. ex Hornem.",
+    "family": "Moraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000688216",
+    "gbif_key": 7835333,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Rubber plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Indian rubber plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "India rubber tree",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Snake tree",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Abdijan'",
+      "description": {
+        "text": "Thick, leathery foliage in dark green tinged with red, growing to roughly 6 feet.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Belize'",
+      "description": {
+        "text": "Shiny, leathery green foliage highlighted in cream, pink and red, reaching 4 to 10 feet.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Burgundy'",
+      "description": {
+        "text": "Dark green leaves with hints of burgundy; up to about 6 feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Decora'",
+      "description": {
+        "text": "Large leaves: NC State says they are very thick and dark green, and Missouri Botanical Garden says larger with an ivory midrib.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    {
+      "name": "'Doescheri'",
+      "description": {
+        "text": "Green leaves splotched with grey and cream, with a pink midrib and stalks; up to about 13 feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Melany'",
+      "description": {
+        "text": "Dense, small green and bronze leaves; up to about 6 feet tall, with smaller versions available.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Red Ruby'",
+      "description": {
+        "text": "Green leaves splashed with purple, red and white, with reddish-pink stems and ribs; up to about 6 feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Robusta'",
+      "description": {
+        "text": "The most common type, with deep green, waxy leaves; up to about 8 feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tineke'",
+      "description": {
+        "text": "A rarer cultivar with green foliage variegated in cream or pale yellow, which can reach about 13 feet.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tricolor'",
+      "description": {
+        "text": "Leaves in cream, pink and green; up to about 6 feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Light green leaves with white or yellow margins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Yellow Gem'",
+      "description": {
+        "text": "Golden-green leaves; up to about 6 feet tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A broadleaf evergreen tree that is a very popular houseplant, noted for its thick, glossy, dark green leaves and milky sap that was once used to make rubber.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "An upright tree. Indoors it is trained or supported at around 2 to 10 feet (0.6 to 3 m); in the wild it can reach 50 to 100 feet.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Large, stiff, glossy, dark green leaves, roughly a foot or more long. Sizes quoted: up to 12 inches (Missouri Botanical Garden), 30 to 45 cm (RHS), and up to 17 inches (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Milky sap that drips from cut leaves and was once used to make rubber. Mature trees in the wild form banyan-like aerial roots.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers indoors. The flowers are tiny and enclosed in a fig, and the small figs are rarely seen away from the tropics.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Typically 2 to 10 feet (0.6 to 3 m) tall as a houseplant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Southern and south-eastern Asia: NC State says Nepal to China and western Malesia, Missouri Botanical Garden says the Himalayas to Malaysia, Sumatra and Java, and the RHS says the eastern Himalaya to northern Malaysia. Kew's checklist has no distribution rows for this species through GBIF.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Ficus benjamina",
+        "id": "ficus-benjamina",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ficus deltoidea",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ficus lyrata",
+        "id": "ficus-lyrata",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Peperomia obtusifolia",
+        "id": "peperomia-obtusifolia",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Sources disagree. NC State and Missouri Botanical Garden say bright indirect light or part shade for a houseplant, with protection from afternoon sun, and the RHS's houseplant cultivation text says bright filtered or indirect light. The RHS's position field, written for UK outdoor growing, says full sun or partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it does best above 55 °F (13 °C), and does not do well with drafts or cold.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 13,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can be grown outside in summer, with a minimum temperature of about 10 to 15 °C. This agrees roughly with NC State's 55 °F (13 °C) figure, which minimum_c uses.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State says it does best in medium humidity.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A soil-based potting mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "No source used here gives pot or drainage advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water regularly but avoid overwatering.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less from fall to late winter, when the plant is dormant: NC State and Missouri Botanical Garden say reduce watering, and the RHS says water sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause leaf loss; temperature drops and cold drafts can do the same, and it is normal for a few bottom leaves to yellow and drop.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No source used here describes the signs of underwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to apply a high-nitrogen fertiliser monthly during growth.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "Prune the main branches for a bushier plant, or leave it unpruned for a tall, narrow, tree-like form. NC State adds wiping dust off the leaves with a damp cloth or sponge.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "repotting": {
+      "text": "The RHS says to top-dress annually and repot every 2 to 3 years.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says to use semi-ripe cuttings, in spring or late summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The RHS lists layering in spring or late summer, and NC State recommends layering.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "root cuttings",
+        "how": {
+          "text": "NC State's plant page names root cutting among the propagation approaches it recommends for this species, alongside layering and seed. The page gives no steps, timing or conditions for it, so none are recorded.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says the plant is dormant from fall to late winter, which is when to reduce watering.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale, mealybugs and spider mites",
+        "signs": {
+          "text": "None of the sources used here describes the signs of these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list scale, mealybugs and spider mites as pests of this plant. All three also list thrips (NC State names banded greenhouse and Cuban laurel thrips), and Missouri Botanical Garden adds aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "None of the sources used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects (general advice)",
+        "signs": {
+          "text": "UMD's general signs: honeydew on leaves or under the plant, yellowing leaves, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, and use houseplant insecticidal soap or a registered houseplant spray for heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Honey fungus",
+        "signs": {
+          "text": "The RHS says the plant may be susceptible to honey fungus; it does not describe the signs.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for this disease.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf loss",
+        "signs": {
+          "text": "Leaves drop from the plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering, temperature drops or cold drafts.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says some yellowing and dropping of bottom leaves is normal, and otherwise to check watering and keep the plant away from cold drafts.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Avoid overwatering, drafts and cold, and keep it in bright indirect light away from afternoon sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Weeping Fig (listed as Ficus sp.)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-weeping"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming Ficus elastica; its genus-level listing is applied for safety. Its Weeping Fig entry is filed under 'Ficus sp.' (genus-level) and reports it toxic to dogs, cats and horses, naming ficin (a protein-digesting enzyme) and ficusin (a psoralen). NC State tags this species as a problem for cats, dogs and horses, but does not give a toxic principle. (The ASPCA's separate Indian Rubber Plant entry is actually Ficus benjamina, not this plant.)",
+      "basis": "single-source",
+      "sources": [
+        "aspca-weeping"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No source used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State, Missouri Botanical Garden and the RHS cultivation text say bright indirect or filtered light for houseplants. The RHS position field, for UK outdoor growing, says full sun or partial shade. NC State's own page is also mixed, recommending partial shade or low light in one sentence and listing dappled sunlight in its site attributes.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app follows the houseplant advice for indoor use and does not apply the RHS outdoor position."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's 'Indian Rubber Plant' entry, a common name usually used for Ficus elastica, gives the scientific name Ficus benjamina, the weeping fig, and lists dogs and cats as toxic. Its 'Weeping Fig' entry covers Ficus sp. (the genus) and lists dogs, cats and horses as toxic. No entry names F. elastica.",
+      "sources": [
+        "aspca-indian-rubber",
+        "aspca-weeping"
+      ],
+      "resolution": "For safety, the genus listing is applied: toxic to dogs, cats and horses. The app says the ASPCA lists figs (Ficus) as toxic, and notes that its 'Indian Rubber Plant' entry carries the weeping fig's scientific name."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, though WFO's name matching also returns a second, unplaced entry 'Ficus elastica Roxb.' next to the accepted one. Identification, size, native range, soil, watering approach, pruning and the pest list are confirmed by two or three publishers. Kew's checklist (via GBIF) has no distribution rows for this species, so the native range rests on NC State, Missouri Botanical Garden and the RHS. NC State is the only species-specific houseplant source; there is no UF or Penn State page for it. The ASPCA has no entry for the species; the genus-level Weeping Fig entry is the only toxicity source, so the record is listed with a genus match and its toxic findings carry over. The ASPCA's separate 'Indian Rubber Plant' entry is for Ficus benjamina and is explained in a conflicts entry; it is not used as this plant's name. Leaf length differs between sources (12 inches to 17 inches). NC State's common name 'Indian rubber plant' collides with an ASPCA entry of that name that is really Ficus benjamina. Clinical signs, human toxicity, container advice and underwatering signs have no source. The RHS light advice for the position field conflicts with the houseplant sources."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Ficus elastica (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-elastica/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Ficus elastica (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291685&isprofile=1&basic=Ficus%20elastica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus elastica, India rubber plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/95720/ficus-elastica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ficus elastica Roxb. ex Hornem. (wfo-0000688216): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20elastica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ficus elastica, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7835333",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-weeping",
+      "publisher": "ASPCA",
+      "title": "Weeping Fig (Ficus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-indian-rubber",
+      "publisher": "ASPCA",
+      "title": "Indian Rubber Plant (given as Ficus benjamina)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

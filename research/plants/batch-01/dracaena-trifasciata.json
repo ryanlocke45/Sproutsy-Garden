@@ -1,0 +1,822 @@
+{
+  "schema_version": "1.0",
+  "id": "dracaena-trifasciata",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Dracaena trifasciata",
+    "authorship": "(Prain) Mabb.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001424422",
+    "gbif_key": 11041822,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Sansevieria trifasciata",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif",
+          "aspca-snake"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Snake plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif",
+        "mbg",
+        "aspca-snake"
+      ]
+    },
+    {
+      "name": "Mother-in-law's tongue",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif",
+        "aspca-tongue"
+      ]
+    },
+    {
+      "name": "Good luck plant",
+      "sources": [
+        "ncsu",
+        "gbif",
+        "aspca-snake"
+      ]
+    },
+    {
+      "name": "Golden bird's nest",
+      "sources": [
+        "ncsu",
+        "aspca-nest"
+      ]
+    },
+    {
+      "name": "Three-striped dragon tree",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Mother-in-law's nose",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bantel's Sensation'",
+      "description": {
+        "text": "Dark green leaves with white vertical stripes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Black Gold'",
+      "description": {
+        "text": "Dark green leaves with bright gold edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Black Jack'",
+      "description": {
+        "text": "A compact plant with dark green leaves edged yellow-green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Black Robusta'",
+      "description": {
+        "text": "Dark green leaves mottled with silver stripes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Futura Robusta'",
+      "description": {
+        "text": "Dark green leaves with silvery-green blotches.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Futura Superba'",
+      "description": {
+        "text": "Grey-green leaves with a yellow margin.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Golden Flame'",
+      "description": {
+        "text": "Grey-green leaves that darken with age, with a yellow-gold striped pattern.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Hahnii'",
+      "description": {
+        "text": "A dwarf form with 6 to 12 leaves in a short, funnel-shaped rosette; dark green with creamy-white cross bands.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Laurentii'",
+      "description": {
+        "text": "Dark green leaves with zigzag bands of lighter green and yellow edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Metallica'",
+      "description": {
+        "text": "Green leaves with grey vertical bands and light green cross bands.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Moonshine'",
+      "description": {
+        "text": "Silvery-grey leaves with light green blotches and narrow dark green margins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver Queen'",
+      "description": {
+        "text": "Silver-green leaves with light green cross bands.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Twisted Sister'",
+      "description": {
+        "text": "Twisting leaves with yellow-gold and green variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Whitney'",
+      "description": {
+        "text": "Dark green leaves with margins of pale and dark green variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A stemless, clumping evergreen perennial grown for stiff, upright, sword-shaped leaves banded in shades of green, formerly known as Sansevieria trifasciata.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Forms an upright clump of leaves rising in a rosette, with no visible stem.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Stiff, fleshy, flat, sword-shaped leaves in deep green with lighter cross bands. Some forms have yellow or white edges or lengthwise stripes. NC State gives them up to 4 feet (1.2 m) long and 2 to 4 inches (5 to 10 cm) wide in its text but 1 to 3 inches wide in its attribute table, so its own figures disagree.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "There is no above-ground stem; the leaves rise from a thick underground rhizome.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Small, sticky, greenish-white flowers with a sweet scent, held on a spike and followed by orange berries. Houseplants seldom produce either.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Leaves can reach about 4 feet (1.2 m) in the best conditions. Missouri Botanical Garden says indoor plants are often smaller, to about 2 feet (60 cm) tall.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Tropical west and central Africa. Kew's checklist (via GBIF) lists Nigeria, Cameroon, Equatorial Guinea, Gabon, Congo, DR Congo, the Central African Republic and Tanzania. Some pages give conflicting wording within themselves (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Dracaena angolensis",
+        "id": "dracaena-angolensis",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with snake plant, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Dracaena masoniana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with snake plant, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light suits it, but it tolerates some shade, and NC State says very low light. Protect it from hot afternoon sun. The RHS's outdoor advice of full sun differs (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it tolerates cool temperatures of around 50 °F (10 °C). No source used gives an ideal range for indoors.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H1C: it can be outside in summer where temperatures stay above about 5 °C (41 °F). minimum_c uses NC State's higher figure of about 10 °C.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Tolerates low humidity.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained potting mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Missouri Botanical Garden says clay pots wider than they are tall keep this tall, narrow plant from toppling. It also advises against pouring water into the centre of the rosette.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water carefully and avoid overwatering; let the mix dry between waterings in the growing season. The RHS calls it tolerant of neglect.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "Use UMD's general method of feeling the mix with a finger, or lifting the pot to feel how light it is, but expect the mix to need to be drier than for most houseplants. UMD says succulents and cacti need far less water than its 2-inch finger test suggests for ordinary plants.",
+        "basis": "estimated",
+        "sources": [
+          "umd-watering",
+          "ncsu"
+        ],
+        "reasoning": "NC State and Missouri Botanical Garden describe snake plant as a succulent that tolerates drought, and UMD notes that succulents are an exception to its general finger test. No source gives a snake-plant-specific depth to check, so this is general guidance."
+      },
+      "seasonal_adjustment": {
+        "text": "Water much less from autumn to late winter. The RHS says to protect it from winter wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs of root rot, the result of too much water, are wilting or yellowing even though the mix is moist.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: leaves wilt and turn grey-green, and prolonged dryness causes browning and stunting. No source describes this for snake plant, which is drought tolerant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used gives feeding advice for snake plant. UMD's general houseplant advice is a dilute feed during the growing months, with none in winter.",
+      "basis": "estimated",
+      "sources": [
+        "umd-fertilizer"
+      ],
+      "reasoning": "UMD gives general advice for houseplants, saying plants need no fertiliser in winter when growth slows. No source applies it to snake plant."
+    },
+    "pruning": {
+      "text": "No pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "Pot on only when the plant is pot bound.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Propagate by leaf cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the clump.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Separate the offsets (the RHS calls them suckers).",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State lists stem cutting as a recommended method, although it also describes the plant as stemless; MBG and the RHS describe leaf cuttings instead.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Missouri Botanical Garden says indoor plants can spend the summer outside in a shady spot. Water far less over winter.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaves, sticky honeydew with black sooty mould, yellowing and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists longtailed mealybug as a common problem and Missouri Botanical Garden says to watch for mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use insecticidal soap or another houseplant product as labelled. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Fern scale and other scale insects",
+        "signs": {
+          "text": "UMD describes fern scale, an armoured scale, as producing white flecking or snowy flocking from the male covers, then yellow spotting on leaves and possibly early leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists fern scale as a common problem, and UMD names snake plant among its hosts.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes spider mite damage on snake plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both say to watch for spider mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives spider mite control for snake plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Banded greenhouse thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on snake plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips as a common insect problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for snake plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Vine weevil",
+        "signs": {
+          "text": "No source used here describes vine weevil damage on snake plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to vine weevil.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives vine weevil control for snake plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Wilting or yellowing even when the mix is moist; roots are brown to black and soft.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Avoid excess water, use clean pots and sterile mix, isolate affected plants, and discard severely affected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": {
+      "text": "Use a well-drained mix, water carefully and much less in winter, and check new plants for pests.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-root-rot"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Golden Birds Nest",
+        "Mother-in-Law’s Tongue",
+        "Snake Plant"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-nest",
+        "aspca-tongue",
+        "aspca-snake"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Saponins. All three ASPCA entries name the plant as Sansevieria trifasciata; there is no entry under Dracaena trifasciata.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-snake",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Nausea, vomiting and diarrhoea, according to all three ASPCA entries. Only the Golden Birds Nest entry lists horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-nest",
+        "aspca-tongue",
+        "aspca-snake"
+      ]
+    },
+    "people": {
+      "text": "Harmful if eaten, and the sap can irritate skin; wear gloves when handling (NC State, RHS). NC State rates the poison severity low and lists vomiting (occasionally with blood), depression, nausea, diarrhoea, loss of appetite, drooling and, in cats, dilated pupils; it also tags the plant as a problem for children. NC State's own text says the sap irritates skin, but its table says it does not cause contact dermatitis.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "NC State's own page says central Africa in its description and West and West Central Africa in its attributes. Missouri Botanical Garden says Central Africa in its summary and tropical western Africa in its description. The RHS says central Africa. Kew's checklist (via GBIF) lists countries from Nigeria to Tanzania.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record says tropical west and central Africa and lists Kew's countries."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State: partial shade, 2 to 6 hours of direct sun, tolerating very low light. Missouri Botanical Garden: bright, with protection from hot afternoon sun. The RHS: full sun or partial shade as a position, but under glass, bright filtered light and avoiding full summer sun.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright light with protection from hot afternoon sun, and says it tolerates shade. The RHS's full sun applies to frost-free outdoor sites."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State and Missouri Botanical Garden both say overwatering causes root rot. The RHS calls it generally disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Root rot is recorded as the main problem. The RHS's statement is read as meaning disease is uncommon when the plant is kept dry enough."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and toxicity comes from three ASPCA entries (all listed under Sansevieria trifasciata) that agree with NC State and the RHS. Identification, soil, propagation, winter watering and root rot are confirmed by two or three publishers. Open points: light and native range are recorded as conflicts; temperature, humidity, container and drainage are single-source; no source gives feeding advice, a humidity need or an indoor temperature range; there is no source-described how-to-tell-apart for look-alikes. Penn State and UF have no snake plant page, and the UMD pages are general houseplant advice."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dracaena trifasciata (North Carolina Extension Gardener Plant Toolbox; also reached as Sansevieria trifasciata)",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena trifasciata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=458447&isprofile=1&basic=Dracaena%20trifasciata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Sansevieria trifasciata, mother-in-law's tongue (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/16430/sansevieria-trifasciata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-nest",
+      "publisher": "ASPCA",
+      "title": "Golden Birds Nest (the entry that lists horses) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-tongue",
+      "publisher": "ASPCA",
+      "title": "Mother-in-Law’s Tongue (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-laws-tongue",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-snake",
+      "publisher": "ASPCA",
+      "title": "Snake Plant (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dracaena trifasciata (Prain) Mabb. (wfo-0001424422): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20trifasciata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dracaena trifasciata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/11041822",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena trifasciata distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/11041822/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

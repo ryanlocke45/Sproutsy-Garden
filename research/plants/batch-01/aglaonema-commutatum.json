@@ -1,0 +1,673 @@
+{
+  "schema_version": "1.0",
+  "id": "aglaonema-commutatum",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Aglaonema commutatum",
+    "authorship": "Schott",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000916353",
+    "gbif_key": 2866467,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Philippine evergreen",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Chinese evergreen",
+      "sources": [
+        "ncsu",
+        "uf-air",
+        "aspca-chinese"
+      ]
+    },
+    {
+      "name": "Golden evergreen",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Poison dart plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Crete'",
+      "description": {
+        "text": "Green leaves with burgundy-red splashes and borders, and pale pink stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Frasher'",
+      "description": {
+        "text": "Milky green leaves with cream variegation and white leaf stalks.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Maria'",
+      "description": {
+        "text": "Dark green leaves with silver stripes; tolerates shade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Pseudobracteatum'",
+      "description": {
+        "text": "Leaves spattered with grey-green, with the veins highlighted in white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver Bay'",
+      "description": {
+        "text": "Green foliage with silver tinges in the centre of the leaf.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Treubii'",
+      "description": {
+        "text": "Narrow grey-green leaves spotted with pale or yellowish green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'White Rajah'",
+      "description": {
+        "text": "Leaves with a large amount of white colouring throughout.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tough evergreen foliage perennial with lance-shaped, often silver-blotched or variegated leaves on erect stems, grown for low-light spots. It resembles dumb cane (Dieffenbachia).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-air"
+      ]
+    },
+    "growth_habit": {
+      "text": "An erect, bushy plant on a short stem that can become leggy with age; the stem becomes sugarcane-like as it ages.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "leaves": {
+      "text": "Sources disagree on size. NC State and Missouri Botanical Garden give leaves of roughly 10 to 20 cm long and 5 to 8 cm wide (NC State's species entry says up to about 30 by 10 cm), while UF says the long, narrow leaves can reach 2 feet (60 cm). They are dark green with silver-gray blotches or bands of white, grey, yellow or pink.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-air"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Erect, sometimes branched stems; NC State describes the stem as present and sugarcane-like with age.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Seldom flowers indoors. The bloom is a small creamy-white spadix wrapped in a pale green spathe, normally opening from late summer into early fall and followed by clusters of red berries.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Sources disagree. Missouri Botanical Garden says typically 1 to 1.5 feet (up to about 20 inches), NC State gives 1 to 1.7 feet for the genus page, and UF says one to three feet tall and as wide.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "uf-air"
+      ]
+    },
+    "native_range": {
+      "text": "The Philippines and northeastern Sulawesi (Celebes).",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Dieffenbachia seguine",
+        "id": "dieffenbachia-seguine",
+        "how_to_tell_apart": {
+          "text": "NC State's description says the tendency to have only 5 to 8 main lateral veins distinguishes Aglaonema from Dieffenbachia.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Anthurium",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says the genus is often confused with Anthurium but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Spathiphyllum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says the genus is often confused with Spathiphyllum but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, diffused or good indirect light, and it tolerates medium to low light and shade (NC State, Missouri Botanical Garden and UF). Missouri Botanical Garden says to avoid direct sun, but NC State's site attributes allow deep shade or partial shade with 2 to 6 hours of direct sun. NC State says houseplants may not flower in low light.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-air"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Sources give different warm and cold limits. NC State prefers daytime 70 to 80 °F (21 to 27 °C) and is intolerant of cold. UF prefers 68 to 77 °F (20 to 25 °C) and tolerates down to 55 °F (13 °C). Missouri Botanical Garden recommends a 60 °F (16 °C) minimum winter temperature.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "uf-aglao",
+          "mbg"
+        ]
+      },
+      "ideal_c": [
+        21,
+        25
+      ],
+      "minimum_c": 16
+    },
+    "humidity": {
+      "text": "It prefers high humidity but tolerates dry air (NC State). Missouri Botanical Garden also says it tolerates atmospheric dryness, though very dry air or drafts brown the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained mix (NC State, genus page, lists good drainage); Missouri Botanical Garden describes it as a peaty potting mixture.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "No source used here gives pot or drainage advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Sources disagree. NC State says allow the medium to dry between waterings and avoid cold water (while also saying keep the mix moist from spring to fall), and UF says water when the top inch (about 2.5 cm) of mix feels dry. Missouri Botanical Garden says do not allow the soil to dry out, with consistent moisture from spring to fall.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "uf-aglao",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UF says water when the top inch (about 2.5 cm) of the mix feels dry to the touch.",
+        "basis": "single-source",
+        "sources": [
+          "uf-aglao"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter. NC State says it prefers a reduction in winter, and Missouri Botanical Garden says reduce from early fall to late winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs of root rot, which NC State and Missouri Botanical Garden say can follow overwatering: wilting or yellowing even though the mix is moist.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No source used here describes the signs of underwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives fertiliser advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "Remove the flowers to prevent unattractive berries and to direct energy into growth (NC State and UF, genus-level pages).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-aglao"
+      ]
+    },
+    "repotting": {
+      "text": "UF (genus-level) says a plant that outgrows its pot can go into a bigger container, or be split in two and each half potted separately.",
+      "basis": "single-source",
+      "sources": [
+        "uf-aglao"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant and pot up each piece (UF, genus-level; NC State lists division as a recommended method).",
+          "basis": "confirmed",
+          "sources": [
+            "uf-aglao",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Cut off leggy stalks and root them (UF, genus-level); NC State lists stem cutting as a recommended method.",
+          "basis": "confirmed",
+          "sources": [
+            "uf-aglao",
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used here gives season-by-season care beyond reduced winter watering.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, mealybugs, spider mites and scale",
+        "signs": {
+          "text": "NC State, Missouri Botanical Garden and UF all list aphids, mealybugs, spider mites and scale as the pests to watch for, but none describes their signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "None of the sources used here says how these pests arrive. NC State says there are no serious pest or disease problems.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "None of the sources used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects (general advice)",
+        "signs": {
+          "text": "UMD's general signs: honeydew on leaves or under the plant, yellowing leaves, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, and use houseplant insecticidal soap or a registered houseplant spray for heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even when the mix is moist; roots are brown to black and soft.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Avoid excess water, use clean pots and sterile mix, and discard severely affected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Browning leaves",
+        "signs": {
+          "text": "Leaves turn brown.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Very dry air or a drafty location.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it away from drafts and raise humidity if the air is very dry.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "NC State names dry air and drafts as the causes of browning but gives no remedy; the action is the obvious reverse of the cause."
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Avoid overwatering, drafts, very dry air and direct sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Chinese Evergreen (listed as Aglaonema modestum)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-chinese"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Insoluble calcium oxalates. The ASPCA has no entry for Aglaonema commutatum by name. Its Chinese Evergreen entry is for Aglaonema modestum, which the World Flora Online treats as a separate species, and reports it toxic to dogs, cats and horses; that finding is applied for safety. NC State, on its genus page, also names calcium oxalate and says it is poisonous to humans and animals.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-chinese",
+        "ncsu",
+        "wfo-modestum"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Per NC State's genus page: trouble swallowing, a burning, swollen mouth, vomiting, foaming and drooling in animals. The ASPCA's Aglaonema modestum entry lists similar signs: oral irritation, pain and swelling of the mouth, tongue and lips, drooling, vomiting (not in horses) and difficulty swallowing.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "aspca-chinese"
+      ]
+    },
+    "people": {
+      "text": "NC State (genus page) says it is poisonous if eaten, and the sap causes dermatitis: a rash, pain at the rash and irritated mucous membranes. It rates the severity low.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves",
+      "description": "NC State and Missouri Botanical Garden give leaves 4 to 8 inches long (NC State's species entry: 4 to 12 inches). UF says they can reach 2 feet.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-air"
+      ],
+      "resolution": "The app uses 4 to 12 inches and flags UF's larger figure for review."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden gives typically 1 to 1.5 feet (up to 20 inches), NC State gives 1 to 1.7 feet, and UF gives one to three feet tall and as wide.",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "uf-air"
+      ],
+      "resolution": "The app gives 1 to 2 feet and flags UF's larger figure for review."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "Minimum temperatures differ: Missouri Botanical Garden recommends 60 °F (16 °C), UF says it tolerates down to 55 °F (13 °C), and NC State only says it is intolerant of cold. Preferred warm ranges also differ slightly. ideal_c [21, 25] is the overlap of NC State's 21 to 27 °C and UF's 20 to 25 °C.",
+      "sources": [
+        "ncsu",
+        "uf-aglao",
+        "mbg"
+      ],
+      "resolution": "The app uses the warmer minimum of 16 °C."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "Missouri Botanical Garden says do not allow the soil to dry out. NC State says allow the medium to dry between waterings (and, elsewhere in the same page, keep it moist from spring to fall). UF says water when the top inch is dry.",
+      "sources": [
+        "ncsu",
+        "uf-aglao",
+        "mbg"
+      ],
+      "resolution": "The app says to keep the mix lightly moist, never waterlogged, and checks the top inch before watering; flagged for review."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's only Aglaonema entry, 'Chinese Evergreen', names Aglaonema modestum, a separate species in WFO. It lists dogs, cats and horses as toxic (insoluble calcium oxalates). Aglaonema commutatum itself isn't listed.",
+      "sources": [
+        "aspca-chinese"
+      ],
+      "resolution": "For safety, the relative's toxic listing is applied: the app says the ASPCA lists a closely related Aglaonema (Chinese evergreen) as toxic to dogs, cats and horses, and doesn't claim A. commutatum is listed by name."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Missouri Botanical Garden says to avoid direct sun, and NC State's text says diffuse sun or good indirect light, while NC State's site attributes list partial shade with 2 to 6 hours of direct sun.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The app advises bright indirect light and no strong direct sun, and flags the attribute difference for review."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF. NC State has no species page (404), so its entry is the genus page with an A. commutatum cultivar entry; UF's aglaonema page is also genus-level, and the RHS page for the species has no cultivation text. Missouri Botanical Garden has a species page. Native range is confirmed by Kew, Missouri Botanical Garden and the RHS. Size, leaf size, temperature and watering conflict between sources. The ASPCA has no entry for Aglaonema commutatum: its Chinese Evergreen entry is for A. modestum, a separate species in WFO, so the record is listed with a related-species match, and that entry's toxic findings (dogs, cats, horses), backed by NC State's genus page, are applied for safety. No source gives fertiliser advice, and there is no Penn State page. Confidence stays low because NC State's species page is missing, UF's page is genus-level, and five core claims (leaf size, plant size, temperature, watering and light) conflict."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Aglaonema (Chinese evergreen), genus page with A. commutatum entry (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/aglaonema/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-aglao",
+      "publisher": "University of Florida IFAS",
+      "title": "Aglaonema (Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/aglaonema/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-air",
+      "publisher": "University of Florida IFAS",
+      "title": "Houseplants that Clean the Air (Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/houseplants-that-clean-the-air/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Aglaonema commutatum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276174&isprofile=1&basic=Aglaonema%20commutatum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Aglaonema commutatum, poison dart plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/703/aglaonema-commutatum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Aglaonema commutatum Schott (wfo-0000916353): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aglaonema%20commutatum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-modestum",
+      "publisher": "World Flora Online",
+      "title": "Aglaonema modestum Schott ex Engl. (wfo-0000921877): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aglaonema%20modestum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Aglaonema commutatum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2866467",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Aglaonema commutatum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2866467/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-chinese",
+      "publisher": "ASPCA",
+      "title": "Chinese Evergreen (Aglaonema modestum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

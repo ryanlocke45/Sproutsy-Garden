@@ -1,0 +1,754 @@
+{
+  "schema_version": "1.0",
+  "id": "chlorophytum-comosum",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Chlorophytum comosum",
+    "authorship": "(Thunb.) Jacques",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000763291",
+    "gbif_key": 2774846,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Anthericum comosum",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Chlorophytum sternbergianum",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Spider plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-air",
+        "aspca-spider"
+      ]
+    },
+    {
+      "name": "Ribbon plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-spider"
+      ]
+    },
+    {
+      "name": "Spider ivy",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-spider"
+      ]
+    },
+    {
+      "name": "Walking anthericum",
+      "sources": [
+        "ncsu",
+        "aspca-walking"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bonnie'",
+      "description": {
+        "text": "Green leaves that curl and twist.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Bonnie Variegated'",
+      "description": {
+        "text": "Curled green leaves with creamy white stripes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Hawaiian'",
+      "description": {
+        "text": "New leaves are variegated, but the variegation fades as they age.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Milky Way'",
+      "description": {
+        "text": "Leaves with a broad white or cream centre and green edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Picturatum'",
+      "description": {
+        "text": "Leaves with a yellow stripe down the middle.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegatum'",
+      "description": {
+        "text": "Green leaves edged in white or cream.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Vittatum'",
+      "description": {
+        "text": "Medium green leaves with a wide, creamy white stripe down the middle.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'White Stripe'",
+      "description": {
+        "text": "A narrow white or cream line along the centre vein, and cream to yellowish flower stalks.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clump-forming evergreen perennial with narrow, arching, grass-like leaves, often striped white. Long flowering stems carry small white flowers and baby plantlets, which give the plant its common name.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-air"
+      ]
+    },
+    "growth_habit": {
+      "text": "Forms an arching, cascading mound, so it suits hanging baskets and containers where the leaves and plantlet stems can trail over the edge.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-air"
+      ]
+    },
+    "leaves": {
+      "text": "Narrow, strappy, linear leaves that are green or striped with white. NC State gives their length as up to 12 to 18 inches (30 to 45 cm).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Long, arching flowering stems carry the flowers, and plantlets form along them.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Small, white, star-shaped flowers in loose clusters on the long stems, with plantlets forming along them.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-air"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Roughly 1 to 2 feet (30 to 60 cm) tall and 1 to 2 feet wide.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Sources disagree on how wide the native range is. Kew's checklist lists a broad band of Africa, from West Africa to Ethiopia and south to South Africa, and NC State says similar. Missouri Botanical Garden calls it southern Africa in its header and South Africa in its text, and the RHS says South Africa.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Chlorophytum laxum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Liriope muscari",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ophiopogon intermedius",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light, or medium light. It tolerates deep shade and copes well with artificial light, but direct sun scorches the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Keep it above 45 °F (7 °C), according to NC State and Missouri Botanical Garden. Missouri Botanical Garden alone gives 55 to 70 °F (13 to 21 °C) as ideal, and the RHS says to keep it ideally above 10 °C.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": [
+        13,
+        21
+      ],
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H2, which is tolerant of low temperatures but not of freezing (about 1 to 5 °C). Its own houseplant advice is to keep it ideally above 10 °C. minimum_c uses that 10 °C figure, the warmest minimum any source gives, not the lower 45 °F figure (see conflicts).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "A medium level of humidity suits it best. Low humidity is one cause of brown leaf tips, and NC State suggests a humidifier or a pebble tray to raise it.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained soil.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Missouri Botanical Garden warns that the fleshy roots can burst a container, especially a plastic one, so give it room and divide it in time. Keep the mix from becoming waterlogged.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "It grows best in moist soil but tolerates drought. Keep the mix moderately moist while it is growing, and avoid waterlogging.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State says to water less in winter.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Missouri Botanical Garden says waterlogged plants are prone to root rot. Neither it nor NC State describes the leaf symptoms.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "Leaf tips turn brown from too little water, according to Missouri Botanical Garden, though it lists other causes of brown tips as well.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Do not over-fertilise. NC State and Missouri Botanical Garden both say heavy feeding reduces the number of plantlets. Missouri Botanical Garden adds that the tubers store reserves, so the plant seldom runs short of nutrients.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "pruning": {
+      "text": "Cut off yellowed leaves and brown tips (Missouri Botanical Garden). The RHS adds that finished flowering stems can be trimmed back if new plantlets are not wanted.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "The tuberous roots need dividing and repotting before they burst the pot. The RHS suggests repotting and dividing every 2 to 3 years, or replacing the plant with a young plantlet.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "plantlets",
+        "how": {
+          "text": "Root the plantlets that form on the long flowering stems.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the clump.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed as a way to propagate it.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Runners and baby plants appear only when days are short and nights long, with under 12 hours of daylight for three weeks or more.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general signs for houseplants: honeydew on leaves or under the plant, yellowing leaves, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden and the RHS both say the plant may be susceptible to scale.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies, spider mites and aphids",
+        "signs": {
+          "text": "No source used here describes the signs of these pests on this plant; Missouri Botanical Garden only lists them as possible pests.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "None of the sources used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even when the mix is moist; roots are brown to black and soft.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Waterlogged mix.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Avoid excess water, use clean pots and sterile mix, and discard severely affected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "The tips of the leaves turn brown.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Fluoride, and chlorine, in tap water (NC State and Missouri Botanical Garden both name fluoride). Missouri Botanical Garden also lists too little water, low humidity and salts.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Remove the brown tips and look for the cause: Missouri Botanical Garden lists too little water, low humidity, and salts or fluoride in the water. NC State names chlorine and fluoride in tap water.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "Leaves scald in direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Avoid direct sun, waterlogged mix and heavy feeding, and consider water without high fluoride or salts.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Anthericum Comosum",
+        "Chlorophytum",
+        "Ribbon Plant",
+        "Spider Ivy",
+        "Spider Plant",
+        "Walking Anthericum"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-anthericum",
+        "aspca-chloro",
+        "aspca-ribbon",
+        "aspca-ivy",
+        "aspca-spider",
+        "aspca-walking"
+      ]
+    },
+    "toxic_principles": {
+      "text": "None known: the ASPCA lists the plant as non-toxic to dogs and cats in all six entries, and as non-toxic to horses in the Anthericum comosum and Chlorophytum entries; the other four do not mention horses. NC State also tags it as non-toxic to cats, dogs and horses.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-anthericum",
+        "aspca-chloro",
+        "aspca-ribbon",
+        "aspca-ivy",
+        "aspca-spider",
+        "aspca-walking",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "None of the sources used here describes symptoms from eating it.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "None of the sources used here says whether it is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist and NC State describe a wide African range from West Africa to Ethiopia and South Africa. Missouri Botanical Garden says southern Africa in its header and South Africa in its text, and the RHS says South Africa.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app shows the broad African range and flags the disagreement for review."
+    },
+    {
+      "field": "health.pests",
+      "description": "NC State says there are no significant problems. Missouri Botanical Garden lists root rot, whiteflies, spider mites, scale and aphids, and the RHS says it may get scale.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app lists scale (named by two publishers) and the other pests as possible, not certain."
+    },
+    {
+      "field": "health.diseases",
+      "description": "The RHS says it is generally disease-free, while Missouri Botanical Garden says it is prone to root rot if waterlogged.",
+      "sources": [
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The app lists root rot as a risk from waterlogging."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden say to keep it above 45 °F (7 °C), while the RHS says ideally above 10 °C under its houseplant advice.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app uses the warmer 10 °C (safety first) and shows the lower figure."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and all six ASPCA entries agree the plant is non-toxic to dogs and cats. Identification, light, humidity, fertiliser, propagation and the brown-tip causes are confirmed by two or more publishers. The native range, minimum temperature and the pest and disease picture conflict between sources. The ASPCA's Chlorophytum entry uses the older name Anthericum comosum. No Penn State or UF species page exists for it; UF mentions it only on its clean-air page, where it says spider plant is no longer recommended for Florida because it is predicted to become invasive there. Missouri Botanical Garden's own page gives southern Africa and South Africa. Clinical signs and human toxicity have no source."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Chlorophytum comosum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/chlorophytum-comosum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-air",
+      "publisher": "University of Florida IFAS",
+      "title": "Houseplants that Clean the Air (Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/houseplants-that-clean-the-air/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Chlorophytum comosum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281868&isprofile=1&basic=Chlorophytum%20comosum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Chlorophytum comosum, spider plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/3761/chlorophytum-comosum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Chlorophytum comosum (Thunb.) Jacques (wfo-0000763291): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Chlorophytum%20comosum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Chlorophytum comosum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2774846",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Chlorophytum comosum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2774846/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-anthericum",
+      "publisher": "ASPCA",
+      "title": "Anthericum Comosum (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/anthericum-comosum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-chloro",
+      "publisher": "ASPCA",
+      "title": "Chlorophytum (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chlorophytum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant-chlorophytum-comosum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ivy",
+      "publisher": "ASPCA",
+      "title": "Spider Ivy (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spider",
+      "publisher": "ASPCA",
+      "title": "Spider Plant (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-walking",
+      "publisher": "ASPCA",
+      "title": "Walking Anthericum (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/walking-anthericum",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

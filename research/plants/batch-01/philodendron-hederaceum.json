@@ -1,0 +1,836 @@
+{
+  "schema_version": "1.0",
+  "id": "philodendron-hederaceum",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Philodendron hederaceum",
+    "authorship": "(Jacq.) Schott",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000268684",
+    "gbif_key": 2871003,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Philodendron micans",
+        "sources": [
+          "ncsu",
+          "rhs-var",
+          "wfo-micans"
+        ]
+      },
+      {
+        "name": "Philodendron oxycardium",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Philodendron scandens",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Philodendron scandens f. micans",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Philodendron scandens subsp. oxycardium",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Heartleaf philodendron",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-heart"
+      ]
+    },
+    {
+      "name": "Sweetheart plant",
+      "sources": [
+        "ncsu",
+        "rhs-var",
+        "aspca-heart"
+      ]
+    },
+    {
+      "name": "Parlor ivy",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Vilevine",
+      "sources": [
+        "mbg"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Brasil'",
+      "description": {
+        "text": "Variegated leaves with a yellow to light green centre stripe and dark green borders.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Cream Splash'",
+      "description": {
+        "text": "Leaves with a light green and cream variegated centre and dark green borders.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Gabby'",
+      "description": {
+        "text": "Variegated light green and cream leaves that may turn entirely cream.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Lemon Lime'",
+      "description": {
+        "text": "Bright yellow to chartreuse foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rio'",
+      "description": {
+        "text": "Leaves with a silver and cream variegated centre and dark green edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver Stripe'",
+      "description": {
+        "text": "Cream, light green and dark green variegation, with a silvery stripe.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical evergreen vine with glossy, heart-shaped leaves on slender, cascading or climbing stems. It is one of the most popular and easy-going philodendrons for homes.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-heart",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A trailing or climbing vine: it spills from a pot or hanging basket, or climbs a pole, trellis or other support. NC State says its ivy-like habit gave the species its name.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-heart",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, dark green, heart-shaped leaves, often with a bronze tinge when they first emerge. Young plants have leaves around 2 to 4 inches (5 to 10 cm), and mature plants on a support can reach about 12 inches (30 cm).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-heart",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Slender green stems with roots that form along them (adventitious roots).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers indoors. The small greenish-white flowers sit in a spadix inside a spathe.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "MBG says indoor plants are more often seen around 4 feet (1.2 m) tall. Size depends on support, training and pruning (UF), and NC State is inconsistent, giving up to 13 feet in its text but 4 inches to 6 feet in its dimensions.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Central America and tropical America, including Mexico, the West Indies and Brazil. Kew's checklist lists many countries from Mexico to Bolivia and Peru, Brazil and the Caribbean.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Epipremnum aureum",
+        "id": "epipremnum-aureum",
+        "how_to_tell_apart": {
+          "text": "Pothos has grooved leaf stalks (petioles), while heartleaf philodendron's are not grooved. New philodendron leaves also unfurl from a protective sheath (a cataphyll) that dries, browns and drops off, which pothos does not have; NC State describes the conspicuous stipules on new growth.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pothos"
+          ]
+        }
+      },
+      {
+        "name": "Monstera epipremnoides",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Philodendron bipinnatifidum",
+        "id": "philodendron-bipinnatifidum",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scindapsus treubii",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Syngonium podophyllum",
+        "id": "syngonium-podophyllum",
+        "how_to_tell_apart": {
+          "text": "NC State says it is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect or filtered light, though it tolerates shade and low light (NC State says it prefers medium light). Avoid direct sun. Missouri Botanical Garden warns that very dark conditions make the stems spindly.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-heart",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Sources disagree on the lowest comfortable temperature. UF says it prefers the temperatures people do, and that below 50 °F (10 °C) is too cool. The RHS advises a minimum winter temperature of 15 °C (59 °F).",
+        "basis": "conflicting",
+        "sources": [
+          "uf-heart",
+          "rhs-var"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "The RHS rates the species page H1A: under glass all year, with a minimum above 15 °C (59 °F). Its page for var. hederaceum says H1B instead (10 to 15 °C), while still advising a minimum winter temperature of 15 °C. minimum_c uses 15 from the RHS; UF's lower figure of about 10 °C is recorded as a conflict.",
+        "basis": "single-source",
+        "sources": [
+          "rhs",
+          "rhs-var"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It prefers more humidity (medium according to NC State, high according to UF) but tolerates dry household air. NC State says it appreciates misting.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-heart"
+      ]
+    },
+    "soil": {
+      "text": "Sources describe different mixes: UF says a light, well-drained potting medium, Missouri Botanical Garden a soil-based potting mix, and the RHS an open, moisture-retentive, peat-free mix of ingredients like bark, pumice and leafmould.",
+      "basis": "conflicting",
+      "sources": [
+        "uf-heart",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Avoid waterlogging: UF says a well-drained mix helps prevent it, and the RHS says plants sitting in water risk root rot.",
+      "basis": "confirmed",
+      "sources": [
+        "uf-heart",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Sources differ. UF says to water when the top inch (about 2.5 cm) of mix is dry, and the RHS says when the surface has become just dry. NC State says to keep the soil slightly moist and that it prefers moist soil. All avoid soggy mix or plants sitting in water.",
+        "basis": "conflicting",
+        "sources": [
+          "uf-heart",
+          "rhs",
+          "ncsu"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in the cooler months when growth slows: NC State says slow down in winter, Missouri Botanical Garden says reduce in fall to late winter, and the RHS says less in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UF says yellowing leaves can come from too much water, and also from too little light.",
+        "basis": "single-source",
+        "sources": [
+          "uf-heart"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No source used here describes the signs of underwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "Sources differ. UF says to fertilise every 3 to 4 months, and warns that too much fertiliser browns and curls leaf tips. The RHS says a liquid houseplant fertiliser monthly from April to September, with none in winter.",
+      "basis": "conflicting",
+      "sources": [
+        "uf-heart",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "Missouri Botanical Garden says to pinch trailing stems for bushier growth. The RHS says no pruning is required, though restrictive pruning may be needed under glass.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs-var"
+      ]
+    },
+    "repotting": {
+      "text": "The RHS says to repot every 2 to 3 years.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "UF says to root short stem cuttings in clean potting mix, Missouri Botanical Garden says to propagate by stem cuttings, and the RHS names stem-tip or leaf-bud cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "uf-heart",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "air layering",
+        "how": {
+          "text": "The RHS var. hederaceum page says to layer or air-layer in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-var"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says to water less often in winter, when growth slows right down, and to stop feeding until spring.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, spider mites, mealybugs and scale",
+        "signs": {
+          "text": "None of the sources used here describes the signs of these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, UF and Missouri Botanical Garden all list aphids, spider mites, mealybugs and scale. The RHS lists scale, red spider mite and (on the species page) mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf-heart",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "None of the sources used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects (general advice)",
+        "signs": {
+          "text": "UMD's general signs: honeydew on leaves or under the plant, yellowing leaves, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant, use only treatments labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, and use houseplant insecticidal soap or a registered houseplant spray for heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Banded greenhouse thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips as a common insect problem on this plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even when the mix is moist; roots are brown to black and soft.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overly wet soil.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Avoid excess water, use clean pots and sterile mix, and discard severely affected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "NC State and Missouri Botanical Garden say leaf spots may occur but do not describe them.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment for leaf spots on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Yellowing leaves",
+        "signs": {
+          "text": "Leaves turn yellow.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much water or too little light.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        },
+        "action": {
+          "text": "Check watering and light.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        }
+      },
+      {
+        "name": "Brown, curling leaf tips",
+        "signs": {
+          "text": "Leaf tips brown and curl.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much fertiliser.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        },
+        "action": {
+          "text": "Cut back on fertiliser.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        }
+      },
+      {
+        "name": "Burned leaves",
+        "signs": {
+          "text": "Leaves burn in direct sun.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sunlight.",
+          "basis": "single-source",
+          "sources": [
+            "uf-heart"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep it in bright, indirect light, let the surface dry before watering, avoid waterlogging and avoid heavy feeding.",
+      "basis": "confirmed",
+      "sources": [
+        "uf-heart",
+        "rhs"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Heartleaf Philodendron",
+        "Cordatum"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-heart",
+        "aspca-cordatum"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Insoluble calcium oxalates, according to both ASPCA entries (Heartleaf Philodendron, Philodendron hederaceum; and Cordatum, filed under the synonym Philodendron oxycardium) and NC State. Both ASPCA entries report it toxic to dogs, cats and horses.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-heart",
+        "aspca-cordatum",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Oral irritation, pain and swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing, according to the ASPCA. UF adds foaming and swelling of the upper airway.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-heart",
+        "aspca-cordatum",
+        "uf-heart"
+      ]
+    },
+    "people": {
+      "text": "Harmful if eaten, and the sap can irritate skin: NC State says it causes contact dermatitis, UF says it can cause a mild itchy rash, and the RHS calls it a skin and eye irritant and allergen and advises gloves. NC State rates the poison severity low.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-heart",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.temperature",
+      "description": "UF says below 50 °F (10 °C) is too cool. The RHS advises a minimum winter temperature of 15 °C, and rates the species H1A (above 15 °C) and var. hederaceum H1B (10 to 15 °C).",
+      "sources": [
+        "uf-heart",
+        "rhs",
+        "rhs-var"
+      ],
+      "resolution": "The app uses the warmer RHS minimum of 15 °C and flags the difference for review."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "UF: a light, well-drained potting medium. Missouri Botanical Garden: a soil-based potting mix. The RHS: an open, well-drained but moisture-retentive, peat-free mix with bark, pumice and leafmould.",
+      "sources": [
+        "uf-heart",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app says a well-drained mix, and flags the composition for review."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "UF says to fertilise every 3 to 4 months. The RHS says monthly from April to September and none in winter.",
+      "sources": [
+        "uf-heart",
+        "rhs"
+      ],
+      "resolution": "The app gives both and says to follow the product label."
+    },
+    {
+      "field": "care.pruning",
+      "description": "Missouri Botanical Garden says to pinch trailing stems for bushier growth. The RHS says no pruning is required, but restrictive pruning may be needed under glass.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app says pinching is optional."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "UF and the RHS say to let the top of the mix dry before watering. NC State says to keep the soil slightly moist and that it prefers moist soil.",
+      "sources": [
+        "uf-heart",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The app says to water when the surface has become just dry, keeping the mix lightly moist but never soggy; flagged for review."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and both ASPCA entries agree on toxicity. Identification, native range, light, seasonal watering, propagation, the pest list and safety are confirmed by two to four publishers. The catalogue says 'Micans' should be merged in as a cultivar, but none of the pages used describes it as a cultivar: NC State and the RHS list Philodendron micans as a synonym, and WFO places Philodendron micans K.Koch under P. hederaceum var. hederaceum. So it is recorded as a synonym only, with no cultivar entry and no description of its look. UF treats the plant as var. oxycardium and NC State lists oxycardium as a synonym. The RHS has two pages (species H1A, var. hederaceum H1B) which differ on hardiness. Minimum temperature, soil, fertiliser and pruning conflict between sources. NC State is inconsistent about height (13 feet in the text, 4 inches to 6 feet in its dimensions). The ASPCA's Cordatum entry lists unrelated common names such as 'Fiddle-Leaf' and 'Split Leaf Philodendron'."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Philodendron hederaceum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-heart",
+      "publisher": "University of Florida IFAS",
+      "title": "Heartleaf Philodendron (Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "psu-pothos",
+      "publisher": "Penn State Extension",
+      "title": "Pothos as a Houseplant",
+      "url": "https://extension.psu.edu/pothos-as-a-houseplant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Philodendron hederaceum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276387&isprofile=1&basic=Philodendron%20hederaceum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Philodendron hederaceum (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/514461/philodendron-hederaceum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-var",
+      "publisher": "Royal Horticultural Society",
+      "title": "Philodendron hederaceum var. hederaceum, ivy-leaved philodendron (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/254662/philodendron-hederaceum-var-hederaceum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Philodendron hederaceum (Jacq.) Schott (wfo-0000268684): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Philodendron%20hederaceum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-micans",
+      "publisher": "World Flora Online",
+      "title": "Philodendron micans K.Koch (wfo-0000268815): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Philodendron%20micans",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Philodendron hederaceum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2871003",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Philodendron hederaceum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2871003/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-heart",
+      "publisher": "ASPCA",
+      "title": "Heartleaf Philodendron (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-cordatum",
+      "publisher": "ASPCA",
+      "title": "Cordatum (Philodendron oxycardium) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cordatum",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

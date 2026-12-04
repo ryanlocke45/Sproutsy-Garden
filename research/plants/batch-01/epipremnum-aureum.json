@@ -103,7 +103,7 @@
     {
       "name": "'Golden'",
       "description": {
-        "text": "Green leaves splashed and streaked with yellow; the form most often sold.",
+        "text": "Green leaves splashed and streaked with yellow.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -140,9 +140,7 @@
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "psu",
-          "mbg",
-          "rhs"
+          "psu"
         ]
       }
     },
@@ -245,12 +243,11 @@
       ]
     },
     "mature_size_indoors": {
-      "text": "As a houseplant it is usually kept at about 6–10 feet (2–3 m) of trailing stem, and it can be cut back to any length. In the wild in the tropics the vine can reach 40 feet (12 m) or more.",
+      "text": "As a houseplant it is usually kept at about 6–10 feet (2–3 m) of trailing stem (Missouri Botanical Garden says 6 to 8 feet, Penn State 8 to 10 feet), and it can be cut back to any length. In the wild in the tropics the vine can reach 40 feet (12 m) or more.",
       "basis": "confirmed",
       "sources": [
         "psu",
-        "mbg",
-        "ncsu"
+        "mbg"
       ]
     },
     "native_range": {
@@ -289,14 +286,12 @@
         }
       },
       {
-        "name": "Satin pothos (Scindapsus)",
-        "id": "scindapsus-pictus",
+        "name": "Scindapsus treubii",
+        "id": null,
         "how_to_tell_apart": {
-          "text": "NC State lists a Scindapsus species as often confused with pothos, but none of the sources used here describes how to tell them apart.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
+          "text": "NC State lists Scindapsus treubii as often confused with pothos, but none of the sources used here describes how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ]
@@ -324,9 +319,9 @@
         16,
         27
       ],
-      "minimum_c": 10,
+      "minimum_c": 16,
       "hardiness": {
-        "text": "The RHS rates pothos H1B: a tender plant that can only go outside in summer, where temperatures stay above about 10–15 °C (50–59 °F).",
+        "text": "The RHS rates pothos H1B: a tender plant that can only go outside in summer, where temperatures stay above about 10–15 °C (50–59 °F). minimum_c does not use this band: it uses the warmer 60 °F (16 °C) lower end of Penn State's range (see conflicts).",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -342,7 +337,7 @@
     },
     "soil": {
       "text": "A well-drained potting mix rich in organic matter. Sources differ on the kind of mix (see conflicts).",
-      "basis": "confirmed",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "psu",
@@ -379,7 +374,7 @@
         ]
       },
       "seasonal_adjustment": {
-        "text": "Water less from autumn to late winter, when growth slows.",
+        "text": "Water less from autumn to late winter.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -422,7 +417,7 @@
       ]
     },
     "repotting": {
-      "text": "Move up to a slightly larger pot in spring when it outgrows its container. To keep a large plant in the same pot, trim some roots, shorten the vines by up to a third and add fresh mix. Water sparingly straight after repotting.",
+      "text": "Penn State says pothos appreciates being potted up every spring into a slightly larger container. A large plant kept in the same pot still benefits from repotting: trim some roots, shorten the vines by up to a third and add fresh mix. Water sparingly straight after repotting.",
       "basis": "single-source",
       "sources": [
         "psu"
@@ -485,7 +480,7 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden both name mealybugs as a pest of pothos. They often arrive on a newly bought plant.",
+          "text": "NC State and Missouri Botanical Garden both name mealybugs as a pest of pothos.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -572,10 +567,9 @@
         "name": "Root rot",
         "signs": {
           "text": "The plant wilts or yellows even in moist mix. The roots are brown to black and soft, and their outer layer slips off.",
-          "basis": "confirmed",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rot",
-            "ncsu"
+            "umd-root-rot"
           ]
         },
         "likely_causes": {
@@ -729,14 +723,18 @@
         "Golden Pothos",
         "Devils Ivy",
         "Ivy Arum",
-        "Taro Vine"
+        "Taro Vine",
+        "Marble Queen (listed as Scindapsus aureus)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
       "horses": "toxic",
       "sources": [
         "aspca",
-        "aspca-devils-ivy"
+        "aspca-devils-ivy",
+        "aspca-ivy-arum",
+        "aspca-taro-vine",
+        "aspca-marble-queen"
       ]
     },
     "toxic_principles": {
@@ -744,20 +742,26 @@
       "basis": "confirmed",
       "sources": [
         "aspca",
+        "aspca-devils-ivy",
+        "aspca-ivy-arum",
+        "aspca-taro-vine",
+        "aspca-marble-queen",
         "ncsu",
         "psu"
       ]
     },
     "clinical_signs": {
-      "text": "Chewing causes intense burning and irritation of the mouth, tongue and lips, heavy drooling, vomiting and difficulty swallowing. NC State rates the poison severity as medium.",
-      "basis": "confirmed",
+      "text": "Chewing causes oral irritation, intense burning and pain of the mouth, tongue and lips, heavy drooling, vomiting (horses do not vomit) and difficulty swallowing, according to the ASPCA entries.",
+      "basis": "single-source",
       "sources": [
         "aspca",
-        "ncsu"
+        "aspca-devils-ivy",
+        "aspca-ivy-arum",
+        "aspca-taro-vine"
       ]
     },
     "people": {
-      "text": "Harmful if eaten, though not considered deadly: it can cause mouth pain and swelling, drooling and stomach upset. The sap can irritate skin and eyes, so wear gloves when cutting it. Keep it away from small children.",
+      "text": "Harmful if eaten, though not considered deadly: it can cause mouth pain and swelling, drooling and stomach upset. NC State rates the poison severity as medium. The sap can irritate skin and eyes, so wear gloves when cutting it.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -832,6 +836,15 @@
         "rhs"
       ],
       "resolution": "The app lists the pests the other sources name. The RHS's 'generally pest-free' is read as meaning pests are uncommon, not absent."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "Penn State advises average room temperatures of 60 to 80 °F (16 to 27 °C), while the RHS hardiness rating H1B implies a minimum of about 10 to 15 °C.",
+      "sources": [
+        "psu",
+        "rhs"
+      ],
+      "resolution": "The app uses the warmer minimum of 16 °C (safety first) and notes the RHS band."
     }
   ],
   "sources": [
@@ -944,20 +957,41 @@
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Epipremnum aureum, GBIF Backbone Taxonomy",
-      "url": "https://www.gbif.org/species/2868323",
+      "url": "https://api.gbif.org/v1/species/2868323",
       "accessed": "2026-12-04"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Epipremnum aureum distribution, World Checklist of Vascular Plants",
-      "url": "https://api.gbif.org/v1/species/2868323/distributions",
+      "url": "https://api.gbif.org/v1/species/2868323/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ivy-arum",
+      "publisher": "ASPCA",
+      "title": "Ivy Arum (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ivy-arum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-taro-vine",
+      "publisher": "ASPCA",
+      "title": "Taro Vine (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/taro-vine",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-marble-queen",
+      "publisher": "ASPCA",
+      "title": "Marble Queen (Scindapsus aureus) (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/marble-queen",
       "accessed": "2026-12-04"
     }
   ],
   "research_confidence": {
-    "level": "high",
-    "reason": "All ten named sources were consulted, except Kew's POWO site; Kew's checklist was used via GBIF instead. The name is verified in WFO and GBIF. Toxicity is from four ASPCA entries and agrees with NC State, Penn State, Missouri Botanical Garden and the RHS. Identification, propagation, pruning and the main problems are confirmed by two or more publishers. Open points: watering (Missouri Botanical Garden disagrees with the other three), feeding frequency, direct sun and pests (RHS) are recorded as conflicts; the temperature range and repotting are single-source; thrips and mite damage are not described."
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Toxicity is from five ASPCA entries (Golden Pothos, Devils Ivy, Ivy Arum, Taro Vine and Marble Queen, filed under the synonym Scindapsus aureus), and agrees with NC State, Penn State, Missouri Botanical Garden and the RHS. Identification, propagation, pruning and the main problems are confirmed by two or more publishers. Open points: light and watering (Missouri Botanical Garden disagrees with the other three), soil, feeding frequency, minimum temperature and pests (RHS) are recorded as conflicts; repotting is single-source; thrips and mite damage are not described. Kew's checklist was used via GBIF rather than Kew's own site."
   },
   "last_verified": "2026-12-04",
   "provenance": {
