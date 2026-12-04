@@ -1,0 +1,42 @@
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { addDays, dayOf, diffDays, today } from '../../src/lib/dates';
+import { ZONES, useZone } from './factories';
+
+describe.each(ZONES)('dates in %s', (zone) => {
+  useZone(zone, { beforeAll, afterAll });
+
+  it('adds days across DST changes', () => {
+    expect(addDays('2027-03-13', 1)).toBe('2027-03-14');
+    expect(addDays('2027-03-14', 1)).toBe('2027-03-15');
+    expect(addDays('2027-11-06', 1)).toBe('2027-11-07');
+    expect(addDays('2027-04-04', 1)).toBe('2027-04-05');
+    expect(addDays('2027-09-25', 1)).toBe('2027-09-26');
+  });
+  it('adds across month, year and leap boundaries, and negative n', () => {
+    expect(addDays('2026-12-31', 1)).toBe('2027-01-01');
+    expect(addDays('2028-02-28', 1)).toBe('2028-02-29');
+    expect(addDays('2028-02-29', 1)).toBe('2028-03-01');
+    expect(addDays('2027-02-28', 1)).toBe('2027-03-01');
+    expect(addDays('2027-01-01', -1)).toBe('2026-12-31');
+    expect(addDays('2026-12-04', 0)).toBe('2026-12-04');
+  });
+  it('diffs days', () => {
+    expect(diffDays('2027-11-06', '2027-11-08')).toBe(2);
+    expect(diffDays('2027-03-13', '2027-03-15')).toBe(2);
+    expect(diffDays('2027-03-15', '2027-03-13')).toBe(-2);
+    expect(diffDays('2026-12-04', '2026-12-04')).toBe(0);
+    expect(diffDays('2027-01-01', '2028-01-01')).toBe(365);
+    expect(diffDays('2028-01-01', '2029-01-01')).toBe(366);
+  });
+  it('today reads the local calendar day', () => {
+    expect(today(new Date(2027, 2, 14, 0, 30))).toBe('2027-03-14');
+    expect(today(new Date(2027, 2, 14, 23, 59))).toBe('2027-03-14');
+    expect(today(new Date(2027, 0, 5, 9))).toBe('2027-01-05');
+    expect(today()).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+  it('dayOf gives the local day of a timestamp', () => {
+    expect(dayOf('2026-12-04T15:00:00')).toBe('2026-12-04');
+    expect(dayOf('2026-12-04T00:10:00')).toBe('2026-12-04');
+    expect(dayOf(new Date(2026, 11, 4, 23, 50).toISOString())).toBe('2026-12-04');
+  });
+});
