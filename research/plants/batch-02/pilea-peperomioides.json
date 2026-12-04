@@ -176,7 +176,7 @@
       ]
     },
     "soil": {
-      "text": "A moist but well-drained mix (NC State); the RHS adds well-drained.",
+      "text": "A well-drained mix (NC State and RHS); NC State adds that it should stay moist.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -244,11 +244,10 @@
       ]
     },
     "repotting": {
-      "text": "Penn State suggests a pot about 5 cm (2 in) larger than the roots; UMD's general steps are to loosen circling roots and water well.",
-      "basis": "confirmed",
+      "text": "Penn State suggests a pot about 5 cm (2 in) larger than the roots.",
+      "basis": "single-source",
       "sources": [
-        "psu-pilea",
-        "umd-repot"
+        "psu-pilea"
       ]
     },
     "propagation": [
@@ -676,13 +675,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-repot",
-      "publisher": "University of Maryland Extension",
-      "title": "Potting and Repotting Indoor Plants",
-      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

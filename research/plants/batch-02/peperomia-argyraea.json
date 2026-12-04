@@ -126,7 +126,7 @@
       ]
     },
     "flowers": {
-      "text": "Tiny greenish-white to cream flowers in slim spikes about 3-4 in long, held on red stalks above the leaves in summer. They are not showy (NC State, Missouri Botanical Garden, RHS).",
+      "text": "Tiny greenish-white to cream flowers in slim spikes (up to 3 in per Missouri Botanical Garden, 2-4 in per NC State), held on red stalks above the leaves in summer. They are not showy (NC State, Missouri Botanical Garden, RHS).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -295,11 +295,10 @@
       ]
     },
     "repotting": {
-      "text": "It thrives slightly pot-bound (NC State). UMD's general steps: go up one pot size and loosen circling roots.",
-      "basis": "confirmed",
+      "text": "It rarely needs repotting because it thrives when pot-bound (NC State).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "umd-repot"
+        "ncsu"
       ]
     },
     "propagation": [
@@ -601,13 +600,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-repot",
-      "publisher": "University of Maryland Extension",
-      "title": "Potting and Repotting Indoor Plants",
-      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

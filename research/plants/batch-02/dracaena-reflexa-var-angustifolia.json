@@ -492,10 +492,11 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State says it is susceptible to leaf spot diseases.",
-          "basis": "single-source",
+          "text": "NC State says it is susceptible to leaf spot diseases, while the RHS says the plant is generally disease-free.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "rhs"
           ]
         },
         "action": {
@@ -676,6 +677,25 @@
         "mbg"
       ],
       "resolution": "All three are reported; none is preferred."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State says the plant is susceptible to leaf spot diseases; the RHS says generally disease-free.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Leaf spot is listed and the RHS view is reported as a disagreement."
+    },
+    {
+      "field": "taxonomy.gbif_key",
+      "description": "Two GBIF keys apply. 10818704 is Dracaena marginata (species; the key in catalogue.json, from the input name) and 5304437 is Dracaena reflexa var. angustifolia (variety; the accepted name here and the source of the Kew distribution rows).",
+      "sources": [
+        "gbif",
+        "gbif-var",
+        "wfo-marginata"
+      ],
+      "resolution": "gbif_key keeps the catalogue key 10818704 while the name and rank follow the WFO ruling (the variety); the variety key is cited as gbif-var."
     },
     {
       "field": "safety.toxic_principles",

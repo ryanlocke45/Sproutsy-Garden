@@ -328,7 +328,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "Cold-tender. NC State says it cannot take cold or drafts and is very frost-sensitive, and both NC State and Missouri Botanical Garden rate it hardy only in USDA zones 10-12. No species source gives an ideal indoor range; UMD's general advice for foliage houseplants is 70-80 F (21-27 C) by day and 60-68 F (16-20 C) at night, while the RHS band H1C implies a floor near 5 C (see conflicts).",
+        "text": "Cold-tender. NC State says it cannot take cold or drafts and is very frost-sensitive, and both NC State and Missouri Botanical Garden rate it hardy only in USDA zones 10-12. No species source gives an ideal indoor range; UMD's general advice for foliage houseplants is 70-80 F (21-27 C) by day and 60-68 F (16-20 C) at night (ranges where such plants grow best, not stated minimums), while the RHS band H1C implies a floor near 5 C (see conflicts).",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -705,7 +705,7 @@
         "ncsu",
         "mbg"
       ],
-      "resolution": "Safety first: the record uses 16 C (60 F), the highest minimum any cited page gives, because a tropical fig is easily chilled; 5 C is the greenhouse-hardiness floor, not a recommended room temperature. UMD's range is general houseplant advice, not specific to this fig."
+      "resolution": "Safety first: the record uses 16 C (60 F), the lower end of the night range UMD says foliage houseplants grow best in (UMD states no minimum), because a tropical fig is easily chilled; 5 C is the greenhouse-hardiness floor, not a recommended room temperature. UMD's range is general houseplant advice, not specific to this fig."
     },
     {
       "field": "growing_conditions.light",

@@ -224,3 +224,17 @@ None. No wrong pet-toxicity value was found, and no advice that could harm a pla
 ## Needs another fix
 
 peperomia-argyraea (N1, N2) and pilea-peperomioides (N4). N3, N5 to N8 are optional tidying: dieffenbachia (N3), ficus-benjamina (N5), REPORT.md (N6) and the other records in N7.
+
+## Fix round 2
+
+Applied 2026-12-04. `validate.py batch-02/*.json`: 10/10 records valid; `copycheck.py`: 0 copied runs at 10 words;
+`copycheck.py --n 7`: 0 at 7 words. REPORT.md counts were recomputed from the JSON.
+
+- **N1 fixed.** peperomia-argyraea `care.repotting` is now single-source (NC State): it rarely needs repotting because it thrives pot-bound. "Go up one pot size" and "slightly" are gone, and the UMD citation was dropped.
+- **N2 fixed.** Flower spikes read "up to 3 in per Missouri Botanical Garden, 2-4 in per NC State". The ranges overlap, so no conflict entry.
+- **N4 fixed.** pilea-peperomioides `care.repotting` is single-source (Penn State, pot about 2 in larger); the UMD steps were dropped. The pilea `soil` claim was restated as the shared fact (well-drained), with NC State's "moist" attributed to NC State.
+- **N3 fixed.** dieffenbachia says seven entries name the enzyme.
+- **N5 fixed.** ficus-benjamina summary and conflict now say 16 C is the low end of UMD's night "grow best" range (60-68 F), that UMD states no minimum, and that the range is not a minimum; kept under the safety-first rule. `ideal_c` [21, 27] is UMD's day range.
+- **N6 fixed.** REPORT.md no longer says the Malaysian Dracaena entry is outside `listed_as`.
+- **N7 fixed.** aspidistra root-rot causes are `conflicting` (MBG root rot vs RHS generally disease-free) with a conflicts entry. The reflexa leaf-spot cause now includes the RHS "generally disease-free" as `conflicting` with an entry. hoya `seasonal_care` is one fact (winter nights to about 10 C, NC State and MBG), and hoya `soil` is the shared fact (well-draining).
+- **N8 fixed.** reflexa has a conflicts entry on `taxonomy.gbif_key` explaining the two GBIF keys (10818704 species key from the catalogue, 5304437 variety key); the key itself is unchanged.

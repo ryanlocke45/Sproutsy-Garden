@@ -528,8 +528,8 @@
           ]
         },
         "likely_causes": {
-          "text": "Missouri Botanical Garden says overwatering may cause root rot; it and the RHS otherwise call the plant largely free of disease.",
-          "basis": "confirmed",
+          "text": "Missouri Botanical Garden says overwatering may cause root rot, while the RHS calls the plant generally disease-free.",
+          "basis": "conflicting",
           "sources": [
             "mbg",
             "rhs"
@@ -621,6 +621,16 @@
         "mbg"
       ],
       "resolution": "The record follows Kew's checklist (Japan) and reports Missouri Botanical Garden's China as a disagreement."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "Missouri Botanical Garden says overwatering may cause root rot; the RHS says the plant is generally disease-free; NC State says no serious pests.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "Root rot is listed as an overwatering risk and the RHS view is reported as a disagreement."
     },
     {
       "field": "growing_conditions.temperature.summary",

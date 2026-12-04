@@ -236,7 +236,7 @@
       ]
     },
     "soil": {
-      "text": "A loose, fast-draining mix (NC State); the RHS says peat-free, loam-based compost.",
+      "text": "A well-draining mix: NC State says loose and fast-draining, and the RHS says peat-free, loam-based compost.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -343,7 +343,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "Bring it indoors when nights drop below about 10 C (50 F) (NC State); do not move the pot once buds appear (Missouri Botanical Garden).",
+      "text": "Winter nights down to about 10 C (50 F) are the limit: NC State says bring it indoors below that, and Missouri Botanical Garden says it tolerates nights to 50 F in winter.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
