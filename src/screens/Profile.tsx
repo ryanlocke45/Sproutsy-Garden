@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ChevronRight, DoorOpen, Eye, EyeOff, KeyRound, Loader2, LogOut, Users, type LucideIcon } from 'lucide-react';
 import { copy } from '@/copy';
 import { useAuth } from '@/lib/auth';
@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase';
 import { passwordProblem } from '@/lib/passwordRules';
 import { hrefFor } from '@/lib/route';
 import { logKind } from '@/lib/safeLog';
-import { unsentBeforeSignOut } from '@/lib/signOutCheck';
+import { staySignedIn } from '@/lib/signOutCheck';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { ConfirmHold } from '@/ui/ConfirmHold';
@@ -105,20 +105,27 @@ function ProfileLink({ route, icon: Icon, title, hint }: { route: 'household' | 
 }
 
 export default function Profile() {
-  const { user, displayName, signOut, pendingChanges } = useAuth();
+  const { user, displayName, signOut, countBeforeSignOut } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
   const [unsent, setUnsent] = useState<number | 'unknown' | null>(null);
+  // Changes are refused from the count until the sign-out or Stay. Leaving the screen meanwhile counts as Stay.
+  const asking = useRef(false);
+  useEffect(() => () => { if (asking.current) staySignedIn(); }, []);
+  const stay = () => { asking.current = false; staySignedIn(); };
 
   const finish = async () => {
+    asking.current = false;
     setUnsent(null);
     setSigningOut(true);
-    try { await signOut(); window.location.hash = hrefFor('home'); } catch (err) { logKind('sign out', err); setSigningOut(false); }
+    try { await signOut(); window.location.hash = hrefFor('home'); } catch (err) { logKind('sign out', err); stay(); setSigningOut(false); }
   };
-  // One send first; if anything is still unsent or held (offline included), ask before wiping this phone.
+  // One send first; if anything is still unsent or held (offline included), ask before wiping this phone. From the
+  // count until the sign-out (or Stay), no change can be saved, so none is wiped uncounted (KI-21).
   const out = async () => {
     setSigningOut(true);
+    asking.current = true;
     // If the changes can't be counted, ask anyway rather than wipe the phone unasked.
-    const n = await unsentBeforeSignOut(pendingChanges);
+    const n = await countBeforeSignOut();
     if (n === 'unknown' || n > 0) { setUnsent(n); setSigningOut(false); return; }
     await finish();
   };
@@ -146,7 +153,7 @@ export default function Profile() {
           title={unsent === 'unknown' ? copy.profile.unsentUnknownTitle : copy.profile.unsentTitle(unsent)}
           body={unsent === 'unknown' ? copy.profile.unsentUnknownBody : copy.profile.unsentBody(unsent)}
           confirmLabel={copy.profile.signOutAnyway} cancelLabel={copy.profile.stay}
-          onConfirm={() => void finish()} onCancel={() => setUnsent(null)}
+          onConfirm={() => void finish()} onCancel={() => { stay(); setUnsent(null); }}
         />
       )}
     </section>

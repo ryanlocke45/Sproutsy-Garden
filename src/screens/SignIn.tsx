@@ -5,9 +5,7 @@ import { supabase, rememberMeDefault, setRememberMe } from '@/lib/supabase';
 import { passwordChecks, passwordProblem } from '@/lib/passwordRules';
 import { logKind } from '@/lib/safeLog';
 import { Button } from '@/ui/Button';
-
-const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink placeholder:text-muted/70';
-const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
+import { INPUT, LABEL } from '@/ui/form';
 
 type Failure = 'wrong' | 'exists' | 'offline' | 'other';
 // Asked to sign up with an email that already has an account, the answer is the same as for a new one:

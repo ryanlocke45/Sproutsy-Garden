@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { createSwitcher, type SwitchDeps } from '../../src/lib/householdSwitch';
-import { forgetAll, stopWrites, wipeGeneration } from '../../src/lib/local/db';
+import { forgetAll, resumeWrites, stopWrites, wipeGeneration } from '../../src/lib/local/db';
 import { WipedError, allEntries, commitChange, type LocalChange, type OutboxOp } from '../../src/lib/local/outbox';
 import type { Category } from '../../src/lib/types';
 
@@ -13,6 +13,7 @@ function fakes(over: Partial<SwitchDeps> = {}) {
   const shown: Shown[] = [];
   const deps: SwitchDeps = {
     stopWrites: () => { log.push('stopWrites'); },
+    resumeWrites: () => { log.push('resumeWrites'); },
     stopSync: async () => { log.push('stop'); await tick(); },
     countUnsent: async () => { log.push('count'); return 0; },
     remember: (id) => { log.push(`remember ${id}`); },
@@ -118,6 +119,40 @@ describe('changes made while a switch is under way (KI-21)', () => {
     // After the wipe, the new household's changes are saved again.
     await commitChange(change, [op], wipeGeneration());
     expect(await allEntries()).toHaveLength(1);
+    await forgetAll();
+  });
+});
+
+describe('a switch whose wipe fails', () => {
+  it('lets changes be saved again (the old garden is still on the phone), and a retry stops them again', async () => {
+    await forgetAll();
+    const room: Category = { id: 'c8', householdId: 'old', name: 'Hall', isOutdoor: false, position: 8 };
+    const save = () => commitChange({ put: [{ table: 'categories', row: room }] }, [], wipeGeneration()).then(() => 'saved', (e: unknown) => e);
+    const s = createSwitcher(); s.setCurrent('old');
+    const failing = fakes({ stopWrites, resumeWrites, wipe: async () => { throw new Error('idb'); } });
+    expect((await s.switchTo('new', failing.deps)).status).toBe('failed');
+    expect(await save()).toBe('saved');
+    const retry = fakes({ stopWrites, resumeWrites, countUnsent: async () => { retry.log.push(`count: ${await save() === 'saved' ? 'open' : 'stopped'}`); return 0; }, wipe: forgetAll });
+    expect((await s.switchTo('new', retry.deps)).status).toBe('switched');
+    expect(retry.log).toContain('count: stopped');
+    await forgetAll();
+  });
+
+  it('superseded by a newer switch, it never reopens the newer one\'s stop', async () => {
+    await forgetAll();
+    const s = createSwitcher(); s.setCurrent('old');
+    let release: () => void = () => undefined;
+    const first = s.switchTo('one', fakes({ stopWrites, resumeWrites, stopSync: () => new Promise<void>((r) => { release = r; }) }).deps);
+    await tick(1);
+    let stoppedDuringSecond = false;
+    const second = s.switchTo('two', fakes({
+      stopWrites, resumeWrites,
+      countUnsent: async () => { release(); await first; stoppedDuringSecond = (await commitChange({}, [], wipeGeneration()).then(() => false, () => true)); return 0; },
+      wipe: forgetAll,
+    }).deps);
+    expect((await first).status).toBe('superseded');
+    expect((await second).status).toBe('switched');
+    expect(stoppedDuringSecond).toBe(true);
     await forgetAll();
   });
 });

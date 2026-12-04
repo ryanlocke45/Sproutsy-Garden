@@ -140,7 +140,6 @@ export const copy = {
     deleteTitle: (name: string) => `Delete ${name}?`,
     deleteEmptyBody: "It has no plants on this phone. Any plants in it, including ones added on another phone, move to the room you choose. This can't be undone.",
     deleteConfirm: 'Delete room',
-    keep: 'Keep',
     moveTitle: (n: number) => (n === 1 ? 'Move its 1 plant to…' : `Move its ${n} plants to…`),
     moveBody: (name: string) => `${name} will be deleted. Its plants, with their photos and watering history, move to the room you choose.`,
     moveTo: 'Move them to',

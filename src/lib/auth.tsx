@@ -4,8 +4,9 @@ import { supabase, signOutThisDevice, resetLink, realRemote } from './supabase';
 import { drainOutbox, startSync } from './local/sync';
 import { createSwitcher, type SwitchResult } from './householdSwitch';
 import { allEntries } from './local/outbox';
+import { countBeforeSignOut } from './signOutCheck';
 import { claimLocalCopy } from './local/owner';
-import { forgetAll, stopWrites } from './local/db';
+import { forgetAll, resumeWrites, stopWrites } from './local/db';
 import { keepOfflineStorage } from './keepStorage';
 import { logKind } from './safeLog';
 import { ownsHousehold } from './household';
@@ -31,7 +32,9 @@ export type Auth = {
   retryHousehold(): void;
   /** Tries one send (waits at most 3 s) and returns how many changes are still unsent or held on this phone. */
   pendingChanges(): Promise<number>;
-  /** Signs out and wipes the phone copy. Callers ask about pendingChanges() first. */
+  /** Sign-out's question: one send, then changes are refused until the sign-out (or staySignedIn), then the count. */
+  countBeforeSignOut(): Promise<number | 'unknown'>;
+  /** Signs out and wipes the phone copy. Callers ask countBeforeSignOut() first. */
   signOut(): Promise<void>;
   /**
    * Moves the app to the household the person is in now (after joining or leaving): `knownId` is the one the server
@@ -191,6 +194,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!uid) return { status: 'failed', lost: 0 };
     const result = await switcher.switchTo(next, {
       stopWrites,
+      resumeWrites,
       stopSync: stopSyncCapped,
       countUnsent: async () => (await allEntries()).length,
       remember: (id) => { writeCached(uid, id); writePending(uid, { id, notify }); },
@@ -294,11 +298,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, [householdId]);
 
-  const pendingChanges = useCallback(async () => {
+  // One send, capped at SIGN_OUT_WAIT_MS so a stalled network can't hang the question.
+  const sendCapped = useCallback(async () => {
     const limit = new Promise<void>((r) => setTimeout(r, SIGN_OUT_WAIT_MS));
     await Promise.race([drainOutbox(realRemote).then(() => undefined, () => undefined), limit]);
-    return (await allEntries()).length;
   }, []);
+  const pendingChanges = useCallback(async () => {
+    await sendCapped();
+    return (await allEntries()).length;
+  }, [sendCapped]);
+  const countBeforeSignOutNow = useCallback(
+    () => countBeforeSignOut(sendCapped, async () => (await allEntries()).length), [sendCapped]);
 
   const refreshHousehold = useCallback(async (knownId?: string) => {
     if (!uid) return 'failed' as const;
@@ -351,9 +361,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const value = useMemo<Auth>(() => ({
     user, householdId, displayName: name,
     loading: !sessionLoaded || (user !== null && !householdLoaded),
-    recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, switchFailed, retryHousehold, pendingChanges, signOut, refreshHousehold,
+    recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, switchFailed, retryHousehold, pendingChanges,
+    countBeforeSignOut: countBeforeSignOutNow, signOut, refreshHousehold,
     recheckHousehold: checkHousehold, householdNotice, dismissHouseholdNotice,
-  }), [user, householdId, name, sessionLoaded, householdLoaded, recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, switchFailed, retryHousehold, pendingChanges, signOut, refreshHousehold, checkHousehold, householdNotice, dismissHouseholdNotice]);
+  }), [user, householdId, name, sessionLoaded, householdLoaded, recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, switchFailed, retryHousehold, pendingChanges, countBeforeSignOutNow, signOut, refreshHousehold, checkHousehold, householdNotice, dismissHouseholdNotice]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

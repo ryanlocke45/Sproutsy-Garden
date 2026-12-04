@@ -1,6 +1,8 @@
 export type SwitchDeps = {
   /** Refuses every change to the phone copy from now until the wipe, so none is saved after the count and lost uncounted. */
   stopWrites(): void;
+  /** Lets changes be saved again: the switch failed before its wipe was done, so the phone copy is still the old one. */
+  resumeWrites(): void;
   /** Stops syncing the old household (waits for a run in progress, but never for long). */
   stopSync(): Promise<void>;
   /** How many changes are still unsent or held on this phone. */
@@ -77,7 +79,9 @@ export function createSwitcher() {
         deps.show({ id: next, loaded: true, failed: false });
         return { status: 'switched', lost };
       } catch {
+        // Superseded: the newer switch or the sign-out owns the write stop now, so it is left as it is.
         if (mine !== epoch) return { status: 'superseded', lost };
+        deps.resumeWrites(); // a failed wipe leaves the old copy whole (one transaction); a failed claim comes after the wipe
         deps.show({ id: null, loaded: true, failed: true });
         return { status: 'failed', lost };
       } finally {

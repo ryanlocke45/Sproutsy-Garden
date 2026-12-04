@@ -270,6 +270,14 @@ test('sign out asks first when changes have not reached the cloud; Stay keeps th
   await expect(dialog).toHaveCount(0);
   await expect(page.getByRole('heading', { name: copy.profile.title })).toBeVisible(); // still signed in
   expect(await outboxCount(page)).toBe(2); // and nothing was lost
+  // From the count until Stay no change could be saved (KI-21); after Stay they can be again.
+  await page.getByRole('link', { name: copy.profile.rooms }).click();
+  const add = page.getByRole('form', { name: copy.categories.addHeading });
+  await add.getByLabel(copy.categories.newNameLabel).fill('Porch');
+  await add.getByRole('button', { name: copy.categories.addButton }).click();
+  await expect(page.getByTestId('rooms-status')).toHaveText(copy.categories.added('Porch'));
+  expect(await outboxCount(page)).toBe(3);
+  await openProfile(page);
 
   await page.getByRole('button', { name: copy.profile.signOut, exact: true }).click();
   await page.getByRole('dialog').getByRole('button', { name: copy.profile.signOutAnyway }).click();

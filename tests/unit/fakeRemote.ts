@@ -1,5 +1,6 @@
 import type { DeleteCategoryResult, Remote, RemoteResult } from '../../src/lib/local/sync';
 import type { Snapshot } from '../../src/lib/local/db';
+import { byCodePoint } from '../../src/lib/gardenActions';
 
 export type SentCall = { kind: string; table?: string; row?: Record<string, unknown>; id?: string; path?: string; from?: string; to?: string };
 
@@ -71,9 +72,8 @@ export class FakeRemote implements Remote {
     const rooms = [...this.rows.categories.values()].filter((c) => c.household_id === householdId);
     if (!rooms.some((c) => c.id === id)) return { ok: true, outcome: { kind: 'already_deleted' } };
     const others = rooms.filter((c) => c.id !== id);
-    const byCodePoint = (a: unknown, b: unknown) => (String(a) < String(b) ? -1 : String(a) > String(b) ? 1 : 0);
     const target = others.find((c) => c.id === moveTo)
-      ?? [...others].sort((a, b) => (a.position as number) - (b.position as number) || byCodePoint(a.name, b.name) || byCodePoint(a.id, b.id))[0];
+      ?? [...others].sort((a, b) => (a.position as number) - (b.position as number) || byCodePoint(String(a.name), String(b.name)) || byCodePoint(String(a.id), String(b.id)))[0];
     if (!target) return { ok: true, outcome: { kind: 'last_category' } };
     let moved = 0;
     for (const p of this.rows.plants.values()) {

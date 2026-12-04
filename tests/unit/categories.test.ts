@@ -196,6 +196,16 @@ describe('deleteCategory (Review Focus 4: plants are moved, never deleted)', () 
     for (const s of [phoneB, after]) for (const p of s.plants) expect(s.categories.some((c) => c.id === p.categoryId)).toBe(true);
   });
 
+  it('when the chosen room is gone, a tie for the first remaining room is broken in code-point order, as the database does', async () => {
+    // U+FF5E sorts before U+1F331 by code point, but after it by UTF-16 unit (the emoji starts with 0xD83C).
+    await seed([cat('c1', '\u{1F331} Sun room', 0), cat('c5', '\uFF5E Nook', 0), cat('c2', 'Kitchen', 1), cat('c3', 'Bedroom', 2)],
+      [plant({ id: 'p1', categoryId: 'c2' }), plant({ id: 'p2', categoryId: 'c2' })]);
+    remote.rows.categories.delete('c3'); // another phone already deleted Bedroom
+    await actions().deleteCategory('c2', 'c3');
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
+    expect(serverPlants()).toEqual({ p1: 'c5', p2: 'c5' });
+  });
+
   it('the last room is never deleted on the server either: the phone gets it back, with its plants', async () => {
     // This phone still shows Kitchen and Living Room; another phone already deleted every room but Kitchen.
     await seed([cat('c1', 'Living Room', 0), cat('c2', 'Kitchen', 1)], [plant({ id: 'p1', categoryId: 'c2' })]);

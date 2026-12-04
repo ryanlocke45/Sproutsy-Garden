@@ -7,10 +7,8 @@ import { passwordProblem } from '@/lib/passwordRules';
 import { hrefFor } from '@/lib/route';
 import { logKind } from '@/lib/safeLog';
 import { Button } from '@/ui/Button';
+import { INPUT, LABEL } from '@/ui/form';
 import { PasswordRules } from './SignIn';
-
-const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
-const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
 
 /** Shown after a password-reset link: the person is signed in by the link only to choose a new password. */
 export default function SetNewPassword() {

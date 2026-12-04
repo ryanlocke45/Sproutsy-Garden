@@ -71,8 +71,10 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
   - `meta`.
 
   `forgetAll()` wipes it all on sign-out and on a household switch. A wipe "generation" counter stops any sync still
-  running from writing back afterwards. A household switch first calls `stopWrites()`: from then until its wipe, every
-  change is refused, so nothing is saved after the switch has counted the unsent changes (KI-21).
+  running from writing back afterwards. A household switch, and sign-out after its one send, first call `stopWrites()`:
+  from then until the wipe, every change is refused, so nothing is saved after the unsent changes were counted (KI-21).
+  The wipe reopens writes; so does `resumeWrites()` when the person stays signed in or a switch fails (the old copy is
+  then still whole, because the wipe is one transaction).
   `meta` also holds the room notices (`notices.ts`): what the person is told when a room delete sent from this phone
   didn't go as they chose. They are shown at the top of every screen until closed, and wiped with the rest.
 - **`outbox.ts`:** every change is written locally first, then queued. Each user action is queued in one transaction,

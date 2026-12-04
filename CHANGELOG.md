@@ -58,3 +58,6 @@ and a date.
   - Ties in house order depended on the phone's language; now a fixed order, as in the database.
   - The offline note is announced by screen readers (an always-present status), and focus returns to the room name after
     a failed add.
+- Sign-out and household switches (Task 8 review, fix round 2):
+  - A change saved while sign-out was counting unsent changes could be wiped without being counted.
+  - After a household switch whose wipe failed, every change was refused until the app was reloaded.

@@ -29,6 +29,15 @@ export function stopWrites(): void {
   writesStopped = true;
 }
 
+/**
+ * Lets changes be saved again without a wipe: the person chose to stay signed in, or a switch's wipe failed and the
+ * phone copy is still the old household's. The generation stays bumped, so work that started before the stop still
+ * can't write back.
+ */
+export function resumeWrites(): void {
+  writesStopped = false;
+}
+
 function open(): Promise<IDBDatabase> {
   opened ??= new Promise((resolve, reject) => {
     const req = indexedDB.open(DB_NAME, VERSION);
