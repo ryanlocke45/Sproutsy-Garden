@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { blobGet, blobPut, forgetAll } from '../../src/lib/local/db';
-import { discardHeld, dropOpsFor, enqueue, heldEntries, retryHeld } from '../../src/lib/local/outbox';
+import { allEntries, discardHeld, dropOpsFor, enqueue, heldEntries, retryHeld } from '../../src/lib/local/outbox';
 import { drainOutbox } from '../../src/lib/local/sync';
 import { FakeRemote } from './fakeRemote';
 
@@ -52,16 +52,20 @@ describe('outbox drain', () => {
     expect(last.held).toBe(1);
     const held = await heldEntries();
     expect(held[0].attempts).toBe(5);
-    // a later edit of the same plant, and an event of another row, are queued behind it
+    // a later edit of the same plant, a watering of it, and an event of another plant are queued behind it
     await enqueue([
       { kind: 'upsert', table: 'plants', row: { id: 'p1', household_id: 'h1', notes: 'later' } },
-      { kind: 'upsert', table: 'care_events', row: ev('e1') },
+      { kind: 'upsert', table: 'care_events', row: ev('e1', 'p2') },
+      { kind: 'upsert', table: 'care_events', row: ev('e2', 'p1') },
     ]);
     remote.mode = 'ok';
     remote.calls = [];
     const out = await drainOutbox(remote);
     expect(out).toEqual({ sent: 1, held: 1 });
-    expect(remote.calls.map((c) => c.table)).toEqual(['care_events']);
+    // Only the other plant's event goes: p1's edit waits behind it, and so does p1's watering (KI-5: the database would
+    // refuse it while p1 isn't there), without using its attempts.
+    expect(remote.calls.map((c) => c.row?.id)).toEqual(['e1']);
+    expect((await allEntries()).find((e) => e.rowId === 'e2')?.attempts).toBe(0);
   });
 
   it('retryHeld gives one more try; discardHeld removes only that entry', async () => {

@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from 'react';
 
 type Variant = 'primary' | 'ghost' | 'soft' | 'text' | 'danger';
 
@@ -12,10 +12,13 @@ const VARIANT: Record<Variant, string> = {
 
 type Props = ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant; block?: boolean; icon?: ReactNode };
 
-export function Button({ variant = 'primary', block = false, icon, className = '', children, type = 'button', ...rest }: Props) {
+export const Button = forwardRef<HTMLButtonElement, Props>(function Button(
+  { variant = 'primary', block = false, icon, className = '', children, type = 'button', ...rest }, ref,
+) {
   const size = block ? 'h-[54px] w-full text-body' : 'h-11 px-[18px] text-small';
   return (
     <button
+      ref={ref}
       type={type}
       className={`inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-pill font-semibold transition-colors disabled:cursor-not-allowed ${size} ${VARIANT[variant]} ${className}`}
       {...rest}
@@ -24,4 +27,4 @@ export function Button({ variant = 'primary', block = false, icon, className = '
       {children}
     </button>
   );
-}
+});

@@ -85,7 +85,13 @@ function camelRow<T>(row: Record<string, unknown>): T {
 export const realRemote: Remote = {
   async upsert(table, row) {
     const { error } = await supabase.from(table).upsert(row, { onConflict: 'id' });
-    return classify(error);
+    const r = classify(error);
+    // A plant whose room no longer exists: the category trigger (category_not_in_household) or the foreign key, both
+    // 23503 (KI-19: the drain moves it to a remaining room).
+    if (!r.ok && !r.offline && table === 'plants' && error?.code === '23503' && /category/i.test(error.message ?? '')) {
+      return { ok: false, offline: false, refusal: 'room_missing' };
+    }
+    return r;
   },
   async update(table, id, householdId, patch) {
     const { error } = await supabase.from(table).update(patch).eq('id', id).eq('household_id', householdId);
@@ -122,6 +128,11 @@ export const realRemote: Remote = {
   async download(path) {
     const { data, error } = await supabase.storage.from(PHOTO_BUCKET).download(path);
     return error ? null : data;
+  },
+  async categories(householdId) {
+    const { data, error } = await supabase.from('categories').select('id, name, position').eq('household_id', householdId);
+    if (error) return classify(error) as { ok: false; offline: boolean };
+    return { ok: true, rooms: (data ?? []) as { id: string; name: string; position: number }[] };
   },
   async snapshot(householdId) {
     const out: Record<string, unknown[]> = {};

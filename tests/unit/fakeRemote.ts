@@ -1,4 +1,5 @@
 import type { DeleteCategoryResult, Remote, RemoteResult } from '../../src/lib/local/sync';
+import type { RoomsResult } from '../../src/lib/local/rehome';
 import type { Snapshot } from '../../src/lib/local/db';
 import { byCodePoint } from '../../src/lib/gardenActions';
 
@@ -16,6 +17,8 @@ export class FakeRemote implements Remote {
   snapshotData: Snapshot | null = null;
   /** Rows whose upserts and deletes are refused (a change the server keeps refusing). */
   refuseIds = new Set<string>();
+  /** Storage paths whose uploads are refused. */
+  refusePaths = new Set<string>();
   /**
    * Behaves like the database's foreign key and category trigger: a category with plants can't be deleted, and a plant
    * can't be put in a category that doesn't exist. Off by default (most tests don't seed categories).
@@ -23,6 +26,8 @@ export class FakeRemote implements Remote {
   foreignKeys = false;
   /** The caller's household, as my_household_id() answers it (delete_category checks it). */
   myHousehold = 'h1';
+  /** Reading the rooms (categories) fails as if offline, while everything else answers. */
+  offlineRoomsRead = false;
 
   private result(): RemoteResult {
     if (this.mode === 'offline') return { ok: false, offline: true };
@@ -36,7 +41,8 @@ export class FakeRemote implements Remote {
     const id = (row as { id: string }).id;
     if (r.ok && this.refuseIds.has(id)) return this.refused;
     const merged = { ...this.rows[table].get(id), ...row } as Record<string, unknown>;
-    if (r.ok && this.foreignKeys && table === 'plants' && !this.rows.categories.has(merged.category_id as string)) return this.refused;
+    // As the database's category trigger: 23503, which the real remote reports as room_missing (KI-19).
+    if (r.ok && this.foreignKeys && table === 'plants' && !this.rows.categories.has(merged.category_id as string)) return { ok: false, offline: false, refusal: 'room_missing' } as const;
     if (r.ok && this.foreignKeys && table === 'categories' && (merged.name === undefined || merged.household_id === undefined)) return this.refused; // NOT NULL on insert
     if (r.ok) this.rows[table].set(id, merged);
     return r;
@@ -84,7 +90,7 @@ export class FakeRemote implements Remote {
   }
   async upload(path: string, blob: Blob) {
     this.calls.push({ kind: 'upload', path });
-    const r = this.result();
+    const r = this.refusePaths.has(path) ? this.refused : this.result();
     if (r.ok) this.objects.set(path, blob);
     return r;
   }
@@ -95,6 +101,13 @@ export class FakeRemote implements Remote {
     return r;
   }
   async download(path: string) { return this.objects.get(path) ?? null; }
+  async categories(householdId: string): Promise<RoomsResult> {
+    this.calls.push({ kind: 'categories' });
+    if (this.mode === 'offline' || this.offlineRoomsRead) return { ok: false, offline: true };
+    if (this.mode === 'refuse') return { ok: false, offline: false };
+    const rooms = [...this.rows.categories.values()].filter((c) => c.household_id === householdId);
+    return { ok: true, rooms: rooms.map((c) => ({ id: c.id as string, name: c.name as string, position: c.position as number })) };
+  }
   /** The rows set in `snapshotData`, else the household's rows as stored here (as the real snapshot reads them). */
   async snapshot(householdId: string): Promise<Snapshot> {
     if (this.snapshotData) return this.snapshotData;

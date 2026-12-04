@@ -29,9 +29,16 @@ function rowIdOf(op: OutboxOp): string | null {
   return null;
 }
 
-/** Rows whose queued changes must be sent before this op (it waits, without using attempts, while one is held). */
+/**
+ * Rows whose queued changes must be sent before this op (it waits, without using attempts, while one is held or was
+ * just refused). A room delete waits for the plants it moved and the room they go to. A photo row or a watering waits
+ * for its plant: the database refuses it until the plant is there, and the plant's photo uploads are keyed by the
+ * plant too (the storage rule needs the plant row first), so it also waits for those (KI-5).
+ */
 export function waitsFor(op: OutboxOp): string[] {
-  return op.kind === 'delete_category' ? op.after : [];
+  if (op.kind === 'delete_category') return op.after;
+  if (op.kind === 'upsert' && (op.table === 'plant_photos' || op.table === 'care_events') && typeof op.row.plant_id === 'string') return [op.row.plant_id];
+  return [];
 }
 
 /** Queues ops in one transaction, in order. */
@@ -51,6 +58,8 @@ export class WipedError extends Error {
 export type LocalChange = {
   put?: { table: RowTable; row: { id: string; householdId: string } }[];
   remove?: { table: RowTable; id: string }[];
+  /** Photo images kept on the phone (photo_blobs, by storage path), written with the rows that name them. */
+  blobs?: { path: string; blob: Blob }[];
 };
 
 /**
@@ -60,6 +69,7 @@ export type LocalChange = {
  */
 export async function commitChange(change: LocalChange, ops: OutboxOp[], generation: number): Promise<void> {
   const tables = new Set<string>([...(change.put ?? []).map((p) => p.table), ...(change.remove ?? []).map((r) => r.table)]);
+  if (change.blobs?.length) tables.add('photo_blobs');
   await inTx([...tables, 'outbox'], (tx) => {
     // forgetAll bumps the generation before it opens its transaction, which covers every store: it either ran already
     // (and the check fails) or runs after this one commits (and wipes it). A household switch stops writes before it
@@ -67,6 +77,7 @@ export async function commitChange(change: LocalChange, ops: OutboxOp[], generat
     if (generation !== wipeGeneration() || !writesOpen()) throw new WipedError();
     for (const p of change.put ?? []) tx.objectStore(p.table).put(p.row);
     for (const r of change.remove ?? []) tx.objectStore(r.table).delete(r.id);
+    for (const b of change.blobs ?? []) tx.objectStore('photo_blobs').put(b.blob, b.path);
     const outbox = tx.objectStore('outbox');
     for (const op of ops) outbox.add({ op, attempts: 0, held: false, rowId: rowIdOf(op) });
   });

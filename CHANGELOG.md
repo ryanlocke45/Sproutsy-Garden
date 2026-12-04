@@ -36,6 +36,18 @@ and a date.
   which moves every plant still in it (including ones this phone hasn't seen) and deletes it in one step; if the chosen
   room was deleted on another phone meanwhile, the plants go to the first remaining room and the person is told where
   (a notice at the top of the screen). The last room is never deleted on the server either.
+- Add plant (Task 9): search 184 houseplants by common, scientific or other name (case and accents ignored), browse
+  them by kind, or use the typed text as a custom name; then a photo (camera or library), the room (the one used last
+  is chosen) and Save. "More details" holds a nickname, when it was acquired (day, month or year), when it was last
+  watered, how often to check (1 to 365 days) and notes. Everything works offline: the plant and its photo show at
+  once and are sent when back online. A refused value keeps the form as typed and puts focus on the field to fix.
+- The camera: a full-screen view of the back camera with a shutter, a flash switch when the camera has a torch, and
+  Choose from library. If the camera is refused or missing it says so, and the library still works. The camera is let
+  go when it closes and while the app is in the background.
+- Photos are made upright and resized on the phone (2000 px, with a 480 px thumbnail); the original's EXIF data,
+  including any location, isn't kept.
+- Default pictures for each kind of plant (awaiting the owner's approval, Q6), shown offline.
+- Plants are shown by nickname, else species, else custom name (the Calendar too).
 - Permanent project standards and documentation:
   - `CLAUDE.md`;
   - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;
@@ -61,3 +73,7 @@ and a date.
 - Sign-out and household switches (Task 8 review, fix round 2):
   - A change saved while sign-out was counting unsent changes could be wiped without being counted.
   - After a household switch whose wipe failed, every change was refused until the app was reloaded.
+- Sync (Task 9):
+  - A photo row or a watering could be sent ahead of its plant or its file, use up its attempts and be held (KI-5).
+  - A plant added offline to a room deleted on another phone meanwhile was held; it now goes to the first remaining
+    room and the person is told where (KI-19).

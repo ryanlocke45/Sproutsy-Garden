@@ -1,8 +1,11 @@
 import { localAll, wipeGeneration } from './local/db';
 import { WipedError, commitChange, type LocalChange, type OutboxOp } from './local/outbox';
 import { logKind } from './safeLog';
+import { today as todayOf } from './dates';
+import { preparePhoto as realPreparePhoto, type PreparedPhoto } from './photos';
+import { speciesById } from '@/data/species';
 import { copy } from '@/copy';
-import type { Category, Day, Plant, Precision } from './types';
+import type { CareEvent, Category, Day, Plant, PlantPhoto, Precision } from './types';
 
 // What the garden's screens can change, and how (the phone copy and the outbox). Apart from React so it can be tested;
 // GardenProvider (garden.tsx) makes one for the household shown.
@@ -12,7 +15,8 @@ export type NewPlantInput = {
   customSpecies: string | null;
   nickname?: string;
   categoryId: string;
-  photo?: File;
+  /** From the camera or the library; prepared (upright, scaled, JPEG) before it is stored. */
+  photo?: Blob;
   acquiredOn?: Day;
   acquiredPrecision?: Precision;
   lastWateredOn?: Day;
@@ -75,20 +79,75 @@ export function categoryNameProblem(name: string, categories: Category[], except
   return categories.some((c) => c.id !== exceptId && nameKey(c.name) === key) ? 'duplicate' : null;
 }
 
+// ---- plants ----
+
+/** The database's limits (supabase/migrations/20261205000200_garden.sql), counted as it counts characters. */
+export const PLANT_LIMITS = { customSpecies: 80, nickname: 60, notes: 2000, everyMin: 1, everyMax: 365 } as const;
+export const DEFAULT_WATER_EVERY = 7;
+export type PlantErrorKind =
+  | 'no_name' | 'name_long' | 'nickname_long' | 'notes_long' | 'frequency' | 'acquired_date' | 'watered_date' | 'room' | 'photo'
+  | 'no_household' | 'wiped';
+
+export class PlantError extends Error {
+  constructor(readonly kind: PlantErrorKind) { super(kind); this.name = 'PlantError'; }
+}
+
+const chars = (s: string) => [...s].length;
+
+/** A real calendar day written YYYY-MM-DD (2026-02-30 is not one). */
+export function isDay(d: string): boolean {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d);
+  if (!m) return false;
+  const t = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+  return t.getUTCFullYear() === +m[1] && t.getUTCMonth() === +m[2] - 1 && t.getUTCDate() === +m[3];
+}
+
+/** An approximate acquisition date is stored as the start of its month or year (R4). */
+export function periodStart(d: Day, precision: Precision): Day {
+  return precision === 'year' ? `${d.slice(0, 4)}-01-01` : precision === 'month' ? `${d.slice(0, 7)}-01` : d;
+}
+
+/** The new plant's own fields, checked and tidied (names trimmed, dates as stored), or the first problem. */
+export function checkNewPlant(input: NewPlantInput, today: Day): Pick<Plant,
+  'speciesId' | 'customSpecies' | 'nickname' | 'acquiredOn' | 'acquiredPrecision' | 'waterEveryDays' | 'notes'> {
+  const speciesId = input.speciesId !== null && speciesById(input.speciesId) ? input.speciesId : null;
+  const custom = speciesId ? null : input.customSpecies?.trim() || null;
+  if (!speciesId && !custom) throw new PlantError('no_name');
+  if (custom && chars(custom) > PLANT_LIMITS.customSpecies) throw new PlantError('name_long');
+  const nickname = input.nickname?.trim() || null;
+  if (nickname && chars(nickname) > PLANT_LIMITS.nickname) throw new PlantError('nickname_long');
+  const notes = input.notes?.trim() ?? '';
+  if (chars(notes) > PLANT_LIMITS.notes) throw new PlantError('notes_long');
+  const every = input.waterEveryDays ?? DEFAULT_WATER_EVERY;
+  if (!Number.isInteger(every) || every < PLANT_LIMITS.everyMin || every > PLANT_LIMITS.everyMax) throw new PlantError('frequency');
+  const precision = input.acquiredPrecision ?? 'day';
+  const acquired = input.acquiredOn ?? today;
+  if (!isDay(acquired) || periodStart(acquired, precision) > today) throw new PlantError('acquired_date');
+  if (input.lastWateredOn !== undefined && (!isDay(input.lastWateredOn) || input.lastWateredOn > today)) throw new PlantError('watered_date');
+  return {
+    speciesId, customSpecies: custom, nickname, acquiredOn: periodStart(acquired, precision), acquiredPrecision: precision,
+    waterEveryDays: every, notes,
+  };
+}
+
 /**
- * The actions that are built so far (Task 8: categories); the rest stay stubs until their tasks. Each one reads the
+ * The actions that are built so far (Task 8: categories, Task 9: addPlant); the rest stay stubs until their tasks. Each one reads the
  * phone copy, then writes it and queues its ops in one transaction, then asks for a send (`drain`). A wipe (household
  * switch or sign-out) while it runs makes it fail with 'wiped' and leaves nothing behind.
  * A change to an existing row is an `update` op with only the fields that changed: two phones changing different
  * things about one row don't undo each other, and a row another member deleted is not brought back. (A partial upsert
  * can't do this: Postgres checks NOT NULL and CHECK on the row it would insert even when the id exists.)
  */
-export function createGardenActions(householdId: string | null, drain: () => Promise<unknown>): GardenActions {
-  const commit = async (change: LocalChange, ops: OutboxOp[], generation: number) => {
+export function createGardenActions(
+  householdId: string | null, drain: () => Promise<unknown>,
+  deps: { userId?: string | null; preparePhoto?: (file: Blob) => Promise<PreparedPhoto> } = {},
+): GardenActions {
+  const prepare = deps.preparePhoto ?? realPreparePhoto;
+  const commit = async (change: LocalChange, ops: OutboxOp[], generation: number, wiped: () => Error = () => new CategoryError('wiped')) => {
     try {
       await commitChange(change, ops, generation);
     } catch (e) {
-      if (e instanceof WipedError) throw new CategoryError('wiped');
+      if (e instanceof WipedError) throw wiped();
       throw e;
     }
     void drain().catch((e: unknown) => logKind('garden: send', e));
@@ -104,6 +163,62 @@ export function createGardenActions(householdId: string | null, drain: () => Pro
 
   return {
     ...stubActions,
+
+    async addPlant(input) {
+      if (!householdId) throw new PlantError('no_household');
+      const hid = householdId;
+      const day = todayOf();
+      const plant = checkNewPlant(input, day); // refused here, before anything is read or written
+      const generation = wipeGeneration();
+      const { categories } = await localAll(hid);
+      if (!categories.some((c) => c.id === input.categoryId)) throw new PlantError('room');
+      let photo: PreparedPhoto | null = null;
+      if (input.photo) {
+        try { photo = await prepare(input.photo); } catch { throw new PlantError('photo'); }
+      }
+
+      const now = new Date().toISOString();
+      const id = crypto.randomUUID();
+      const photoId = photo ? crypto.randomUUID() : null;
+      const row: Plant = {
+        id, householdId: hid, categoryId: input.categoryId, ...plant, snoozedUntil: null, coverPhotoId: photoId,
+        archivedAt: null, createdBy: deps.userId ?? '', createdAt: now, updatedAt: now,
+      };
+      const put: NonNullable<LocalChange['put']> = [{ table: 'plants', row }];
+      const blobs: NonNullable<LocalChange['blobs']> = [];
+      // In this order (spec §5.6). The storage rule needs the plant on the server first: the uploads are keyed by the
+      // plant (the plant's folder), and the photo row and the watering wait for it (waitsFor), whatever the queue order.
+      const ops: OutboxOp[] = [{
+        kind: 'upsert', table: 'plants',
+        row: {
+          id, household_id: hid, category_id: row.categoryId, species_id: row.speciesId, custom_species: row.customSpecies,
+          nickname: row.nickname, acquired_on: row.acquiredOn, acquired_precision: row.acquiredPrecision,
+          water_every_days: row.waterEveryDays, notes: row.notes, cover_photo_id: photoId,
+        },
+      }];
+      if (photo && photoId) {
+        const path = `${id}/${photoId}.jpg`;
+        const thumbPath = `${id}/${photoId}_thumb.jpg`;
+        const photoRow: PlantPhoto = { id: photoId, householdId: hid, plantId: id, path, thumbPath, takenAt: now, caption: null, createdBy: row.createdBy, createdAt: now };
+        put.push({ table: 'plant_photos', row: photoRow });
+        blobs.push({ path: thumbPath, blob: photo.thumb }, { path, blob: photo.full });
+        ops.push(
+          { kind: 'upload', path: thumbPath },
+          { kind: 'upload', path },
+          { kind: 'upsert', table: 'plant_photos', row: { id: photoId, household_id: hid, plant_id: id, path, thumb_path: thumbPath, taken_at: now, caption: null } },
+        );
+      }
+      if (input.lastWateredOn !== undefined) {
+        const event: CareEvent = {
+          id: crypto.randomUUID(), householdId: hid, plantId: id, kind: 'watered', occurredOn: input.lastWateredOn, note: null,
+          createdBy: row.createdBy, createdAt: now,
+        };
+        put.push({ table: 'care_events', row: event });
+        ops.push({ kind: 'upsert', table: 'care_events', row: { id: event.id, household_id: hid, plant_id: id, kind: 'watered', occurred_on: event.occurredOn, note: null } });
+      }
+      await commit({ put, blobs }, ops, generation, () => new PlantError('wiped'));
+      return id;
+    },
 
     async addCategory(name, isOutdoor) {
       const { hid, generation, categories } = await read();

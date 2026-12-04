@@ -53,13 +53,14 @@ function useToday(): Day {
 }
 
 export function GardenProvider({ children }: { children: ReactNode }) {
-  const { householdId } = useAuth();
+  const { householdId, user } = useAuth();
+  const userId = user?.id ?? null;
   const [data, setData] = useState(EMPTY);
   const today = useToday();
   // Offline, the send waits for the phone to come back online (sync listens for that).
   const actions = useMemo(() => createGardenActions(householdId, async () => {
     if (navigator.onLine !== false) await drainOutbox(realRemote);
-  }), [householdId]);
+  }, { userId }), [householdId, userId]);
 
   useEffect(() => {
     if (!householdId) { setData(EMPTY); return; }

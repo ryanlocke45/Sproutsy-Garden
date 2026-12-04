@@ -58,7 +58,10 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
   - Stored in the private bucket `plant-photos` at `{plant_id}/{photo_id}.jpg`, with a thumbnail at
     `{plant_id}/{photo_id}_thumb.jpg`. JPEG only, at most 10 MB.
   - Storage policies allow access only when the folder is a plant of the caller's household.
-  - Photos are resized on the device to 2000 px on the long edge (JPEG quality 0.85), with a 480 px thumbnail.
+  - Photos are made upright (EXIF orientation, `createImageBitmap(..., { imageOrientation: 'from-image' })`) and resized
+    on the device to 2000 px on the long edge (JPEG quality 0.85), with a 480 px thumbnail, never enlarged
+    (`src/lib/photos.ts`, OffscreenCanvas with a `<canvas>` fallback). Nothing else of the original is kept: the EXIF
+    data (location included) is not copied into the JPEGs the app makes.
 - **Deleting an owner:** a household's owner can't be deleted while the household exists (`ON DELETE RESTRICT`). Account
   deletion that hands the garden over arrives in stage 6.
 
@@ -96,6 +99,15 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
     rooms' names (room notices). Nothing is held and no plant is ever shown in a room that doesn't exist.
   - Category changes are scoped to their household (`household_id` in the filter), because a category keeps its id when
     a person joins another household with "bring my plants".
+  - **Adding a plant** (`gardenActions.addPlant`, Task 9): checked first (`checkNewPlant`), then the photo is prepared
+    (`preparePhoto`), then one transaction writes the plant (and the photo row and watering, if any), puts both JPEGs
+    in `photo_blobs` (so the photo shows offline at once), and queues, in this order: the plant upsert, the thumbnail
+    upload, the full upload, the photo row upsert, the watering upsert. A photo row or a watering waits, using no
+    attempts, while its plant's upsert or one of its uploads is held or was just refused (`waitsFor`; uploads are keyed
+    by the plant's folder), so neither runs ahead of the plant or its file (KI-5).
+  - The species list (`src/data/species.ts`, R25) and the nine default pictures (R6, built in as `data:` URLs, R27) are
+    part of the app. The room picked last is remembered on the device per household (`localStorage`,
+    `plant_last_room_{householdId}`: a room id only).
 - **`sync.ts`, sending queued changes (the drain):**
   - Only one drain runs at a time. Entries are sent in order, and each entry is re-read just before it is sent.
   - An **offline** result stops the drain without counting an attempt.
@@ -103,6 +115,11 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
     Later changes to the same row wait behind it, and so does an op that lists that row in `after` (`delete_category`).
   - Upserts use the row's client-made id (`onConflict: 'id'`), so a resend never duplicates anything. A photo upload
     that finds the file already there counts as sent.
+  - **A plant whose room is gone (KI-19, R24):** a plant upsert the database refuses because its room no longer exists
+    (code 23503 naming the category, read by `realRemote.upsert` as `refusal: 'room_missing'`) is moved by
+    `rehome.ts`: the remaining rooms are read (`Remote.categories`), the plant goes to the first in house order (phone
+    copy and queued op, one transaction, refused after a wipe), a room notice names the plant and both rooms, and it is
+    sent again at once without using an attempt. No room is ever made; with none left it is held as usual.
 - **`sync.ts`, fetching the household (the pull):**
   - It replaces the local copy with the server's, fetched 1,000 rows at a time.
   - Rows with unsent changes keep the local version (and so do the rows a queued room delete moved on this phone).

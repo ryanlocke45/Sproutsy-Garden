@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { CalendarDays } from 'lucide-react';
 import { copy } from '@/copy';
+import { displayName } from '@/data/species';
 import { useGarden } from '@/lib/garden';
 import { addDays } from '@/lib/dates';
 import { upcomingChecks } from '@/lib/upcoming';
@@ -40,7 +41,7 @@ export default function Calendar() {
                 <div key={id} className="flex items-center gap-3.5 p-3.5">
                   <PlantImage photo={null} plant={p} size={52} />
                   <div className="min-w-0 flex-1">
-                    <p className="truncate font-display text-name font-medium">{p.nickname ?? p.customSpecies ?? ''}</p>
+                    <p className="truncate font-display text-name font-medium">{displayName(p)}</p>
                     <p className="truncate text-small text-muted">{roomOf.get(p.categoryId) ?? ''}</p>
                   </div>
                   {lateIds.includes(id) && <span className="text-small font-semibold text-attention">{copy.calendar.late}</span>}
