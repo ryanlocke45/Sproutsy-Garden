@@ -1,0 +1,857 @@
+{
+  "schema_version": "1.0",
+  "id": "fittonia-albivenis",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Fittonia albivenis",
+    "authorship": "(Lindl. ex Veitch) Brummitt",
+    "family": "Acanthaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000691246",
+    "gbif_key": 5574508,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Fittonia verschaffeltii",
+        "sources": [
+          "ncsu",
+          "rhs-ver",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Fittonia argyroneura",
+        "sources": [
+          "ncsu",
+          "rhs-arg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Fittonia verschaffeltii var. argyroneura",
+        "sources": [
+          "ncsu",
+          "rhs-arg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Fittonia metallica",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Adelaster albivenis",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Eranthemum rubronervium",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "nerve plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    {
+      "name": "silver nerve",
+      "sources": [
+        "ncsu",
+        "rhs-arg"
+      ]
+    },
+    {
+      "name": "silver fittonia",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    {
+      "name": "silver threads",
+      "sources": [
+        "ncsu",
+        "rhs-arg"
+      ]
+    },
+    {
+      "name": "silver nerve plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "mosaic plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-ver"
+      ]
+    },
+    {
+      "name": "red mosaic plant",
+      "sources": [
+        "mbg-ver"
+      ]
+    },
+    {
+      "name": "jewel plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "painted net-leaf",
+      "sources": [
+        "rhs-ver"
+      ]
+    },
+    {
+      "name": "silver net plant",
+      "sources": [
+        "rhs-arg"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Argyroneura Group",
+      "description": {
+        "text": "Cultivars with white veins on green leaves (MBG); the RHS describes rich green leaves with silvery veins.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs-arg"
+        ]
+      }
+    },
+    {
+      "name": "Verschaffeltii Group",
+      "description": {
+        "text": "Cultivars with red or pink veins (MBG); the RHS describes deep olive-green leaves with pink veins, to about 10 cm long.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs-ver"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A low, creeping evergreen perennial from South American rainforest, grown for oval olive-green leaves netted with white, pink or red veins.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    "growth_habit": {
+      "text": "Creeping and mat-forming, with stems that root where they touch the soil; NC State gives 3 to 8 in tall and 6 to 18 in wide, MBG up to 8 in tall and filling about 1.5 ft, and the RHS up to 15 cm tall.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-ver"
+      ]
+    },
+    "leaves": {
+      "text": "Oval, velvety, opposite leaves of deep olive green with contrasting white, pink or red veins, up to about 4 in (10 cm) long.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-ver"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Creeping stems that root as they go, with shallow roots (NC State, MBG, RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    "flowers": {
+      "text": "Small, creamy white tubular flowers held between overlapping bracts on a short spike; they are not showy and houseplants rarely flower.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Up to about 8 in (20 cm) tall and 1.5 ft (45 cm) wide.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives native rows for Bolivia, northern Brazil, Colombia, Ecuador, Peru and Venezuela. NC State gives Bolivia, northern Brazil, Colombia, Peru and Venezuela, MBG says Colombia and Peru, and the RHS says Peru.",
+      "basis": "conflicting",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Episcia cupreata",
+        "id": "episcia-cupreata",
+        "how_to_tell_apart": {
+          "text": "NC State says Fittonia has non-hairy leaves, which separates it from Episcia and Saintpaulia.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Streptocarpus ionanthus",
+        "id": "streptocarpus-ionanthus",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no way to tell them apart, other than the non-hairy leaves it names against Episcia and Saintpaulia.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Saintpaulia",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says Fittonia has non-hairy leaves, which separates it from Episcia and Saintpaulia.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light or dappled shade; direct sun scorches or shrivels the leaves (NC State, MBG, RHS: indirect light). MBG suggests an east or north window.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "MBG says room temperature should always stay above 55 °F (about 13 °C). The RHS has no figure and rates it H1A (under glass all year, above 15 °C). NC State says average to cool room temperature and gives no figure.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "rhs-arg",
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "USDA zones 11 and 12 (NC State, MBG); RHS band H1A, under glass all year with a minimum above 15 °C in UK conditions.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-arg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "MBG and the RHS (Verschaffeltii Group) say it prefers high humidity, and MBG says withering leaves signal a need for more. NC State says medium humidity, and that the leaves may wither if humidity is too high.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs-ver",
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A moist, well-drained mix: the RHS says moist but well drained with neutral pH, MBG a peaty or soil-based potting mix, and NC State well-drained potting soil.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-arg",
+        "mbg",
+        "ncsu"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "NC State says the roots are shallow, so a small pot suits it. UMD's general guidance: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep it moist but not soaked. The RHS says to water moderately while growing and keep it just moist, and MBG says to water regularly but moderately through the year; NC State says it wilts dramatically if it dries out but recovers after a drink.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs-arg",
+          "mbg",
+          "ncsu"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it barely moist in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-arg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Yellowing leaves and rot (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says the leaves wilt dramatically if the soil gets too dry, and recover after watering.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says a balanced liquid fertiliser once a month while growing.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-arg",
+        "rhs-ver"
+      ]
+    },
+    "pruning": {
+      "text": "Pinch the stem tips to keep the plant bushy and dense (NC State, MBG); MBG says many growers also pinch off the flower buds.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: cover the drainage hole with a shard and do not put gravel in the bottom, trim away dead roots and loosen circling ones, firm the mix gently around the root ball, and water thoroughly afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "By stem cuttings (NC State, MBG); the RHS says to take spring tip cuttings carrying three or four leaf pairs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs-arg"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The RHS says layering in spring or summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-arg"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says to keep it barely moist in winter; MBG says room temperature should stay above 55 °F.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-arg",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State and MBG name mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. NC State and MBG name scale as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "NC State and MBG say spider mites may appear, without describing the signs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Slugs",
+        "signs": {
+          "text": "NC State and MBG list slugs, without describing the signs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-root-rots",
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Grey mould",
+        "signs": {
+          "text": "The RHS says it may be susceptible to grey moulds, without describing the signs.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-arg",
+            "rhs-ver"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for grey mould on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "NC State and MBG say it is susceptible to leaf spots.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for leaf spots on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Shrivelling or withering leaves",
+        "signs": {
+          "text": "NC State says the leaves shrivel and fall in dry air, draughts or direct sun, and wither if humidity is too high. MBG says withering may mean the humidity needs to rise.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Dry air, draughts, direct sun (NC State), too high humidity (NC State) or too low humidity (MBG).",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep it out of draughts and direct sun (NC State). MBG says a humidifier, a wet pebble tray or misting can raise humidity.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "Foliage scorches in direct sun (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Avoid direct sun and give bright indirect light (MBG, NC State).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Bright indirect light, even moisture, shelter from draughts and humidity kept up.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "reasoning": "Assembled from the care points the cited sources give separately."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Nerve Plant (listed as Fittonia verschaffeltii, a synonym)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-nerve"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists the nerve plant (as Fittonia verschaffeltii) as non-toxic to dogs, cats and horses, so it names no toxic principle.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-nerve"
+      ]
+    },
+    "clinical_signs": {
+      "text": "None: the ASPCA lists no signs because it classes the plant as non-toxic to dogs, cats and horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-nerve"
+      ]
+    },
+    "people": {
+      "text": "None of the pages used says whether this plant is harmful to people; the RHS pages do not flag it as potentially harmful, but that is not a safety statement.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's 'Nerve Plant' entry gives the scientific name Fittonia verschaffeltii, which NC State lists as a previous name, the RHS lists as a synonym (Verschaffeltii Group page) and GBIF lists as a synonym of Fittonia albivenis. The ASPCA's 'Mosaic Plant' entry is Bertolonia mosaica, a different plant (also non-toxic), and shares the names 'mosaic plant', 'silver nerve', 'jewel plant', 'nerve plant' and 'silver threads' with this plant.",
+      "sources": [
+        "aspca-nerve",
+        "aspca-mosaic",
+        "ncsu",
+        "rhs-ver",
+        "gbif-syn"
+      ],
+      "resolution": "Match is species (through the synonym). The 'Mosaic Plant' entry is not used. The app should look pet safety up by scientific name, never by 'mosaic plant' or 'silver nerve'."
+    },
+    {
+      "field": "health.disorders[0].likely_causes",
+      "description": "NC State says wither can come from humidity that is too high; MBG says withering suggests humidity should be raised.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both readings are recorded and no cause is chosen."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "MBG and the RHS (Verschaffeltii Group page) say high humidity, and MBG says withering may mean more is needed. NC State says medium humidity, and that the leaves may wither if humidity is too high. The RHS's Argyroneura Group page gives no humidity advice.",
+      "sources": [
+        "mbg",
+        "rhs-ver",
+        "ncsu"
+      ],
+      "resolution": "The record says moderate to high humidity without a figure and shows both views. A conflicting reading of withering leaves is noted."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "MBG says always above 55 °F (about 13 °C); the RHS band H1A means above 15 °C. NC State gives no figure.",
+      "sources": [
+        "mbg",
+        "rhs-arg",
+        "ncsu"
+      ],
+      "resolution": "minimum_c is 15, the RHS's H1A band, which is the highest figure; MBG's is lower (13 °C). The RHS figure is a band for UK conditions and not a measured species minimum."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's list is the longest (Bolivia, northern Brazil, Colombia, Ecuador, Peru, Venezuela); NC State omits Ecuador; MBG says Colombia and Peru; the RHS says Peru.",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs-arg"
+      ],
+      "resolution": "The record gives Kew's list."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The plant is sold as Fittonia verschaffeltii, F. argyroneura and F. albivenis. The RHS keeps the two colour forms as the Argyroneura and Verschaffeltii groups of F. albivenis, and NC State, GBIF and the ASPCA treat the older names as synonyms or earlier names.",
+      "sources": [
+        "rhs-arg",
+        "rhs-ver",
+        "ncsu",
+        "gbif-syn",
+        "aspca-nerve"
+      ],
+      "resolution": "All are recorded as synonyms of Fittonia albivenis."
+    },
+    {
+      "field": "care.watering",
+      "description": "NC State's description gives a fixed watering frequency for this plant. This record does not repeat it because it is a schedule, which the app does not give.",
+      "sources": [
+        "ncsu"
+      ],
+      "resolution": "The record gives the check-before-watering method and the RHS and MBG advice to keep it moist, with no schedule."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. NC State and MBG cover the species and the RHS covers its two groups, so light, soil, water approach, pests and propagation are confirmed by at least two publishers. Humidity conflicts between NC State and MBG/RHS, and the minimum temperature (15 °C, the RHS's H1A band) is a band and not a measured limit, while MBG says 13 °C. The ASPCA lists the plant as non-toxic through the synonym Fittonia verschaffeltii. People's toxicity has no source. UF and Penn State had no usable page. NC State's fixed watering frequency was not used."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Fittonia albivenis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/fittonia-albivenis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Fittonia albivenis (Argyroneura Group) (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=263705&isprofile=1&basic=Fittonia%20albivenis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-ver",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Fittonia albivenis (Verschaffeltii Group) (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=260587&isprofile=1&basic=Fittonia%20albivenis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-arg",
+      "publisher": "Royal Horticultural Society",
+      "title": "Fittonia albivenis Argyroneura Group, nerve plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/84077/fittonia-albivenis-argyroneura-group/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-ver",
+      "publisher": "Royal Horticultural Society",
+      "title": "Fittonia albivenis Verschaffeltii Group, mosaic plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/77753/fittonia-albivenis-verschaffeltii-group/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Fittonia albivenis distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/5574508/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Fittonia albivenis (Lindl. ex Veitch) Brummitt, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5574508",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Fittonia albivenis, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5574508/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-nerve",
+      "publisher": "ASPCA",
+      "title": "Nerve Plant (Fittonia verschaffeltii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nerve-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-mosaic",
+      "publisher": "ASPCA",
+      "title": "Mosaic Plant (Bertolonia mosaica) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mosaic-plant",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

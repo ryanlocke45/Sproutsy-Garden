@@ -1,0 +1,876 @@
+{
+  "schema_version": "1.0",
+  "id": "colocasia-esculenta",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Colocasia esculenta",
+    "authorship": "(L.) Schott",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000917419",
+    "gbif_key": 5330776,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Colocasia antiquorum Schott",
+        "sources": [
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Colocasia formosana",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Alocasia formosana",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Zantedeschia virosa",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Arum esculentum L.",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Caladium esculentum (L.) Vent.",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "taro",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "elephant ears",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "elephant ear",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "dasheen",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "green taro",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "malanga",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "cocoyam",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "eddo",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "wild taro (UF, where it is treated as an invasive plant in Florida)",
+      "sources": [
+        "uf-ee"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Black Coral'",
+      "description": {
+        "text": "Large, fleshy leaves in a deep black-purple.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Black Magic'",
+      "description": {
+        "text": "Unusual purplish-black leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Fontanesia'",
+      "description": {
+        "text": "Glossy purple-black stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Hilo Bay'",
+      "description": {
+        "text": "Leaves in both deep green and a lighter green, on dark purple stalks.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Illustris'",
+      "description": {
+        "text": "Leaves that are almost black or dark purple, with bright green veins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Mojita'",
+      "description": {
+        "text": "Light green leaves flecked with bluish purple.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rhubarb'",
+      "description": {
+        "text": "Pleasant green foliage on red-pink stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "Taro, a tender, clumping perennial of the arum family grown from a corm or tuber, with very large heart- to arrow-shaped leaves with prominent veins; it is a staple food crop in tropical Asia.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clumping and stemless, from a tuber or corm; 3 to 6 ft tall and wide (NC State, MBG), or up to 1.5 m (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Very large heart-shaped to arrow-shaped leaves with prominent veins, up to 2 to 3 ft long (MBG, NC State) or blades of 60 cm (RHS), on long stalks; the stalk joins the blade near its centre (peltate), so the leaves hang down.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Grows from a corm or tuber (NC State, MBG, RHS); the leaf stalks are long, stout and succulent (MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers. When it does, it has a yellowish-white spathe and spadix, often hidden by the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No source used here gives a size for a houseplant; the sizes above are for outdoor plants.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "native_range": {
+      "text": "Tropical eastern Asia (MBG, RHS); NC State says India to southern China and Sumatra, and Kew's checklist (via GBIF) gives native rows from Assam and Nepal through Myanmar and Thailand to southern China, Taiwan, Malaya and Sumatra.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu",
+        "kew"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Alocasia macrorrhizos",
+        "id": "alocasia-macrorrhizos",
+        "how_to_tell_apart": {
+          "text": "MBG says Colocasia leaves droop toward the ground, while Alocasia leaves point upward on rigid stems.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Caladium bicolor",
+        "id": "caladium-bicolor",
+        "how_to_tell_apart": {
+          "text": "No source used here compares the two plants, though NC State and the ASPCA list 'Caladium' among the common names of Colocasia esculenta.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Part shade or filtered light (NC State text, MBG, RHS); NC State and MBG also allow full sun, and MBG appreciates afternoon shade in hot summers. The RHS cultivation text says bright, filtered light under glass.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "The RHS says it needs a minimum of 21 °C to stay evergreen; this is a condition for keeping its leaves, not a survival limit. MBG says tubers kept dry over winter should not go below 45 °F (about 7 °C). The RHS band is H1B (roughly 10 to 15 °C minimum), and NC State and MBG give USDA zones 8 to 11 and 8 to 10.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs",
+          "mbg",
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 21,
+      "hardiness": {
+        "text": "USDA zones 8 to 11 (NC State) or 8 to 10 (MBG); RHS band H1B, under glass or outdoors in summer only.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "The RHS says to keep it in high humidity under glass.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "Fertile, humus-rich soil that stays moist; MBG says medium to wet and NC State moist to occasionally wet. The RHS says peat-free potting compost and lists its moisture as poorly drained, while NC State lists good drainage. The RHS gives acid or neutral pH.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the soil moist and do not let it dry out while growing (NC State, MBG); the RHS says to water freely.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it just moist in winter, and to keep dormant tubers dry and frost-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or death of the plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Regular feeding while it is growing: MBG says it appreciates regular fertilising during the growing season, and the RHS says a balanced liquid feed monthly in growth.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: cover the drainage hole with a shard and do not put gravel in the bottom, trim away dead roots and loosen circling ones, firm the mix gently around the root ball, and water thoroughly afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the clump: NC State says the plant spreads and may be divided like other perennials with storage organs, and the RHS says to divide in winter.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "MBG says tubers grown outdoors in cooler climates are dug up in autumn after the first frost and kept dry and cool, not below 45 °F (about 7 °C), until the following spring. The RHS says dormant tubers are kept dry and frost-free.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites, aphids and whitefly",
+        "signs": {
+          "text": "The RHS lists red spider mite, aphids and whitefly as possible pests under glass. NC State and MBG say there are no serious insect or disease problems. None of the pages describes signs.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. No source used here names mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. No source used here names scale as a pest of this species.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
+          "basis": "conflicting",
+          "sources": [
+            "umd-root-rots",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch and drying",
+        "signs": {
+          "text": "No source used here describes the signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both say the plant must not be left to dry out, and MBG says it needs shelter from strong wind.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep the soil moist and sheltered from wind (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Too much sun",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "No species page says direct sun scorches this plant. UMD's general guidance is that strong sun on shade-adapted plants causes this damage.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of strong direct sun; UMD's general advice is to give shade-loving plants less exposure.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the soil moist, sheltered and warm, and store dormant tubers dry and away from frost.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "reasoning": "Assembled from the care points the cited sources give separately."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Elephant Ears (Colocasia esculenta)",
+        "Malanga (Colocasia esculenta)",
+        "Taro (Colocasia esculenta)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-elephant-ears-col",
+        "aspca-malanga",
+        "aspca-taro-col"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Insoluble calcium oxalates (the ASPCA's three entries); NC State also names calcium oxalate crystals.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-elephant-ears-col",
+        "aspca-malanga",
+        "aspca-taro-col",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA entries: oral irritation, pain and swelling or burning of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing. The 'Elephant Ears' entry also covers horses; the 'Malanga' and 'Taro' entries list dogs and cats only.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-elephant-ears-col",
+        "aspca-malanga",
+        "aspca-taro-col"
+      ]
+    },
+    "people": {
+      "text": "Poisonous to people if eaten raw: NC State rates the severity medium, with pain and swelling of the mouth, tongue and lips, drooling, vomiting and difficulty swallowing, and says all parts are poisonous unless cooked. The RHS says harmful if eaten and a skin and eye irritant, and advises gloves, whereas NC State says it does not cause contact dermatitis. Taro is a food crop (NC State, MBG, RHS say it is a staple or crop in tropical Asia and Hawaii), and NC State and MBG say cooking removes the poison, but this record is not advice to eat it.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "health.diseases[0].signs",
+      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
+      "sources": [
+        "rhs",
+        "umd-root-rots"
+      ],
+      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists Colocasia esculenta under three entries: 'Elephant Ears (Colocasia esculenta)' (dogs, cats, horses), 'Malanga' and 'Taro (Colocasia esculenta)' (dogs and cats only). Its 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' entries are for a different genus, and 'Caladium' and 'Malanga' are given as extra names on the Colocasia entries. The ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, and an 'Alocasia' entry.",
+      "sources": [
+        "aspca-elephant-ears-col",
+        "aspca-malanga",
+        "aspca-taro-col",
+        "aspca-elephant-ears-cal",
+        "aspca-elephant-ear-begonia",
+        "aspca-alocasia"
+      ],
+      "resolution": "Match is species. An animal counts as toxic if any entry says so, so horses are toxic. Because 'elephant ears', 'taro', 'malanga' and 'caladium' name several plants, the app should look up pet safety by the scientific name only; the Caladium hortulanum entries are not used for this plant."
+    },
+    {
+      "field": "common_names",
+      "description": "'Elephant ears' also names Alocasia, Caladium and Xanthosoma (UF), and NC State and the ASPCA list 'Caladium' as a name for Colocasia esculenta, which is a different genus. 'Taro' and 'malanga' are likewise shared. UF says the species is invasive in Florida.",
+      "sources": [
+        "uf-ee",
+        "ncsu",
+        "aspca-malanga"
+      ],
+      "resolution": "'Caladium' is not recorded as a name for this plant. The other shared names are recorded as the sources give them, with this warning."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "USDA zones 8 to 11 (NC State) against 8 to 10 (MBG), and the RHS band H1B rather than a zone.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both zone ranges are shown."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "The RHS says 21 °C is the minimum to stay evergreen. MBG's winter-storage limit for tubers is 45 °F (about 7 °C). The RHS band is H1B (roughly 10 to 15 °C).",
+      "sources": [
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 21, the highest figure, which is the RHS's low end of the range at which the plant stays evergreen. The plant survives lower temperatures as dormant tubers; the app should not present 21 as a survival limit."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text and MBG say part shade or filtered sun but their attribute lists also allow full sun; the RHS gives bright, filtered light.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record says part shade or filtered light, and that full sun is tolerated outdoors where it stays moist."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State lists good drainage with moist or occasionally wet soil; MBG says medium to wet; the RHS lists poorly drained moisture.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All agree it likes constantly moist soil; the record does not give a drainage rating."
+    },
+    {
+      "field": "health.pests[0].signs",
+      "description": "The RHS names red spider mite, aphids and whitefly under glass. NC State and MBG say there are no serious insect or disease problems.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are given; the pests may appear under glass but are not widely reported."
+    },
+    {
+      "field": "safety.people",
+      "description": "NC State says it does not cause contact dermatitis; the RHS says it is a skin and eye irritant. NC State's genus-wide Alocasia page lists contact dermatitis, but Colocasia is a different genus.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record says the sap may irritate skin and eyes and advises gloves, as the safer reading."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. NC State, MBG and the RHS each have a page for the species, so identification, growth, watering approach, feeding and division are confirmed by at least two publishers. Light, minimum temperature (21 °C, the RHS's level to stay evergreen), soil drainage, pests and skin irritation conflict between sources. UF has only a group page. Penn State had no usable page. The ASPCA lists the species directly under three entries, and horses are toxic through one of them. Edibility is reported only as NC State, MBG and the RHS state it, with no advice to eat it."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-alocasia",
+      "publisher": "ASPCA",
+      "title": "Alocasia (Elephant's Ear), Alocasia spp. (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ear-begonia",
+      "publisher": "ASPCA",
+      "title": "Elephant-Ear Begonia (Begonia scharfii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ear-begonia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Colocasia esculenta (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/colocasia-esculenta/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Colocasia esculenta (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276338&isprofile=1&basic=Colocasia%20esculenta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Colocasia esculenta, taro (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/4248/colocasia-esculenta/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-ee",
+      "publisher": "University of Florida IFAS",
+      "title": "Elephant Ears (UF/IFAS Gardening Solutions), a page on Alocasia, Colocasia and Xanthosoma together",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/elephant-ears/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Colocasia esculenta distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/5330776/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Colocasia esculenta (L.) Schott, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5330776",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Colocasia esculenta, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5330776/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ears-col",
+      "publisher": "ASPCA",
+      "title": "Elephant Ears (Colocasia esculenta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ears-colocasia-esculenta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-malanga",
+      "publisher": "ASPCA",
+      "title": "Malanga (Colocasia esculenta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/malanga",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-taro-col",
+      "publisher": "ASPCA",
+      "title": "Taro (Colocasia esculenta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/taro-colocasia-esculenta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ears-cal",
+      "publisher": "ASPCA",
+      "title": "Elephant Ears (Caladium hortulanum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ears-caladium-hortulanum",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,865 @@
+{
+  "schema_version": "1.0",
+  "id": "anthurium-andraeanum",
+  "group": "flowering",
+  "taxonomy": {
+    "scientific_name": "Anthurium andraeanum",
+    "authorship": "Linden ex André",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000221364",
+    "gbif_key": 2872695,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Anthurium andraeanum var. atrosanguineum",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Anthurium venustum",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "flamingo flower",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "flamingo lily",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "tail flower",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "painter's palette",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "laceleaf",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "anthurium",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Acropolis'",
+      "description": {
+        "text": "A large, glossy white spathe with a creamy-white spadix that is pale yellow at the tip.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Baron'",
+      "description": {
+        "text": "Compact, with glossy green leaves and a spathe that is pink in the middle with green edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Cheers'",
+      "description": {
+        "text": "A pink spathe.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Florida'",
+      "description": {
+        "text": "Dark green leaves and a bright red spathe; the spadix turns yellow as it matures.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Midori'",
+      "description": {
+        "text": "A green spathe.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rosee Choco'",
+      "description": {
+        "text": "A deep red spathe.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, clumping tropical perennial of the arum family, grown for long-lasting waxy heart-shaped spathes and glossy dark green leaves; the florist's anthurium. In the wild it grows as an epiphyte.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clump-forming and erect, an epiphyte in nature. NC State gives 1 to 1.5 ft tall and 9 to 12 in wide; MBG says about 16 in (1 to 1.5 ft); the RHS says to 60 cm in its description (max band 10 to 50 cm).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, dark green, heart-shaped leaves on long stalks, up to 8 to 12 in (NC State, MBG) or 30 cm (RHS) long.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Epiphytic roots; NC State's genus page says aerial roots may be present and that short stems develop with age. MBG says sphagnum moss over the surface keeps any roots that appear moist.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-g",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "A flat, waxy, heart-shaped spathe in red, pink, orange, green or white with a straight cream or yellow spadix; the flowers last for weeks and can appear through the year. NC State says up to 4 weeks, and MBG says they flower freely.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 1 to 1.5 ft (30 to 45 cm) tall and 9 to 12 in wide as a houseplant (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Colombia and Ecuador (NC State, MBG's text, RHS, and Kew's checklist via GBIF). MBG's summary line also lists the Venezuelan Antilles and Windward Islands, which NC State describes as introduced.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "kew"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Anthurium clarinervium",
+        "id": "anthurium-clarinervium",
+        "how_to_tell_apart": {
+          "text": "No source used compares the two species.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Anthurium scherzerianum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's genus page says A. andraeanum has a straight spadix, while A. scherzerianum is smaller and its spadix coils like a corkscrew.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-g"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light; direct sun scorches the leaves (NC State, MBG), and MBG says too much shade stops flowering. The RHS says bright, indirect light for indoors.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State prefers 65 to 80 °F (about 18 to 27 °C) and no cold draughts or sudden changes. The RHS says to keep it above 18 °C in winter. MBG gives a minimum of 60 °F (about 16 °C) in winter.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "mbg"
+        ]
+      },
+      "ideal_c": [
+        18,
+        27
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "USDA zones 11 and 12 (NC State, MBG); RHS band H1A, under glass all year with a minimum above 15 °C in UK conditions.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity: NC State gives 60 to 80 per cent, MBG says it prefers high humidity, and the RHS suggests standing the pot on damp pebbles.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "A moist, well-drained, acidic to neutral mix; the RHS gives a 2:1:1 blend of ericaceous peat-free compost, grit and orchid bark, and MBG a well-drained peaty mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "MBG recommends pot shards in the base of the container, while UMD's general repotting guidance says not to put gravel in the bottom and to use the drainage hole with a shard cover and a free-draining mix.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "umd-repotting"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "MBG says consistent moisture all year and never letting the soil dry out. NC State says to water when the top inch of soil feels dry. The RHS says to water freely when growing and sparingly in winter.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "NC State's test is whether the upper inch of soil has dried out.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause root rot, and that yellow leaves can follow overwatering, bad drainage or hunger for nutrients.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "MBG says foliage may scorch in dry or draughty places; NC State's genus page says leaf tips turn brown if humidity is too low.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "ncsu-g"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "NC State recommends a liquid feed weekly in the growing season; the RHS advises feeding with orchid fertiliser fortnightly between spring and autumn.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says pruning is unnecessary apart from cutting off spent leaves or flower stalks at their base.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "Roughly every two to three years, or sooner if root-bound (NC State), or every second year to flush out unused minerals (MBG); NC State says spring is best.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "By division (NC State, RHS in spring or summer).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "By stem cuttings (NC State; the RHS also lists rhizome cuttings and offsets, taken in spring or summer).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed fresh, with warmth of 24 to 27 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "MBG says it needs no winter dormancy and prefers bright indirect light in winter; the RHS says to keep it above 18 °C and water sparingly.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State, MBG and the RHS name mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. NC State, MBG and the RHS name scale as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "NC State and MBG say to watch for spider mites, without describing the signs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids and whitefly",
+        "signs": {
+          "text": "NC State lists aphids and MBG lists whitefly; neither describes the signs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG says insecticides may harm the flowers.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-root-rots",
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "NC State, MBG and the RHS say leaf spot may occur.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "NC State says it occurs when air circulation is poor or the foliage gets wet.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Few or no flowers",
+        "signs": {
+          "text": "NC State says too little light or nutrient shortage can reduce flowering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much shade (MBG) or too little light or nutrients (NC State).",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Give brighter, indirect light (MBG, NC State).",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "MBG says foliage may scorch in dry or draughty places; NC State says direct sun can scorch the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun, dry air or draughts (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Give indirect light and avoid cold draughts (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Bright indirect light, steady warmth, high humidity and water only as the compost starts to dry.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "reasoning": "Assembled from the care points the cited sources give separately."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Flamingo Flower (listed as Anthurium scherzeranum, a different species)",
+        "Oilcloth Flower (same)",
+        "Painter's Pallette (same)",
+        "Pigtail Plant (same)",
+        "Tail Flower (same)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming Anthurium andraeanum or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. NC State names calcium oxalate crystals for this plant.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA's entries for A. scherzeranum: oral irritation, pain and swelling or burning of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail"
+      ]
+    },
+    "people": {
+      "text": "Poisonous to people if chewed or eaten, and the sap irritates skin and eyes. NC State rates severity low and lists drooling, oral pain, swelling of the mouth, lips and tongue, difficulty swallowing, reduced appetite and vomiting; the RHS says harmful if eaten and a skin and eye irritant, and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Anthurium andraeanum or for Anthurium as a genus. It lists the related Anthurium scherzeranum under five entries: 'Flamingo Flower' (dogs, cats and horses), and 'Oilcloth Flower', 'Painter's Pallette', 'Pigtail Plant' and 'Tail Flower' (dogs and cats). The ASPCA name 'Flamingo Flower' and the names 'Tail Flower' and 'Painter's Palette' are also common names of A. andraeanum itself (NC State, RHS, MBG).",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "Match is related-species; toxic findings carry over for safety, and horses are toxic through the 'Flamingo Flower' entry. The app must say the ASPCA lists the related species A. scherzeranum, not this plant by name, and should look pet safety up by scientific name."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State prefers 65 to 80 °F (about 18 to 27 °C); the RHS says keep above 18 °C in winter; MBG gives a minimum of 60 °F (about 16 °C) in winter.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 18, the highest figure (RHS and the low end of NC State's range). MBG's 16 °C is lower. 18 is a recommended low end rather than a lethal limit."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "MBG says the soil must never dry out. NC State says to water when the top inch is dry. The RHS says to water freely when growing, sparingly in winter.",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record gives no schedule. All three agree on regular moisture, no waterlogging, and less in winter."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "NC State recommends weekly liquid feed in the growing season; the RHS advises feeding with orchid fertiliser fortnightly between spring and autumn.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are given as the sources' advice; UMD's general guidance is lighter feeding."
+    },
+    {
+      "field": "growing_conditions.container_and_drainage",
+      "description": "MBG advises putting pot shards in the base of the container; UMD's general houseplant guidance says not to fill the bottom of the pot with gravel.",
+      "sources": [
+        "mbg",
+        "umd-repotting"
+      ],
+      "resolution": "The record flags the disagreement and recommends the free-draining mix both agree on."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "MBG's summary lists the Venezuelan Antilles and Windward Islands as native, while its text, NC State, the RHS and Kew give Colombia and Ecuador; NC State calls the islands introduced.",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "rhs",
+        "kew"
+      ],
+      "resolution": "Native range is Colombia and Ecuador."
+    },
+    {
+      "field": "common_names",
+      "description": "'Flamingo flower', 'flamingo lily' and 'tail flower' are used for other anthuriums too, including A. scherzerianum, which the ASPCA lists. NC State's genus page notes that A. andraeanum is the florist's anthurium.",
+      "sources": [
+        "ncsu-g",
+        "aspca-flamingo",
+        "aspca-tail"
+      ],
+      "resolution": "Names are recorded as the sources give them; the app should not match pet safety on the common name."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. NC State, MBG and the RHS each cover the species, so light, humidity, soil, repotting and size are confirmed by at least two publishers; UF has only a genus-level page, used for no fact here. Temperature minimum (18 °C), watering approach, feeding interval and drainage advice conflict between sources. The ASPCA has no entry for the species or genus, so the pet findings come from five entries for the related A. scherzeranum (toxic to dogs and cats, and horses via one entry). Penn State had no usable page."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Anthurium andraeanum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-g",
+      "publisher": "NC State Extension",
+      "title": "Anthurium, genus page (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/anthurium/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Anthurium andraeanum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276219&isprofile=1&basic=Anthurium%20andraeanum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Anthurium andraeanum, flamingo flower (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/1349/anthurium-andraeanum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Anthurium andraeanum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2872695/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Anthurium andraeanum Linden ex André, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2872695",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Anthurium andraeanum, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2872695/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Anthurium andraeanum, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2872695/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-flamingo",
+      "publisher": "ASPCA",
+      "title": "Flamingo Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-oilcloth",
+      "publisher": "ASPCA",
+      "title": "Oilcloth Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oilcloth-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-painters",
+      "publisher": "ASPCA",
+      "title": "Painter's Pallette (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/painters-pallette",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pigtail",
+      "publisher": "ASPCA",
+      "title": "Pigtail Plant (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pigtail-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-tail",
+      "publisher": "ASPCA",
+      "title": "Tail Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tail-flower",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

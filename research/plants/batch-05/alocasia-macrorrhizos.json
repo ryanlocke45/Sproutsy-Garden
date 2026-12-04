@@ -1,0 +1,745 @@
+{
+  "schema_version": "1.0",
+  "id": "alocasia-macrorrhizos",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Alocasia macrorrhizos",
+    "authorship": "(L.) G.Don",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000949409",
+    "gbif_key": 5329904,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Alocasia macrorrhiza (L.) Schott",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Colocasia macrorrhizos (L.) Schott",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Arum macrorrhizon L.",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Alocasia indica (Lour.) Spach, a name the RHS says is misapplied to this plant",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "giant taro",
+      "sources": [
+        "rhs",
+        "mbg",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "giant elephant's ear",
+      "sources": [
+        "rhs",
+        "mbg"
+      ]
+    },
+    {
+      "name": "upright elephant ears",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "cunjevoi",
+      "sources": [
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "ape",
+      "sources": [
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "giant alocasia",
+      "sources": [
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "taro (RHS, a name shared with other plants)",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Borneo Giant'",
+      "description": {
+        "text": "Up to 15 ft tall, upright and clumping, with large, bright green, rippled leaves about 3 ft long and 4 ft wide (NC State genus page).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-g"
+        ]
+      }
+    },
+    {
+      "name": "'Metallica'",
+      "description": {
+        "text": "Reaches about 8 ft, with big shiny heart-shaped leaves in a silvery green shade, veined in purple (NC State genus page).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-g"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A very large tropical perennial of rainforest understorey, grown for huge glossy upright leaves; upright leaves distinguish it from Colocasia, whose leaves hang. The RHS and MBG describe it as widely grown as a food crop in the tropics.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "An evergreen rhizomatous perennial that stands upright; MBG says the stout trunk-like stem becomes woody with age.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Thick, heart-shaped, wavy-edged green leaves with prominent veins on rigid stalks; MBG gives blades up to 3 to 6 ft long and 3 to 4 ft wide, and the RHS up to 1.2 m long on stalks to 1.2 m.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Stout upright stem that becomes woody with age, up to about 6 ft tall (MBG), from a rhizome.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Greenish spathe and spadix, not showy; the RHS says a pale green flower may appear in summer and MBG says flowering is intermittent through the year.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No source gives an indoor size. MBG says 12 to 15 ft tall and 6 to 8 ft wide in good conditions outdoors; the RHS gives 1.5 to 2.5 m tall and wide. NC State's Alocasia page says a potted plant typically does not reach full height.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu-g"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives native rows for the Bismarck Archipelago, Borneo, Maluku, New Guinea, the Philippines, Queensland, the Solomon Islands and Sulawesi; the RHS says central Malesia to north-east Australia. MBG says it is unclear where the plant originally grew, because it has naturalised widely.",
+      "basis": "conflicting",
+      "sources": [
+        "kew",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Colocasia esculenta",
+        "id": "colocasia-esculenta",
+        "how_to_tell_apart": {
+          "text": "MBG says Alocasia leaves point upward on rigid stems, while Colocasia leaves droop and point toward the ground.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Alocasia × mortfontanensis",
+        "id": "alocasia-mortfontanensis",
+        "how_to_tell_apart": {
+          "text": "No source used compares the two plants.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Part shade or bright filtered light; the leaves often scorch in full sun, and MBG says the stalks weaken in too much shade. The RHS says bright, indirect light indoors.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "MBG says to overwinter plants in a cool but sunny, humid spot around 60 to 65 °F (about 16 to 18 °C). The RHS says to keep it above 15 °C and rates it H1A (under glass all year, above 15 °C).",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 9 to 11 (MBG); RHS band H1A, under glass all year with a minimum above 15 °C in UK conditions.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity: MBG says plants grown indoors need it, and the RHS suggests standing the pot on damp pebbles in a tray.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "Rich, moist soil that is still well drained; the RHS suggests a houseplant compost without peat, gritted for drainage, and MBG says organically rich soil.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Regular, generous watering while it is growing, then much less in winter. MBG says plants like moist to wet soil and need regular watering; the RHS says to water freely when growing and to cut back to a minimum in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Less water in winter: MBG says to reduce watering, and the RHS says to reduce it to a minimum.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State's genus page says root rot and leaf spots can follow overwatering, and that yellowing leaves can come from too much water, too little, or poor light.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-g"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Feed regularly while growing; the RHS says a general liquid fertiliser every 2 to 3 weeks from spring to autumn.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS gives no pruning advice for this species.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: cover the drainage hole with a shard and do not put gravel in the bottom, trim away dead roots and loosen circling ones, firm the mix gently around the root ball, and water thoroughly afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "MBG says the reddish seeds form on the spadix; the RHS says to sow the seed as soon as it is ripe, at 23 °C.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS says to divide the rhizomes in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "MBG says plants kept outdoors in summer come inside before the first autumn frost, to a sunny, humid but cool place around 60 to 65 °F, with less watering.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "MBG says to watch for spider mites and the RHS says glasshouse red spider mite may occur. Neither describes the signs.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. MBG and the RHS name mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. MBG names scale as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "MBG says to watch for aphids but does not describe the signs.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
+          "basis": "conflicting",
+          "sources": [
+            "umd-root-rots",
+            "ncsu-g",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch from full sun",
+        "signs": {
+          "text": "MBG says the leaves tend to scorch in full sun.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Full sun on a plant of the forest understorey (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Give part shade or filtered light (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Weak leaf stalks",
+        "signs": {
+          "text": "MBG says the stalks weaken and cannot hold the leaves up in too much shade.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much shade (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it into brighter, filtered light (MBG, RHS).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Wind damage",
+        "signs": {
+          "text": "MBG says strong wind can seriously damage the huge leaves; this concerns plants grown outdoors.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Exposure to strong wind (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Grow it in a sheltered place (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Bright but filtered light, a sheltered warm position, high humidity and moderate watering.",
+      "basis": "estimated",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "reasoning": "Assembled from the care points the cited sources give separately."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Alocasia (Elephant's Ear) (listed as Alocasia spp., the genus)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-alocasia"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. MBG also names calcium oxalates for this species.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-alocasia",
+        "mbg"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA's Alocasia entry: oral irritation, pain and swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-alocasia"
+      ]
+    },
+    "people": {
+      "text": "Harmful to people if eaten, and the sap can irritate skin and eyes: the RHS says toxic if eaten and a skin and eye irritant, and advises gloves. NC State's genus page rates Alocasia poison severity medium and lists painful irritation of the mouth and throat, nausea, vomiting and diarrhoea. The RHS and MBG also say this species is grown as a food crop in the tropics but is unsafe to eat uncooked, because the raw plant contains calcium oxalates. This record gives no advice on eating it.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "ncsu-g",
+        "mbg"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "health.diseases[0].signs",
+      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
+      "sources": [
+        "rhs",
+        "umd-root-rots",
+        "ncsu-g"
+      ],
+      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry naming Alocasia macrorrhizos. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear' and 'taro' are shared with Colocasia, Caladium and Xanthosoma, and the ASPCA has an 'Elephant-Ear Begonia' entry for a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together.",
+      "sources": [
+        "aspca-alocasia",
+        "aspca-elephant-ear-begonia",
+        "uf-ee"
+      ],
+      "resolution": "Match is genus; the toxic findings carry over for safety. The app should look pet safety up by the scientific name and never by 'elephant ear' or 'taro'."
+    },
+    {
+      "field": "common_names",
+      "description": "'Giant elephant's ear' and 'taro' (RHS) are also used for other plants: Colocasia esculenta is taro, and UF treats Alocasia, Colocasia and Xanthosoma as the elephant ears.",
+      "sources": [
+        "rhs",
+        "uf-ee",
+        "mbg"
+      ],
+      "resolution": "The names are recorded as given by the sources for this species, with the note that they are shared. The app should not match on them alone."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "MBG's overwintering range is 60 to 65 °F (about 16 to 18 °C); the RHS says keep above 15 °C.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the higher figure (the low end of MBG's range). The RHS gives 15."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "MBG gives 12 to 15 ft tall and 6 to 8 ft wide; the RHS gives 1.5 to 2.5 m (about 5 to 8 ft) tall and wide. NC State's genus page gives leaf blades of 3 to 6 ft long for this species and says potted plants usually stay smaller.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu-g"
+      ],
+      "resolution": "The sources are shown as given. The app should say it is a very large plant and not promise a size."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) lists native rows for central Malesia to Queensland. MBG says the original native region is unclear.",
+      "sources": [
+        "kew",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record gives Kew's rows and flags MBG's doubt."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. MBG and the RHS cover the species directly, so light, humidity, soil, watering approach, feeding and hardiness are confirmed by two publishers. NC State has no species page, only an entry on its Alocasia genus page, and the genus page is used only where labelled. UF has no species page, and Penn State had no usable page. Size and native range conflict, and the minimum temperature (16 °C) is the low end of MBG's overwintering range, against the RHS's 15 °C. The ASPCA has no entry for the species, so the pet findings come from its Alocasia genus entry (toxic to dogs, cats and horses). Edibility is reported only as MBG and the RHS state it."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-alocasia",
+      "publisher": "ASPCA",
+      "title": "Alocasia (Elephant's Ear), Alocasia spp. (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ear-begonia",
+      "publisher": "ASPCA",
+      "title": "Elephant-Ear Begonia (Begonia scharfii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ear-begonia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-g",
+      "publisher": "NC State Extension",
+      "title": "Alocasia, genus page with entries for A. macrorrhizos and A. zebrina (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/alocasia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Alocasia macrorrhizos (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276573&isprofile=1&basic=Alocasia%20macrorrhizos",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Alocasia macrorrhizos, giant taro (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/197177/alocasia-macrorrhizos/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-ee",
+      "publisher": "University of Florida IFAS",
+      "title": "Elephant Ears (UF/IFAS Gardening Solutions), a page on Alocasia, Colocasia and Xanthosoma together",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/elephant-ears/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Alocasia macrorrhizos distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/5329904/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Alocasia macrorrhizos (L.) G.Don (wfo-0000949409): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Alocasia%20macrorrhizos",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Alocasia macrorrhizos, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5329904",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Alocasia macrorrhizos, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5329904/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Alocasia macrorrhizos, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5329904/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "id": "ctenanthe-burle-marxii",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Ctenanthe burle-marxii",
+    "authorship": "H.Kenn.",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000365199",
+    "gbif_key": 2762406,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Calathea stromata",
+        "sources": [
+          "rhs-cten"
+        ]
+      },
+      {
+        "name": "Ctenanthe burle-marxii var. obscura",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Fishbone prayer plant",
+      "sources": [
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "var. obscura 'Purple Tiger'",
+      "description": {
+        "text": "The RHS lists this name under the species as a variety-level cultivar entry but gives no description of it; its name status is shown as accepted.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-cten-pt"
+        ]
+      }
+    },
+    {
+      "name": "'Amagris'",
+      "description": {
+        "text": "The RHS lists this name under this species and also under Ctenanthe oppenheimiana. It gives no description and shows the name status as unresolved.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-cten-am"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tender evergreen perennial for glasshouses and houseplant use, with leaves patterned in a dark green fishbone design on a pale green ground and purple underneath.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "growth_habit": {
+      "text": "Bushy and evergreen. The RHS gives a maximum height of 0.5 to 1 m (about 60 cm in its description) with a spread of up to 0.5 m, and says it takes 5 to 10 years to reach that size.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "leaves": {
+      "text": "Oblong to ovate leaves of pale green banded with dark green in a fishbone pattern, with a purple underside.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Stems are softly hairy and green washed with purple.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "flowers": {
+      "text": "Small clusters of white flowers that can appear off and on all year at the tips of long stems.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No source gives an indoor size. The RHS gives about 60 cm tall for a glasshouse plant (band 0.5 to 1 m), with a narrow spread (band up to 0.5 m).",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "native_range": {
+      "text": "Brazil. Kew's checklist (via GBIF) gives south-eastern Brazil.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-cten",
+        "kew"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "The RHS says to grow it indoors in bright, indirect light. Its position field says partial shade, west- or east-facing, sheltered.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "The RHS gives no temperature figure beyond its hardiness band H1B (can be grown outside in summer, minimum about 10 to 15 °C) and says to keep it draught-free at a constant temperature. UMD's general guidance for foliage houseplants is 70 to 80 °F by day and 60 to 68 °F (about 16 to 20 °C) at night.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs-cten",
+          "umd-temperature"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "The RHS rates it H1B, meaning it may stand outdoors in summer, with a minimum of roughly 10 to 15 °C. The RHS band is for UK growing conditions.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-cten"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "The RHS says to provide high humidity, for example with the pot on a tray of moist gravel.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "soil": {
+      "text": "The RHS recommends a loam-based compost without peat, moist yet well drained, and lists acid, neutral and alkaline pH as acceptable.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "The RHS says to water freely and to keep the compost moist, including in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-cten"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep the compost moist in winter, with a draught-free spot and a constant temperature. It gives no instruction to water less.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-cten"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or death of the plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a monthly feed with a balanced liquid plant food during the growing months, spring through summer.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "The RHS says to repot every year, in late spring or early summer.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to propagate by seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-cten"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS says to divide in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-cten"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "In winter the RHS says to keep the compost moist, avoid draughts and hold the temperature steady.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. The RHS names mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. No source used here names scale as a pest of this species.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
+          "basis": "conflicting",
+          "sources": [
+            "umd-root-rots",
+            "rhs-cten"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Too much sun",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Strong sun on a plant that does best in shade. The RHS recommends bright, indirect light for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of strong direct sun; UMD's general advice is to give shade-loving plants less exposure.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Water by checking the mix rather than by the calendar, keep it out of strong direct sun and draughts.",
+      "basis": "estimated",
+      "sources": [
+        "rhs-cten",
+        "umd-watering"
+      ],
+      "reasoning": "Assembled from the RHS's advice (bright indirect light, draught-free, constant temperature) and UMD's general watering guidance."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Ctenanthe or for this plant under any name searched. It does list calathea and maranta entries (family Marantaceae) as non-toxic, but those are different genera and are not applied here. No toxic principle is given by any source used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No source used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "The RHS page has no toxicity line and no other source used covers this plant, so whether it is harmful to people is unknown.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "health.diseases[0].signs",
+      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
+      "sources": [
+        "rhs-cten",
+        "umd-root-rots"
+      ],
+      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
+    },
+    {
+      "field": "common_names",
+      "description": "The catalogue's common name for this plant is 'never-never plant'. NC State and the RHS give that name for Ctenanthe oppenheimiana (the RHS for its 'Tricolor' form), a different species. GBIF (Catalogue of Life) gives 'fishbone prayer plant' for C. burle-marxii.",
+      "sources": [
+        "ncsu-opp",
+        "rhs-opp-tri",
+        "gbif-vern"
+      ],
+      "resolution": "'Never-never plant' is not recorded as a name for this species, because no source used gives it for this species. The app should not treat that name as identifying this plant, and should not take any fact from a C. oppenheimiana page."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "The RHS gives only a hardiness band (H1B, minimum about 10 to 15 °C) and no species temperature. UMD's general range for foliage houseplants has night temperatures of 60 to 68 °F (about 16 to 20 °C).",
+      "sources": [
+        "rhs-cten",
+        "umd-temperature"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range, as the highest figure any cited source gives. It is a general guidance figure, not a measured limit for this species, and the app should present it as general guidance."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "GBIF lists Ctenanthe burle-marxii var. obscura as a synonym of the species. The RHS lists 'var. obscura Purple Tiger' as its own accepted entry and 'Amagris' under both C. burle-marxii and C. oppenheimiana.",
+      "sources": [
+        "gbif-syn",
+        "rhs-cten-pt",
+        "rhs-cten-am"
+      ],
+      "resolution": "The variety is recorded as a synonym (GBIF) and the RHS cultivar entries are listed with their status. A botanist should check where 'Amagris' belongs."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF. The only page about this species is the RHS profile; NC State and Missouri Botanical Garden have none, and Penn State and UF have none. Almost every care claim is single-source (RHS), so identification, light, humidity, soil, feeding, repotting and propagation each rest on one publisher, and the water checks, signs and pest advice are UMD's general houseplant pages, not species advice. Minimum temperature has no species source: the RHS gives a hardiness band only, so the figure is UMD's general range. The ASPCA has no entry for the genus or the species, so pet safety is not listed (not the same as safe), and human toxicity has no source. The catalogue's common name 'never-never plant' belongs to a different species and is not recorded. Cultivar names have no descriptions. Not for use in the app until improved."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temperature",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-cten",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ctenanthe burle-marxii (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/5026/ctenanthe-burle-marxii/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-cten-pt",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ctenanthe burle-marxii var. obscura 'Purple Tiger' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/183287/ctenanthe-burle-marxii-var-obscura-purple-tiger/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-cten-am",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ctenanthe burle-marxii 'Amagris' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/524089/ctenanthe-burle-marxii-amagris/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-opp-tri",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ctenanthe oppenheimiana 'Tricolor', never-never plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/30926/ctenanthe-oppenheimiana-tricolor/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-opp",
+      "publisher": "NC State Extension",
+      "title": "Ctenanthe oppenheimiana (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ctenanthe-oppenheimiana/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ctenanthe burle-marxii distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2762406/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ctenanthe burle-marxii H.Kenn. (wfo-0000365199): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ctenanthe%20burle-marxii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ctenanthe burle-marxii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2762406",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Ctenanthe burle-marxii, vernacular names (Catalogue of Life, via GBIF)",
+      "url": "https://api.gbif.org/v1/species/2762406/vernacularNames?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Ctenanthe burle-marxii, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2762406/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

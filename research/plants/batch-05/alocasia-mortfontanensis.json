@@ -1,0 +1,702 @@
+{
+  "schema_version": "1.0",
+  "id": "alocasia-mortfontanensis",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Alocasia × mortfontanensis",
+    "authorship": "André",
+    "family": "Araceae",
+    "rank": "hybrid",
+    "wfo_id": "wfo-0000949596",
+    "gbif_key": 5532250,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Alocasia × amazonica",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Alocasia amazonica",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Alocasia lowii var. grandis x A. sanderiana (a GBIF-listed hybrid formula)",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "African mask",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Amazon elephant's ear",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Amazonian elephant's ear plant",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Amazonica",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Amazonica alocasia",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Polly'",
+      "description": {
+        "text": "A compact form up to about 2 ft tall with large dark green leaves and silvery-green veins; the RHS gives 10 to 50 cm in height and spread, purple leaf undersides and occasional yellow spathe flowers, and lists 'Alocasia Polly' as a synonym.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs-polly"
+        ]
+      }
+    },
+    {
+      "name": "'Bambino'",
+      "description": {
+        "text": "A dwarf form with glossy, arrowhead-shaped dark green leaves and bold light green or white veins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Ivory Coast'",
+      "description": {
+        "text": "Deep green, arrowhead-like leaves veined in silvery green, with stems that blush light pink in maturity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A garden hybrid alocasia with arrowhead-shaped dark green leaves and prominent silver to lime-white veins, grown as a houseplant. NC State says it was bred in France from A. longiloba and A. sanderi.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "growth_habit": {
+      "text": "An evergreen clumping perennial growing from rhizomes. NC State gives 1 to 4 ft tall and 1 to 2 ft wide; the RHS says up to 1.5 m tall and 1 to 1.5 m wide, reached in 5 to 10 years.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Large, smooth, thick, arrowhead-shaped leaves with wavy edges, dark green with silvery veins and purple undersides; the RHS gives up to 60 cm long.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous (RHS, NC State); NC State says new plants come as offsets from the base.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Small cream-white spadix inside a light green spathe, rarely produced on houseplants; the RHS says its 'Polly' form occasionally gives yellow spathe flowers.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs-polly"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No source gives an indoor size. NC State gives 1 to 4 ft tall and 1 to 2 ft wide; the RHS gives up to 1.5 m for the species and 10 to 50 cm for 'Polly'.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "rhs-polly"
+      ]
+    },
+    "native_range": {
+      "text": "It is a garden hybrid, so it has no native range, and no source used gives one. NC State says it was bred and described in France (Mortefontaine).",
+      "basis": "unknown",
+      "sources": []
+    },
+    "look_alikes": [
+      {
+        "name": "Alocasia macrorrhizos",
+        "id": "alocasia-macrorrhizos",
+        "how_to_tell_apart": {
+          "text": "No source used compares the two plants.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Alocasia zebrina",
+        "id": "alocasia-zebrina",
+        "how_to_tell_apart": {
+          "text": "No source used compares the two plants.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light (NC State, RHS); direct sun can scorch the leaves (NC State). NC State's attribute list also allows 2 to 6 hours of direct sun, and the RHS gives partial shade facing west or east.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says the air should not drop below 60 °F (about 16 °C). The RHS says to keep it above 15 °C in winter and rates it H1A (under glass all year, above 15 °C).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 10 to 12 (NC State); RHS band H1A, which is under glass all year with a minimum above 15 °C in UK conditions.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity: NC State says it prefers it, and the RHS suggests setting the pot above damp pebbles or gravel in a tray.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "Moist but well-drained loam; the RHS adds a peat-free houseplant compost with horticultural grit. Both give acid or neutral pH.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the soil moist while the plant is growing and cut watering back in winter; the RHS says to water freely when growing and reduce it to a minimum in winter, and NC State says to reduce watering when overwintering.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Much less water in winter (RHS: reduce to a minimum; NC State: reduce when it is brought in for the winter).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State links too much water to rot of the roots and bacterial rot of the stem.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a general-purpose liquid feed at intervals of two to three weeks between spring and autumn.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: cover the drainage hole with a shard and do not put gravel in the bottom, trim away dead roots and loosen circling ones, firm the mix gently around the root ball, and water thoroughly afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide offsets from the base, according to NC State; the RHS says division in spring or summer.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed as soon as it is ripe, at 23 °C (73 °F).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says stem cuttings in spring (softwood cuttings for 'Polly').",
+          "basis": "single-source",
+          "sources": [
+            "rhs",
+            "rhs-polly"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says to bring the plant indoors before the first autumn frost if it has been outside, and to reduce watering for the winter.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "NC State says to monitor for spider mites and the RHS says glasshouse red spider mite may occur. Neither describes the signs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State and the RHS name mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "NC State says to monitor for aphids but does not describe the signs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
+          "basis": "conflicting",
+          "sources": [
+            "umd-root-rots",
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Bacterial stem rot",
+        "signs": {
+          "text": "NC State says overwatering can cause bacterial stem rot, without describing it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch from direct sun",
+        "signs": {
+          "text": "NC State says direct sunlight can scorch the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun on a plant that wants bright, indirect light (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Give bright, indirect light rather than direct sun (NC State, RHS).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Bright indirect light, high humidity, a warm room and moderate watering.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "reasoning": "Assembled from the care points the cited sources give separately."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Alocasia (Elephant's Ear) (listed as Alocasia spp., the genus)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-alocasia"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming this hybrid; its genus entry Alocasia spp. names insoluble calcium oxalates.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-alocasia"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA's Alocasia entry: oral irritation, pain and swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-alocasia"
+      ]
+    },
+    "people": {
+      "text": "Poisonous to people. NC State rates the poison severity medium: ingestion can cause pain in the mouth, lips, tongue and throat, difficulty speaking, nausea, vomiting, diarrhoea and delirium, and the sap can irritate the skin and injure the eyes; people with gout, kidney stones, arthritis or rheumatism are told to be especially careful. The RHS says toxic if eaten and a skin and eye irritant, and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "health.diseases[0].signs",
+      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
+      "sources": [
+        "rhs",
+        "umd-root-rots",
+        "ncsu"
+      ],
+      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "The plant is sold as 'Alocasia amazonica'. GBIF accepts Alocasia ×mortfontanensis André and lists ×amazonica as its synonym. NC State titles its page A. x mortfontanensis ('previously known as A. x amazonica'). The RHS accepts Alocasia × amazonica and lists Alocasia amazonica as a synonym. The WFO matching result for A. mortfontanensis has no placement.",
+      "sources": [
+        "gbif",
+        "gbif-syn",
+        "ncsu",
+        "rhs",
+        "wfo"
+      ],
+      "resolution": "Follows the provisional ruling in tools/name-decisions.tsv: use Alocasia × mortfontanensis, with Alocasia × amazonica and Alocasia amazonica recorded as synonyms. A botanist should confirm the ruling."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry naming this hybrid. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. The common name 'elephant's ear' is shared with other genera (Colocasia, Caladium, Xanthosoma) and the ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, which is a different plant.",
+      "sources": [
+        "aspca-alocasia",
+        "aspca-elephant-ear-begonia"
+      ],
+      "resolution": "Match is genus. The toxic findings carry over for safety. The app should look pet safety up by the scientific name and not by 'elephant ear'."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State says not below 60 °F (about 16 °C); the RHS says keep above 15 °C.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the higher figure. The 1 °C difference is small, and both are cautious lower limits rather than lethal temperatures."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's attribute list allows 2 to 6 hours of direct sun but its text says direct sun can scorch the leaves. The RHS gives partial shade facing west or east in its position field and bright, indirect light in its cultivation text.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record says bright indirect light and no strong direct sun, which both texts give."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives 1 to 4 ft tall and 1 to 2 ft wide. The RHS gives up to 1 to 1.5 m for the species and 10 to 50 cm for 'Polly'. No source gives an indoor size.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "rhs-polly"
+      ],
+      "resolution": "Both ranges are shown; size depends on the cultivar and the app should not promise one."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State's common name 'amazonica' and the sold name 'Alocasia amazonica' point to the hybrid, but 'elephant's ear' names several genera.",
+      "sources": [
+        "ncsu",
+        "aspca-elephant-ear-begonia"
+      ],
+      "resolution": "Elephant's ear is not recorded as a name for this plant."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is a conflict: the plant is sold as 'Alocasia amazonica', and the record follows the provisional ruling to use Alocasia × mortfontanensis, which GBIF accepts and NC State uses, while the RHS accepts A. × amazonica. NC State and the RHS cover the plant and its 'Polly' form, so humidity, soil, watering approach and toxicity to people are confirmed by two publishers; fertilising, pruning and pests are single-source (RHS, NC State). There is no Missouri Botanical Garden, UF or Penn State page. Light and size conflict, and minimum temperature is 16 °C (NC State) against the RHS's 15 °C. The ASPCA has no entry for the hybrid, so the pet findings are carried over from its genus entry (toxic to dogs, cats and horses). No native range applies to a garden hybrid."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-alocasia",
+      "publisher": "ASPCA",
+      "title": "Alocasia (Elephant's Ear), Alocasia spp. (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ear-begonia",
+      "publisher": "ASPCA",
+      "title": "Elephant-Ear Begonia (Begonia scharfii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ear-begonia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Alocasia x mortfontanensis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/alocasia-x-mortfontanensis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Alocasia × amazonica, African mask (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/96161/alocasia-%C3%97-amazonica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-polly",
+      "publisher": "Royal Horticultural Society",
+      "title": "Alocasia × amazonica 'Polly' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/136825/alocasia-%C3%97-amazonica-polly/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Alocasia mortfontanensis André (wfo-0000949596): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Alocasia%20mortfontanensis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Alocasia ×mortfontanensis André, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5532250",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Alocasia ×mortfontanensis, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5532250/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

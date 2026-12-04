@@ -1,0 +1,801 @@
+{
+  "schema_version": "1.0",
+  "id": "caladium-bicolor",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Caladium bicolor",
+    "authorship": "(Aiton) Vent.",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000739079",
+    "gbif_key": 2868390,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Caladium × hortulanum",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Caladium marmoratum",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Caladium picturatum",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Caladium poecile",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Arum bicolor Aiton",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "angel wings",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "angels' wings",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "caladium",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "fancy-leaved caladium",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "cocoa root",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "heart of Jesus",
+      "sources": [
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Fallen City'",
+      "description": {
+        "text": "Dark green heart-shaped leaves with deep red splashes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'New Wave'",
+      "description": {
+        "text": "Arrowhead-shaped leaves in orange-red with lime-green veins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Red Speckle Dwarf'",
+      "description": {
+        "text": "Ruffled green foliage with a rich red middle.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rudicundum'",
+      "description": {
+        "text": "Deep green foliage, purple-veined and dotted pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Summer Breeze'",
+      "description": {
+        "text": "Heart-shaped foliage ranging from pale green to white, set off by strong green veining.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tuberous perennial grown only for its big, colourful, arrow-shaped leaves in mixtures of green, pink, red and white; flowers are rare and hidden.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clumping, 1 to 2.5 ft tall (NC State: 1 to 2 ft tall, 1 to 2.5 ft wide).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Arrow-shaped leaves on long stalks, variegated green with white, pink or red markings and often differently coloured veins; up to about 17 in (NC State) or 1.5 ft (MBG) long.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "It grows from a tuber, which has to be lifted and stored dry over winter where it is not hardy; the leaf stalks are long and upright (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers; a greenish-white spathe and spadix that is small and usually hidden by the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No source gives an indoor size; the figures above are for outdoor plants.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "native_range": {
+      "text": "Central and South America (NC State; MBG says central and northern South America). Kew's checklist (via GBIF) gives native rows from Costa Rica and Honduras through Colombia and Venezuela to Bolivia, northern Argentina and Brazil.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "kew"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Colocasia esculenta",
+        "id": "colocasia-esculenta",
+        "how_to_tell_apart": {
+          "text": "No source used compares the two plants, but NC State and the ASPCA both list the names 'Caladium' and 'elephant ears' for Colocasia esculenta, a different genus.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Anthurium",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists Anthurium as often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Part shade, filtered light or bright shade, and it tolerates deep shade; MBG says direct sun scorches the leaves. NC State's attribute list allows 2 to 6 hours of direct sun and its description says partial shade 'to full', which is incomplete.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "MBG calls hot, humid summers with nights rarely below 60 °F (about 16 °C) ideal. Dormant tubers are kept dry and not below 45 °F (about 7 °C) (NC State, MBG). UMD's general range for foliage houseplants has nights of 60 to 68 °F (about 16 to 20 °C).",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "ncsu",
+          "umd-temperature"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 9 and 10 (NC State, MBG); MBG says tubers can stay in the ground in zones 8 to 10. The tubers do not overwinter outdoors in colder climates (NC State).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "MBG says hot, humid summers suit it. It gives no humidity figure for houseplants.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "Moist, fertile, acidic, organic-rich soil that drains well.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep it moist and never let it dry out while it is growing. NC State calls it a heavy drinker needing abundant water in growth, and MBG says not to let the soil dry out.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State says the leaves die back in winter and the tubers are lifted and stored dry; no source gives watering for the dormant period.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or death of the plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Feed regularly during the growing season (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: cover the drainage hole with a shard and do not put gravel in the bottom, trim away dead roots and loosen circling ones, firm the mix gently around the root ball, and water thoroughly afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "tubers",
+        "how": {
+          "text": "NC State says it is propagated by tubers.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The leaves die back in autumn or winter. Tubers are dug up after the first frost or once the foliage dies back, packed in dry peat or wood shavings, and kept dry at 45 °F (about 7 °C) or warmer until spring; MBG says container plants can be stored in their pots indoors.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "Chewed holes in the foliage (MBG); NC State says they may damage the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. No source used here names mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. No source used here names scale as a pest of this species.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Wind or hail damage",
+        "signs": {
+          "text": "The leaves are fragile and tear or bruise easily (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Wind or hail on plants grown outdoors (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives advice beyond noting the leaves are fragile.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Leaf die-back in winter",
+        "signs": {
+          "text": "NC State says the leaves die back during winter and the plant is difficult to keep as an indoor plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "The plant's dormancy (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Lift and store the tubers dry, warm and frost-free (NC State, MBG).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Leaf scorch from direct sun",
+        "signs": {
+          "text": "MBG says direct sun scorches the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Give bright shade or filtered light (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Bright shade, steady moisture, warmth and protection from wind, with the tubers stored dry over winter.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "reasoning": "Assembled from the care points the cited sources give separately."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Caladium (listed as Caladium hortulanum, a synonym)",
+        "Elephant Ears (listed as Caladium hortulanum, a synonym)",
+        "Taro (listed as Caladium hortulanum, a synonym)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-caladium",
+        "aspca-elephant-ears-cal",
+        "aspca-taro-cal"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Calcium oxalate crystals: the ASPCA's three Caladium hortulanum entries name insoluble calcium oxalates or calcium oxalate crystals, and NC State names calcium oxalate crystals and unidentified compounds.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-caladium",
+        "aspca-elephant-ears-cal",
+        "aspca-taro-cal",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA entries: oral irritation, pain, swelling or burning of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing. The 'Caladium' entry also covers horses; the other two list dogs and cats.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-caladium",
+        "aspca-elephant-ears-cal",
+        "aspca-taro-cal"
+      ]
+    },
+    "people": {
+      "text": "Poisonous to people: NC State rates the severity medium, with burning and swelling of the lips, mouth and tongue, nausea, vomiting and diarrhoea if eaten, and skin irritation from contact with the sap.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists the plant under its synonym Caladium hortulanum (NC State: 'previously known as'; MBG: 'synonymous with C. x hortulanum'; the RHS lists C. × hortulanum as a synonym; GBIF lists Caladium ×hortulanum among the synonyms), in three entries: 'Caladium' (dogs, cats and horses), 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' (dogs and cats only). The names 'Elephant Ears', 'Taro' and 'Malanga' are shared with the ASPCA's Colocasia esculenta entries, which are for a different genus.",
+      "sources": [
+        "aspca-caladium",
+        "aspca-elephant-ears-cal",
+        "aspca-taro-cal",
+        "aspca-malanga",
+        "ncsu",
+        "mbg",
+        "rhs-hort",
+        "gbif-syn"
+      ],
+      "resolution": "Match is species (through the synonym). An animal counts as toxic if any entry says so, so horses are toxic. The app should look pet safety up by scientific name only, never by 'elephant ears', 'taro' or 'malanga'."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State's list of common names for this plant includes 'elephant's ears', 'mother-in-law plant' and the cultivar names 'Candidum', 'Exposition', 'Pink Cloud', 'Stoplight' and 'Texas Wonder'. 'Elephant ears' is also the name the RHS gives to Caladium as a genus and the ASPCA gives to Colocasia esculenta.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-malanga"
+      ],
+      "resolution": "Only names that identify this species are recorded. Shared names and cultivar names are left out."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The RHS lists Caladium bicolor as the correct name and Caladium × hortulanum as a synonym, while the ASPCA, and plant sellers, use Caladium hortulanum.",
+      "sources": [
+        "rhs",
+        "rhs-hort",
+        "aspca-caladium"
+      ],
+      "resolution": "Both names are recorded; the plant is the same for pet-safety purposes."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's attribute list allows 2 to 6 hours of direct sun and its text says partial shade 'to full'. MBG says direct sun scorches the leaves.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record says bright shade or filtered light with no strong direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "No source gives a minimum for the growing plant. MBG says nights rarely below 60 °F suit it; tubers need at least 45 °F in storage; UMD's general night range starts at 60 °F.",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "umd-temperature"
+      ],
+      "resolution": "minimum_c is 16, the highest figure, which is UMD's general guidance and matches MBG's remark. It is not a measured limit for this plant. Dormant tubers need at least about 7 °C."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and Caladium ×hortulanum is recorded as a synonym. NC State and MBG cover the species directly, so growth, soil, watering approach, feeding, pests and storage are confirmed by two publishers. The RHS page has names only, and UF's caladium page does not name the species. Light conflicts, there is no humidity advice for houseplants, and the 16 °C minimum is UMD's general figure. Pet toxicity comes from the ASPCA entries under the synonym Caladium hortulanum (horses toxic via one entry). People's toxicity is single-source (NC State). Penn State had no usable page."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temperature",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Caladium bicolor (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/caladium-bicolor/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Caladium bicolor (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276330&isprofile=1&basic=Caladium%20bicolor",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Caladium bicolor (v), angels' wings (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/2601/caladium-bicolor-v/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-hort",
+      "publisher": "Royal Horticultural Society",
+      "title": "Caladium × hortulanum (RHS Plant Profile; name status: synonym)",
+      "url": "https://www.rhs.org.uk/plants/53471/caladium-%C3%97-hortulanum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Caladium bicolor distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2868390/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Caladium bicolor (Aiton) Vent. (wfo-0000739079): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Caladium%20bicolor",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Caladium bicolor (Aiton) Vent., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2868390",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Caladium bicolor, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2868390/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Caladium bicolor, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2868390/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-caladium",
+      "publisher": "ASPCA",
+      "title": "Caladium (Caladium hortulanum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caladium",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ears-cal",
+      "publisher": "ASPCA",
+      "title": "Elephant Ears (Caladium hortulanum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ears-caladium-hortulanum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-taro-cal",
+      "publisher": "ASPCA",
+      "title": "Taro (Caladium hortulanum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/taro-caladium-hortulanum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-malanga",
+      "publisher": "ASPCA",
+      "title": "Malanga (Colocasia esculenta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/malanga",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

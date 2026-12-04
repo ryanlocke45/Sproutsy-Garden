@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0",
+  "id": "anthurium-clarinervium",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Anthurium clarinervium",
+    "authorship": "Matuda",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000223197",
+    "gbif_key": 2872501,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "clear-veined flamingo flower",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A tender, evergreen, epiphytic perennial with velvety, deeply lobed leaves marked by pale veins, grown as a houseplant for its foliage; its flowers are pale green spathes.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clump-forming and epiphytic, about 25 to 30 cm tall (RHS).",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Backward-curving, deeply lobed, velvety leaves of dark green marked by pale veins, about 13 cm long on stalks to 15 cm. NC State's genus page describes the species as having large, glossy, velvety, heart-shaped dark green leaves with white veins.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "No source used here describes the stems or roots beyond calling it an epiphyte.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": {
+      "text": "Glossy pale green spathes, lance-shaped and long-lived, with green, purple-flushed spadices, produced all year.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 25 to 30 cm tall (RHS description; its size band is 10 to 50 cm in height and spread).",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Mexico: Kew's checklist (via GBIF) gives south-eastern Mexico, and the RHS gives Mexico.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Anthurium andraeanum",
+        "id": "anthurium-andraeanum",
+        "how_to_tell_apart": {
+          "text": "No source used compares the two species.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light; the RHS position field says partial shade facing east or west.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "The RHS says to keep it above 18 °C in winter and rates it H1A (under glass all year, above 15 °C).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "RHS band H1A: under glass all year, with a minimum above 15 °C in UK conditions.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "The RHS says to provide high humidity, for example with a tray of damp pebbles or gravel under the pot.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "The RHS says it can be grown as an epiphyte or in an acidic blend of ericaceous compost without peat, grit and orchid bark in a 2:1:1 ratio; moisture should be moist but well drained, with acid or neutral pH.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "The RHS says to water freely while it is growing and sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "The RHS warns that overwatering can lead to root rot.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises feeding with orchid fertiliser fortnightly between spring and autumn.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says to cut dead leaves or spent flower stems off at their base.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: cover the drainage hole with a shard and do not put gravel in the bottom, trim away dead roots and loosen circling ones, firm the mix gently around the root ball, and water thoroughly afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS lists splitting the clump, stem or rhizome cuttings and offsets as methods, done in spring or summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says to keep it above 18 °C and water sparingly in winter.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. The RHS names mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. The RHS names scale insects as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-root-rots",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Too much sun",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS recommends bright, indirect light for this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of strong direct sun; UMD's general advice is to give shade-loving plants less exposure.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        }
+      },
+      {
+        "name": "Too little light",
+        "signs": {
+          "text": "UMD's general signs: spindly, lanky growth stretching toward the light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light levels, per UMD's general guidance.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance is to bring it nearer a window or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Bright indirect light, warmth above 18 °C, high humidity and little water in winter.",
+      "basis": "estimated",
+      "sources": [
+        "rhs"
+      ],
+      "reasoning": "Assembled from the care points the RHS gives for this plant."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Flamingo Flower (listed as Anthurium scherzeranum, a different species)",
+        "Oilcloth Flower (same)",
+        "Painter's Pallette (same)",
+        "Pigtail Plant (same)",
+        "Tail Flower (same)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming Anthurium clarinervium or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA's entries for A. scherzeranum: oral irritation, pain and swelling or burning of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail"
+      ]
+    },
+    "people": {
+      "text": "The RHS says it is harmful if eaten and a skin and eye irritant, and advises gloves.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Anthurium clarinervium or for the genus. It lists the related Anthurium scherzeranum under five entries: 'Flamingo Flower' (dogs, cats and horses), and 'Oilcloth Flower', 'Painter's Pallette', 'Pigtail Plant' and 'Tail Flower' (dogs and cats). The RHS's common name for this plant, 'clear-veined flamingo flower', echoes the ASPCA's 'Flamingo Flower'.",
+      "sources": [
+        "aspca-flamingo",
+        "aspca-oilcloth",
+        "aspca-painters",
+        "aspca-pigtail",
+        "aspca-tail",
+        "rhs"
+      ],
+      "resolution": "Match is related-species; toxic findings carry over for safety, and horses are toxic through the 'Flamingo Flower' entry. The app must say the ASPCA lists the related species A. scherzeranum, not this plant by name, and should look pet safety up by scientific name."
+    },
+    {
+      "field": "common_names",
+      "description": "The catalogue's common name 'velvet cardboard anthurium' has no source among the pages used: the RHS gives 'clear-veined flamingo flower', and GBIF gives only non-English names (Slovak and Swedish).",
+      "sources": [
+        "rhs",
+        "gbif-vern"
+      ],
+      "resolution": "Only the RHS name is recorded. 'Flamingo flower' is also the name of A. andraeanum and of the ASPCA entry for A. scherzeranum."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. The RHS is the only species page: NC State has only a one-line entry on its Anthurium genus page, and Missouri Botanical Garden, UF and Penn State have no usable species page. All care claims are single-source (RHS), and the 18 °C minimum is the RHS's own winter figure. The ASPCA has no entry for the species or genus, so pet findings come from five entries for the related A. scherzeranum (toxic to dogs and cats, and horses via one entry). The catalogue's common name has no source."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Anthurium clarinervium, clear-veined flamingo flower (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/84264/anthurium-clarinervium/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Anthurium clarinervium distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2872501/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Anthurium clarinervium Matuda, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2872501",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Anthurium clarinervium, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2872501/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-flamingo",
+      "publisher": "ASPCA",
+      "title": "Flamingo Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-oilcloth",
+      "publisher": "ASPCA",
+      "title": "Oilcloth Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oilcloth-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-painters",
+      "publisher": "ASPCA",
+      "title": "Painter's Pallette (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/painters-pallette",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pigtail",
+      "publisher": "ASPCA",
+      "title": "Pigtail Plant (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pigtail-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-tail",
+      "publisher": "ASPCA",
+      "title": "Tail Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tail-flower",
+      "accessed": "2026-12-04"
+    }
+  ]
+}
