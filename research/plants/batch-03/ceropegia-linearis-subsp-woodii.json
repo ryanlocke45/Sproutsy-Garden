@@ -1,0 +1,747 @@
+{
+  "schema_version": "1.0",
+  "id": "ceropegia-linearis-subsp-woodii",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Ceropegia linearis subsp. woodii",
+    "authorship": "(Schltr.) H.Huber",
+    "family": "Apocynaceae",
+    "rank": "subspecies",
+    "wfo_id": "wfo-0000598288",
+    "gbif_key": 3572767,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Ceropegia woodii",
+        "sources": [
+          "wfo-woodii",
+          "gbif",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Ceropegia hastata",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Ceropegia schoenlandii",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Ceropegia barbertonensis",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "wfo-woodii",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "String of hearts",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Rosary vine",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Sweetheart vine",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Chain of hearts",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Necklace vine",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Bushman's pipe",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Chinese lantern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Hearts on a string",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Hearts entangled",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Heart vine",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Rosary plant",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "f. variegata",
+      "description": {
+        "text": "Leaves variegated in cream and pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Heartless'",
+      "description": {
+        "text": "Bright green leaves with pink undersides.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Orange River'",
+      "description": {
+        "text": "Green leaves carrying an orange tint.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver Glory'",
+      "description": {
+        "text": "Silver-variegated, apple-shaped leaves, each with a dark green line.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'String of Arrows'",
+      "description": {
+        "text": "Lime green and silver pointed leaves with pink flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tender, evergreen, succulent trailing perennial from southern Africa, grown for strings of small heart-shaped leaves that are silver-marbled above and purple below, with bead-like tubers along the stems.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Wiry stems trail or drape over the pot rim, reaching about 3 feet (90 cm) in a pot (NC State) and 1 m or more (RHS). In the wild the vines can reach about 12 feet (3.5 m). It can be guided up a small trellis.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Small, heart-shaped, dark green leaves patterned with silver or grey on top and purple underneath, set roughly 3 inches (8 cm) apart along the stem.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Long, thin stems carry small round tubers (beads) between the leaves. Where a stem touches soil, these tubers can root into a new plant. The RHS calls it a tuberous perennial.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Narrow, tube-shaped, lantern-like flowers, about 2 cm long (RHS), purple to purplish-white or pink and purple. NC State notes that small insects can be trapped inside the tubes, but the plant is not carnivorous.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Compact in height (up to about 10 cm) but trailing: stems of roughly 1 m, with the plant spreading 0.5 to 1 m (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southern Africa. Kew's checklist (via GBIF, under C. woodii) lists the Cape Provinces, KwaZulu-Natal, Eswatini, Mozambique, the Northern Provinces and Zimbabwe as native, and the Bismarck Archipelago and Society Islands as introduced. NC State agrees; the RHS says Zimbabwe to South Africa.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "String of pearls (Senecio rowleyanus)",
+        "id": "senecio-rowleyanus",
+        "how_to_tell_apart": {
+          "text": "NC State describes this plant's leaves as small and heart-shaped with silver etching, with bead-like tubers on the stem, while it describes string of pearls as having tiny, round, pea-shaped leaves. NC State also gives 'rosary vine' as a common name for both plants.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu",
+            "ncsu-curio"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light or partial shade. NC State says too much sun scorches the leaves, and that wide gaps between leaves mean too little light.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State calls it tender and says it can be planted outdoors only in USDA zones 10 to 12. No source used here gives an indoor temperature range.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above roughly 5 to 10 °C. minimum_c uses the top of that band, 10 °C, as the cautious figure; it is the only numeric guide any source gives.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No source used here gives a humidity need for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A free-draining, sandy or cactus-type mix. NC State says slightly acidic to neutral; the RHS says acid or neutral and recommends cactus compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "A hanging pot or basket suits the trailing stems. NC State says the plant likes a snug, crowded pot, and the RHS lists it for patio and container use.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water carefully and let the mix dry out between waterings. NC State says to let it dry out completely; the RHS says to water moderately while it is growing and to keep the plant dry the rest of the time.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "NC State says the mix should dry out completely first. UMD's general houseplant method is a finger test about 2 inches (5 cm) deep, or lifting the pot to feel how light it is, and UMD notes succulents need far less water than most plants.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The plant rests over winter, so water even less then (NC State); the RHS says to keep the plants dry outside the growing period.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Root rot and yellowing leaves (NC State); UMD's general picture is lower and inner leaves wilting or yellowing while the mix is wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "Wilting leaves (NC State); UMD's general signs are leaves that wilt and curl.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS suggests a low-nitrogen liquid fertiliser, two or three times in total during the growing period. That is the RHS's advice, not a schedule the app sets.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "No pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "The plant likes to be crowded, so put repotting off until it is really needed.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Take stem cuttings about 10 to 15 cm (4 to 6 in) long in early summer and root them in cactus compost at around 22 to 25 °C, keeping it moist (RHS). NC State also lists stem cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Sow seed in early spring at about 19 to 24 °C (RHS).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The bead-like tubers root and make a new plant when a stem lies on soil (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "plantlets",
+        "how": {
+          "text": "The RHS lists propagating from stem bulbils, which correspond to the stem beads NC State describes.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The plant goes dormant in winter and then needs even less water (NC State). Where it is hardy outdoors (zone 10 and warmer) it can spread easily.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, often the first sign; sticky honeydew with black sooty mould; yellowing, stunted growth and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use an insecticidal soap or houseplant spray labelled for the plant, repeating as the label directs. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's main sign for soft scale is sticky honeydew on leaves or on the surface below, with yellowing leaves, early leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name scale insects.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant. Indoors, use only treatments labelled for houseplants; UMD says heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphid damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphid control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant yellows, wilts or stunts even though the mix is wet; the roots turn dark brown or black and mushy, and the outer root tissue pulls away from the core.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State ties overwatering to root rot, and the RHS says plants are vulnerable to basal rot when kept too wet in winter.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: avoid excess water, use clean pots and sterile potting mix rather than garden soil, separate an infected plant from healthy ones, take cuttings only from healthy tissue, and discard a severely infected plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "Scorched leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much direct sunlight.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of strong sun into bright, indirect light.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "Inferred from NC State's statement that too much sun scorches the leaves and its advice for bright, indirect light; no source states this fix."
+        }
+      },
+      {
+        "name": "Wide gaps between leaves",
+        "signs": {
+          "text": "Large spaces appear between leaves along the stems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general fix for too little light is to bring the plant nearer a light source or supplement it with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a fast-draining mix, let the mix dry between waterings (less in winter) and give bright, indirect light.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-root-rot"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Ceropegia, so no toxic principle is stated. 'Not listed' is not the same as safe.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for Ceropegia, so no clinical signs are stated.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here says whether this plant is harmful to people or pets.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO (and the RHS, which lists C. woodii as a synonym) treats string of hearts as a subspecies, Ceropegia linearis subsp. woodii. GBIF keeps Ceropegia woodii as a separate accepted species, and NC State's page is titled Ceropegia woodii with the subspecies name given as a former name.",
+      "sources": [
+        "wfo",
+        "wfo-woodii",
+        "gbif",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record follows WFO's provisional ruling in tools/name-decisions.tsv and keeps C. woodii as the first synonym so searches find it. A botanist should review the ruling. Kew's distribution rows are under GBIF's species key (C. woodii)."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State gives 'rosary vine' as a common name for this plant and also for string of pearls (Curio, formerly Senecio, rowleyanus). The RHS also lists 'rosary vine' and 'rosary plant' for this plant.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "ncsu-curio"
+      ],
+      "resolution": "The name is recorded here only because sources use it; the app should not treat 'rosary vine' alone as identifying this plant."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Ceropegia or for string of hearts under any name searched. Its 'Rosary Pea' entry (Abrus precatorius, toxic to dogs, cats and horses) is an unrelated plant that shares only the word 'rosary' with this plant's common names.",
+      "sources": [
+        "aspca-rosary-pea"
+      ],
+      "resolution": "Recorded as not listed with every animal 'not-listed'. This is not a clearance, and the app must not match this plant to the Rosary Pea entry."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name rests on a provisional ruling (tools/name-decisions.tsv): WFO and the RHS use Ceropegia linearis subsp. woodii, GBIF and NC State's page title use Ceropegia woodii. The ASPCA has no entry for the plant under any name searched, so toxicity is unknown, not safe. Missouri Botanical Garden, Penn State and UF have no page for it, so most care claims come from NC State and the RHS, and no source gives a humidity need, so humidity is unknown. Many pest and disease actions use UMD's general houseplant pages. Light, soil and watering approach are confirmed by NC State and the RHS, but the RHS only gives a hardiness band for temperature, so the minimum is cautious. Human toxicity has no source."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Ceropegia woodii (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ceropegia-woodii/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-curio",
+      "publisher": "NC State Extension",
+      "title": "Curio rowleyanus (North Carolina Extension Gardener Plant Toolbox; used for the string of pearls look-alike)",
+      "url": "https://plants.ces.ncsu.edu/plants/curio-rowleyanus/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ceropegia linearis subsp. woodii, hearts on a string (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/74288/ceropegia-linearis-subsp-woodii/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-rosary-pea",
+      "publisher": "ASPCA",
+      "title": "Rosary Pea (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosary-pea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ceropegia linearis subsp. woodii (Schltr.) H.Huber, wfo-0000598288: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ceropegia%20linearis%20subsp.%20woodii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-woodii",
+      "publisher": "World Flora Online",
+      "title": "Ceropegia woodii Schltr., wfo-0000598572, a WFO synonym: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ceropegia%20woodii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ceropegia woodii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3572767",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ceropegia woodii (GBIF's accepted species) distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/3572767/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

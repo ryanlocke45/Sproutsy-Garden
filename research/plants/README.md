@@ -127,8 +127,13 @@ as `epipremnum-aureum`). The import step, not built yet, will:
    Growth, Propagation, Toxicity and Problems);
 3. show `estimated` claims as general guidance and `conflicting` claims with both views;
 4. keep each section's source links.
+5. look up pet safety **by the record's id (scientific name) only**, never by a common name. Many common names
+   belong to several plants with different ASPCA results: "zebra plant" (a calathea, non-toxic, and others),
+   "money plant" (*Pachira*, non-toxic, and pothos relatives, toxic), "inch plant" and "wandering jew"
+   (several tradescantias), "sweetheart plant", "mini monstera", "taro vine". Search may use common names, but a
+   safety answer always comes from the one record the person picked.
 
 ## Not done yet
 
-- Batches 2 to 19.
+- Batches 4 to 19 (batches 1-3 drafted; batch 1 checked twice, batch 2 being re-checked, batch 3 awaiting its check).
 - A botanist's review of the name rulings and of each record.

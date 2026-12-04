@@ -1,0 +1,767 @@
+{
+  "schema_version": "1.0",
+  "id": "epipremnum-pinnatum",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Epipremnum pinnatum",
+    "authorship": "(L.) Engl.",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000952406",
+    "gbif_key": 2868272,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Monstera pinnata",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Philodendron pinnatum",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Pothos pinnatus",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Rhaphidophora pinnata",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Monstera dilacerata",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "name": "Philodendron epipremnum",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Dragon-tail plant",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Centipede tongavine",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Tongavine",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "name": "Tibatib",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Taro vine",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Silver vine",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Money plant",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Pothos",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Albo-Variegata'",
+      "description": {
+        "text": "Big, saw-edged dark green leaves with cream-white variegation; it grows more slowly.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Baltic Blue'",
+      "description": {
+        "text": "Deep blue-green leaves with fenestrations (holes).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Cebu Blue'",
+      "description": {
+        "text": "Trailing stems of 5 to 6 feet (1.5 to 1.8 m) with small, narrow, blue-green leaves. NC State says the leaves usually stay in the juvenile form unless the plant is grown up a stake or moss pole, when they mature and develop fenestrations like the species.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Marble King'",
+      "description": {
+        "text": "Small, ovate, creamy-white leaves flecked with green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Skeleton Key'",
+      "description": {
+        "text": "Big dark green leaves ending in a narrow point, shaped somewhat like a key.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, root-clinging climber of the arum family, native to tropical Asia and the Pacific, grown indoors for glossy dark green leaves that become larger and deeply divided as the plant matures. NC State says plants once sold as E. pinnatum 'Aureum' are now a separate species, E. aureum (golden pothos).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A climber or trailer. In the wild it climbs rainforest tree trunks, occasionally cutting its link to the soil and living as an epiphyte, and NC State says indoor plants need a stake or moss pole to climb or can trail from a hanging basket. The RHS says to give it a moss pole or let it trail.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Young leaves are elliptical to arrow- or heart-shaped. On a mature, well-supported plant they become thick, glossy, leathery and deeply divided, with holes (fenestrations) in the blade. NC State gives mature leaves as 12 to 20 inches (30 to 50 cm) long, whereas the RHS says up to 90 cm (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Shiny green stems marked with prominent leaf scars (NC State). It clings to its support with roots (RHS, NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely seen in cultivation. When they appear, a canoe-shaped spathe, green outside and cream inside, wraps a spike (spadix) of tiny flowers, and red berries follow (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State says indoor plants reach roughly 8 to 10 feet (2.5 to 3 m) of stem, while wild plants can reach 20 to 65 feet. The RHS gives a height of 2.5 to 4 m and a spread of 0.5 to 1 m.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Tropical Asia and the Pacific: from India and southern China through South-East Asia to New Guinea, northern Australia and Pacific islands such as Fiji and Samoa (Kew's checklist, via GBIF; NC State lists the same countries and regions). The RHS says Asia to the Pacific.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Golden pothos (Epipremnum aureum)",
+        "id": "epipremnum-aureum",
+        "how_to_tell_apart": {
+          "text": "NC State says golden pothos was treated as a cultivar of E. pinnatum and later recognised as a separate species because the two have clearly different vegetative features, but it does not say what those features are.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, filtered or indirect light. NC State asks for bright indirect light, while the RHS says full or bright filtered light and its position field lists full sun as well as partial shade (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State asks for warm temperatures and says to avoid drafts and cold air, and rates it for USDA zones 10 and 11. No source used here gives an indoor temperature range.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can go outside in summer where temperatures stay above roughly 10 to 15 °C. minimum_c uses the top of that band, 15 °C, as the cautious figure; it is the only numeric indoor guide any source gives (USDA zone 10 is colder).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State says it prefers moderate humidity. The RHS gives no humidity need.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "Moist but well drained. NC State adds rich in organic matter and slightly acidic, and the RHS says a peat-free houseplant compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "A pot that drains, with a stake or sphagnum moss pole for the stems to climb, or a hanging basket or vertical space where they can trail (NC State, RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but well drained. NC State says moist, well-drained soil, and the RHS says to water freely in the growing season and moderately in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry at that depth, or lift the pot and judge by weight, since a dry pot is much lighter. UMD adds that succulents and cacti need far less water than most plants. This is general houseplant advice, not specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water moderately in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering causes fungal and bacterial disease that can lead to root rot. UMD's general picture is lower and inner leaves wilting or yellowing even though the mix is wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs of too little water: leaves wilt and curl; over a long dry spell they yellow, scorch, brown and drop, and growth stalls.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a balanced liquid fertiliser once a month in the growing season. That is the RHS's advice, not a schedule the app sets.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "NC State says to prune in spring or early summer to control size and shape, and the RHS says to prune the tips in spring to encourage branching.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "NC State says repotting may be needed roughly every two to three years. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets and water thoroughly. UMD says pot-bound plants should move to a larger pot.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Take stem cuttings; the RHS says stem-tip cuttings in summer.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The RHS lists layering as a propagation method.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used here gives seasonal care beyond the RHS's note to water less in winter.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, often the first sign; sticky honeydew with black sooty mould; yellowing, stunted growth and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use an insecticidal soap or houseplant spray labelled for the plant, repeating as the label directs. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's main sign for soft scale is sticky honeydew on leaves or on the surface below, with yellowing leaves, early leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names scale, and the RHS names scale insects.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant. Indoors, use only treatments labelled for houseplants; UMD says heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names spider mites, and the RHS names glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives spider mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names thrips.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant yellows, wilts or stunts even though the mix is wet; the roots turn dark brown or black and mushy, and the outer root tissue pulls away from the core.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering causes fungal and bacterial diseases that can lead to root rot, while the plant resists most serious disease.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: avoid excess water, use clean pots and sterile potting mix rather than garden soil, separate an infected plant from healthy ones, take cuttings only from healthy tissue, and discard a severely infected plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Draught or cold damage",
+        "signs": {
+          "text": "No source used here describes what cold or draught damage looks like on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Drafts and cold air (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says to keep the plant away from drafts and cold air.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright, filtered light, keep the mix moist but well drained, avoid drafts and cold air, and check new plants for pests.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Devils Ivy (listed as Epipremnum aureum, a different species)",
+        "Golden Pothos (same)",
+        "Ivy Arum (same)",
+        "Taro Vine (same)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-devils-ivy",
+        "aspca-golden-pothos",
+        "aspca-ivy-arum",
+        "aspca-taro-vine"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Insoluble calcium oxalate crystals: the ASPCA gives them for the related Epipremnum aureum, and NC State gives calcium oxalate crystals for this species.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-devils-ivy",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No ASPCA entry names Epipremnum pinnatum. The entries for the related E. aureum list irritation of the mouth, tongue and lips with swelling, heavy drooling, difficulty swallowing and vomiting (not in horses), and burning of the mouth in dogs and cats. These are signs for a relative, not for this plant.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-devils-ivy",
+        "aspca-golden-pothos"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity medium: eating it causes irritation of the mouth and throat, drooling, vomiting and difficulty swallowing or breathing. The RHS says it is harmful if eaten and irritates skin and eyes, and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry naming Epipremnum pinnatum or any of its synonyms or common names searched, including Monstera pinnata, Philodendron pinnatum, dragon-tail plant and centipede tongavine. It lists four entries for Epipremnum aureum (Devils Ivy, Golden Pothos, Ivy Arum, Taro Vine) as toxic to dogs and cats, with horses also toxic in the Devils Ivy entry. NC State says E. pinnatum is toxic to cats and dogs, and the RHS says it is harmful if eaten, but neither is an ASPCA finding.",
+      "sources": [
+        "aspca-devils-ivy",
+        "aspca-golden-pothos",
+        "aspca-ivy-arum",
+        "aspca-taro-vine",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "For safety the related-species findings are applied: toxic to dogs, cats and horses. The app says the ASPCA lists a related species of the same genus as toxic and has no entry for this plant itself. NC State's and the RHS's pet remarks are not used as pet values."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State describes juvenile leaves as elliptical to arrow-shaped and mature leaves as 12 to 20 inches (30 to 50 cm) long. The RHS describes glossy, heart-shaped leaves and mature leaves up to 90 cm long. NC State also says golden pothos was long treated as a cultivar of this species, and the RHS page uses the name 'money plant', so it is unclear whether the RHS description is of this species or of golden pothos.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "NC State's description is used for this species. RHS-only statements are kept but flagged for review, and the record's confidence is lowered because of this."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text asks for bright indirect light and its attributes list partial shade. The RHS text says full or bright filtered light, and its position field lists full sun and partial shade with east, south or west aspect.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, filtered or indirect light; the RHS's full-sun allowance is not carried into the recommendation."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "No source gives an indoor temperature range. NC State gives USDA zones 10 and 11, and the RHS gives H1B (about 10 to 15 °C in summer).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c uses the top of the RHS band, 15 °C, as the cautious number; USDA zone 10 is colder than that and is not used as an indoor minimum."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State gives 'taro vine' and 'silver vine' as names for this plant, but the ASPCA's 'Taro Vine' entry is Epipremnum aureum and the RHS uses 'silver vine' for Scindapsus pictus. The RHS gives 'money plant', which the ASPCA lists for Pachira aquatica (Money Tree), rated non-toxic. GBIF lists 'pothos', the usual name of golden pothos. NC State also lists 'Cebu Blue', a cultivar name, among its common names.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif",
+        "aspca-taro-vine",
+        "aspca-money-tree"
+      ],
+      "resolution": "The names are recorded because sources use them for this plant; the app should identify it by its scientific name and never look up pet safety by 'money plant', 'taro vine', 'silver vine' or 'pothos'. 'Cebu Blue' is kept as a cultivar only."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist. The ASPCA has no entry for the species under any name searched, so toxicity comes from four entries for the related Epipremnum aureum (related-species match; toxic findings carried over for safety, no non-toxic claim). Only NC State and the RHS cover the plant; Missouri Botanical Garden, Penn State and UF have no page for it. They agree on propagation, pruning, soil and pests, but the RHS page may describe golden pothos rather than this species (its common name, 'money plant', and its heart-shaped leaves), so RHS-based claims are flagged. Light and the leaf description conflict, there is no indoor temperature range, repotting and many pest and disease actions come from UMD's general houseplant pages, and humidity rests on NC State alone."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Epipremnum pinnatum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/epipremnum-pinnatum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Epipremnum pinnatum, money plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/97816/epipremnum-pinnatum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-devils-ivy",
+      "publisher": "ASPCA",
+      "title": "Devils Ivy (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-golden-pothos",
+      "publisher": "ASPCA",
+      "title": "Golden Pothos (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ivy-arum",
+      "publisher": "ASPCA",
+      "title": "Ivy Arum (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ivy-arum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-taro-vine",
+      "publisher": "ASPCA",
+      "title": "Taro Vine (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/taro-vine",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-money-tree",
+      "publisher": "ASPCA",
+      "title": "Money Tree (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Epipremnum pinnatum (L.) Engl., wfo-0000952406: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Epipremnum%20pinnatum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Epipremnum pinnatum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2868272",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Epipremnum pinnatum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2868272/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-Bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,708 @@
+{
+  "schema_version": "1.0",
+  "id": "rhaphidophora-tetrasperma",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Rhaphidophora tetrasperma",
+    "authorship": "Hook.f.",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000296095",
+    "gbif_key": 5329745,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Monstera minima (misapplied name)",
+        "sources": [
+          "rhs",
+          "rhs-mmin"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Mini monstera",
+      "sources": [
+        "ncsu",
+        "gbif",
+        "rhs-var"
+      ]
+    },
+    {
+      "name": "Dwarf monstera",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Monstera Ginny",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Philodendron Ginny",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Philodendron Piccolo",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "A tiny plant with variegated, deeply cut leaves (NC State). The RHS lists it as a variegated mini monstera and gives its name status as not established.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs-var"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical, evergreen climbing vine in the arum family from the wet tropics of the Thai and Malay peninsula. NC State says it is not a true monstera or philodendron; the name 'mini monstera' comes from its resemblance to a small Monstera deliciosa.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "growth_habit": {
+      "text": "A fast-growing climber that clings with aerial roots; it can live as an epiphyte. Indoors it can climb a trellis, totem or moss pole, or trail from a hanging basket, and it also suits a shelf or tabletop (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "leaves": {
+      "text": "Dark green, oval to lance-shaped leaves, roughly 6 to 12 inches (15 to 30 cm) long. Some blades have holes (fenestrations) and split tips, and NC State says the holes appear earlier in life than on Monstera deliciosa.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Slender green stems with aerial roots for attaching and climbing.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Rare on houseplants. When they appear, a white spadix sits inside a cream spathe.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives a height of about 2 to 15 feet (0.6 to 4.5 m) and a width of 1 to 4 feet (30 to 120 cm).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "native_range": {
+      "text": "The Thai-Malay peninsula: Thailand and Malaya (Kew's checklist, via GBIF; NC State gives the same). The RHS says South-East Asia.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Swiss cheese plant (Monstera deliciosa)",
+        "id": "monstera-deliciosa",
+        "how_to_tell_apart": {
+          "text": "NC State says mini monstera looks like a smaller version of Monstera deliciosa, with smaller leaves whose holes appear earlier, and that it is not a monstera or a philodendron even though they share a family.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light. NC State says it may take a little direct sun but too much bright sun burns the leaves, and its attributes list partial shade.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it tolerates 65 to 80 °F (18 to 27 °C) and should be kept out of drafts.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "NC State's attributes list USDA zones 9 to 12. The RHS profile gives no hardiness rating. minimum_c uses the 65 °F (18 °C) lower end of NC State's tolerated range, not the colder zone figure.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State says it thrives in high humidity, around 60 per cent.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A moist, well-drained potting mix. NC State's attributes add high organic matter and an acid to neutral pH.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "A pot with support (trellis, totem or moss pole) or a hanging basket; the mix must drain, as NC State lists root rot as a risk.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep a moist, well-drained mix and water when the top inch of it has dried (NC State).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "check_before_watering": {
+        "text": "NC State says to water once the top 1 inch (2.5 cm) of mix is dry. UMD's general houseplant method is a finger test about 2 inches (5 cm) deep, or lifting the pot to judge its weight.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No source used here gives seasonal watering advice for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says leaves may yellow from overwatering (or from too little light) and that root rot and fungal disease can follow. UMD's general picture is lower and inner leaves wilting or yellowing even though the mix is wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says leaves droop or curl for lack of water, and brown margins and spots point to too little moisture or humidity. UMD's general signs are leaves that wilt and curl, then yellow, scorch and drop over a long dry spell.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives feeding advice for this plant. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No source used here gives repotting advice for this plant. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State says it can be propagated by stem cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used here gives seasonal care for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names spider mites.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives spider mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "Tiny dark flies seen around lamps and windows. UMD calls them a nuisance that does little real harm to the plants; the larvae feed on fungi growing in damp, organic-rich potting mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names fungus gnats.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: dry out the mix (the larvae die when it dries), adjust watering so the mix does not stay wet, monitor with yellow sticky traps, and where needed use a Bti (Bacillus thuringiensis israelensis) soil drench labelled for indoor plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's main sign for soft scale is sticky honeydew on leaves or on the surface below, with yellowing leaves, early leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names scale.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant. Indoors, use only treatments labelled for houseplants; UMD says heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Bacterial leaf spot and soft rot",
+        "signs": {
+          "text": "UMD's general signs: black to brown, often watery spots or lesions, sometimes angular and between the veins, that can spread until the tissue collapses into something soft, mushy and foul-smelling; leaves may drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-bacterial"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names bacterial leaf spot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD says systemically infected plants cannot be cured and should be discarded. Spotted leaves can be picked off, and watering early in the day, spacing plants and lowering humidity around the leaves reduce the chance of infection.",
+          "basis": "single-source",
+          "sources": [
+            "umd-bacterial"
+          ]
+        }
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant yellows, wilts or stunts even though the mix is wet; the roots turn dark brown or black and mushy, and the outer root tissue pulls away from the core.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names root rot among the fungal diseases and links yellowing to overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: avoid excess water, use clean pots and sterile potting mix rather than garden soil, separate an infected plant from healthy ones, take cuttings only from healthy tissue, and discard a severely infected plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Yellowing leaves",
+        "signs": {
+          "text": "Leaves turn yellow (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering or inadequate light (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Check whether the mix is staying wet and whether the plant is getting enough light.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "NC State gives overwatering and too little light as the two causes of yellowing but no fix; this action simply reverses those two causes."
+        }
+      },
+      {
+        "name": "Drooping or curling leaves",
+        "signs": {
+          "text": "Leaves droop or curl (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Lack of water (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Check whether the top inch of the mix has dried out, since NC State links the signs to lack of water.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "NC State states the cause and its own watering check; it gives no fix for the signs."
+        }
+      },
+      {
+        "name": "Brown margins and spots",
+        "signs": {
+          "text": "Brown edges and spots on the leaves (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little moisture or humidity (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a fix for brown margins and spots on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Leaf burn",
+        "signs": {
+          "text": "UMD's general signs of too much sun are pale, bleached or faded patches that later turn brown and brittle, worse when the mix is also dry. NC State says too much bright sun causes leaf burn.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-excess-light",
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much bright sun (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Keep it in bright, indirect light, with at most a little direct sun (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, keep it out of drafts, let the top inch of mix dry before watering, and keep humidity up (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "NC State names calcium oxalate crystals. The ASPCA has no entry for this plant, so it states no principle.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "NC State lists mouth irritation, heavy drooling, difficulty swallowing and breathing and stomach irritation if it is eaten, and skin irritation from handling. NC State does not separate pets from people, and none of this is an ASPCA finding.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity low and says it is toxic if eaten, with the signs above, and that the sap can irritate skin; it advises gloves and care around children.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Rhaphidophora tetrasperma or for mini monstera, Monstera Ginny or Philodendron Ginny. Its entries for Monstera deliciosa (Swiss Cheese Plant) and Philodendron hederaceum (Heartleaf Philodendron) are toxic to dogs and cats, but they are different plants, and NC State says this plant is neither a monstera nor a philodendron. NC State tags this plant as a problem for cats, dogs and children and says it is toxic if eaten.",
+      "sources": [
+        "aspca-swiss-cheese",
+        "aspca-heartleaf",
+        "ncsu"
+      ],
+      "resolution": "Recorded as not listed, with every animal 'not-listed'. This is not a clearance. The app must not match the plant to the Monstera or Philodendron entries by name, and NC State's warning is not used as an ASPCA pet value."
+    },
+    {
+      "field": "common_names",
+      "description": "The common names 'mini monstera', 'dwarf monstera', 'Monstera Ginny' and 'Philodendron Ginny' point to the genera Monstera and Philodendron, which are different from Rhaphidophora (NC State says so itself). The RHS also lists 'Monstera minima' as a misapplied name for this plant.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "rhs-mmin"
+      ],
+      "resolution": "The names are recorded because NC State, GBIF and the RHS use them for this plant. The app should identify it by its scientific name and not by 'monstera' or 'philodendron'."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State says the plant tolerates 65 to 80 °F (18 to 27 °C) but lists USDA zones 9 to 12, which allow colder outdoor temperatures. The RHS gives no figure.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c uses the 18 °C lower end of the tolerated range. The USDA zones describe outdoor hardiness, not an indoor minimum."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist. NC State is the only source with care text for this plant: the RHS has a short profile with synonyms, range and name status only, and Missouri Botanical Garden, Penn State and UF have no page for it. So almost every care claim is single-source, and fertilising, repotting and the pest and disease actions come from UMD's general houseplant pages. The ASPCA has no entry for the plant under any name searched, so pet toxicity is unknown, not safe; NC State says it is toxic if eaten. Not for use in the app until a second plant-specific source is added."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Rhaphidophora tetrasperma (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/rhaphidophora-tetrasperma/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Rhaphidophora tetrasperma (RHS Plant Profile; a short profile with no care text)",
+      "url": "https://www.rhs.org.uk/plants/506806/rhaphidophora-tetrasperma/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-var",
+      "publisher": "Royal Horticultural Society",
+      "title": "Rhaphidophora tetrasperma 'Variegata', variegated mini monstera (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/527326/rhaphidophora-tetrasperma-variegata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-mmin",
+      "publisher": "Royal Horticultural Society",
+      "title": "Monstera minima misapplied (RHS Plant Profile; a synonym of Rhaphidophora tetrasperma)",
+      "url": "https://www.rhs.org.uk/plants/506788/monstera-minima-misapplied/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-swiss-cheese",
+      "publisher": "ASPCA",
+      "title": "Swiss Cheese Plant (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Rhaphidophora tetrasperma Hook.f., wfo-0000296095: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Rhaphidophora%20tetrasperma",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Rhaphidophora tetrasperma, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5329745",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Rhaphidophora tetrasperma distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/5329745/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-Bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-bacterial",
+      "publisher": "University of Maryland Extension",
+      "title": "Bacterial Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/bacterial-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-heartleaf",
+      "publisher": "ASPCA",
+      "title": "Heartleaf Philodendron (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

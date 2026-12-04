@@ -1,0 +1,863 @@
+{
+  "schema_version": "1.0",
+  "id": "senecio-rowleyanus",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Senecio rowleyanus",
+    "authorship": "H.Jacobsen",
+    "family": "Asteraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000000965",
+    "gbif_key": 7638718,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Curio rowleyanus",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "wfo-curio"
+        ]
+      },
+      {
+        "name": "Kleinia rowleyana",
+        "sources": [
+          "ncsu",
+          "wfo-kleinia"
+        ]
+      },
+      {
+        "name": "Curio rowleyanus f. rowleyanus",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Curio rowleyanus f. marmoratus",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "String of pearls",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "String of beads",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Bead plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Irish beads",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Necklace plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "String of marbles",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "String of peas",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Rosary vine",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Variegata' (spelled 'Vareigata' on NC State's page)",
+      "description": {
+        "text": "Small, round leaves in green and creamy white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A trailing succulent vine in the daisy family, grown in hanging baskets for strings of tiny, round, pea-like leaves that look like beads. It is usually grown as a houseplant because it cannot take frost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Stems trail or creep along the ground in the wild, rooting wherever they touch it, and spill over the pot rim in a basket. NC State adds that it tends to sit beneath shrubs and among rocks.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Nearly spherical, fleshy, mid-green leaves roughly 1/4 inch (6 to 8 mm) across, each with a tiny point and a darker stripe on one side. NC State explains the stripe as a translucent 'window' that lets light into the leaf.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Slender trailing stems that root at the nodes where they meet soil.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "White, daisy-like flowers about 1/2 inch (1.3 cm) wide with long stamens, borne in summer and smelling of cinnamon; they rarely appear on indoor plants. The RHS describes them as paintbrush-shaped, white or cream and fragrant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Sizes differ between sources (see conflicts). NC State gives 1 to 2 feet (30 to 60 cm) tall and 1 to 3 feet (30 to 90 cm) long, Missouri Botanical Garden gives 1 to 2 feet for both, and the RHS gives a height up to 10 cm with a spread of 10 to 50 cm.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southern Africa, in dry areas. NC State gives the Cape Provinces of South Africa, Missouri Botanical Garden says southern Africa (its description says southwest Africa), and the RHS gives southwest Africa to Namibia. Kew's checklist (via GBIF) returned no distribution rows for this species.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "kew-wcvp"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "String of hearts (Ceropegia linearis subsp. woodii)",
+        "id": "ceropegia-linearis-subsp-woodii",
+        "how_to_tell_apart": {
+          "text": "NC State describes string of hearts as having small heart-shaped, silver-etched leaves with bead-like tubers on the stems, and string of pearls as having tiny round pea-shaped leaves. NC State gives 'rosary vine' as a common name for both.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu",
+            "ncsu-ceropegia"
+          ]
+        }
+      },
+      {
+        "name": "String of bananas (Curio radicans)",
+        "id": "curio-radicans",
+        "how_to_tell_apart": {
+          "text": "NC State lists Curio radicans as a plant filling a similar niche, but none of the sources used here describes how to tell the two apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light. NC State says bright, indirect light indoors and warns that direct sun scorches the leaves; Missouri Botanical Garden says full sun to part shade; the RHS says a bright spot with several hours of direct sun. The sources do not agree on how much direct sun is right (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Warm in summer, cool in winter. NC State and Missouri Botanical Garden both give 70 to 80 °F (21 to 27 °C) in summer and 50 to 60 °F (10 to 16 °C) in winter; the RHS gives 21 to 27 °C in summer and 13 to 16 °C (55 to 60 °F) in winter. It does not tolerate frost.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 13,
+      "hardiness": {
+        "text": "The RHS rates it H2: it tolerates cool temperatures but not being frozen, in a band of roughly 1 to 5 °C. minimum_c does not use this band: it uses the warmer 13 °C (55 °F) lower end of the RHS's winter range (see conflicts).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It tolerates high humidity: NC State tags it as humidity tolerant, and Missouri Botanical Garden says plants are unaffected by high humidity. No source gives a humidity it needs.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A sandy, free-draining cactus-type mix. NC State suggests cactus mix, or potting soil with sand or perlite mixed in; Missouri Botanical Garden says dry, sandy, well-drained; the RHS says free-draining compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Hanging baskets show off the trailing stems. Missouri Botanical Garden adds that a flat dish copies its creeping habit in the wild. Poorly drained, moist mix leads to root rot.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water sparingly. Missouri Botanical Garden says to let the roots dry out between waterings and that it stands long droughts, while NC State says it tolerates infrequent watering but also says never to let it dry out completely (see conflicts). Overwatering rots the roots.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry at that depth, or lift the pot and judge by weight, since a dry pot is much lighter. UMD adds that succulents and cacti need far less water than most plants. This is general houseplant advice, not specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter, when the plant is kept cooler.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Shrivelled pearls and wilting leaves, and soggy mix leads to root rot (NC State and Missouri Botanical Garden). Shrivelling and wilting also appear when the plant is too dry, so check the mix before deciding.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "Wilting leaves (NC State) and shrivelled pearls (Missouri Botanical Garden); the same signs can come from overwatering or poor light.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives feeding advice for this plant. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "Cut weak, straggly stems right back to the crown, which prompts fresh growth.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "Missouri Botanical Garden suggests considering repotting in spring.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Take a 3 to 5 inch (8 to 13 cm) stem cutting and press a few nodes into mix so they root (NC State). Missouri Botanical Garden and the RHS also give stem cuttings, and the RHS gives spring or summer.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Dropping a single leaf on the mix is slower and less reliable than stem cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS lists division in spring and summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Bring the plant indoors before the first autumn frost, because it cannot stand frost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, often the first sign; sticky honeydew with black sooty mould; yellowing, stunted growth and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use an insecticidal soap or houseplant spray labelled for the plant, repeating as the label directs. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphid damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all name aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphid control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "Tiny white moth-like adults flutter off when the plant is disturbed; flat scale-like nymphs sit on leaf undersides; sticky honeydew and black sooty mould, with stunting and discoloured leaves in heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name whiteflies.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Spray leaf undersides with an insecticidal soap labelled for the plant, following the label closely. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      },
+      {
+        "name": "Glasshouse red spider mite",
+        "signs": {
+          "text": "No source used here describes glasshouse red spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says the plant may be susceptible to glasshouse red spider mite.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives glasshouse red spider mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "Tiny dark flies around the plant; UMD says they are an annoyance and do not cause significant damage, and the larvae live in damp mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists gnats among the things to watch for.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry out so the larvae die; yellow sticky traps help monitor; UMD also mentions a Bti drench labelled for indoor plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant yellows, wilts or stunts even though the mix is wet; the roots turn dark brown or black and mushy, and the outer root tissue pulls away from the core.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both say soggy, poorly drained mix causes root rot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: avoid excess water, use clean pots and sterile potting mix rather than garden soil, separate an infected plant from healthy ones, take cuttings only from healthy tissue, and discard a severely infected plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Shrivelled pearls",
+        "signs": {
+          "text": "The round leaves shrivel.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering, underwatering or unsuitable light.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Check the mix before watering, avoid keeping it soggy and review the light.",
+          "basis": "estimated",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ],
+          "reasoning": "Missouri Botanical Garden and NC State both say this plant is fussy and reacts to too much water, too little water and wrong light, but neither gives one fix; this combined action is our inference."
+        }
+      },
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "Leaves scorch.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of strong direct sun.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "Inferred from NC State's statement that direct sunlight scorches the leaves; no source states this fix."
+        }
+      },
+      {
+        "name": "Dieback with age",
+        "signs": {
+          "text": "Plants decline after several years.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Age of the plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Take stem cuttings and start over instead of trying to revive the old plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a sandy, free-draining mix, let it dry between waterings, give bright light and bring it indoors before frost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "umd-root-rot"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Golden Ragwort (listed as Senecio species)",
+        "Groundsel (listed as Senecio species)",
+        "Ragwort (listed as Senecio species)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort"
+      ]
+    },
+    "toxic_principles": {
+      "text": "No ASPCA entry names this plant; the genus-level Senecio entries are applied for safety. They name pyrrolizidine alkaloids, and NC State also names a pyrrolizidine alkaloid for this plant (under Curio rowleyanus).",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA's Senecio entries (written about ragwort and groundsel) describe liver damage and liver failure, with weight loss, weakness, sleepiness, incoordination, yellowing of the gums, vomiting and diarrhoea; for horses they say disease follows a large amount or a long period of eating it. They give no separate signs for dogs or cats.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity low: eating the leaves can cause vomiting and diarrhoea, and the sap can irritate skin. The RHS warns that the sap can irritate skin and that eating any part may upset the stomach, and recommends gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "NC State, Missouri Botanical Garden and the RHS file this plant as Curio rowleyanus and list Senecio rowleyanus as a former name; the RHS also lists Senecio rowleyanus as a synonym. WFO's matching service returns two candidates for Senecio rowleyanus (H.Jacobsen, wfo-0000000965, and M.Jacobs, wfo-0000130602) and also holds Curio rowleyanus, whose placement string shows it nested under Kleinia rowleyana, as a synonym. WFO and GBIF both still accept Senecio rowleyanus, which is why the catalogue marks the name verified.",
+      "sources": [
+        "wfo",
+        "wfo-curio",
+        "wfo-kleinia",
+        "gbif",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record keeps the catalogue's id and name (Senecio rowleyanus) and records Curio rowleyanus and Kleinia rowleyana as synonyms so that every name in use finds this plant. The genus is unsettled across sources and needs a botanist's review; the app must treat Curio rowleyanus and Senecio rowleyanus as the same plant."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: 1 to 2 ft tall and 1 to 3 ft long. Missouri Botanical Garden: 1 to 2 ft by 1 to 2 ft. The RHS: height up to 10 cm, spread 10 to 50 cm.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three figures are given. The RHS height looks like a trailing plant measured above the pot, and the others like stem length; nothing used here says."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State: South Africa, Cape Provinces. Missouri Botanical Garden: southern Africa in its summary, southwest Africa in its description. The RHS: southwest Africa to Namibia, though its genus note says the Cape Province mountains. Kew's checklist (via GBIF) returned no rows for the species.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "kew-wcvp"
+      ],
+      "resolution": "The record says southern Africa and names each source's wording."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State: bright, indirect light, direct sun scorches, though its attribute lists 2 to 6 hours of direct sun. Missouri Botanical Garden: full sun to part shade. The RHS: several hours of direct sun in a bright spot.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright light with some direct sun tolerated and notes that strong, hot sun can scorch the leaves, naming the disagreement."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden: winter 50 to 60 °F (10 to 16 °C). The RHS: winter 13 to 16 °C (55 to 60 °F), with hardiness rating H2 (about 1 to 5 °C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is the warmest lower figure, 13 °C (safety first); the 10 °C and 1 to 5 °C figures are noted as colder tolerances."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "Missouri Botanical Garden says to let the roots dry out between waterings. NC State says it tolerates infrequent watering and that overwatering causes rot, but also says never to let it completely dry out between waterings.",
+      "sources": [
+        "mbg",
+        "ncsu"
+      ],
+      "resolution": "The app says to let the mix dry between waterings without leaving it bone dry for long, names both sources and flags the disagreement for review."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Senecio rowleyanus or Curio rowleyanus (or any name searched, such as string of pearls). Its three genus-level entries for Senecio species (ragwort, golden ragwort and groundsel) list dogs, cats and horses as toxic. No ASPCA entry covers the genus Curio.",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort"
+      ],
+      "resolution": "For safety the genus listing is applied: toxic to dogs, cats and horses. The app says the ASPCA lists Senecio species as toxic and has no entry for this plant itself, and does not call the plant safe if a person searches for it under Curio."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (Senecio rowleyanus), but NC State, Missouri Botanical Garden and the RHS all file the plant under Curio rowleyanus, and WFO's own index also holds Kleinia rowleyana, so the genus is unsettled. The ASPCA has no entry for the species; toxicity comes from its genus-level Senecio entries, applied for safety (genus match, toxic to dogs, cats and horses), with signs written about ragwort. Light, watering approach, temperature, size and native range conflict between sources and are recorded as conflicts. Penn State and UF have no page for the plant, and Kew's checklist has no rows for it. Fertiliser and some pest and disease actions use UMD's general houseplant pages."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Curio rowleyanus (North Carolina Extension Gardener Plant Toolbox; its page for this plant, which lists Senecio rowleyanus as a former name)",
+      "url": "https://plants.ces.ncsu.edu/plants/curio-rowleyanus/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-ceropegia",
+      "publisher": "NC State Extension",
+      "title": "Ceropegia woodii (North Carolina Extension Gardener Plant Toolbox; used for the string of hearts look-alike)",
+      "url": "https://plants.ces.ncsu.edu/plants/ceropegia-woodii/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Curio rowleyanus (Plant Finder; the text on the page says Senecio rowleyanus)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=457444&isprofile=1&basic=Curio%20rowleyanus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Curio rowleyanus, string of beads (RHS Plant Profile; lists Senecio rowleyanus as a synonym)",
+      "url": "https://www.rhs.org.uk/plants/353584/curio-rowleyanus/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-golden-ragwort",
+      "publisher": "ASPCA",
+      "title": "Golden Ragwort (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-ragwort",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-groundsel",
+      "publisher": "ASPCA",
+      "title": "Groundsel (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/groundsel",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ragwort",
+      "publisher": "ASPCA",
+      "title": "Ragwort (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ragwort",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Senecio rowleyanus: WFO name-matching service (classification 2026-06), two candidates: H.Jacobsen wfo-0000000965 and M.Jacobs wfo-0000130602",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Senecio%20rowleyanus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-curio",
+      "publisher": "World Flora Online",
+      "title": "Curio rowleyanus (H.Jacobsen) P.V.Heath, wfo-0000041333: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Curio%20rowleyanus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-kleinia",
+      "publisher": "World Flora Online",
+      "title": "Kleinia rowleyana (H.Jacobsen) G.Kunkel, wfo-0000131098: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kleinia%20rowleyana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Senecio rowleyanus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7638718",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Senecio rowleyanus (no World Checklist rows returned) distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/7638718/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

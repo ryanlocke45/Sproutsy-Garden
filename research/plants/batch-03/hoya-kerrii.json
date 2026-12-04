@@ -1,0 +1,664 @@
+{
+  "schema_version": "1.0",
+  "id": "hoya-kerrii",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Hoya kerrii",
+    "authorship": "Craib",
+    "family": "Apocynaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000725306",
+    "gbif_key": 3573959,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Sweetheart hoya",
+      "sources": [
+        "ncsu",
+        "aspca-hoya"
+      ]
+    },
+    {
+      "name": "Valentine hoya",
+      "sources": [
+        "ncsu",
+        "aspca-hoya"
+      ]
+    },
+    {
+      "name": "Wax hearts",
+      "sources": [
+        "ncsu",
+        "aspca-hoya"
+      ]
+    },
+    {
+      "name": "Sweetheart Valentine hoya",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Lucky heart plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Sweetheart plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Heart hoya",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Green leaf centre with a creamy white border.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, slow-growing, vining epiphyte in the dogbane family (Apocynaceae), grown for thick, fleshy, heart-shaped leaves. Around Valentine's Day it turns up in shops as a lone rooted leaf.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A twining, climbing or trailing vine that grows slowly. It can be trained up a trellis on wire or left to hang from a basket. RHS puts the time to maturity at 5 to 10 years.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Simple, opposite, smooth-edged, thick and fleshy, heart-shaped green leaves. The sources disagree on size (see conflicts): the RHS gives up to about 6 cm (2.4 in) wide, while NC State's attribute list gives under 1 inch.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Woody, twining stems. NC State warns that the long bare stems are the ones that later carry new leaves and flowers.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Small, waxy, star-shaped flowers in rounded umbels (clusters), fragrant, borne in summer, and shy to appear on young plants. Flower colour is described differently (see conflicts). NC State adds that they release reddish-brown nectar that drips and can stain surfaces, and that the scent is strongest at night.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "A compact plant: spread under roughly 30 cm (NC State, diameter under 12 inches) to 50 cm (RHS, up to 0.5 m). The RHS gives a height of 0.5 to 1 m.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southeast Asia. Kew's checklist (via GBIF) lists Cambodia, Laos, Thailand, Vietnam, the Malay Peninsula and Java as native, and southeast China as introduced. NC State says Indo-China to Malesia and the RHS says the Far East.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Heartleaf philodendron (Philodendron hederaceum)",
+        "id": "philodendron-hederaceum",
+        "how_to_tell_apart": {
+          "text": "NC State uses 'sweetheart plant' for Hoya kerrii, and the ASPCA uses the same name for heartleaf philodendron. None of the sources used describes how to tell the two plants apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light, kept out of hot direct sun: the RHS advises bright light out of hot sun, NC State tags it as a bright-light plant, and UF's hoya page (genus-level) asks for a bright window while warning that strong sun burns the leaves. The RHS 'position' line, though, also lists full sun, and NC State's attribute reads dappled sunlight (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "uf"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says 65 to 80 °F (18 to 27 °C) is ideal and that cooler air slows growth and flowering. UF's hoya page (genus-level) says not to expose it to temperatures under 45 °F (7 °C).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "uf"
+        ]
+      },
+      "ideal_c": [
+        18,
+        27
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above about 5 to 10 °C. minimum_c does not use this band; it uses the warmer 65 °F (18 °C) lower end of NC State's ideal range (see conflicts).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State wants a warm, humid spot and says a humid room such as a kitchen or bathroom suits it; it also tags the plant as humidity tolerant. The other sources give no humidity need.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A fast-draining mix. The RHS suggests a peat-free, loam-based compost with extra organic matter; NC State's attributes call for good drainage in a sandy texture.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Use a pot that drains well so the mix can partly dry between waterings. Hanging baskets or a small trellis work well, and the plant is happy in the same pot for years.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water with room-temperature water (cold water can shock it) and let the mix dry part-way before watering again: RHS says water moderately while growing, and UF's hoya page (genus-level) says to let the top third to half of the mix dry. Judge by the mix, not the calendar.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "uf"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UF's hoya page (genus-level) says to wait until the top third to half of the mix is completely dry. UMD's general method for houseplants is a finger pushed about 2 inches (5 cm) into the mix, or lifting the pot to judge by weight.",
+        "basis": "confirmed",
+        "sources": [
+          "uf",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water more sparingly in winter: the RHS says to keep the mix just moist, and UF's hoya page (genus-level) says very sparingly.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "uf"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Root rot, and flowering can be held back (NC State). UMD's general picture is lower and inner leaves wilting or yellowing even though the mix is wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "Thin, brown or wrinkled leaves (NC State); UMD's general signs are leaves wilting and curling.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a balanced liquid feed once a month while the plant is growing. That is the RHS's advice, not a schedule the app sets.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "NC State says not to cut back the long bare twining stems, since new leaves and flowers form on them. The RHS places it in pruning group 11 and says to prune after flowering, without explaining the group on the page (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "Hoyas dislike disturbance at the roots, and the RHS says a plant can remain in one container for a long time; UF's hoya page (genus-level) says to repot only when necessary.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "uf"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Root stem cuttings: the RHS suggests semi-ripe cuttings in late summer with bottom heat, and NC State lists stem cuttings as a method.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Shops commonly sell just a rooted leaf, but NC State says such a leaf is unlikely to grow on unless some stem tissue was cut with it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "Layer a stem in spring or summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Cool conditions slow growth and flowering. Flowers drip sticky reddish-brown nectar that can stain fabric, walls and furniture, so site the plant where that does no harm or remove the flowers.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, often the first sign; sticky honeydew with black sooty mould; yellowing, stunted growth and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, the RHS and UF's hoya page (genus-level) all name mealybugs as a pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use an insecticidal soap or houseplant spray labelled for the plant, repeating as the label directs. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphids damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists aphids on flowers and foliage.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphids control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes spider mites damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists spider mites as a pest.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives spider mites control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant yellows, wilts or stunts even though the mix is wet; the roots turn dark brown or black and mushy, and the outer root tissue pulls away from the core.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says excess water held in a pot that is not root-bound can lead to root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: avoid excess water, use clean pots and sterile potting mix rather than garden soil, separate an infected plant from healthy ones, take cuttings only from healthy tissue, and discard a severely infected plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Dried-out leaves",
+        "signs": {
+          "text": "Thinning, brown or wrinkled leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "The plant has been allowed to dry too much between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Water thoroughly until it drains from the base, then return to checking the mix before the next watering.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      },
+      {
+        "name": "Little or no flowering",
+        "signs": {
+          "text": "Young plants can be slow to flower, and too much watering can hold flowers back.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Plant age or overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UF's hoya page (genus-level) says to check that the plant gets enough light, which it names as the usual reason hoyas do not flower.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a free-draining pot and mix, let the mix dry part-way between waterings, give bright but not harsh light, and leave the plant undisturbed in its pot.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-watering",
+        "umd-root-rot"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Sweetheart Hoya (listed as Hoya kerrii)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-hoya"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entry for Hoya kerrii names no toxic principle and lists it non-toxic to dogs, cats and horses. NC State's tags say the same.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-hoya",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA entry lists no clinical signs, because it records the plant as non-toxic.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves",
+      "description": "The RHS gives leaves up to about 6 cm wide. NC State's attribute list gives both leaf length and width as under 1 inch (2.5 cm).",
+      "sources": [
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The record states both figures and does not pick one. NC State's figures look low for a plant it describes as having thick, showy leaves."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State describes the flowers as pink with red, velvety star-shaped centres. The RHS describes them as white with purple centres.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both colour descriptions are given. The sources may be describing different forms; nothing used here says."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "The RHS cultivation text asks for bright light shielded from hot sun, but its position line lists full sun and partial shade. NC State's attribute is dappled sunlight (shade through a canopy all day) and its tags say bright light. UF's genus-level page says bright window light and warns against too much direct sun.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "uf"
+      ],
+      "resolution": "The app recommends bright, indirect light and says a little gentle direct sun may be tolerated while hot midday sun can burn."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State: 65 to 80 °F (18 to 27 °C) is ideal. UF's genus-level page: avoid below 45 °F (7 °C). The RHS rating H1C implies about 5 to 10 °C.",
+      "sources": [
+        "ncsu",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "minimum_c is the warmest of these, 18 °C (safety first, and it is the bottom of NC State's range), and the others are shown as colder tolerances."
+    },
+    {
+      "field": "care.pruning",
+      "description": "NC State advises against cutting back the long bare stems. The RHS says prune after flowering (pruning group 11).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app says to leave the bare stems and treats any tidy-up as optional after flowering, naming both sources."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "'Sweetheart plant' is a name NC State gives to Hoya kerrii, but the ASPCA uses it for heartleaf philodendron (Philodendron hederaceum), which it lists as toxic to dogs, cats and horses. The ASPCA's own entry for Hoya kerrii is the separate 'Sweetheart Hoya' entry, non-toxic.",
+      "sources": [
+        "ncsu",
+        "aspca-heartleaf",
+        "aspca-hoya"
+      ],
+      "resolution": "Toxicity comes only from the 'Sweetheart Hoya' entry. The app should not match this plant to the ASPCA's heartleaf philodendron entry on the name 'sweetheart plant' alone."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Toxicity comes from the ASPCA's species-level Sweetheart Hoya entry (non-toxic), which agrees with NC State. Missouri Botanical Garden and Penn State have no page for this plant, and the UF page covers the hoya genus, so light, soil and watering rest on NC State, the RHS and UF (genus-level). Light, minimum temperature, leaf size, flower colour and pruning conflict between sources and are recorded as conflicts. Many pest and disease claims lean on UMD's general houseplant pages. Clinical signs and human toxicity have no source."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Hoya kerrii (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/hoya-kerrii/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Hoya kerrii (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/83016/hoya-kerrii/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf",
+      "publisher": "University of Florida IFAS",
+      "title": "Hoya (UF/IFAS Gardening Solutions, genus-level page)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/hoya/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hoya",
+      "publisher": "ASPCA",
+      "title": "Sweetheart Hoya (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweetheart-hoya",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Hoya kerrii Craib, wfo-0000725306: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Hoya%20kerrii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Hoya kerrii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3573959",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Hoya kerrii distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/3573959/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-heartleaf",
+      "publisher": "ASPCA",
+      "title": "Heartleaf Philodendron (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

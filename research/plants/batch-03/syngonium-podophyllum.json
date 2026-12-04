@@ -1,0 +1,787 @@
+{
+  "schema_version": "1.0",
+  "id": "syngonium-podophyllum",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Syngonium podophyllum",
+    "authorship": "Schott",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000318091",
+    "gbif_key": 2867866,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Arum auritum",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Pothos auritus",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Xanthosoma gracile",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Nephthytis triphylla",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Arrowhead vine",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Arrowhead plant",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "American evergreen",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif"
+      ]
+    },
+    {
+      "name": "African evergreen",
+      "sources": [
+        "rhs",
+        "gbif",
+        "aspca-arrow"
+      ]
+    },
+    {
+      "name": "Nephthytis",
+      "sources": [
+        "rhs",
+        "gbif",
+        "aspca-arrow"
+      ]
+    },
+    {
+      "name": "Trileaf wonder",
+      "sources": [
+        "ncsu",
+        "aspca-arrow"
+      ]
+    },
+    {
+      "name": "Green gold naphthysis",
+      "sources": [
+        "aspca-arrow"
+      ]
+    },
+    {
+      "name": "Goosefoot",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "name": "Emerald jewel",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "name": "Arrowhead philodendron",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bold Allusion'",
+      "description": {
+        "text": "Pale green-cream leaves with pink veining, and a slow growth rate.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Milk Confetti'",
+      "description": {
+        "text": "Leaves mixing pink, white and a minty green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Painted Arrow'",
+      "description": {
+        "text": "Creamy green leaves flecked with lighter green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Three Kings'",
+      "description": {
+        "text": "Each leaf differs, mixing deep green, light green and white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical evergreen climbing vine in the arum family, grown indoors for arrow-shaped leaves, sometimes variegated in silver or pink, that change shape as the plant ages. Young plants are compact and bushy, and older ones trail or climb.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Young plants form a compact, bushy clump. With age the stems lengthen into a vine that climbs or cascades; NC State says it can reach about 6 feet (1.8 m) and sends out aerial roots.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Juvenile leaves are ovate to arrowhead-shaped, up to about 5.5 inches (14 cm) long, on long stalks, and may carry silver or pink markings. As the plant matures, leaves become lobed and finally divided into several leaflets (5 to 11 in the RHS and Missouri Botanical Garden; 3 to 11 in NC State). Houseplants are usually sold in the juvenile form.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Succulent green climbing stems that make aerial (adventitious) roots.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely seen indoors. Greenish-white to cream flowers sit on a spike (spadix) enclosed in a pale boat-shaped spathe, in the leaf axils; berries follow.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State and Missouri Botanical Garden give about 3 to 6 feet (0.9 to 1.8 m) tall or long and 1 to 2 feet (30 to 60 cm) wide. The RHS gives 1.5 to 2.5 m high and 0.5 to 1 m wide.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Tropical Central America and South America, from Mexico south to Bolivia and Brazil (Kew's checklist, via GBIF, lists Mexico, Central America, Colombia, Ecuador, Peru, Bolivia, Brazil, the Guianas, Venezuela and Trinidad and Tobago). NC State says South America to Mexico, and the RHS says South America. Missouri Botanical Garden's summary line says Central and northern South America and Mexico, but its description says Mexico to Ecuador, which is narrower than Kew's list.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Heartleaf philodendron (Philodendron hederaceum)",
+        "id": "philodendron-hederaceum",
+        "how_to_tell_apart": {
+          "text": "GBIF lists 'arrowhead philodendron' among the names for this plant, but no source used here describes how to tell it apart from a philodendron.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright indirect light, kept out of direct sun. NC State says direct sun tends to burn or bleach the foliage, Missouri Botanical Garden says to protect it from direct sun, and the RHS asks for bright indirect light for green-leaved plants and bright filtered light for variegated ones.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "A warm-room plant: NC State asks for a warm setting, Missouri Botanical Garden for a warm room, and the RHS says winter temperatures should not drop below 15 °C.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "The RHS rates it H1A: it needs to stay under glass all year, above about 15 °C. NC State and Missouri Botanical Garden rate it for USDA zones 10 to 12 only; minimum_c uses the RHS's warmer 15 °C (see conflicts).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It likes high humidity: NC State asks for high humidity and tags the plant as humidity tolerant, and Missouri Botanical Garden suggests a humidified room or standing the pot on a wet pebble tray.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "Moist but well-drained. Missouri Botanical Garden says a soil-based potting mix, and the RHS says a houseplant compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Suits a pot with a moss pole or trellis, or a hanging basket (Missouri Botanical Garden, NC State). The RHS lists patio and container use.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but well drained, watering regularly while the plant is growing. Missouri Botanical Garden says regularly, the RHS says freely when in growth, and NC State lists moist soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry at that depth, or lift the pot and judge by weight, since a dry pot is much lighter. UMD adds that succulents and cacti need far less water than most plants. This is general houseplant advice, not specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter: Missouri Botanical Garden says to reduce it from autumn to late winter, and the RHS says to water more sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs of too much water: wilting or yellowing shows first on lower and inner leaves even when the mix is wet; if it continues the plant may show scorch, leaf drop or die. Excess water starves roots of oxygen.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs of too little water: leaves wilt and curl; over a long dry spell they yellow, scorch, brown and drop, and growth stalls.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a balanced liquid fertiliser every three to four weeks while the plant is in growth. That is the RHS's advice, not a schedule the app sets.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "NC State says to cut off the stems as they start to lengthen if you want to keep the arrowhead leaves and a bushy shape, and the RHS says plants can be cut down in height in spring.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "NC State says that moving it to fresh pots every few years, with some root trimming, keeps it a manageable size. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets and water thoroughly. UMD says pot-bound plants should move to a larger pot.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS takes softwood tip cuttings or leaf-bud cuttings during summer, kept over bottom heat, and NC State lists stem cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division as a propagation method.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "NC State lists layering as a propagation method.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "In warm, shady spots it can be grown outdoors in containers or borders as an annual (NC State, Missouri Botanical Garden).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, often the first sign; sticky honeydew with black sooty mould; yellowing, stunted growth and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use an insecticidal soap or houseplant spray labelled for the plant, repeating as the label directs. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphid damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden name aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphid control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden name spider mites, and the RHS names glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives spider mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's main sign for soft scale is sticky honeydew on leaves or on the surface below, with yellowing leaves, early leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden names scale; NC State and the RHS do not.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant. Indoors, use only treatments labelled for houseplants; UMD says heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Bacterial leaf spot and soft rot",
+        "signs": {
+          "text": "UMD's general signs: black to brown, often watery spots or lesions, sometimes angular and between the veins, that can spread until the tissue collapses into something soft, mushy and foul-smelling; leaves may drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-bacterial"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name bacterial leaf spot and soft rot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD says systemically infected plants cannot be cured and should be discarded. Spotted leaves can be picked off, and watering early in the day, spacing plants and lowering humidity around the leaves reduce the chance of infection.",
+          "basis": "single-source",
+          "sources": [
+            "umd-bacterial"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Sun scorch",
+        "signs": {
+          "text": "UMD's general signs of too much sun are pale, bleached or faded patches that later turn brown and brittle, worse when the mix is also dry. NC State says direct sun burns or bleaches this plant's foliage.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-excess-light",
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep it out of direct sun, in bright indirect light (NC State, Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright indirect light, keep the mix moist but well drained, raise humidity with a pebble tray or humidifier, and check new plants for pests.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Arrow-Head Vine (Syngonium podophyllum)",
+        "Nephthytis (Syngonium podophyllum)",
+        "Green Gold Naphthysis (Syngonium podophyllum)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-arrow",
+        "aspca-nephthytis",
+        "aspca-green-gold"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Insoluble calcium oxalate crystals (ASPCA; NC State agrees).",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-arrow",
+        "aspca-nephthytis",
+        "aspca-green-gold",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Irritation of the mouth, tongue and lips with pain and swelling, heavy drooling, difficulty swallowing, and vomiting (not in horses). The Green Gold Naphthysis entry, which covers dogs and cats only, describes intense burning of the mouth.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-arrow",
+        "aspca-nephthytis",
+        "aspca-green-gold"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity medium: eating it causes mouth pain and swelling, drooling, vomiting and difficulty swallowing, and the sap can cause contact dermatitis. The RHS says it is harmful if eaten and irritates skin and eyes, and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.temperature",
+      "description": "The RHS says the plant needs winter warmth of at least 15 °C and gives an H1A rating (under glass all year). NC State and Missouri Botanical Garden give USDA zones 10 to 12, which tolerate colder nights (zone 10 is about -1 °C and above).",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "minimum_c uses the warmer RHS figure, 15 °C (safety first). The USDA zones describe outdoor hardiness, not an indoor minimum."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Missouri Botanical Garden's description says Mexico to Ecuador, narrower than its own summary line and than Kew's checklist, which also lists Peru, Bolivia, Brazil, the Guianas and Venezuela.",
+      "sources": [
+        "mbg",
+        "kew-wcvp",
+        "ncsu"
+      ],
+      "resolution": "The wider range, matching Kew and NC State, is used."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State and Missouri Botanical Garden name bacterial leaf spot and soft rot. The RHS calls the plant generally disease-free under glass.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app lists the two diseases as possible, and reads the RHS comment as meaning they are uncommon."
+    },
+    {
+      "field": "common_names",
+      "description": "GBIF lists 'arrowhead philodendron' as a name for this plant, and the ASPCA lists 'Nephthytis' as an entry for it; both names invite confusion with philodendrons, which the ASPCA lists separately.",
+      "sources": [
+        "gbif",
+        "aspca-nephthytis"
+      ],
+      "resolution": "The names are recorded because sources use them for this plant; the app should identify it by its scientific name and not by 'philodendron'."
+    }
+  ],
+  "research_confidence": {
+    "level": "high",
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist, and the ASPCA names the species directly in three entries (toxic to dogs and cats, and to horses in two). Light, watering approach, soil, humidity, pests and diseases are confirmed by two or three of NC State, Missouri Botanical Garden and the RHS. Weak points: no source gives an ideal indoor temperature range, so ideal_c is empty and the 15 °C minimum rests on the RHS; the ASPCA's Green Gold Naphthysis entry omits horses; and most pest and disease actions, feeding and repotting detail come from UMD's general houseplant pages, not from sources about this plant. Penn State and UF have no page for it."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Syngonium podophyllum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/syngonium-podophyllum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Syngonium podophyllum (Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276453&isprofile=1&basic=Syngonium%20podophyllum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Syngonium podophyllum, arrowhead vine (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/17899/syngonium-podophyllum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-arrow",
+      "publisher": "ASPCA",
+      "title": "Arrow-Head Vine (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/arrow-head-vine",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-nephthytis",
+      "publisher": "ASPCA",
+      "title": "Nephthytis (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nephthytis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-green-gold",
+      "publisher": "ASPCA",
+      "title": "Green Gold Naphthysis (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/green-gold-naphthysis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Syngonium podophyllum Schott, wfo-0000318091: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Syngonium%20podophyllum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Syngonium podophyllum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2867866",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Syngonium podophyllum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2867866/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-Bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-bacterial",
+      "publisher": "University of Maryland Extension",
+      "title": "Bacterial Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/bacterial-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

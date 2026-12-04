@@ -1,0 +1,994 @@
+{
+  "schema_version": "1.0",
+  "id": "tradescantia-spathacea",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Tradescantia spathacea",
+    "authorship": "Sw.",
+    "family": "Commelinaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000589684",
+    "gbif_key": 2765230,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Rhoeo spathacea",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Rhoeo discolor",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Tradescantia discolor",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Ephemerum bicolor",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Moses-in-the-cradle",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Moses in a basket",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Oyster plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Boat lily",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Purple-leaved spiderwort",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Cradle lily",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Moses on a raft",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Moses in the bulrushes",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Moses in his cradle",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Men in a boat",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Three men in a boat",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Christ in the manger",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Prayer plant",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Dwarf'",
+      "description": {
+        "text": "A smaller plant with dark green leaves that are purple beneath.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tricolor'",
+      "description": {
+        "text": "Leaves striped in purple, white and green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Vittata'",
+      "description": {
+        "text": "Leaves with stripes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clump-forming, evergreen perennial from Mexico and Central America, grown for an upright rosette of stiff, sword-shaped leaves that are green above and purple beneath, and for small white flowers held in purple boat-shaped bracts. NC State and Missouri Botanical Garden both say it escapes gardens in warm climates and can become weedy or invasive.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "An upright, clumping rosette. Over time it spreads into a dense mat of rosettes outdoors in warm climates (NC State, Missouri Botanical Garden).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Stiff, narrow, sword-like leaves arranged spirally in a crowded rosette, roughly 6 to 12 inches (15 to 30 cm) long and 1 to 2 inches (2.5 to 5 cm) wide, dark green above and purple below. NC State adds that the upper side is sometimes green with pale yellow stripes.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Short, thick, fleshy, reddish stems at the centre of the rosette.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Small white flowers, less than an inch (2.5 cm) across, sit inside a pair of boat-shaped purple bracts in clusters at the leaf bases. NC State and Missouri Botanical Garden say they appear throughout the year, and a dry capsule follows. Missouri Botanical Garden's summary line calls it a seasonal bloomer.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 6 to 12 inches (15 to 30 cm) tall and 1 to 2 feet (30 to 60 cm) across; the RHS gives up to 50 cm for both.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southern Mexico and Central America: Belize, Guatemala and Mexico (Kew's checklist, via GBIF, lists the Mexican Gulf, south-east and south-west regions). NC State and Missouri Botanical Garden give the same area, and both note that it has spread to other warm regions.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Wandering Jew, silver inch plant (Tradescantia zebrina)",
+        "id": "tradescantia-zebrina",
+        "how_to_tell_apart": {
+          "text": "NC State's page for T. zebrina names T. spathacea as a plant often mistaken for it. It describes T. zebrina as a trailing plant with two silvery bands on each leaf, whereas NC State describes T. spathacea as an upright rosette of stiff, sword-shaped leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-zeb",
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, filtered light. NC State asks for plenty of bright indirect light and says too little makes it lanky and can turn the purple leaves back to green. Missouri Botanical Garden says it tolerates direct sun with some afternoon protection and also shade, though shade dulls colour and encourages leggy growth. The RHS asks for bright filtered light and warns that direct sun may scorch the leaves, yet its position field also lists full sun (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State and Missouri Botanical Garden both rate it for USDA zones 9 to 11. No source used here gives an indoor temperature range.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can go outside in summer where temperatures stay above roughly 10 to 15 °C. minimum_c uses the top of that band, 15 °C, as the cautious figure; it is the only numeric indoor guide any source gives (USDA zone 9 is colder).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No source used here gives a humidity need for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A well-drained mix. Missouri Botanical Garden says a peaty, soil-based potting mix, whereas the RHS says peat-free houseplant or multipurpose compost (see conflicts). NC State says well-drained potting mix and lists loam and shallow rocky soil, and Missouri Botanical Garden says it also grows well on rocky soil.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Pots or containers that can be moved indoors before frost suit it. NC State says it grows upward so does not suit a hanging basket, whereas Missouri Botanical Garden lists hanging baskets or shelves for houseplant use (see conflicts); the RHS lists patio and container use.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water moderately and keep the mix well drained. NC State says to let the top 1 to 2 inches (2.5 to 5 cm) dry between waterings, Missouri Botanical Garden says consistently moist but well drained while growing and notes that established plants tolerate drought, and the RHS says moderately during active growth (see conflicts).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "NC State says to wait until the top 1 to 2 inches (2.5 to 5 cm) of mix has dried. UMD's general method for houseplants is a finger test about 2 inches (5 cm) deep, or lifting the pot to judge its weight.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter: NC State says to cut back in winter, Missouri Botanical Garden says from autumn to late winter, and the RHS says to reduce it in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Rot develops when the mix stays too wet (NC State, Missouri Botanical Garden). UMD's general picture is lower and inner leaves wilting or yellowing even though the mix is wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs of too little water: leaves wilt and curl; over a long dry spell they yellow, scorch, brown and drop, and growth stalls.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a liquid feed once a month during active growth. That is the RHS's advice, not a schedule the app sets.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says to remove faded flowered stems, and Missouri Botanical Garden allows a severe cut-back at the very start of spring when needed.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "mbg"
+      ]
+    },
+    "repotting": {
+      "text": "No source used here gives repotting advice for this plant. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Take stem-tip cuttings (RHS); Missouri Botanical Garden adds that cuttings can also make new potted plants.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the clump into separate rosettes.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "It can be grown from seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Potted plants can spend the summer outdoors (NC State asks for afternoon shade there) and should come inside when frost threatens (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf undersides, often the first sign; sticky honeydew with black sooty mould; yellowing, stunted growth and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavier infestations use an insecticidal soap or houseplant spray labelled for the plant, repeating as the label directs. Discard a heavily infested plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "Tiny white moth-like adults flutter off when the plant is disturbed; flat scale-like nymphs sit on leaf undersides; sticky honeydew and black sooty mould, with stunting and discoloured leaves in heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name whiteflies.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Spray leaf undersides with an insecticidal soap labelled for the plant, following the label closely. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden name spider mites, and the RHS names red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives spider mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's main sign for soft scale is sticky honeydew on leaves or on the surface below, with yellowing leaves, early leaf drop and stunted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden names scale; NC State's page does not.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Quarantine the plant. Indoors, use only treatments labelled for houseplants; UMD says heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphids damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says the plant may be susceptible to aphids.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphids control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says the plant may be susceptible to thrips.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Vine weevil",
+        "signs": {
+          "text": "No source used here describes vine weevil damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says the plant may be susceptible to vine weevil.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives vine weevil control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "The plant yellows, wilts or stunts even though the mix is wet; the roots turn dark brown or black and mushy, and the outer root tissue pulls away from the core.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause root rot, and Missouri Botanical Garden says rot may occur if the soil is kept too moist.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's management points: avoid excess water, use clean pots and sterile potting mix rather than garden soil, separate an infected plant from healthy ones, take cuttings only from healthy tissue, and discard a severely infected plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Fungal leaf spot",
+        "signs": {
+          "text": "Many tan, reddish-brown or black roughly round spots that can join into large dead patches; badly affected leaves drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists leaf spot and fungal disease as possible.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Pick off spotted leaves, water early in the day so leaves dry quickly, give plants room for air movement and keep humidity and leaf wetness down.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Lanky growth and fading colour",
+        "signs": {
+          "text": "Stems stretch and the plant turns lanky, and the purple leaves may turn back to green (NC State). Missouri Botanical Garden says shade makes foliage less colourful and leggier.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general fix for too little light is to bring the plant nearer a light source or supplement it with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      },
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "UMD's general signs of too much sun are pale, bleached or faded patches that later turn brown and brittle, worse when the mix is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun (RHS).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "The RHS says to grow it in bright filtered light indoors, because direct sun may scorch the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a pot and mix that drain, let the top of the mix dry a little before watering, give bright filtered light and check new plants for pests.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Inch Plant (listed as Tradescantia flumeninsis, a different species)",
+        "Variegated Inch Plant (same)",
+        "Variegated Laurel (same)",
+        "Tahitian Bridal Veil (listed as tradescantia multiflora, a different species)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-inch",
+        "aspca-variegated-inch",
+        "aspca-variegated-laurel",
+        "aspca-bridal-veil"
+      ]
+    },
+    "toxic_principles": {
+      "text": "No source used here names a toxic principle: the related-species ASPCA entries name none, and NC State records it as unidentified.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No ASPCA entry names Tradescantia spathacea. The entries for other Tradescantia species list dermatitis (T. fluminensis) and mild stomach and bowel signs with dermatitis (T. multiflora, dogs and cats). These are signs for relatives, not for this plant.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-inch",
+        "aspca-bridal-veil"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity low. It says eating a large amount irritates the mouth and throat and may bring nausea, vomiting, lost appetite and belly pain, and that sap touching skin or eyes stings and itches. The RHS calls it a skin allergen and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry naming Tradescantia spathacea, Rhoeo spathacea, Rhoeo discolor, Moses-in-the-cradle, oyster plant or boat lily. It lists other species of the genus: Inch Plant, Variegated Inch Plant and Variegated Laurel (all Tradescantia fluminensis, spelled 'flumeninsis') as toxic to dogs, cats and horses, and Tahitian Bridal Veil (T. multiflora) as toxic to dogs and cats. NC State tags this plant as a problem for cats and dogs and says it is toxic to pets if eaten, which is not an ASPCA finding.",
+      "sources": [
+        "aspca-inch",
+        "aspca-variegated-inch",
+        "aspca-variegated-laurel",
+        "aspca-bridal-veil",
+        "ncsu"
+      ],
+      "resolution": "For safety the related-species findings are applied: toxic to dogs, cats and horses. The app says the ASPCA lists other Tradescantia species as toxic and has no entry for this plant itself. NC State's pet remark is not used as a pet value."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text asks for bright indirect light, though its attributes list full sun and partial shade. Missouri Botanical Garden says filtered or part sun, direct sun with afternoon protection, and shade. The RHS text says bright filtered light and warns that direct sun may scorch, but its position field lists full sun and partial shade, and its aspect field lists every direction.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright filtered light with protection from hot direct sun, as all three texts agree on that; the direct-sun allowance is recorded as the sources' wider tolerance."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "No source gives an indoor temperature range. NC State and Missouri Botanical Garden give USDA zones 9 to 11, and the RHS gives H1B (about 10 to 15 °C in summer).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c uses the top of the RHS band, 15 °C, as the cautious number; USDA zone 9 is colder than that and is not used as an indoor minimum."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "Missouri Botanical Garden: a peaty, soil-based potting mix. The RHS: peat-free houseplant or multipurpose compost. NC State: well-drained potting mix without naming a type.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The app recommends a well-drained houseplant mix and mentions that the RHS advises peat-free."
+    },
+    {
+      "field": "growing_conditions.container_and_drainage",
+      "description": "NC State says the plant grows upward and so is a poor choice for a hanging basket. Missouri Botanical Garden says to grow it in hanging baskets or along shelves.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The app describes it as an upright rosette for pots and shelves and notes that Missouri Botanical Garden also lists baskets."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "NC State: let the top 1 to 2 inches dry between waterings. Missouri Botanical Garden: consistently moist but well drained while growing, with drought tolerance once established. The RHS: moderately when growing.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app says to water when the top of the mix has dried a little and to keep the mix from staying soggy; the disagreement is flagged for review."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State and Missouri Botanical Garden name root rot (and NC State leaf spot and fungus). The RHS calls the plant generally disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app lists the rot and leaf spot as possible, mainly after overwatering, and reads the RHS comment as meaning they are uncommon."
+    },
+    {
+      "field": "common_names",
+      "description": "The RHS lists 'prayer plant' as a name for this plant, but the ASPCA's 'Prayer Plant' entry is a different plant (Calathea insignis, family Marantaceae) that it rates non-toxic to dogs, cats and horses.",
+      "sources": [
+        "rhs",
+        "aspca-prayer"
+      ],
+      "resolution": "'Prayer plant' is recorded because the RHS uses it here, but the app should never use it to look up pet safety; 'Moses-in-the-cradle' and 'boat lily', which several sources share, are the safer names."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist. The ASPCA has no entry for the species under any name searched (including Rhoeo and Moses-in-the-cradle), so toxicity comes from entries for other Tradescantia species (related-species match; toxic findings carried over for safety, no non-toxic claim). Identification, size, range and propagation are confirmed by NC State, Missouri Botanical Garden and the RHS, but light, soil, container, watering approach and the disease picture disagree and are recorded. No source gives an indoor temperature range or a humidity need, so the minimum rests on the RHS hardiness band and humidity is unknown. Penn State and UF have no page for it. Repotting rests on UMD's general houseplant pages."
+  },
+  "sources": [
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Tradescantia spathacea (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/tradescantia-spathacea/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-zeb",
+      "publisher": "NC State Extension",
+      "title": "Tradescantia zebrina (North Carolina Extension Gardener Plant Toolbox; used for the look-alike entry)",
+      "url": "https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Tradescantia spathacea (Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279283&isprofile=1&basic=Tradescantia%20spathacea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Tradescantia spathacea, oyster plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/18299/tradescantia-spathacea/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-inch",
+      "publisher": "ASPCA",
+      "title": "Inch Plant (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/inch-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-variegated-inch",
+      "publisher": "ASPCA",
+      "title": "Variegated Inch Plant (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-inch-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-variegated-laurel",
+      "publisher": "ASPCA",
+      "title": "Variegated Laurel (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-laurel",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bridal-veil",
+      "publisher": "ASPCA",
+      "title": "Tahitian Bridal Veil (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tahitian-bridal-veil",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Tradescantia spathacea Sw., wfo-0000589684: WFO name-matching service (classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Tradescantia%20spathacea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Tradescantia spathacea, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2765230",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Tradescantia spathacea distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2765230/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-Bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
