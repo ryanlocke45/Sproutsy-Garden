@@ -14,6 +14,7 @@ import { allEntries, heldEntries } from '@/lib/local/outbox';
 import { pullHousehold } from '@/lib/local/sync';
 import { hrefFor } from '@/lib/route';
 import { unsentBeforeSignOut } from '@/lib/signOutCheck';
+import { useOnline } from '@/lib/useOnline';
 import { realRemote } from '@/lib/supabase';
 import { logKind } from '@/lib/safeLog';
 import { Button } from '@/ui/Button';
@@ -23,18 +24,6 @@ import { Sheet } from '@/ui/Sheet';
 
 const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
 const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
-
-function useOnline(): boolean {
-  const [online, setOnline] = useState(() => navigator.onLine);
-  useEffect(() => {
-    const on = () => setOnline(true);
-    const off = () => setOnline(false);
-    window.addEventListener('online', on);
-    window.addEventListener('offline', off);
-    return () => { window.removeEventListener('online', on); window.removeEventListener('offline', off); };
-  }, []);
-  return online;
-}
 
 const errorText = (kind: ActionError | JoinError | 'invite_full'): string => copy.household.errors[kind];
 const kindOf = (err: unknown): ActionError => (err instanceof HouseholdActionError ? err.kind : 'failed');

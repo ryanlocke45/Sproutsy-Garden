@@ -1,11 +1,18 @@
-import { blobDelete, done, emit, inTx } from './db';
+import { blobDelete, done, emit, inTx, wipeGeneration, type RowTable } from './db';
 
 export type Table = 'categories' | 'plants' | 'care_events' | 'plant_photos';
 export type OutboxOp =
   | { kind: 'upsert'; table: Table; row: Record<string, unknown> }
-  | { kind: 'delete'; table: Table; id: string }
+  // Changes some fields of a row that exists. Unlike an upsert it never creates the row (a room or plant another member
+  // deleted stays deleted) and only the fields named change (another member's edit of other fields is kept).
+  | { kind: 'update'; table: Table; id: string; householdId: string; patch: Record<string, unknown> }
+  // householdId: the delete only matches a row of that household (a room's id survives a "bring my plants" join).
+  | { kind: 'delete'; table: Table; id: string; householdId?: string }
   | { kind: 'upload'; path: string } // the blob comes from photo_blobs
-  | { kind: 'remove_object'; paths: string[] };
+  | { kind: 'remove_object'; paths: string[] }
+  // Before a category is deleted: every plant of the household still in `from` (including ones this phone has never
+  // seen) goes to `to` on the server. Waits until the queued changes of the plants in `after` have been sent.
+  | { kind: 'move_plants'; householdId: string; from: string; to: string; after: string[] };
 export type OutboxEntry = { id: number; op: OutboxOp; attempts: number; held: boolean; rowId: string | null };
 
 export const OUTBOX_CHANGED = 'plant:outbox-changed';
@@ -14,9 +21,15 @@ export const MAX_ATTEMPTS = 5;
 /** The row an op is about; later ops for the same row wait behind a held one. Photos are keyed by plant folder. */
 function rowIdOf(op: OutboxOp): string | null {
   if (op.kind === 'upsert') return typeof op.row.id === 'string' ? op.row.id : null;
-  if (op.kind === 'delete') return op.id;
+  if (op.kind === 'delete' || op.kind === 'update') return op.id;
   if (op.kind === 'upload') return op.path.split('/')[0] || null;
+  if (op.kind === 'move_plants') return op.from; // the category's own delete waits behind it
   return null;
+}
+
+/** Rows whose queued changes must be sent before this op (it waits, without using attempts, while one is held). */
+export function waitsFor(op: OutboxOp): string[] {
+  return op.kind === 'move_plants' ? op.after : [];
 }
 
 /** Queues ops in one transaction, in order. */
@@ -25,6 +38,34 @@ export async function enqueue(ops: OutboxOp[]): Promise<void> {
   await inTx(['outbox'], (tx) => {
     const store = tx.objectStore('outbox');
     for (const op of ops) store.add({ op, attempts: 0, held: false, rowId: rowIdOf(op) });
+  });
+  emit(OUTBOX_CHANGED);
+}
+
+export class WipedError extends Error {
+  constructor() { super('wiped'); this.name = 'WipedError'; }
+}
+
+export type LocalChange = {
+  put?: { table: RowTable; row: { id: string; householdId: string } }[];
+  remove?: { table: RowTable; id: string }[];
+};
+
+/**
+ * One person's action: written to the phone copy and queued, in one transaction (all or nothing), ops in order.
+ * Refused with WipedError when the phone copy was wiped (a household switch or a sign-out) after `generation` was read,
+ * so a change made for one household is never written into, or sent from, the copy that replaced it.
+ */
+export async function commitChange(change: LocalChange, ops: OutboxOp[], generation: number): Promise<void> {
+  const tables = new Set<string>([...(change.put ?? []).map((p) => p.table), ...(change.remove ?? []).map((r) => r.table)]);
+  await inTx([...tables, 'outbox'], (tx) => {
+    // forgetAll bumps the generation before it opens its transaction, which covers every store: it either ran already
+    // (and the check fails) or runs after this one commits (and wipes it).
+    if (generation !== wipeGeneration()) throw new WipedError();
+    for (const p of change.put ?? []) tx.objectStore(p.table).put(p.row);
+    for (const r of change.remove ?? []) tx.objectStore(r.table).delete(r.id);
+    const outbox = tx.objectStore('outbox');
+    for (const op of ops) outbox.add({ op, attempts: 0, held: false, rowId: rowIdOf(op) });
   });
   emit(OUTBOX_CHANGED);
 }

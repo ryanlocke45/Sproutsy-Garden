@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChevronRight, Eye, EyeOff, KeyRound, Loader2, LogOut, Users } from 'lucide-react';
+import { ChevronRight, DoorOpen, Eye, EyeOff, KeyRound, Loader2, LogOut, Users, type LucideIcon } from 'lucide-react';
 import { copy } from '@/copy';
 import { useAuth } from '@/lib/auth';
 import { supabase } from '@/lib/supabase';
@@ -90,6 +90,21 @@ function ChangePassword() {
   );
 }
 
+function ProfileLink({ route, icon: Icon, title, hint }: { route: 'household' | 'categories'; icon: LucideIcon; title: string; hint: string }) {
+  return (
+    <a href={hrefFor(route)} className="block rounded-lg bg-paper p-5 shadow-[0_1px_2px_rgba(40,52,36,.06),0_6px_18px_-8px_rgba(40,52,36,.16)]">
+      <span className="flex min-h-11 items-center gap-3">
+        <Icon size={20} className="flex-none text-leaf-700" aria-hidden="true" />
+        <span className="flex-1">
+          <span className="block font-display text-name font-medium">{title}</span>
+          <span className="block text-small text-muted">{hint}</span>
+        </span>
+        <ChevronRight size={20} className="flex-none text-muted" aria-hidden="true" />
+      </span>
+    </a>
+  );
+}
+
 export default function Profile() {
   const { user, displayName, signOut, pendingChanges } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
@@ -118,16 +133,8 @@ export default function Profile() {
         {displayName && <p className="font-display text-name font-medium">{displayName}</p>}
         <p className="text-small text-muted">{user?.email}</p>
       </Card>
-      <a href={hrefFor('household')} className="block rounded-lg bg-paper p-5 shadow-[0_1px_2px_rgba(40,52,36,.06),0_6px_18px_-8px_rgba(40,52,36,.16)]">
-        <span className="flex min-h-11 items-center gap-3">
-          <Users size={20} className="flex-none text-leaf-700" aria-hidden="true" />
-          <span className="flex-1">
-            <span className="block font-display text-name font-medium">{copy.profile.household}</span>
-            <span className="block text-small text-muted">{copy.profile.householdHint}</span>
-          </span>
-          <ChevronRight size={20} className="flex-none text-muted" aria-hidden="true" />
-        </span>
-      </a>
+      <ProfileLink route="household" icon={Users} title={copy.profile.household} hint={copy.profile.householdHint} />
+      <ProfileLink route="categories" icon={DoorOpen} title={copy.profile.rooms} hint={copy.profile.roomsHint} />
       <ChangePassword />
       <Card className="p-5">
         <p className="mb-3 text-small text-muted">{copy.profile.signOutNote}</p>

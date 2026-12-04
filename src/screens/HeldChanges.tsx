@@ -40,7 +40,7 @@ export function HeldNotice() {
 
 function describe(e: OutboxEntry): string {
   const op = e.op;
-  const what = op.kind === 'upsert' || op.kind === 'delete' ? copy.held.kind[op.table] : copy.held.kind[op.kind];
+  const what = op.kind === 'upsert' || op.kind === 'update' || op.kind === 'delete' ? copy.held.kind[op.table] : copy.held.kind[op.kind];
   return `${what}: ${copy.held.action[op.kind]}`;
 }
 

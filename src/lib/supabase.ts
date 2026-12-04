@@ -87,8 +87,20 @@ export const realRemote: Remote = {
     const { error } = await supabase.from(table).upsert(row, { onConflict: 'id' });
     return classify(error);
   },
-  async remove(table, id) {
-    const { error } = await supabase.from(table).delete().eq('id', id);
+  async update(table, id, householdId, patch) {
+    const { error } = await supabase.from(table).update(patch).eq('id', id).eq('household_id', householdId);
+    return classify(error);
+  },
+  async remove(table, id, householdId) {
+    let query = supabase.from(table).delete().eq('id', id);
+    if (householdId !== undefined) query = query.eq('household_id', householdId);
+    const { error } = await query;
+    return classify(error);
+  },
+  async movePlants(householdId, from, to) {
+    // Row security limits this to the person's own household as well; a move into a category that is gone is refused
+    // by the database (the plant category trigger), and nothing moves.
+    const { error } = await supabase.from('plants').update({ category_id: to }).eq('household_id', householdId).eq('category_id', from);
     return classify(error);
   },
   async upload(path, blob) {

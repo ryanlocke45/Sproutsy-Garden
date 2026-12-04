@@ -68,12 +68,27 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
   `forgetAll()` wipes it all on sign-out. A wipe "generation" counter stops any sync still running from writing back
   afterwards.
 - **`outbox.ts`:** every change is written locally first, then queued. Each user action is queued in one transaction,
-  in order.
+  in order. The actions built so far (categories, Task 8) write the phone copy and queue their ops in the **same**
+  transaction (`commitChange`), and that transaction is refused if the phone copy was wiped (a household switch or
+  sign-out) after the action read it, so a change made for one household is never written or sent after the switch.
+  - **Ops:** `upsert` (a new row, or a whole row), `update` (only the named fields of an existing row of a named
+    household: it never brings back a row someone deleted, and never undoes another member's edit of other fields),
+    `delete` (optionally limited to a named household), `upload`, `remove_object`, and `move_plants`.
+  - A Postgres upsert can't carry only some fields: Postgres checks NOT NULL and CHECK on the row it would insert even
+    when the id exists. That is why field changes are `update` ops.
+  - **Deleting a category:** the plants this phone knows of are updated to the new category, then `move_plants` moves
+    any plant still in the old category on the server (one added by another member and not pulled yet), then the
+    category is deleted. The database refuses to delete a category any plant points at, so this order matters.
+    `move_plants` lists those plants in `after`: while one of their changes is held or refused, it waits (using no
+    attempts), and so does the delete behind it. Nothing is lost: discarding the held plant change lets the server move
+    take the plant along.
+  - Category changes are scoped to their household (`household_id` in the filter), because a category keeps its id when
+    a person joins another household with "bring my plants".
 - **`sync.ts`, sending queued changes (the drain):**
   - Only one drain runs at a time. Entries are sent in order, and each entry is re-read just before it is sent.
   - An **offline** result stops the drain without counting an attempt.
   - A **refusal** counts an attempt. After **5**, the entry is **held** on the device and shown with Try again / Discard.
-    Later changes to the same row wait behind it.
+    Later changes to the same row wait behind it, and so does an op that lists that row in `after` (`move_plants`).
   - Upserts use the row's client-made id (`onConflict: 'id'`), so a resend never duplicates anything. A photo upload
     that finds the file already there counts as sent.
 - **`sync.ts`, fetching the household (the pull):**
@@ -120,7 +135,7 @@ These stages are planned (design §6). Each changes this file when it lands:
 | A change made offline | The IndexedDB outbox. Held, never dropped. | Implemented, unit-tested |
 | A new phone, a reinstall or a lost phone | The cloud copy in Supabase. Signing in pulls the whole household garden. | Implemented in code. **Not tested end to end** (Task 6 onwards) |
 | The Supabase project itself is lost or corrupted | **Nothing yet.** No hosted project exists. Free-tier projects have no point-in-time recovery. | **Not implemented.** Needs a nightly off-site database and storage backup with a tested restore before the household relies on it (`docs/known-issues.md`, KI-1) |
-| Accidental delete by a person | Confirmation before every delete | Planned for each screen |
+| Accidental delete by a person | Confirmation before every delete | Rooms (Task 8): implemented and e2e-tested. Other screens: planned |
 
 Never claim a backup exists until it has been built and a restore has been tested.
 

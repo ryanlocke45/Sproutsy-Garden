@@ -13,7 +13,7 @@ profile or a target changes.
 
 | Suite | Command | What it covers | Needs |
 |---|---|---|---|
-| Unit | `npm test` | Dates, schedule and age (including daylight-saving changes and midnight in Toronto and Auckland), the outbox and sync rules, paging, error classification, password rules | Nothing (uses `fake-indexeddb`) |
+| Unit | `npm test` | Dates, schedule and age (including daylight-saving changes and midnight in Toronto and Auckland), the outbox and sync rules, paging, error classification, password rules, the room actions (delete order, held plant moves, two phones, household switch) | Nothing (uses `fake-indexeddb`) |
 | Types and lint | `npm run typecheck && npm run lint` | TypeScript strictness, React hooks rules | Nothing |
 | Database | `npm run test:db` | Row-level security for every table, household functions, join races (two real sessions), realtime isolation, storage policies | The local stack, plus `QA_DB_URL` |
 | End-to-end | `npm run test:e2e` | Real user flows in a browser on phone and tablet profiles, offline and back online | The local stack, `VITE_SUPABASE_*` read at runtime |
@@ -109,3 +109,7 @@ this form:
 | 2026-12-04 | Unit | 122/122 | Pass | Task 7 fix round 5 (no unit change) |
 | 2026-12-04 | End-to-end (`household`) | 31 passed, 104 skipped by design (2 runs) | Pass | Task 7 fix round 5. The removal notice and its lost count are stored before the owner read; 3 new tests and 2 changed ones failed on 91001c1 (5 of 5). Correction to the round-3 row above: rebuilt from the commits (ae32b92's tests and copy on b175207's app code), that RED was 7 failed, 14 passed, not 8 and 13 |
 | 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design | Pass | Task 7 fix round 5 |
+| 2026-12-04 | Unit | 141/141 | Pass | Task 8: 19 room tests (`categories.test.ts`). Before the actions existed all 18 first-written tests failed (`createGardenActions is not a function`). Mutation checks: without the drain's wait for `after`, 4 fail; without the wipe check in `commitChange`, 1 fails |
+| 2026-12-04 | End-to-end (`categories`) | 12 passed, 28 skipped by design (2 runs) | Pass | Task 8: 8 tests; the order, reload and layout test on all 5 projects, the rest on `pixel` (one with A on an iPhone 14 descriptor and B on Pixel 7, Chromium). Before the screen existed all 11 that ran failed. A real-touch drag (CDP touch events) fails if the handle loses `touch-action: none` |
+| 2026-12-04 | End-to-end (`household`) | 31 passed, 104 skipped by design | Pass | Task 8 regression (the shared `useOnline` hook) |
+| 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design | Pass | Task 8 regression (Profile links) |

@@ -26,6 +26,13 @@ and a date.
   - Calendar (the next 14 days), and a notice for changes held on the device with Try again and Discard;
   - sign-out that asks before it would lose unsent changes, and a phone copy that is wiped when someone else signs in.
 - The Household screen (Profile → Household): invite code with Share, join with a code (bringing your plants or leaving them), leave, remove a member, rename the household and your name. Joining or leaving first sends any unsent changes, and a removed person's app switches back to their own garden and says how many changes, if any, could not be saved (or, if they joined another household from another device, says that this phone now shows that one).
+- Rooms & categories (Profile → Rooms & categories): rooms in house order, reordered by dragging the handle or with
+  Move up / Move down buttons; rename and Indoor/Outdoor in an Edit sheet; add a room; delete a room after confirming,
+  where a room with plants first asks "Move its N plants to…" with a room picker. The last room can't be deleted, and a
+  second room with the same name (any case) is refused. Everything works offline and is sent when back online.
+- Sync: changes to existing rows can be queued as field-only updates (never bringing back a row another member deleted,
+  never undoing their edit of other fields), and a room's delete first moves its plants on the server, including ones
+  this phone hasn't seen, and waits while any of those plant changes is held.
 - Permanent project standards and documentation:
   - `CLAUDE.md`;
   - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;

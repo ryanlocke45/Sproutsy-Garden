@@ -1,13 +1,18 @@
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { realRemote, supabase } from '../supabase';
 import { blobGet, emit, localReplaceHousehold, wipeGeneration, type Snapshot } from './db';
-import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, type OutboxEntry, type Table } from './outbox';
+import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, waitsFor, type OutboxEntry, type Table } from './outbox';
 
 export type RemoteResult = { ok: true } | { ok: false; offline: boolean };
 
 export interface Remote {
   upsert(table: Table, row: object): Promise<RemoteResult>;
-  remove(table: Table, id: string): Promise<RemoteResult>;
+  /** Changes the fields in `patch` of that household's row `id`; no such row is a success (nothing to change). */
+  update(table: Table, id: string, householdId: string, patch: object): Promise<RemoteResult>;
+  /** With `householdId`, only a row of that household is deleted. */
+  remove(table: Table, id: string, householdId?: string): Promise<RemoteResult>;
+  /** Moves every plant of the household in category `from` to `to` (none there is a success). */
+  movePlants(householdId: string, from: string, to: string): Promise<RemoteResult>;
   upload(path: string, blob: Blob): Promise<RemoteResult>;
   removeObjects(paths: string[]): Promise<RemoteResult>;
   download(path: string): Promise<Blob | null>;
@@ -38,6 +43,8 @@ async function drainNow(remote: Remote): Promise<{ sent: number; held: number }>
     if (!e) continue;
     if (e.held) { if (e.rowId) blocked.add(e.rowId); continue; }
     if (e.rowId && blocked.has(e.rowId)) continue;
+    // It needs other rows sent first: while one of them waits, so does this op, and so do later ops on its own row.
+    if (waitsFor(e.op).some((k) => blocked.has(k))) { if (e.rowId) blocked.add(e.rowId); continue; }
     const result = await send(remote, e);
     if (result === 'sent') { await removeEntry(e.id); sent++; continue; }
     if (result.offline) break;
@@ -59,8 +66,13 @@ async function send(remote: Remote, e: OutboxEntry): Promise<'sent' | { offline:
     // another member would be refused by row security (ruling R8).
     const { created_by: _omit, ...row } = op.row;
     r = await remote.upsert(op.table, row);
+  } else if (op.kind === 'update') {
+    const { created_by: _omit, ...patch } = op.patch;
+    r = await remote.update(op.table, op.id, op.householdId, patch);
   } else if (op.kind === 'delete') {
-    r = await remote.remove(op.table, op.id);
+    r = await remote.remove(op.table, op.id, op.householdId);
+  } else if (op.kind === 'move_plants') {
+    r = await remote.movePlants(op.householdId, op.from, op.to);
   } else if (op.kind === 'upload') {
     const blob = await blobGet(op.path);
     if (!blob) return 'sent'; // the photo was removed before it could go: nothing to send

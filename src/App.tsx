@@ -7,6 +7,7 @@ import { Button } from '@/ui/Button';
 import { EmptyState } from '@/ui/EmptyState';
 import { TabBar } from '@/ui/TabBar';
 import Calendar from '@/screens/Calendar';
+import CategoriesScreen from '@/screens/CategoriesScreen';
 import HeldChanges, { HeldNotice } from '@/screens/HeldChanges';
 import HouseholdScreen, { HouseholdChangeNotice } from '@/screens/HouseholdScreen';
 import Profile from '@/screens/Profile';
@@ -39,10 +40,11 @@ function Shell() {
           {route === 'calendar' && <Calendar />}
           {route === 'profile' && <Profile />}
           {route === 'household' && <HouseholdScreen />}
+          {route === 'categories' && <CategoriesScreen />}
           {route === 'held' && <HeldChanges />}
         </main>
       </div>
-      <TabBar current={route === 'held' ? 'home' : route === 'household' ? 'profile' : route} />
+      <TabBar current={route === 'held' ? 'home' : route === 'household' || route === 'categories' ? 'profile' : route} />
     </div>
   );
 }
