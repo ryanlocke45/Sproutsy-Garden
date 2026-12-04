@@ -1,0 +1,1103 @@
+{
+  "schema_version": "1.0",
+  "id": "nephrolepis-exaltata",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Nephrolepis exaltata",
+    "authorship": "(L.) Schott",
+    "family": "Nephrolepidaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001109173",
+    "gbif_key": 2650927,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aspidium exaltatum",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Aspidium flagelliferum",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Nephrodium exaltatum",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Boston fern",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-boston-fern"
+      ]
+    },
+    {
+      "name": "Sword fern",
+      "sources": [
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Boss fern",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Ladder fern",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Feather palm",
+      "sources": [
+        "aspca-feather-palm"
+      ]
+    },
+    {
+      "name": "Fluffy Ruffles",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Wild Boston fern",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bostoniensis'",
+      "description": [
+        {
+          "text": "Reaches about 3 feet (90 cm) in height and spread.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg-bost"
+          ]
+        },
+        {
+          "text": "NC State calls it easy to grow, with broad fronds that droop.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says its fronds rise first, then arch and finally hang down with age, and are wider and droopier than the species' fronds. It adds that this form is among the easiest ferns to grow indoors.",
+          "basis": "single-source",
+          "sources": [
+            "mbg-bost"
+          ]
+        },
+        {
+          "text": "WFO treats the name Nephrolepis bostoniensis as belonging within Nephrolepis exaltata subsp. exaltata, so this form belongs to this record.",
+          "basis": "single-source",
+          "sources": [
+            "wfo-bostoniensis"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "'Compacta'",
+      "description": {
+        "text": "A shorter, compact, upright form with 15 to 18 fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Dallas' (or 'Dallas Jewel')",
+      "description": {
+        "text": "A small, fast-growing form that copes with low light and less humidity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Florida Ruffle'",
+      "description": {
+        "text": "A medium-sized form whose leaflets are divided twice, with fronds broad at the base.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Fluffy Duffy'",
+      "description": {
+        "text": "A small, dense, fine-textured form.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Fluffy Ruffles'",
+      "description": {
+        "text": "A small form with upright fronds that have wavy edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Golden Boston'",
+      "description": {
+        "text": "Fronds in a yellowish green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rita's Gold'",
+      "description": {
+        "text": "Fronds in a bright yellow-green (chartreuse).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Ruffles'",
+      "description": {
+        "text": "Frilly, ruffled foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Suzi Wong'",
+      "description": {
+        "text": "Soft, fluffy fronds that are finely divided.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tiger Stripe'",
+      "description": {
+        "text": "Easy to grow, with gold-variegated foliage on a dense, upright, arching plant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Verona'",
+      "description": {
+        "text": "Lacy fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Whitmanii'",
+      "description": {
+        "text": "Finely cut fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "NC State describes an herbaceous perennial fern that grows on the ground or on other plants, with spore dots on the undersides of the fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes an evergreen fern with an upright, spreading habit; its sword-shaped fronds start out upright and arch with age.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes an evergreen fern a large clump of slim, arching, pale green fronds, divided like the rungs of a ladder, which often sends out runners that make young plants.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "NC State lists it as a cascading, creeping, weeping epiphyte with a rapid growth rate, and says it can behave invasively in warm climates.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes a bushy, rhizomatous genus; this species is a clump-former that sends out runners.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "NC State's identification hints: pinnately compound, lance-shaped fronds that taper gradually toward the tip, with leaflets that are lopsided and lobed at the base.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the leaflet edges are shallowly toothed to smooth.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives fronds up to 2 m long with narrowly oblong or sickle-shaped leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "The RHS describes the genus as rhizomatous, sometimes with stolons.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "No flowers or fruit: NC State says the plant reproduces by spores, which form as round, dark brown to black dots over the veins beneath the leaves, and warns not to mistake them for insects or disease.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State and Missouri Botanical Garden both give 2 to 3 feet (60 to 90 cm) in height and spread; the RHS gives 0.5 to 1 m tall and 1 to 1.5 m wide. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "The Americas and tropics, with the exact extent disputed: NC State gives tropical and subtropical America, Missouri Botanical Garden's summary says pantropical but its text names Florida, the Caribbean, Mexico, Central and South America, Polynesia and Africa, and the RHS says the tropics. Kew's checklist, via GBIF, marks many places outside the Americas (for example the Canary Islands, India, Tanzania and Australia) as introduced. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "kew-wcvp"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Nephrolepis cordifolia",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Polystichum acrostichoides",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Polystichum munitum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect or filtered light. Missouri Botanical Garden adds no direct sun, and says it tolerates some shade.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State advises warmth of 60 to 70 F (about 16 to 21 C) alongside bright, indirect light.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates the species H1B, which it defines as able to go outside in summer (minimum 10 to 15 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says it is winter hardy outdoors only in USDA zones 10 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        21
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 10a to 13b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 10 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS code is H1B: fine outdoors in summer, with a minimum of about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "High humidity is preferred, and a tray of wet pebbles helps.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS asks for moderate to high humidity with good ventilation.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "Both NC State and Missouri Botanical Garden suggest bathrooms or kitchens, where the air is more humid.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Missouri Botanical Garden suggests a peaty, soil-based potting mix; outdoors a moist, humusy, well-drained soil.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a multipurpose compost without peat, or a home blend of one part loam, two of sharp sand and three of leaf mould; the pH should be acid or neutral.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State lists loam with good drainage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Missouri Botanical Garden and NC State both rate it as best for a hanging basket or a pedestal.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes it as good in a hanging basket or container.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the potting mix consistently moist and never let it dry out.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately with soft water while it is growing, and to keep fronds from staying too wet, since they can rot.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used here gives a check method for this plant; the sources say only to keep it consistently moist.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "Cut back watering somewhat in winter.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State explains that the plant rests in winter and that heavy watering then risks rotting the roots.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says to reduce watering only slightly, from fall to late winter.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water sparingly in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "signs_of_overwatering": [
+        {
+          "text": "NC State warns that too much water in winter can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS warns that fronds left too wet may rot.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "Missouri Botanical Garden says the plant sheds fronds if the mix dries out.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "Feed with a weak fertiliser monthly during the growing season; the RHS says half-strength balanced liquid feed, and Missouri Botanical Garden says weak applications from spring to early fall.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Missouri Botanical Garden says that if fronds are shed after the mix dries out, all of them can be cut back to about 2 inches (5 cm) to let the plant regrow.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says to remove dead fronds.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "spores",
+        "how": {
+          "text": "The RHS says to sow ripe spores promptly, in warmth of about 21 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS says that runners which have rooted can be detached around late winter to early spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "NC State says to cut watering in winter, as the plant rests.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says frond tips may brown in winter where the air is dry.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Scale insects, which NC State links with air that is too dry; they are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists mealybugs as a possible pest.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Per NC State, dry air around the plant makes mite trouble more likely.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Slugs and whitefly",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists slugs and whitefly as possible pests.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for these pests.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Florida fern caterpillar and fern scale",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists the Florida fern caterpillar and the fern scale insect as common insect problems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for these pests.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot and frond rot",
+        "signs": {
+          "text": "Fronds can rot if kept too wet (RHS), and NC State links winter overwatering with rotting roots.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much water; NC State says it is a risk when the plant is dormant in winter.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Water less in winter and keep the fronds from staying wet, per the RHS and NC State.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Frond tips browning",
+        "signs": {
+          "text": "Missouri Botanical Garden says frond tips may brown in winter where humidity is low.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden says the plant prefers high humidity and may like a tray of wet pebbles.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Frond shedding",
+        "signs": {
+          "text": "The plant sheds fronds; Missouri Botanical Garden also calls indoor leaf drop bothersome.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "The mix drying out, per Missouri Botanical Garden.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden says all fronds can be cut back to about 2 inches (5 cm) to regenerate.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State says to place the plant near a kitchen or bathroom, or on a pebble tray, to avoid dry air that invites mites and scale.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Boston Fern (Nephrolepis exalta bostoniensis)",
+        "Feather Palm (Nephrolepis exaltata)",
+        "Dwarf Feather Palm (Nephrolepis exalta)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-boston-fern",
+        "aspca-feather-palm",
+        "aspca-dwarf-feather-palm"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists this plant as non-toxic, so there is no toxic principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: NC State has no poison section and the RHS page lists no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Names shared with other ASPCA entries. The ASPCA's 'Sword Fern' entry is Nephrolepis biserrata (also Bold Sword Fern and Roosevelt Fern), a different Nephrolepis species, listed as non-toxic to dogs, cats and horses; 'sword fern' is also an RHS and Missouri Botanical Garden name for this species. The entry for 'Boston Fern' lists only dogs and cats, while 'Feather Palm' and 'Dwarf Feather Palm' name this species for dogs, cats and horses. NC State also tags it non-toxic to cats, dogs and horses. The ASPCA's toxic 'fern' entries, such as Asparagus fern and the Foxtail and Plumosa names, are asparagus plants, not ferns.",
+      "sources": [
+        "aspca-sword-fern",
+        "aspca-boston-fern",
+        "aspca-feather-palm",
+        "aspca-dwarf-feather-palm",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding stands for this species, on three ASPCA entries naming Nephrolepis exaltata. The app must look pet safety up by scientific name, not by 'fern', and not treat other Nephrolepis species as covered."
+    },
+    {
+      "field": "taxonomy.family",
+      "description": "NC State puts it in Polypodiaceae. Missouri Botanical Garden, WFO and GBIF give Nephrolepidaceae, and the RHS gives Lomariopsidaceae. The ASPCA's own entries differ too (Nephrolepidaceae on two and Dryopteridaceae on two).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "wfo",
+        "gbif",
+        "aspca-feather-palm",
+        "aspca-dwarf-feather-palm",
+        "aspca-boston-fern",
+        "aspca-sword-fern"
+      ],
+      "resolution": "The record gives Nephrolepidaceae, as in WFO, GBIF and Missouri Botanical Garden."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and Missouri Botanical Garden give 2 to 3 feet (60 to 90 cm) tall and wide. The RHS gives a height of 0.5 to 1 m and a spread of 1 to 1.5 m. Missouri Botanical Garden says up to 7 feet in its native habitat.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports all ranges; none says whether it is for a pot or open ground."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State gives tropical and subtropical America; Missouri Botanical Garden's summary says pantropical, while its text names Florida, the Caribbean, Mexico, Central and South America, Polynesia and Africa; the RHS says the tropics. Kew's rows, via GBIF, list the Americas without a flag and mark many Old World and island places as introduced.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "kew-wcvp"
+      ],
+      "resolution": "Reported as disputed. The app should say tropical (chiefly American) regions."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State prefers 60 to 70 F (16 to 21 C). The RHS rates the species H1B (10 to 15 C minimum). Missouri Botanical Garden gives only outdoor hardiness (zones 10 to 12).",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "ideal_c is NC State's preferred range, 16 to 21 C, and minimum_c is its low end, 16 C, the highest minimum among the species figures. The RHS band (10 to 15 C) is kept under hardiness."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Nephrolepis exaltata (L.) Schott (wfo-0001109173): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Nephrolepis%20exaltata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-bostoniensis",
+      "publisher": "World Flora Online",
+      "title": "Nephrolepis bostoniensis Anon. (wfo-0000147510), placed by WFO under Nephrolepis exaltata subsp. exaltata: WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Nephrolepis%20bostoniensis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Nephrolepis exaltata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650927",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650927",
+      "url": "https://api.gbif.org/v1/species/2650927/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Nephrolepis exaltata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650927/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Nephrolepis exaltata (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/nephrolepis-exaltata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Nephrolepis exaltata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285753",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-bost",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Nephrolepis exaltata 'Bostoniensis' (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=250750",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Nephrolepis exaltata, sword fern (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/11508/nephrolepis-exaltata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-boston-fern",
+      "publisher": "ASPCA",
+      "title": "Boston Fern (Nephrolepis exalta bostoniensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-feather-palm",
+      "publisher": "ASPCA",
+      "title": "Feather Palm (Nephrolepis exaltata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/feather-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dwarf-feather-palm",
+      "publisher": "ASPCA",
+      "title": "Dwarf Feather Palm (Nephrolepis exalta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-feather-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-sword-fern",
+      "publisher": "ASPCA",
+      "title": "Sword Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "Light, humidity, the moist-soil approach and the non-toxic ASPCA finding (three entries naming this species) are backed by several sources. Family, native range and size are recorded conflicts, and the indoor temperature comes from one page (NC State). Missouri Botanical Garden's 'Bostoniensis' page was read; the RHS's own page for that cultivar was not. The pests and diseases are brief, and there is no source for repotting."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

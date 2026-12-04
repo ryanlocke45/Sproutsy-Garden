@@ -1,0 +1,711 @@
+{
+  "schema_version": "1.0",
+  "id": "phlebodium-aureum",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Phlebodium aureum",
+    "authorship": "(L.) J.Sm.",
+    "family": "Polypodiaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001109224",
+    "gbif_key": 2650479,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Polypodium aureum",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "gbif-syn",
+          "wfo-poly"
+        ]
+      },
+      {
+        "name": "Chrysopteris aurea",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Pleopeltis aurea",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Blue star fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Golden polypody",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Cabbage palm fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Gold foot fern",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Hare's foot fern",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Rabbit's foot fern",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Davana'",
+      "description": {
+        "text": "A compact form with blue-tinged fronds and wavy edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "NC State describes an evergreen, rhizomatous epiphyte whose creeping rhizomes are densely covered with golden scales.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes a tender houseplant fern with wavy blue-green fronds rising from creeping, hairy rhizomes.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "NC State describes a cascading, climbing, creeping habit that spreads by the creeping rhizomes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS calls the habit clump-forming.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "NC State says the large fronds are deeply lobed, 12 to 50 inches (30 to 125 cm) long and 4 to 20 inches (10 to 50 cm) wide, with wavy margins and colours from bright green to blue- or grey-green; the round spore clusters line up on either side of each leaflet's midrib.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes lobed fronds and says they grow up to 40 cm.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State says the rhizomes are fuzzy and golden.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the rhizomes are hairy.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "No flowers; NC State says it reproduces by spores.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives 2 to 4 feet (60 to 120 cm) tall and 3 to 6 feet (90 to 180 cm) wide, with fronds up to 50 inches long. The RHS gives 0.5 to 1 m tall and 0.1 to 0.5 m wide, with fronds to 40 cm. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "The tropical and subtropical Americas. Kew's checklist, via GBIF, lists Alabama, Florida, Georgia, the Caribbean, and parts of Central and South America, and marks Hawaii, India, Sri Lanka, Queensland and others as introduced; NC State names the south-eastern US, the Caribbean and South America, and the RHS says tropical America.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "NC State says partial sun, and lists dappled sun, partial shade or deep shade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to keep it out of direct sunlight, in partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "The RHS says to keep it away from cold drafts and direct heat sources.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets. No page about this plant gives an indoor range.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 8b to 13b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: can go outdoors in summer, minimum about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says medium to high humidity and good air circulation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice: most indoor air is too dry for houseplants other than cacti and succulents, and a pebble tray of water, grouping plants or a humidifier helps; misting is doubtful.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "NC State wants an open, humus-rich growing medium that is acidic.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS lists loam, neutral pH, moist but well-drained.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State likes it in a hanging basket, where air moves freely around it and the golden rhizomes are on display.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says that water should run out of the drainage holes at the bottom when it is watered.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State says to keep the substrate moist but not soggy; it tolerates drying out between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS advises a generous soak when the pot is seen to be drying, continuing until water escapes from the base.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "The RHS bases the timing on noticing that the pot has started to dry.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No source used here gives a seasonal change in watering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        },
+        {
+          "text": "NC State lists crown rot and root rot as potential diseases.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "NC State names curled fronds as a usual symptom of dry air or too little water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "No source used here gives fertiliser advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "No source used here gives seasonal care for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites, thrips and fungus gnats",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for spider mites, thrips and fungus gnats.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Florida fern caterpillar",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists it as a common insect problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Crown rot and root rot",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists them as potential diseases.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Browning fronds",
+        "signs": {
+          "text": "NC State says browning usually means the plant needs more humidity.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Curling fronds",
+        "signs": {
+          "text": "NC State names curled fronds as a usual symptom of dry air or too little water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity or underwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives action.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The RHS describes it as generally free of pests and disease.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Phlebodium or Polypodium, so no toxic principle is known from the sources used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for Phlebodium or Polypodium, so no clinical signs are known from the sources used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: NC State has no poison section and the RHS page lists no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Phlebodium or Polypodium, so the match is none and every animal is not-listed, which does not mean safe. Both NC State and the RHS call this plant 'rabbit's foot fern' and 'hare's foot fern', and these names belong to a different plant in the ASPCA list: the Davallia entries (Rabbits Foot Fern, Hare Fern, Ball Fern, all Davallia spp., and Dainty Rabbits-Foot Fern, Davallia fejeensis) are listed as non-toxic to dogs and cats, with horses also non-toxic for two of them. In this catalogue Davallia fejeensis is a separate plant with the common name 'rabbit's foot fern'. No toxic entry shares a name with this plant.",
+      "sources": [
+        "aspca-rabbits-foot-fern",
+        "aspca-hare-fern",
+        "aspca-ball-fern",
+        "aspca-dainty-rabbits-foot-fern",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "No pet-safety value is taken from the Davallia entries. The app must say this plant is not on the ASPCA list, and look pet safety up by scientific name, not by 'rabbit's foot fern'."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives 2 to 4 feet tall and 3 to 6 feet wide, with fronds up to 50 inches long. The RHS gives 0.5 to 1 m tall and 0.1 to 0.5 m wide, but says fronds grow only to 40 cm.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record reports both; the RHS figures are not consistent with each other."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "No page about this plant gives an indoor temperature range. NC State and the RHS give only outdoor hardiness (zones 8b to 13b; H1B). UMD's general night low for foliage houseplants is 60 F (16 C).",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, UMD's general figures for foliage houseplants, not species-specific. Outdoor hardiness is in hardiness."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "NC State says the plant tolerates drying out between waterings and wants a substrate that is moist but not soggy. The RHS says to water generously once the pot starts to dry, until water drains out. UMD's general advice is to water thoroughly when the top two inches are dry.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-watering"
+      ],
+      "resolution": "The record gives each statement in its own claim and states no schedule."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Phlebodium aureum (L.) J.Sm. (wfo-0001109224): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Phlebodium%20aureum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-poly",
+      "publisher": "World Flora Online",
+      "title": "Polypodium aureum (two candidates; Polypodium aureum L. is placed by WFO under Phlebodium aureum, Polypodium aureum D.Don elsewhere): WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Polypodium%20aureum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Phlebodium aureum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650479",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650479",
+      "url": "https://api.gbif.org/v1/species/2650479/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Phlebodium aureum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650479/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Phlebodium aureum (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/phlebodium-aureum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Phlebodium aureum, hare's foot fern (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/12689/phlebodium-aureum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-rabbits-foot-fern",
+      "publisher": "ASPCA",
+      "title": "Rabbits Foot Fern (Davallia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rabbits-foot-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hare-fern",
+      "publisher": "ASPCA",
+      "title": "Hare Fern (Davallia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hare-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ball-fern",
+      "publisher": "ASPCA",
+      "title": "Ball Fern (Davallia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ball-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dainty-rabbits-foot-fern",
+      "publisher": "ASPCA",
+      "title": "Dainty Rabbits-Foot Fern (Davallia fejeensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dainty-rabbits-foot-fern",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "Only two species pages (NC State and the RHS) were used, so few claims are confirmed and there is no Missouri Botanical Garden page. There is no ASPCA entry for this plant (pet safety is not-listed, which is not the same as safe, and its common names belong to Davallia entries), no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice, and no information about toxicity to people. Size differs between the two sources."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

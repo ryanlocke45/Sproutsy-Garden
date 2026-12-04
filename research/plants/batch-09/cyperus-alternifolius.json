@@ -1,0 +1,859 @@
+{
+  "schema_version": "1.0",
+  "id": "cyperus-alternifolius",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Cyperus alternifolius",
+    "authorship": "L.",
+    "family": "Cyperaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000367583",
+    "gbif_key": 2714156,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Cyperus involucratus",
+        "sources": [
+          "ncsu",
+          "wfo-involucratus"
+        ]
+      },
+      {
+        "name": "Cyperus frondosus",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Eucyperus alternifolius",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Umbrella plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Umbrella palm",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Umbrella grass",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Umbrella sedge",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Umbrella papyrus",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Variegatus'",
+      "description": {
+        "text": "Variegated foliage; Missouri Botanical Garden describes the bracts and stems as green mottled and striped with white, notes it stays slightly smaller than the species, and says the variegation can revert to green.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    {
+      "name": "'Gracilis'",
+      "description": {
+        "text": "A dwarf form, about 2 feet (60 cm) tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Nana'",
+      "description": {
+        "text": "A dwarf form, about 2 to 4 feet (60 to 120 cm) tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "NC State describes a grass-like sedge whose tall stems each end in a ring of grass-like bracts spread like umbrella spokes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes a perennial sedge forming a clump of triangular green stems topped by drooping, leaf-like bracts.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a tufted, semi-evergreen sedge with dark green stems, each topped by a ring of arching bracts that radiate like umbrella ribs.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "NC State says it forms an erect, multi-stemmed clump that spreads by rhizomes and self-seeds, and can become weedy or invasive in some places. The stems can grow long enough to flop over and root, and may need support.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it self-seeds freely in zones 9 and 10 in good conditions.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS calls it clump forming and semi-evergreen.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "NC State says the true leaves clasp the stem so closely that they are hard to tell from it; what looks like foliage is a crown of 20 to 25 narrow, leaf-like bracts.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden counts 10 to 25 drooping, leaf-like bracts per stem.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives the bracts as up to 15 cm long.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State says the stems (scapes) are green, smooth and up to 3 feet (90 cm) long, and the well-developed root system spreads by rhizomes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes triangular green stems.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes dark green stems.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "NC State calls the flowering head not ornamental.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says greenish-brown clusters open in summer where the bracts meet the stem.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says small spikelets of tiny brown flowers top the stems from summer into autumn.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "NC State says plants usually reach about 4 feet (1.2 m), up to 6 feet outdoors in ideal conditions, and that a houseplant can be half that. Missouri Botanical Garden gives 2 to 3 feet (60 to 90 cm); the RHS gives up to about 90 cm tall. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Africa and the Arabian Peninsula. Kew's checklist, via GBIF (the first 300 rows), lists many countries across tropical and southern Africa and Madagascar, and Saudi Arabia and Yemen on the Arabian Peninsula.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Carex phyllocephala",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists Carex phyllocephala as often confused with this plant, and none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Mixed: NC State says sun or light shade, with protection from strong sun and harsh wind. Missouri Botanical Garden says part shade (best) to full shade, and that full sun scorches the leaves. The RHS lists full sun or partial shade, with bright filtered light for a pot (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State calls it frost tender and a tender perennial, and gives USDA zones 8a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says frost browns the bracts and the roots do not survive below 15 F (-9 C).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets. No page about this plant gives an indoor range.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 8a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 9 to 10 in its summary and says winter hardy only to zone 9 in its text.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS gives this page's plant the code H3, meaning it survives outdoors only in mild or sheltered UK locations (roughly -5 to 1 C). Its page for the plant that it says this name is misapplied to gives H1C, a warm-greenhouse rating (roughly 5 to 10 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs",
+            "rhs-misapplied"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State tags it as humidity tolerant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice: most indoor air is too dry for houseplants other than cacti and succulents, and a pebble tray of water, grouping plants or a humidifier helps; misting is doubtful.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "NC State says fertile soil is preferred, in loam or sand, acid to neutral, and that it stands in water.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says wet, boggy soil.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a loam-based, peat-free compost in a pot, in poorly drained soil, acid, alkaline or neutral.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says to grow it as a houseplant in a container standing on a tray of water, or in a water garden.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to stand the container in a shallow tray of water.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it grows in standing water up to about 4 inches (10 cm) deep, or in boggy soil, in pots or tubs.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State says to keep the mix wet, or to grow in standing water, and that the roots should stay wet at all times.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to keep the pot in a shallow tray of water so moisture is always ample.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says it wants wet or boggy soil and tolerates standing water.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used here gives a check method. UMD's general finger test and its advice never to let houseplants sit in water are written for ordinary houseplants, and the sources for this plant do the opposite (see conflicts).",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "No source used here gives a seasonal change in watering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "No source used here describes overwatering of this plant; the sources want it wet.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_underwatering": [
+        {
+          "text": "NC State says brown leaf tips can come from a lack of proper water conditions.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "The RHS recommends a monthly liquid feed of balanced fertiliser while the plant is growing.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says to trim off dead or dying stems.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": [
+          {
+            "text": "NC State lists division as a way to propagate it.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says to propagate by division.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "NC State lists stem cuttings as a way to propagate it.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says that a cut stem turned upside down in water grows new plantlets from its crown.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says plants are tender where winters are cold: pot them before the first frost and bring them indoors for winter. In zones 9 and 10 they can stay outdoors as perennials.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it is frost tender.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [],
+    "diseases": [],
+    "disorders": [
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "Leaf tips turn brown.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "A lack of proper water conditions.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Keep the roots wet at all times.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Scorched bracts",
+        "signs": {
+          "text": "Missouri Botanical Garden says the leaves scorch in full sun or in hot, drying wind. NC State says the bracts can be damaged by strong sun and harsh wind.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Full sun and strong, drying wind.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "NC State says to protect it from strong sun and harsh winds.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Frost damage",
+        "signs": {
+          "text": "Missouri Botanical Garden says the bracts turn brown after frost.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Frost; the roots do not survive temperatures below 15 F (-9 C).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden says to pot plants up and bring them indoors before the first frost.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State reports no serious problems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden reports no serious insect or disease problems.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes it as generally free of pests and diseases.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Cyperus, so no toxic principle is known from the sources used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for Cyperus, so no clinical signs are known from the sources used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: NC State has no poison section for this plant, and the RHS page lists no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The name and the plant behind it are disputed. NC State's page for Cyperus alternifolius lists Cyperus involucratus as a former name. WFO places Cyperus involucratus Rottb. under Cyperus alternifolius subsp. flabelliformis, which is within this species, but GBIF's name match for Cyperus involucratus returns only the genus. The RHS treats Cyperus involucratus as a different species and says the name alternifolius is misapplied to it; the RHS's own page for Cyperus alternifolius L. (H3, a tufted sedge to 90 cm) differs from its page for the misapplied plant (H1C, a clump of stems to 60 cm). Missouri Botanical Garden's page is for the cultivar 'Variegatus' (with species text), and it does not say which of the two plants it describes.",
+      "sources": [
+        "ncsu",
+        "wfo-involucratus",
+        "gbif-match-involucratus",
+        "rhs",
+        "rhs-misapplied",
+        "mbg"
+      ],
+      "resolution": "The record follows WFO and GBIF for the accepted name and lists Cyperus involucratus as a synonym, with the RHS disagreement here. Because any NC State or Missouri Botanical Garden page may describe the plant the RHS calls Cyperus involucratus, no claim about this plant is marked 'confirmed' from those pages. No fact is taken from a Cyperus papyrus page."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives about 4 feet typically (up to 6 outdoors) and says a houseplant can be half that; its attribute list gives 1.5 to 4 feet tall and 2 to 3 feet wide. Missouri Botanical Garden's text gives 2 to 3 feet for the species and about 2 feet for the cultivar, and its attribute list gives 1 to 2 feet tall and wide. The RHS gives up to 90 cm tall and 10 to 50 cm wide.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports all three. About 2 feet is NC State's own figure for a houseplant."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says sun or light shade with protection from strong sun, and its light attribute lists full sun and partial shade (2 to 6 hours of direct sun). Missouri Botanical Garden prefers partial shade but accepts deep shade, and warns that leaves may scorch in full sun. The RHS lists full sun or partial shade, and bright filtered light for pots.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, filtered light with protection from strong direct sun, which the cautious statements support."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State gives zones 8a to 11b, Missouri Botanical Garden gives zones 9 to 10 with roots dying below 15 F, and the RHS gives H3 for one page and H1C for the other. None of the pages gives an indoor temperature range; UMD's general night range for foliage houseplants starts at 60 F (16 C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "rhs-misapplied",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, both UMD's general figures for foliage houseplants. The outdoor hardiness figures are recorded as hardiness."
+    },
+    {
+      "field": "care.watering.check_before_watering",
+      "description": "UMD's general advice is to water when the top two inches are dry and never to let houseplants sit in water. NC State, the RHS and Missouri Botanical Garden say this plant grows in standing water or in a pot standing in a tray of water.",
+      "sources": [
+        "umd-watering",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "UMD's general method is not applied to this plant. The record gives the plant-specific advice and leaves the check method unknown."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Cyperus or for 'umbrella grass', 'umbrella sedge' or 'papyrus', so the match is none and every animal is not-listed, which does not mean safe. Names shared with other ASPCA plants: 'umbrella palm' and 'umbrella plant' are also used for Schefflera, and the ASPCA lists Schefflera (Umbrella Tree) as toxic to dogs and cats, and Australian Ivy Palm (Brassaia actinophylla, also called Umbrella Tree) as toxic to dogs, cats and horses. The ASPCA's own 'Umbrella Plant' entry is a different plant, Eriogonum umbellatum (sulfur flower), listed as non-toxic.",
+      "sources": [
+        "aspca-schefflera",
+        "aspca-umbrella-tree",
+        "aspca-australian-ivy-palm",
+        "aspca-umbrella-plant",
+        "ncsu"
+      ],
+      "resolution": "No pet-safety value is taken from any of these entries. The app must say that this plant is not on the ASPCA list, and must look pet safety up by scientific name only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Cyperus alternifolius L. (wfo-0000367583): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cyperus%20alternifolius",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-involucratus",
+      "publisher": "World Flora Online",
+      "title": "Cyperus involucratus Rottb. (wfo-0000375418), placed by WFO under Cyperus alternifolius subsp. flabelliformis: WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cyperus%20involucratus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Cyperus alternifolius, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2714156",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2714156",
+      "url": "https://api.gbif.org/v1/species/2714156/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Cyperus alternifolius, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2714156/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-match-involucratus",
+      "publisher": "GBIF",
+      "title": "GBIF name match for Cyperus involucratus (matched only at genus rank)",
+      "url": "https://api.gbif.org/v1/species/match?name=Cyperus%20involucratus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Cyperus alternifolius (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/cyperus-alternifolius/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Cyperus alternifolius 'Variegatus' (Missouri Botanical Garden Plant Finder; species text and cultivar)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=255129",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cyperus alternifolius L., umbrella plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/158275/cyperus-alternifolius-l/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-misapplied",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cyperus alternifolius misapplied [1], umbrella plant, a synonym of Cyperus involucratus (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/30989/cyperus-alternifolius-misapplied-1/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-umbrella-plant",
+      "publisher": "ASPCA",
+      "title": "Umbrella Plant (Eriogonum umbellatum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-schefflera",
+      "publisher": "ASPCA",
+      "title": "Schefflera (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-umbrella-tree",
+      "publisher": "ASPCA",
+      "title": "Umbrella Tree (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF, but the plant behind it is disputed (the RHS treats the common houseplant as Cyperus involucratus and says alternifolius is misapplied; WFO places C. involucratus within this species), so no care claim is marked confirmed. There is no ASPCA entry, so pet safety is not-listed (not the same as safe), and toxicity to people is unknown. Missouri Botanical Garden's only page is for the cultivar 'Variegatus'. Light, size and hardiness are recorded conflicts, the indoor temperature comes from UMD's general guidance, and pests, diseases and seasonal watering are not described. Kew's checklist was used via GBIF (only its first 300 rows) rather than Kew's own site."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

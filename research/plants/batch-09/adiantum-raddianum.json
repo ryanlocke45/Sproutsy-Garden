@@ -1,0 +1,920 @@
+{
+  "schema_version": "1.0",
+  "id": "adiantum-raddianum",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Adiantum raddianum",
+    "authorship": "C.Presl",
+    "family": "Pteridaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001109481",
+    "gbif_key": 2651826,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Adiantum cuneatum",
+        "sources": [
+          "mbg",
+          "rhs",
+          "gbif-syn",
+          "wfo-cuneatum"
+        ]
+      },
+      {
+        "name": "Adiantum rubellum",
+        "sources": [
+          "rhs",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Delta maidenhair",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Maidenhair fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Pacific maidenhair",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Brilliantelse'",
+      "description": {
+        "text": "New growth is pink to violet, turning green with age; the habit is dense.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Fragrantissimum'",
+      "description": {
+        "text": "A popular houseplant with a light scent and pale green fronds on black stalks.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Fritz Lüthi'",
+      "description": {
+        "text": "Large, deeply lobed leaflets on a big triangular blade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Kensington Gem'",
+      "description": {
+        "text": "Small, delicate green leaflets on black stalks.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Microphyllum'",
+      "description": {
+        "text": "A compact dwarf form reaching about 12 inches (30 cm).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Red Venus'",
+      "description": {
+        "text": "Delicate foliage that is red when new and ages to pale green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegatum' (snowflake fern)",
+      "description": {
+        "text": "Delicate pale green leaves flecked with white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "NC State describes an herbaceous perennial fern in the ribbon fern family with wiry black stalks and delicate, thin, flat fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it is likely the maidenhair fern grown most often among those that cannot take frost, with triangular, finely divided fronds on dark stalks.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a tender evergreen fern with black-stalked, triangular fronds whose segments are lobed and start pale green, darkening with age.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "NC State says it spreads by creeping rhizomes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State lists the foliage as deciduous, while Missouri Botanical Garden and the RHS call the plant evergreen. See conflicts.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the fronds emerge from a compact crown of short rhizomes that branch.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a clump-forming, bushy habit.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "NC State says the leaflets are triangular and lobed, and the stalk and midrib are wiry and black, with spore clusters hidden under a rolled-back flap on the leaflet edge.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the fronds are three- or four-times divided, with fan-shaped leaflets that darken with age; fronds are typically 12 inches wide and 18 inches long.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says the segments are rounded to triangular and variably lobed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State describes a black, wiry leaf stalk.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the stalks are dark.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says the stalks are black.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "No flowers or fruit: NC State says it reproduces by spores.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State and Missouri Botanical Garden both give 1 to 2 feet (30 to 60 cm) tall and wide. The RHS summary says about 60 cm tall, but its table gives 10 to 50 cm in height and spread. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Tropical America and the West Indies. Kew's checklist, via GBIF, lists many Central and South American countries (Mexico, Guatemala, Costa Rica, Colombia, Ecuador, Peru, Bolivia, Brazil, Paraguay and Argentina among them) and Haiti without an introduced flag, and marks many other regions as introduced.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Adiantum capillus-veneris",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Adiantum pedatum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Adiantum x mairisii",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Holly fern (Cyrtomium falcatum)",
+        "id": "cyrtomium-falcatum",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant but gives no distinguishing features.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect light, away from direct sun.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it needs partial shade to shade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Dense shade makes the foliage lose vigour.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden says to keep it out of drafty spots and away from heat registers.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets. No page about this plant gives an indoor range.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9b to 10b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 10 to 11.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: can go outdoors in summer, minimum about 5 to 10 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "It needs high humidity: a tray of wet pebbles or gravel helps.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "A bathroom is a good spot because the air there is more humid.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden warns that its need for very humid air makes it hard to keep in the St. Louis area.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Missouri Botanical Garden suggests a potting soil that drains well yet stays evenly damp.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a peat-free houseplant compost.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State lists good drainage, occasionally wet soil.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says it grows well in a terrarium, or in a sheltered rock garden among wet pebbles and soil.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS lists it for hanging baskets, houseplants and conservatories.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Never let the roots dry out; keep the soil moist.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used here gives a check method for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "The RHS says to water sparingly in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says it can live indoors year-round, though a rest over winter can help.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "signs_of_overwatering": [
+        {
+          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "Missouri Botanical Garden says the fronds die back quickly if the soil dries out.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "The RHS recommends a monthly general liquid fertiliser at half the label strength, from mid spring until late summer.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Remove dead or browned fronds.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to take browned foliage off immediately.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "spores",
+        "how": {
+          "text": "The RHS says to sow ripe spores promptly in warmth of at least 21 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says it can be grown as a houseplant all year.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Scale insects are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists mealybugs as a possible pest.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Florida fern caterpillar",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says it can be a problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [
+      {
+        "name": "Scorched leaves (sunburn)",
+        "signs": {
+          "text": "Missouri Botanical Garden says leaves may scorch in direct sun; NC State lists sunburn as a problem.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden suggests bright indirect light, including diffused sun.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Fronds dying back",
+        "signs": {
+          "text": "Missouri Botanical Garden says fronds die back quickly.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "The soil drying out.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden stresses that the roots should never dry out.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State says there are no significant diseases or pests apart from the Florida fern caterpillar.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes it as generally free of disease.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Adiantum, so no toxic principle is known from the sources used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for Adiantum, so no clinical signs are known from the sources used.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: NC State has no poison section and the RHS page lists no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Adiantum, 'maidenhair', 'delta' or 'snowflake', so the match is none and every animal is not-listed, which does not mean safe. Only a word is shared with one toxic entry: the ASPCA's Pacific Yew (Taxus brevifolia) is toxic to dogs, cats and horses and has nothing to do with 'Pacific maidenhair'. The ASPCA does list other non-toxic ferns under their own names, none of which is a maidenhair.",
+      "sources": [
+        "aspca-pacific-yew",
+        "ncsu"
+      ],
+      "resolution": "No pet-safety value is taken from any entry. The app must say that this plant is not on the ASPCA list, and look pet safety up by scientific name."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The name Adiantum cuneatum is ambiguous in WFO: it returns four candidates, and only the two by Langsd. & Fisch. and by Willd. are placed under Adiantum raddianum, while the ones by G.Forst. and by Kaulf. sit under other plants. Missouri Botanical Garden and the RHS both say the old name Adiantum cuneatum is this plant.",
+      "sources": [
+        "wfo-cuneatum",
+        "gbif-syn",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Adiantum cuneatum is kept as a synonym, with the warning that other plants have carried the same name. No catalogue species has it as its accepted name."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and Missouri Botanical Garden give 1 to 2 feet (30 to 60 cm) tall and wide. The RHS summary says about 60 cm tall, but its table gives 0.1 to 0.5 m for both height and spread.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports all three; the RHS disagrees with itself."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State asks for partial shade to shade; Missouri Botanical Garden and the RHS ask for bright, indirect light. NC State and Missouri Botanical Garden both say too much shade, not only too much sun, spoils the fronds.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports both wordings; the app should say bright, indirect light without direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "No page about this plant gives an indoor temperature range. NC State, Missouri Botanical Garden and the RHS give only outdoor hardiness (zones 9b to 10b; zones 10 to 11; H1C). UMD's general night low for foliage houseplants is 60 F (16 C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, UMD's general figures for foliage houseplants, not species-specific. The outdoor hardiness figures are in hardiness."
+    },
+    {
+      "field": "identification.growth_habit",
+      "description": "NC State lists the leaves as deciduous; Missouri Botanical Garden and the RHS call it evergreen.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports both. The app should not state whether the leaves persist until this is settled."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Adiantum raddianum C.Presl (wfo-0001109481): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Adiantum%20raddianum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-cuneatum",
+      "publisher": "World Flora Online",
+      "title": "Adiantum cuneatum (four candidates, two of them, Langsd. & Fisch. wfo-1000071428 and Willd. wfo-1000071429, placed by WFO under Adiantum raddianum): WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Adiantum%20cuneatum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Adiantum raddianum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2651826",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2651826",
+      "url": "https://api.gbif.org/v1/species/2651826/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Adiantum raddianum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2651826/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Adiantum raddianum (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/adiantum-raddianum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Adiantum raddianum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285805",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Adiantum raddianum, delta maidenhair (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/20650/adiantum-raddianum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pacific-yew",
+      "publisher": "ASPCA",
+      "title": "Pacific Yew (Taxus brevifolia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pacific-yew",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "Light, humidity, the keep-moist approach, pruning and propagation are backed by two or three sources, but there is no species-specific indoor temperature (UMD's general figures are used), no ASPCA entry (pet safety is not-listed, which is not the same as safe), and toxicity to people and toxic principles are unknown. Size and evergreen versus deciduous are recorded conflicts, and the RHS contradicts itself on size."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

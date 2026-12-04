@@ -1,0 +1,1086 @@
+{
+  "schema_version": "1.0",
+  "id": "asparagus-densiflorus",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Asparagus densiflorus",
+    "authorship": "(Kunth) Jessop",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000632151",
+    "gbif_key": 2768503,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Asparagus sprengeri",
+        "sources": [
+          "rhs-sprengeri",
+          "gbif-syn",
+          "wfo-sprengeri"
+        ]
+      },
+      {
+        "name": "Protasparagus densiflorus",
+        "sources": [
+          "mbg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Asparagopsis densiflora",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Asparagus fern",
+      "sources": [
+        "mbg-sprengeri",
+        "mbg-myersii",
+        "aspca-asparagus-fern",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Sprenger's asparagus fern",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Emerald fern",
+      "sources": [
+        "rhs",
+        "aspca-emerald-feather"
+      ]
+    },
+    {
+      "name": "Emerald feather",
+      "sources": [
+        "rhs-sprengeri",
+        "aspca-emerald-feather"
+      ]
+    },
+    {
+      "name": "Sprengeri fern",
+      "sources": [
+        "aspca-sprengeri-fern"
+      ]
+    },
+    {
+      "name": "Foxtail fern",
+      "sources": [
+        "rhs-myersii"
+      ]
+    },
+    {
+      "name": "Foxtail asparagus",
+      "sources": [
+        "mbg-myersii"
+      ]
+    },
+    {
+      "name": "Plume asparagus",
+      "sources": [
+        "rhs-myersii"
+      ]
+    },
+    {
+      "name": "Plumosa fern",
+      "sources": [
+        "aspca-plumosa-fern"
+      ]
+    },
+    {
+      "name": "Lace fern",
+      "sources": [
+        "aspca-lace-fern"
+      ]
+    },
+    {
+      "name": "Racemose asparagus",
+      "sources": [
+        "aspca-racemose-asparagus"
+      ]
+    },
+    {
+      "name": "Shatavari",
+      "sources": [
+        "aspca-shatavari"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Myersii' (foxtail fern)",
+      "description": [
+        {
+          "text": "Compact and more upright than the species, with erect stems carrying fine, plume-like foliage.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg-myersii",
+            "rhs-myersii"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says the narrow, bushy plumes resemble a fox's tail, that the plant reaches about 2 feet (60 cm) tall with a 3 to 4 foot spread, and that it sets fewer berries than the species, so spreads less. It prints a second common name, 'cat's talk asparagus', and notes trade spellings such as A. meyeri.",
+          "basis": "single-source",
+          "sources": [
+            "mbg-myersii"
+          ]
+        },
+        {
+          "text": "The RHS gives its height and spread as up to 50 cm and lists it as a houseplant for cut foliage; it is rated H1C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-myersii"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "'Sprengeri' (Sprengeri Group, emerald feather)",
+      "description": [
+        {
+          "text": "Long arching stems with very fine, feathery foliage.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg-sprengeri",
+            "rhs-sprengeri"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says the stems can cascade, the plant reaches about 2 feet (60 cm) and spreads to fill about 4 feet (1.2 m).",
+          "basis": "single-source",
+          "sources": [
+            "mbg-sprengeri"
+          ]
+        },
+        {
+          "text": "The RHS gives its height as up to 60 cm; the flowers are small and white and give way to red berries.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-sprengeri"
+          ]
+        }
+      ]
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "Not a fern at all: it belongs to the asparagus family (Asparagaceae) and is grown for dense, feathery evergreen foliage.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Forms an arching, spreading clump; the fronds droop with age.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it is a herbaceous perennial that matures to about 1 to 3 feet (30 to 90 cm) tall and 3 to 4 feet (90 to 120 cm) wide, with sprawling fibrous and tuberous roots.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden reports it as invasive in Australia and in the US states of Florida, Hawaii and California (the south of that state); birds spread the seed. It advises checking local rules before planting it outdoors.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Needle-like green cladodes about 2 to 2.5 cm (3/4 to 1 in) long, which are flattened stem segments doing the job of leaves, on semi-stiff arching stems up to about 60 cm. Missouri Botanical Garden calls the foliage evergreen to semi-deciduous.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes bright green, densely feathery fronds that drape downwards with age.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Tuberous roots.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the stems carry small thorns.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Small, insignificant flowers that may be followed by red berries.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the white flowers are fragrant and open in late spring to early summer, with the berries ripening by fall.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says it rarely flowers indoors, and the berries form only if the flowers are pollinated.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Missouri Botanical Garden gives 1 to 3 feet (30 to 90 cm) tall and 3 to 4 feet (90 to 120 cm) wide; the RHS gives 10 to 50 cm tall and 50 to 100 cm wide. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southern Africa, mainly the south-east. Kew's checklist, via GBIF, lists the Cape Provinces, KwaZulu-Natal, the Northern Provinces, Eswatini and Mozambique, and Missouri Botanical Garden says temperate southern Africa, mainly the rocky woods, thickets and coast of south-eastern South Africa.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Asparagus fern (Asparagus setaceus)",
+        "id": "asparagus-setaceus",
+        "how_to_tell_apart": {
+          "text": "NC State's page for Asparagus setaceus lists the Sprengeri Group of Asparagus densiflorus as often confused with it. No source used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-setaceus"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect or filtered light with no direct sun. Missouri Botanical Garden warns that hot afternoon sun can yellow the leaves, and that full shade is tolerated but the foliage turns a lighter green.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden says it does well at ordinary summer temperatures, with a winter minimum of 50 F (10 C), and that outdoors it survives as long as temperatures stay above about 20 to 25 F (-7 to -4 C); light freezes kill the tops.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to keep it in a frost-free room, and that summer outdoors is fine once nights stay above 5 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 9 to 11.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: it can be grown outside in the UK in summer where temperatures stay at about 5 to 10 C or above.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "Missouri Botanical Garden says it does not need high humidity, which is part of why it does well indoors.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general advice: most indoor air is too dry for houseplants other than cacti and succulents, and a pebble tray of water, grouping plants or a humidifier helps. UMD doubts that misting really raises humidity.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Moist but well-drained.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden recommends organically rich soil, and for pots a well-drained, peaty mix.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a peat-free, loam-based compost for the Sprengeri Group.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-sprengeri"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Missouri Botanical Garden says it suits pots, containers and hanging baskets, and that plants north of zone 9 can summer outdoors in containers and winter indoors.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general advice: water until it runs freely from the drainage holes and empty saucers, so plants never stand in water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but well-drained.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry there, or lift the pot and judge its weight. UMD says it suits most plants but not succulents and cacti, and it does not name this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Missouri Botanical Garden says to water regularly from spring to autumn, and to cut watering back in winter, when the plant can rest.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "UMD's general signs for houseplants: lower and inner leaves wilt or yellow, and more drought-like symptoms follow if the excess continues.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says root or crown rot may occur.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs for houseplants: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: feed from March to September with a fertiliser labelled for houseplants, and not in winter. It does not name this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Missouri Botanical Garden says to pinch back the stem tips for a fuller shape, and that a plant that loses its shape can be cut back close to soil level to regrow.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "Sow seed.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant; Missouri Botanical Garden says to separate the tubers.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "It can spend the summer outdoors and come back inside before cold weather.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water, and that leaves can drop indoors in winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists mealybugs as a possible pest.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says mites may appear.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphid damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says aphids may appear.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphid control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "No source used here describes slug or snail damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "Missouri Botanical Garden lists slugs as a possible pest.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS says it may be susceptible to slugs and snails.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No source used here gives control for slugs or snails on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Asparagus beetle",
+        "signs": {
+          "text": "No source used here describes beetle damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to asparagus beetle.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for asparagus beetle.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fern scale (an armoured scale)",
+        "signs": {
+          "text": "UMD's signs for fern scale: white flecking or a snowy look on plant surfaces from the male covers, brown female covers, and yellow spotting on the foliage in moderate infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD names asparagus fern (the genus Asparagus) among the foliage plants fern scale infests; it does not name this species.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice for scale: quarantine affected plants, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root or crown rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing and wilting even when the mix is moist, with soft, brown to black roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says root or crown rot may occur.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean pots and a sterile mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs for fungal leaf spots: many tan, reddish-brown or black round spots that can run together, with leaf drop in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says leaf spot may occur.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, water early in the day so leaves dry quickly, and space plants for air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf drop indoors",
+        "signs": {
+          "text": "Foliage drops, which Missouri Botanical Garden calls a nuisance when the plant is kept indoors, especially in winter.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "No source used here gives the cause of the leaf drop.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No source used here gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Yellowing leaves from hot sun",
+        "signs": {
+          "text": "Leaves turn yellow.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct hot afternoon sun.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Shift the plant to bright, filtered light.",
+          "basis": "estimated",
+          "sources": [
+            "mbg"
+          ],
+          "reasoning": "Missouri Botanical Garden names hot afternoon sun as the cause and recommends bright indirect or filtered light, so moving the plant there follows; no page gives this remedy outright."
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Emerald Feather (Asparagus densiflorus)",
+        "Asparagus Fern (A. densiflorus cv sprengeri)",
+        "Lace Fern",
+        "Plumosa Fern",
+        "Racemose Asparagus",
+        "Shatavari",
+        "Sprengeri Fern"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-asparagus-fern",
+        "aspca-emerald-feather",
+        "aspca-lace-fern",
+        "aspca-plumosa-fern",
+        "aspca-racemose-asparagus",
+        "aspca-shatavari",
+        "aspca-sprengeri-fern"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Sapogenins, according to the ASPCA's Shatavari entry. Its Emerald Feather entry gives the principle as unknown, and the other entries give none.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-shatavari"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Skin allergy (allergic dermatitis) after repeated contact, and stomach upset (vomiting, abdominal pain or diarrhoea) if the berries are eaten. These signs are the same in all seven ASPCA entries, which name Asparagus densiflorus (six of them its cultivar Sprengeri).",
+      "basis": "single-source",
+      "sources": [
+        "aspca-asparagus-fern",
+        "aspca-emerald-feather",
+        "aspca-lace-fern",
+        "aspca-plumosa-fern",
+        "aspca-racemose-asparagus",
+        "aspca-shatavari",
+        "aspca-sprengeri-fern"
+      ]
+    },
+    "people": {
+      "text": "The RHS says it is a skin allergen and its fruits are harmful if eaten, and advises gloves and other protection for anyone handling it.",
+      "basis": "single-source",
+      "sources": [
+        "rhs",
+        "rhs-myersii",
+        "rhs-sprengeri"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "'Foxtail fern' is the RHS's name for the cultivar 'Myersii' of this plant, and Missouri Botanical Garden calls it foxtail asparagus. The ASPCA's 'Foxtail' entry is a different plant, Acalypha hispida (chenille plant, red hot cat's tail), toxic to dogs, cats and horses (diterpene esters). The ASPCA files 'Plumosa Fern', 'Lace Fern', 'Emerald Fern' and 'Asparagus Fern' under Asparagus densiflorus, but NC State uses 'plumosa fern', 'lace fern' and 'asparagus fern' for Asparagus setaceus (also toxic, by the carry-over rule). The RHS gives 'emerald fern' for this species. All of the entries named in this note are toxic, and the ASPCA's non-toxic 'fern' entries (Boston fern, sword fern, staghorn fern and others) are different plants.",
+      "sources": [
+        "aspca-foxtail",
+        "aspca-plumosa-fern",
+        "aspca-lace-fern",
+        "aspca-emerald-feather",
+        "aspca-asparagus-fern",
+        "rhs-myersii",
+        "mbg-myersii",
+        "ncsu-setaceus"
+      ],
+      "resolution": "Toxic entries first: all name or resemble this plant's names. The app must look pet safety up by scientific name, and must not read a non-toxic 'fern' entry as covering an asparagus 'fern' or 'foxtail fern'. Berries are the ASPCA's stated gastric hazard."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden gives a height of 1 to 3 feet (30 to 90 cm) and a spread of 3 to 4 feet (90 to 120 cm). The RHS species page gives 0.1 to 0.5 m tall and 0.5 to 1 m wide.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports both ranges. Neither says whether the figure is for a pot or open ground."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "Missouri Botanical Garden gives a winter minimum of 50 F (10 C) and says outdoors the roots survive to about 20 to 25 F. The RHS rates the species H1C (about 5 to 10 C). No page gives an ideal indoor range for this species; UMD's general night range for foliage houseplants starts at 60 F (16 C).",
+      "sources": [
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the highest minimum given (UMD's night low), and ideal_c is UMD's general day range, 21 to 27 C. MBG's and the RHS's lower figures are recorded as tolerance and hardiness."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Asparagus densiflorus (Kunth) Jessop (wfo-0000632151): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20densiflorus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-sprengeri",
+      "publisher": "World Flora Online",
+      "title": "Asparagus sprengeri Regel (wfo-0000634896), a synonym of Asparagus densiflorus: WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20sprengeri",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Asparagus densiflorus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2768503",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2768503",
+      "url": "https://api.gbif.org/v1/species/2768503/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Asparagus densiflorus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2768503/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Asparagus densiflorus (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=262991",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-sprengeri",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Asparagus densiflorus 'Sprengeri' (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=241942",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-myersii",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Asparagus densiflorus 'Myersii' (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=241940",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Asparagus densiflorus, emerald fern (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/1692/asparagus-densiflorus/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-myersii",
+      "publisher": "Royal Horticultural Society",
+      "title": "Asparagus densiflorus 'Myersii', plume asparagus (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/28198/asparagus-densiflorus-myersii/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-sprengeri",
+      "publisher": "Royal Horticultural Society",
+      "title": "Asparagus densiflorus Sprengeri Group, emerald feather (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/28199/asparagus-densiflorus-sprengeri-group/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-setaceus",
+      "publisher": "NC State Extension",
+      "title": "Asparagus setaceus (NC State Extension Plant Toolbox), cited only for its look-alike and common-name lists",
+      "url": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-asparagus-fern",
+      "publisher": "ASPCA",
+      "title": "Asparagus Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-emerald-feather",
+      "publisher": "ASPCA",
+      "title": "Emerald Feather (Asparagus densiflorus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-feather",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lace-fern",
+      "publisher": "ASPCA",
+      "title": "Lace Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lace-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-plumosa-fern",
+      "publisher": "ASPCA",
+      "title": "Plumosa Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plumosa-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-racemose-asparagus",
+      "publisher": "ASPCA",
+      "title": "Racemose Asparagus (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/racemose-asparagus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-shatavari",
+      "publisher": "ASPCA",
+      "title": "Shatavari (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/shatavari",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-sprengeri-fern",
+      "publisher": "ASPCA",
+      "title": "Sprengeri Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sprengeri-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-foxtail",
+      "publisher": "ASPCA",
+      "title": "Foxtail (Acalypha hispida) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxtail",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Toxicity is a species-level match in seven ASPCA entries (toxic to dogs, cats and horses; berries are the stated gastric hazard), and the RHS says the fruits are harmful. NC State has no page for this species (404). Light, soil, watering approach, flowers and propagation are confirmed by Missouri Botanical Garden and the RHS. Size is a recorded conflict; humidity, fertilising, repotting and most pest and disease advice rest on single pages or UMD's general houseplant guidance, and no ideal indoor temperature range comes from a page about this species. Kew's checklist was used via GBIF rather than Kew's own site."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,876 @@
+{
+  "schema_version": "1.0",
+  "id": "selaginella-kraussiana",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Selaginella kraussiana",
+    "authorship": "(Kunze) A.Braun",
+    "family": "Selaginellaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001109648",
+    "gbif_key": 2688189,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Selaginella azorica",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Selaginella canescens",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Spikemoss",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Krauss's spikemoss",
+      "sources": [
+        "ncsu",
+        "aspca-club-moss"
+      ]
+    },
+    {
+      "name": "Club moss",
+      "sources": [
+        "ncsu",
+        "aspca-club-moss"
+      ]
+    },
+    {
+      "name": "Spreading club moss",
+      "sources": [
+        "ncsu",
+        "aspca-club-moss"
+      ]
+    },
+    {
+      "name": "Kraus's clubmoss",
+      "sources": [
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Cushion moss",
+      "sources": [
+        "ncsu",
+        "aspca-cushion-moss"
+      ]
+    },
+    {
+      "name": "Irish moss",
+      "sources": [
+        "ncsu",
+        "aspca-irish-moss"
+      ]
+    },
+    {
+      "name": "Trailing Irish moss",
+      "sources": [
+        "ncsu",
+        "aspca-irish-moss"
+      ]
+    },
+    {
+      "name": "Japanese moss",
+      "sources": [
+        "ncsu",
+        "aspca-japanese-moss"
+      ]
+    },
+    {
+      "name": "Moss fern",
+      "sources": [
+        "ncsu",
+        "aspca-moss-fern"
+      ]
+    },
+    {
+      "name": "Tropical moss",
+      "sources": [
+        "ncsu",
+        "aspca-tropical-moss"
+      ]
+    },
+    {
+      "name": "Mat spike moss",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "African clubmoss",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Trailing spike moss",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Aurea'",
+      "description": {
+        "text": "Chartreuse foliage with golden tips.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Brownii'",
+      "description": {
+        "text": "Lime-green foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Tips are white; NC State calls it a popular Christmas plant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "A low, mat-forming evergreen perennial with a fern-like look, grown as a houseplant for terrariums and dish gardens.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State treats it as a relative of the true ferns, rather than a moss: a vascular plant that creeps in a low mat and has proper roots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Spreads sideways as a dense creeping mat, rooting along its stems.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Fast growing; trimming it back keeps the spread under control.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Lacy, soft green foliage that NC State likens to a fern frond, with an oval, ancient look.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The leaves are tiny and scale-like, giving the plant its fern-like appearance.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Roots are shallow and can sprout from the stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Slender creeping stems, rooting along their length, rise to about 5 cm (2 in).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "No flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "As a Selaginella it makes spores in short terminal spikes (RHS genus description) instead of flowers.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "Stays very low: about 5 to 10 cm (2 to 4 in) high.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Spread is given as roughly 30 to 45 cm (12 to 18 in) by NC State and 1 to 1.5 m by the RHS.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "Africa and Macaronesia (the Atlantic island groups). Kew's checklist, via GBIF, lists the Azores, Madeira, the Canary Islands and a wide band of African countries from Sierra Leone and Cameroon east to Ethiopia and Kenya and south to the Cape provinces.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "kew-wcvp"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "True mosses",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says that, unlike other mosses, it has a conventional root structure and can root from its stems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright but filtered, or indirect, light. Direct sun scorches the foliage. NC State's own light attribute also allows partial shade with 2 to 6 hours of direct sun, and the RHS lists full or partial shade (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "The RHS says it needs a winter minimum of 5 to 7 C (41 to 45 F) under glass.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says tropical conditions suit it best and gives USDA zones 11 to 12; it is frost tender.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rates it H2: it copes with cold but cannot survive being frozen (about 1 to 5 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State gives USDA zones 11a to 12b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "A pebble tray of water raises humidity around the pot; a humidifier is a second option NC State names, and UMD lists an automatic humidifier as well.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-temp"
+        ]
+      },
+      {
+        "text": "NC State says high humidity is a must; dry air browns or shrivels the foliage. A bathroom is one of its suggested spots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD doubts that misting really raises humidity, and advises grouping plants together as another way to raise it.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Moist but well-drained, and acid to neutral.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes rich, organic soil that never dries out.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS suggests, under glass, a loam-based compost without peat (two parts) mixed with leafmould (one part).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Roots are shallow, so a shallow pot is enough. Good drainage matters because staying wet leads to root rot.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Well suited to terrariums and bottle gardens, and NC State adds dish gardens.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix moist but free-draining.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        {
+          "text": "Use water at room temperature, because cold water can shock the plant. NC State tags it as intolerant of dry soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": [
+        {
+          "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry there, or lift the pot and judge its weight. UMD says this suits most plants but not succulents and cacti; it does not name this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        },
+        {
+          "text": "Because the roots are shallow and the plant dislikes dry mix, test the surface layer rather than only the deeper layer.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu",
+            "umd-watering"
+          ],
+          "reasoning": "NC State says the roots are shallow and tags the plant as intolerant of dry soil, so UMD's 2-inch depth may be drier than the roots feel. This is our inference, not a source's advice."
+        }
+      ],
+      "seasonal_adjustment": {
+        "text": "No source used here gives a seasonal change in watering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "Staying wet can lead to root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: lower and inner leaves wilt or yellow, and more drought-like symptoms follow if the excess continues.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs for houseplants: wilting and curling leaves, later yellowing, scorch, browning and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: feed from March to September, using a fertiliser labelled for houseplants at label strength, and not in winter. It does not name this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Trim it back to control its rapid spread; the trimmings root easily.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": [
+      {
+        "text": "NC State notes shallow pots suit it because the roots are shallow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general repotting steps: leave an inch or two of headroom between the root ball and the new pot's edge, firm the mix gently around it and water thoroughly.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repotting"
+        ]
+      }
+    ],
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide rooted stems or rhizomes; the RHS says spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Root stem cuttings in damp soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "spores",
+        "how": {
+          "text": "Spores can be sown once ripe, kept at about 21 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used here describes seasonal care beyond the winter minimum temperature.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: stunting, yellowing and wilting even though the mix is moist, with roots that are brown to black and soft.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says leaving the plant wet leads to root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": [
+          {
+            "text": "Provide good drainage.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "UMD's general management: avoid excess water, use clean pots and a sterile mix rather than garden soil, separate infected plants, and discard severely infected ones.",
+            "basis": "single-source",
+            "sources": [
+              "umd-root-rot"
+            ]
+          }
+        ]
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched foliage",
+        "signs": {
+          "text": "Foliage scorches.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of direct sun to bright, indirect light.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "NC State names direct sun as the cause and says indirect light is a must, so moving it out of the sun follows; no page gives this remedy for this plant."
+        }
+      },
+      {
+        "name": "Brown or shrivelled foliage",
+        "signs": {
+          "text": "Foliage turns brown or shrivels.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Dry air.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity with a humidifier, a pebble tray of water or a bathroom location.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the disease and disorder entries name the causes. The RHS pest line for this species reads 'Generally peat-free', which looks like a typo and is not used.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Club Moss",
+        "Cushion Moss",
+        "Irish Moss",
+        "Japanese Moss",
+        "Moss Fern",
+        "Tropical Moss"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-club-moss",
+        "aspca-cushion-moss",
+        "aspca-irish-moss",
+        "aspca-japanese-moss",
+        "aspca-moss-fern",
+        "aspca-tropical-moss"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entries for this plant list no toxic principle; they list it as non-toxic.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA entries for this plant list no clinical signs; they list it as non-toxic.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people. NC State's poison tags cover cats, dogs and horses only.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State's width attribute is 12 to 18 inches (30 to 46 cm) and its height 2 to 4 inches (5 to 10 cm). The RHS gives a maximum spread of 1 to 1.5 m and a maximum height of up to 10 cm; its text says the rooting stems reach 5 cm.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record gives the heights as agreed and reports both spreads. The RHS figure is for open ground or a glasshouse bed, and NC State's is for a container, but neither page says so; that is our guess."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says indirect light is a must and direct sun scorches the foliage, but its light attribute lists deep shade and partial shade with 2 to 6 hours of direct sun. The RHS gives full or partial shade, and under glass bright but filtered light.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, indirect or filtered light with no direct sun, which every statement allows."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "The RHS gives a winter minimum of 5 to 7 C and an H2 rating (about 1 to 5 C). UMD's general night range for foliage houseplants starts at 60 F (16 C), and no source gives a species-specific indoor range.",
+      "sources": [
+        "rhs",
+        "umd-temp",
+        "ncsu"
+      ],
+      "resolution": "minimum_c is 16, the highest minimum given (UMD's night low), and ideal_c is UMD's day range, 21 to 27 C. The RHS and USDA figures are recorded as hardiness."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "All six ASPCA entries for Selaginella kraussiana (filed as Club Moss, Moss Fern, Tropical Moss, Cushion Moss, Irish Moss and Japanese Moss) list dogs, cats and horses as non-toxic, and 'Krauss' Spikemoss' and 'Spreading Club Moss' appear among their other names. NC State's tags also say non-toxic for cats, dogs and horses. No ASPCA entry under 'spikemoss' or 'club moss' is a different plant. The ASPCA does list Moss Rose and Rock Moss (Portulaca oleracea) as toxic to dogs, cats and horses (soluble calcium oxalates). Those are not names of this plant, but the word 'moss' could lead a person to them.",
+      "sources": [
+        "aspca-club-moss",
+        "aspca-cushion-moss",
+        "aspca-irish-moss",
+        "aspca-japanese-moss",
+        "aspca-moss-fern",
+        "aspca-tropical-moss",
+        "ncsu"
+      ],
+      "resolution": "The ASPCA species-level non-toxic finding stands. The app must look up pet safety by the scientific name only and must not treat 'moss rose' or 'rock moss' as this plant."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Selaginella kraussiana (Kunze) A.Braun (wfo-0001109648): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Selaginella%20kraussiana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Selaginella kraussiana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2688189",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2688189",
+      "url": "https://api.gbif.org/v1/species/2688189/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Selaginella kraussiana (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/selaginella-kraussiana/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Selaginella kraussiana, Kraus's clubmoss (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/17035/selaginella-kraussiana/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-club-moss",
+      "publisher": "ASPCA",
+      "title": "Club Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/club-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-cushion-moss",
+      "publisher": "ASPCA",
+      "title": "Cushion Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cushion-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-irish-moss",
+      "publisher": "ASPCA",
+      "title": "Irish Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/irish-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-japanese-moss",
+      "publisher": "ASPCA",
+      "title": "Japanese Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-moss-fern",
+      "publisher": "ASPCA",
+      "title": "Moss Fern (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-tropical-moss",
+      "publisher": "ASPCA",
+      "title": "Tropical Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tropical-moss",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Selaginella kraussiana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2688189/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF. Toxicity is a species match in six ASPCA entries (non-toxic to dogs, cats and horses). Only two care publishers, NC State and the RHS, describe this plant, and there is no Missouri Botanical Garden, Penn State or UF page. Light is conflicting, most care claims are single-source, and fertilising, repotting and the sickness advice rest on UMD's general houseplant pages. Seasonal watering and seasonal care are unknown, pests are not described, and toxicity to people is unknown. Kew's checklist was used via GBIF rather than Kew's own site."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

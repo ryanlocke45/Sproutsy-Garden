@@ -1,0 +1,919 @@
+{
+  "schema_version": "1.0",
+  "id": "asplenium-nidus",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Asplenium nidus",
+    "authorship": "L.",
+    "family": "Aspleniaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001108020",
+    "gbif_key": 2650676,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Neottopteris nidus",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Thamnopteris nidus",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Asplenium ficifolium",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Bird's nest fern",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Nest fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Hawai'i birdnest fern",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Antiquum'",
+      "description": {
+        "text": "Leaf edges are wavy.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Campio'",
+      "description": {
+        "text": "Ruffled, feathery green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Crispy Wave'",
+      "description": {
+        "text": "Ruffled leaves shaped like swords.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Osaka'",
+      "description": {
+        "text": "Slim, strap-shaped leaves with rippled edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Victoria'",
+      "description": {
+        "text": "Long, wavy, tongue-shaped fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "NC State describes a tropical, evergreen, rainforest fern that usually grows perched on tree trunks and limbs, with banana-like foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes a slow-growing epiphytic fern whose glossy apple-green, strap-shaped fronds fan out in a vase-shaped rosette with a nest-like centre.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a tender evergreen fern that grows on other plants, develops slowly, and makes rosettes (the 'nests') of shiny, vivid green, upright fronds whose wavy margins end in pointed, curled tips.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "NC State describes a funnel-shaped rosette that catches fallen leaves and debris, building its own compost that feeds the plant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the rosette collects water and organic matter in its bowl-shaped centre.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS calls the habit tufted and clump-forming.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Simple, undivided, strap-shaped, glossy bright green fronds with a dark brown to black midrib and wavy edges.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden both say spore clusters on the underside run in straight black lines in a herringbone pattern from the midrib to the edge.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says fronds on indoor container plants usually reach only 1.5 to 2 feet (45 to 60 cm).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State describes the plant as stemless.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes short, usually erect rhizomes bearing the rosette (for the genus).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "No flowers or fruit: NC State says the plant reproduces by spores.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": [
+      {
+        "text": "About 3 to 5 feet (90 to 150 cm) tall and 2 to 3 feet (60 to 90 cm) wide in its listing; Missouri Botanical Garden says indoor fronds are shorter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives 1 to 1.5 m tall and 0.5 to 1 m wide, and 5 to 10 years to reach maturity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "Tropical Old World: Southeast Asia, Malesia, Australia (Queensland) and the western Pacific. Kew's checklist, via GBIF, lists Borneo, Malaya, New Guinea, the Philippines, Sulawesi, Sumatra, Queensland and others as native, but marks Hawaii as introduced; NC State and Missouri Botanical Garden name Hawaii and Madagascar. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright but not direct light: bright filtered or indirect, and a north-facing window suits it. NC State says too much sun can turn it yellow or stop growth, and Missouri Botanical Garden says to avoid direct sun and dense shade.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "Ideal temperatures are 60 to 70 F (about 16 to 21 C).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it will not survive below 40 F (about 4 C) and to avoid direct heat or drafts.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives a minimum of 55 F (about 13 C) indoors, says indoor plants tolerate dips below 50 F less well than outdoor ones, and says outdoors it prefers at least 50 F but usually tolerates brief dips into the high 30s F.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        21
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 11a to 12b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives zones 11 to 12 in its summary but 10 to 11 in its text.",
+          "basis": "conflicting",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: can go outdoors in summer, minimum about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says that a tray of wet pebbles may be required to supply enough humidity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says fairly high humidity is needed, which can be hard indoors in winter; bathrooms, humidified rooms and wet-pebble trays suit it.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says to mist the fronds occasionally for moderate humidity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "NC State suggests a fern potting mix, meaning a fertile, damp but porous soil.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden suggests a porous, well-drained, peaty potting mix.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a mix of three parts multipurpose compost to one part loam-based John Innes (No. 3), both peat-free, plus some horticultural grit.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says it does well in a container or hanging basket, and as an epiphyte on tree trunks in the tropics.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix moist; the RHS adds that it should not be soggy.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says the plant does not tolerate dry conditions.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used here gives a check method for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "No source used here gives a seasonal change in watering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "The RHS says to avoid soggy compost.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "NC State says it does not tolerate dry conditions.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "Feed with dilute liquid fertiliser about monthly while it is growing; the RHS says half-strength general liquid feed monthly from May to August.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says dead or damaged fronds can be removed as needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS says to divide the plant.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "spores",
+        "how": {
+          "text": "The RHS says to sow spores as soon as they are ripe, at about 21 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says winter indoor humidity can be hard to keep high enough.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to keep it away from direct heat and drafts.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Scale insects are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Mealybugs are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Slugs are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for slugs or snails.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Leaf nematodes",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Leaf nematodes are listed as a common problem.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for nematodes.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Bacterial leaf diseases",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Bacterial leaf diseases are listed as a possible problem.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Chemical insecticide damage",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The plant is sensitive to chemical insecticides.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden says to use soaps if a treatment is necessary.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Brown frond edges",
+        "signs": {
+          "text": "Missouri Botanical Garden says fronds may brown at the edges.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Drafts.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "NC State says to avoid direct heat or drafts.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Yellowing or stalled growth",
+        "signs": {
+          "text": "NC State says the plant may turn yellow or stop growing.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State advises placing it in strong light or gentle shade, for instance beside a window facing north.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The fronds are fragile, so handle them gently.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Mother Spleenwort (Asplenium bulbiferum)",
+        "King and Queen Fern (Asplenium bulbiferum)",
+        "Parsley Fern (Asplenium bulbiferum)",
+        "Hen and Chickens Fern (Asplenium bulbiferum)",
+        "Mother Fern (Asplenium bulbiferum)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-mother-spleenwort",
+        "aspca-king-and-queen-fern",
+        "aspca-parsley-fern",
+        "aspca-hen-and-chickens-fern",
+        "aspca-mother-fern"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's entries are for another Asplenium species, Asplenium bulbiferum, and give no toxic principle (they list it as non-toxic), so nothing is known for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA's entries are for another Asplenium species, Asplenium bulbiferum, and give no clinical signs, so nothing is known for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: NC State has no poison section and the RHS page lists no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The common name 'bird's nest' belongs to a toxic ASPCA plant. The ASPCA's 'Snake Plant' and 'Golden Birds Nest' entries (Sansevieria trifasciata, also Mother-in-Law's Tongue) are toxic to dogs and cats, and one adds horses; their toxic principle is saponins, with nausea, vomiting and diarrhoea. The ASPCA has no entry for Asplenium nidus; its only Asplenium entries are five names for Asplenium bulbiferum (Mother Spleenwort and four other names), listed as non-toxic to dogs and cats, and for two of them horses as well.",
+      "sources": [
+        "aspca-golden-birds-nest",
+        "aspca-snake-plant",
+        "aspca-mother-spleenwort",
+        "aspca-king-and-queen-fern",
+        "aspca-parsley-fern",
+        "aspca-hen-and-chickens-fern",
+        "aspca-mother-fern"
+      ],
+      "resolution": "The match is related-species, and a non-toxic finding never carries over from another species, so every animal is 'not-stated' (not 'safe'). The app must look pet safety up by scientific name and must not read the snake plant's 'bird's nest' name as this fern."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) lists South-East Asia, Malesia and tropical Queensland as native and Hawaii as introduced. NC State's text names Indonesia, Malaysia and New Guinea along with tropical Australia, but its attribute list adds Polynesia, Hawaii and Madagascar. Missouri Botanical Garden describes a range running from Polynesia and Hawaii across to Southeast Asia, Australia and Madagascar, and the RHS says Old World tropics.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Reported as disputed for Hawaii, Polynesia and Madagascar; the app should say tropical Asia and Australasia."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "Missouri Botanical Garden's summary lists USDA zones 11 to 12, but its culture text says winter hardy to zones 10 to 11. NC State gives 11a to 12b.",
+      "sources": [
+        "mbg",
+        "ncsu"
+      ],
+      "resolution": "Both MBG figures are reported; hardiness is not used for indoor care."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State says it will not survive below 40 F (about 4 C). Missouri Botanical Garden gives a minimum of 55 F (about 13 C) indoors. The RHS rates it H1B (10 to 15 C minimum). The preferred range in both NC State and MBG is 60 to 70 F (16 to 21 C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the low end of the preferred range, the highest minimum among the species figures. ideal_c is 16 to 21 C. The lower tolerances are kept in the summary."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Asplenium nidus L. (wfo-0001108020): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asplenium%20nidus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Asplenium nidus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650676",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650676",
+      "url": "https://api.gbif.org/v1/species/2650676/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Asplenium nidus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650676/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Asplenium nidus (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/asplenium-nidus/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Asplenium nidus (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285707",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Asplenium nidus, bird's nest fern (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/1728/asplenium-nidus/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-mother-spleenwort",
+      "publisher": "ASPCA",
+      "title": "Mother Spleenwort (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-spleenwort",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-king-and-queen-fern",
+      "publisher": "ASPCA",
+      "title": "King and Queen Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/king-and-queen-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-parsley-fern",
+      "publisher": "ASPCA",
+      "title": "Parsley Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hen-and-chickens-fern",
+      "publisher": "ASPCA",
+      "title": "Hen and Chickens Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hen-and-chickens-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-mother-fern",
+      "publisher": "ASPCA",
+      "title": "Mother Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-golden-birds-nest",
+      "publisher": "ASPCA",
+      "title": "Golden Birds Nest (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-snake-plant",
+      "publisher": "ASPCA",
+      "title": "Snake Plant (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "Light, the moist-soil approach, temperature, fertilising and the main pests are backed by two or three sources. Pet safety is not-stated: the ASPCA has only entries for Asplenium bulbiferum, and its 'bird's nest' name is a toxic snake plant entry. Native range and hardiness have unresolved differences, there is no seasonal watering advice, and toxicity to people and toxic principles are unknown."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

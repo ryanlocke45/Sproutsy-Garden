@@ -1,0 +1,1179 @@
+{
+  "schema_version": "1.0",
+  "id": "asparagus-setaceus",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Asparagus setaceus",
+    "authorship": "(Kunth) Jessop",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000634742",
+    "gbif_key": 2768686,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Asparagus plumosus",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn",
+          "wfo-plumosus"
+        ]
+      },
+      {
+        "name": "Protasparagus plumosus",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Protasparagus setaceus",
+        "sources": [
+          "mbg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Asparagopsis setacea",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Asparagus fern",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Common asparagus fern",
+      "sources": [
+        "ncsu",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Fern asparagus",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Lace fern",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Plumosa fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Feathered asparagus fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Feathery asparagus",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Ferny asparagus",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Climbing asparagus",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Pyramidalis'",
+      "description": {
+        "text": "A bushy, upright, pyramid-shaped form with thorny stems and triangular upright plumes of fine, bristle-like foliage about 40 to 60 cm (16 to 24 in) long. It has small off-white flowers in spring. The RHS says it can become invasive at woodland edges.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-pyramidalis"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "Not a true fern: it belongs to the asparagus family and is grown for feathery, fern-like foliage on a bushy, twining plant.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State ranks it among the quickest to grow and easiest to keep of all houseplants.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Wiry stems scramble or climb if given support, and carry sharp spines.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes it as an arching, spreading, twining evergreen.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS calls it a bushy tuberous perennial with twining stems.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "It has become weedy in some warm regions; birds eat the berries and spread the seed.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "The real leaves are minute, dry scales. What looks like foliage is made of flattened shoots (cladodes or phylloclades) that are bright green and feathery.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes the branches as triangular and pointed, held in flat sprays.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the feathery sprays are flattened.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Tuberous roots.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says mature stems turn woody over time and grow sharp spines.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the large tuberous roots can fill a pot quickly.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Small white flowers in summer, followed by berries that ripen to deep purple.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State adds that the flowers are inconspicuous and rare indoors, and that the berries start green and can end up black.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Sources disagree: NC State gives about 2 to 3 feet (60 to 90 cm) as a houseplant; Missouri Botanical Garden says stems typically reach 10 to 20 feet (3 to 6 m); the RHS gives 1.5 to 2.5 m. See conflicts.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southern and eastern Africa, from Ethiopia and Kenya south to South Africa, with the Comoros. Kew's checklist, via GBIF, covers the Cape Provinces, KwaZulu-Natal, the Free State and the Northern Provinces of South Africa, plus Botswana, Eswatini, Lesotho, Mozambique, Malawi, Zimbabwe, Zambia, Tanzania, Kenya, Ethiopia and the Comoros. Missouri Botanical Garden's description narrows this to South Africa (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Foxtail fern or Sprengeri asparagus fern (Asparagus densiflorus)",
+        "id": "asparagus-densiflorus",
+        "how_to_tell_apart": {
+          "text": "NC State lists the Sprengeri Group of Asparagus densiflorus as often confused with this plant, and gives no direct comparison. Its identification hints for this species are branches held in horizontal planes, leaf-like cladophylls and spiny stems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect or filtered light, sheltered from hot sun, is what the sources describe. Missouri Botanical Garden also allows full sun to part shade outdoors, and NC State's own light attribute is partial shade with 2 to 6 hours of direct sun (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it prefers about 55 to 70 F (13 to 21 C), and that plants summered outdoors should come in when temperatures near 55 F (13 C).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says a broad span of temperatures is acceptable, but frost is not: plants die back to the ground in light freezes.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to keep it frost free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        13,
+        21
+      ],
+      "minimum_c": 13,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9a to 12b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 9 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2: it copes with cold but cannot survive being frozen (about 1 to 5 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "NC State says it needs high humidity and suggests a humidifier or a pebble tray of water. Missouri Botanical Garden says it does not need high humidity (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": [
+      {
+        "text": "A well-drained potting mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes slightly acidic, organically rich, peaty potting mix for houseplants.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden suggests a peaty or soil-based mix.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a peat-free, loam-based compost.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Suits containers and hanging baskets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The large tuberous roots can fill the pot quickly (NC State).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice: water until it runs freely from the drainage holes and empty saucers, so plants never stand in water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix moist but well-drained. The plant is also described as drought tolerant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry there, or lift the pot and judge its weight. UMD says it suits most plants but not succulents and cacti, and it does not name this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water regularly through the growing season, from spring to autumn, and more sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says overwatering or poor drainage causes yellowing leaves, and overwatering can lead to root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: lower and inner leaves wilt or yellow.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "NC State says too little water (or too little light) makes the needles yellow and drop; they do not recover, but new growth comes up from soil level once conditions improve.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: feed from March to September with a fertiliser labelled for houseplants, and not in winter. It does not name this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Pinch back the stem tips to keep the shape and encourage dense new growth. If a plant needs a hard cut, cut the stems right back to the base rather than shortening them.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": [
+      {
+        "text": "The RHS says to pot on in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State warns the tuberous roots can become pot-bound quickly.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repotting"
+        ]
+      }
+    ],
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant; the RHS says in early spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Sow seed; the RHS says in autumn or early spring, germinating at about 16 C.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "It can spend the growing season outdoors in shade and come back indoors before temperatures drop.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water over the winter months.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists mealybugs among potential pests.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name mites as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes aphid damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name aphids as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives aphid control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "No source used here describes slug or snail damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "NC State and Missouri Botanical Garden both name slugs as a possible pest.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS says it may be susceptible to slugs and snails.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No source used here gives control for slugs or snails on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Asparagus beetle",
+        "signs": {
+          "text": "No source used here describes beetle damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to asparagus beetle.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control for asparagus beetle.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fern scale (an armoured scale)",
+        "signs": {
+          "text": "UMD's signs for fern scale: white flecking or a snowy look on plant surfaces from the male covers, brown female covers, and yellow spotting on the foliage in moderate infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD names asparagus fern among the foliage plants fern scale infests.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice for scale: quarantine affected plants, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing and wilting even when the mix is moist, with soft, brown to black roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "NC State says root rot can follow overwatering.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says rots may occur.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ],
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean pots and a sterile mix, separate infected plants, and discard severely infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs for fungal leaf spots: many tan, reddish-brown or black round spots that can run together, with leaf drop in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "NC State links leaf spot to stagnant air and foliage that stays wet.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says leaf spot may occur.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ],
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, water early in the day so leaves dry quickly, and space plants for air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Yellow needles that drop",
+        "signs": {
+          "text": "The needle-like shoots turn yellow and drop.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "NC State says too little light or water, overwatering or poor drainage can each cause it.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says hot direct afternoon sun can yellow the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ],
+        "action": {
+          "text": "NC State says yellowed needles do not recover, but new growth appears from the soil line once conditions suit the plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "Leaf tips turn brown.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Humidity that is too low.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says a humidifier or a pebble tray of water raises humidity.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Asparagus Fern",
+        "Emerald Feather",
+        "Lace Fern",
+        "Plumosa Fern",
+        "Racemose Asparagus",
+        "Shatavari",
+        "Sprengeri Fern"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-asparagus-fern",
+        "aspca-emerald-feather",
+        "aspca-lace-fern",
+        "aspca-plumosa-fern",
+        "aspca-racemose-asparagus",
+        "aspca-shatavari",
+        "aspca-sprengeri-fern"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Sapogenins, according to the ASPCA's Shatavari entry, which is for Asparagus densiflorus. Its Emerald Feather entry gives the principle as unknown, and the other entries give none.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-shatavari"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Skin allergy (allergic dermatitis) after repeated contact, and stomach upset (vomiting, abdominal pain or diarrhoea) if the berries are eaten. These signs come from the ASPCA's seven entries for Asparagus densiflorus, a related species, because no entry names Asparagus setaceus.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-asparagus-fern",
+        "aspca-emerald-feather",
+        "aspca-lace-fern",
+        "aspca-plumosa-fern",
+        "aspca-racemose-asparagus",
+        "aspca-shatavari",
+        "aspca-sprengeri-fern"
+      ]
+    },
+    "people": [
+      {
+        "text": "Harmful if the berries are eaten, and the plant can irritate or sensitise skin, so wear gloves when handling it.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State rates the poison severity as medium and says the stem spines are sharp.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Asparagus setaceus. It lists Asparagus densiflorus (filed as Asparagus Fern, Emerald Feather, Lace Fern, Plumosa Fern, Racemose Asparagus, Shatavari and Sprengeri Fern) as toxic: dogs and cats in every entry, and horses in all but the Asparagus Fern entry. Its clinical signs name allergic dermatitis and, from berries, gastric upset. NC State tags this plant 'problem for cats' and 'problem for dogs', calls the berries poisonous to people and to pets, and advises keeping it away from children and pets. The RHS says the fruits are harmful if eaten and the plant is a skin allergen.",
+      "sources": [
+        "aspca-asparagus-fern",
+        "aspca-emerald-feather",
+        "aspca-lace-fern",
+        "aspca-plumosa-fern",
+        "aspca-racemose-asparagus",
+        "aspca-shatavari",
+        "aspca-sprengeri-fern",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Toxic to dogs, cats and horses is carried over from the related species, for safety. The app must say that the ASPCA lists a related species (Asparagus densiflorus) and not this plant by name, and that the berries are a hazard. The other publishers' pet remarks agree and change no ASPCA value."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "Several names are shared with other ASPCA plants. 'Plumosa fern', 'lace fern' and 'emerald fern' are NC State and RHS names for this plant, but the ASPCA files 'Plumosa Fern', 'Lace Fern' and 'Emerald Feather' under Asparagus densiflorus (toxic). The ASPCA's 'Asparagus Fern' entry is also Asparagus densiflorus cv sprengeri. In contrast, the ASPCA lists other plants with 'fern' in the name, such as Boston Fern (Nephrolepis, non-toxic to dogs and cats) and Sword Fern (Nephrolepis biserrata, non-toxic), as non-toxic; none of them is an asparagus.",
+      "sources": [
+        "aspca-plumosa-fern",
+        "aspca-lace-fern",
+        "aspca-emerald-feather",
+        "aspca-asparagus-fern",
+        "aspca-boston-fern",
+        "aspca-sword-fern",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Toxic entries are listed first. Asparagus 'ferns' are not ferns, and the non-toxic ferns on the ASPCA list say nothing about them. The app must look pet safety up by scientific name only."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives a mature houseplant size of 2 to 3 feet (and 10 to 20 feet in the wild); Missouri Botanical Garden gives a height of 10 to 20 feet for the stems, with a spread of 2 to 3 feet; the RHS gives a height of 1.5 to 2.5 m and a spread of 0.1 to 0.5 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports all three. NC State's figure is the only one given for indoor growing; the others describe the plant's natural or open-ground size, which no page says outright."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF), NC State and the RHS give southern and eastern Africa. Missouri Botanical Garden's summary line says southern and eastern Africa, but its description says the vine is native to South Africa.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The record follows Kew's checklist and names Missouri Botanical Garden's narrower statement as a disagreement."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright indirect light and no direct sun, and that the plant cannot take high light intensity, but its light attribute is partial shade (2 to 6 hours of direct sun) or dappled shade. Missouri Botanical Garden allows anything from full sun to part shade (part shade is best), and for containers bright indirect or filtered light with no hot afternoon sun. The RHS says part shade and, under glass, bright filtered light away from hot sun.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, indirect light with shelter from hot direct sun, which all three allow."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State says it needs high humidity and that low humidity browns the leaf tips. Missouri Botanical Garden says it does not require high humidity.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record reports both. It suggests a humidifier or pebble tray as NC State does, not as a requirement."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State prefers 55 to 70 F (13 to 21 C) and says to bring plants in as temperatures near 55 F (13 C). The RHS rates it H2 (about 1 to 5 C) and says keep frost free; Missouri Botanical Garden says a broad span of temperatures is acceptable.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 13, the low end of NC State's recommended range and the highest minimum given. The RHS band is recorded as hardiness."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Asparagus setaceus (Kunth) Jessop (wfo-0000634742): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20setaceus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-plumosus",
+      "publisher": "World Flora Online",
+      "title": "Asparagus plumosus Baker (wfo-0000634329), a synonym of Asparagus setaceus: WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20plumosus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Asparagus setaceus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2768686",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2768686",
+      "url": "https://api.gbif.org/v1/species/2768686/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Asparagus setaceus, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2768686/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Asparagus setaceus (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Asparagus setaceus (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282185",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Asparagus setaceus, fern asparagus (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/27185/asparagus-setaceus/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-pyramidalis",
+      "publisher": "Royal Horticultural Society",
+      "title": "Asparagus setaceus 'Pyramidalis', fern asparagus 'Pyramidalis' (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/79155/asparagus-setaceus-pyramidalis/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-asparagus-fern",
+      "publisher": "ASPCA",
+      "title": "Asparagus Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-emerald-feather",
+      "publisher": "ASPCA",
+      "title": "Emerald Feather (Asparagus densiflorus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-feather",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lace-fern",
+      "publisher": "ASPCA",
+      "title": "Lace Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lace-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-plumosa-fern",
+      "publisher": "ASPCA",
+      "title": "Plumosa Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plumosa-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-racemose-asparagus",
+      "publisher": "ASPCA",
+      "title": "Racemose Asparagus (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/racemose-asparagus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-shatavari",
+      "publisher": "ASPCA",
+      "title": "Shatavari (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/shatavari",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-sprengeri-fern",
+      "publisher": "ASPCA",
+      "title": "Sprengeri Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sprengeri-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-boston-fern",
+      "publisher": "ASPCA",
+      "title": "Boston Fern (Nephrolepis exalta bostoniensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-sword-fern",
+      "publisher": "ASPCA",
+      "title": "Sword Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Toxicity rests on seven ASPCA entries for a related species, Asparagus densiflorus (not this plant by name), which are toxic to dogs, cats and horses; NC State and the RHS agree that the berries are harmful. Identification and the seasonal watering pattern are confirmed by three publishers. Light, humidity, size and native range are conflicts, repotting and fertilising rest on single pages or UMD's general guidance, and most pest and disease signs or remedies are unknown or from UMD's general pages. Kew's checklist was used via GBIF rather than Kew's own site."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

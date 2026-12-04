@@ -1,0 +1,825 @@
+{
+  "schema_version": "1.0",
+  "id": "platycerium-bifurcatum",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Platycerium bifurcatum",
+    "authorship": "(Cav.) C.Chr.",
+    "family": "Polypodiaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001227002",
+    "gbif_key": 7126767,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Acrostichum bifurcatum",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Alcicornium bifurcatum",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Common staghorn fern",
+      "sources": [
+        "ncsu",
+        "aspca-common-staghorn-fern"
+      ]
+    },
+    {
+      "name": "Staghorn fern",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Elkhorn fern",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Netherlands'",
+      "description": {
+        "text": "A popular form with grey-green, lobed fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "NC State describes an herbaceous perennial that grows on other plants without harming them, with two kinds of fronds, one flat and shield-like and the other antler-like.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes an evergreen epiphytic fern whose spore-bearing fronds look like the forked antlers of a stag.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a tree-dwelling evergreen fern: sterile fronds shaped like hearts, and grey-green fertile fronds that arch and split into strap-like parts.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "NC State says it traps falling leaf litter, forming its own compost heap, and spreads by short, often branched rhizomes that make plantlets (pups) and eventually a colony.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes a tufted habit.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "NC State says the shield leaves lie flat on the growing surface, are sterile, cover the root crown and often turn brown with age; the fertile leaves branch, are covered in grayish-white felt and bear spores on parts of their undersides.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the sterile fronds are small, inconspicuous leaves covering the root crown, and the leathery fertile fronds are covered in white-grey felt.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says brown spore patches sit under the tips of the fertile fronds.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State says the rhizomes are hidden by the shield fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes the root ball as a unit that can be tied to a mount.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "No flowers or fruit: NC State says the plant reproduces by spores.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": [
+      {
+        "text": "About 2 to 3 feet (60 to 90 cm) tall and wide.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says fertile fronds can reach 4 feet (120 cm) but are usually 2 to 3 feet in cultivation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS gives 0.5 to 1 m tall and wide, with fertile fronds to 90 cm, and 10 to 20 years to maturity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Java through eastern Australia to New Caledonia: Kew's checklist, via GBIF, lists Java, the Lesser Sunda Islands, Sulawesi, Queensland, New South Wales, Norfolk Island and New Caledonia, and NC State's distribution agrees on Java and the Australian and Pacific places.",
+        "basis": "confirmed",
+        "sources": [
+          "kew-wcvp",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says Southeast Asia, Polynesia and Australia, and the RHS says Asia, Polynesia and Australia.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Platycerium alcicorne",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "Missouri Botanical Garden says this plant is sometimes sold under that name, and WFO treats it as a separate species, but no source used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright filtered or dappled light: partial shade with dappled sun (NC State), bright indirect light, including some hours of filtered sun (Missouri Botanical Garden), or bright filtered light (the RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to avoid full sun.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it can be grown outdoors in zone 10; Missouri Botanical Garden says to grow it indoors in a warm, humid place.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets. No page about this plant gives an indoor range.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9a to 13b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 9 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: can go outdoors in summer, minimum about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "High humidity.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says to mist the fronds daily while the plant is growing.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State warns that black spot can develop if humidity is too high.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "An epiphytic mix such as orchid or sphagnum fern mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests an epiphytic mix of equal parts rough leaf mould, loam and charcoal.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it needs good drainage, with an acid soil reaction.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "It can be mounted on a piece of wood or bark, copying its natural way of growing; it also suits a hanging basket.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to fasten the root ball to a corkboard or bark slab, with peat moss packed around the crown.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Water onto the crown on a regular basis, so that the roots dry a little but never fully. A potted plant can be watered from the bottom.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "For a mounted plant, Missouri Botanical Garden describes dunking the entire root ball briefly (a few minutes, keeping the spore-bearing fronds out of the water) and then draining it. This is a cultural method; the page gives no interval.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely while the plant is in growth.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used here gives a check method for this plant beyond letting the roots dry slightly.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "The RHS says to water sparingly in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "signs_of_overwatering": [
+        {
+          "text": "NC State warns that black spot can develop when humidity is too high.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "Missouri Botanical Garden says the roots should never dry out completely.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "The RHS says to apply a balanced liquid fertiliser monthly during growth.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "plantlets",
+        "how": {
+          "text": "Detach the plantlets (pups).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State says large plants can be divided.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "spores",
+        "how": [
+          {
+            "text": "The RHS says to sow spores when ripe.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says growing it from spores at home is often hard.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says plants may go to a shaded porch in summer.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Scale insects are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites and aphids",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for spider mites and aphids.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fern scale insect",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists the fern scale insect as a common insect problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Black spot",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says humidity that is too high can cause it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown shield fronds",
+        "signs": {
+          "text": "NC State says the shield leaves often turn brown at maturity.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Normal ageing of the sterile shield leaves, per NC State.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives action.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Missouri Botanical Garden reports no serious insect or disease problems, apart from scale.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes it as generally free of disease.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Common Staghorn Fern (Platycerium bifurcatum)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-common-staghorn-fern"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists this plant as non-toxic, so there is no toxic principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: NC State has no poison section and the RHS page lists no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's only other staghorn entry is for a different species, Platycerium alcicorne ('Staghorn Fern'), also listed as non-toxic to dogs, cats and horses. Missouri Botanical Garden says the plant is synonymous with, and sometimes sold as, Platycerium alcicorne; the RHS calls that name misapplied; WFO treats it as its own species. No other ASPCA entry shares 'elkhorn' or 'staghorn'.",
+      "sources": [
+        "aspca-platycerium-alcicorne",
+        "mbg",
+        "rhs",
+        "wfo-alcicorne"
+      ],
+      "resolution": "The non-toxic finding is for Platycerium bifurcatum itself, from the ASPCA's own entry for it. The alcicorne entry is context only and is not cited as this plant's entry."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "Missouri Botanical Garden says Platycerium bifurcatum is synonymous with P. alcicorne; the RHS lists P. alcicorne as a misapplied name for it; WFO places P. alcicorne as a separate species and not under P. bifurcatum.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "wfo-alcicorne"
+      ],
+      "resolution": "Platycerium alcicorne is not listed as a synonym. The disagreement is reported here."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "No page about this plant gives an indoor temperature range. NC State, Missouri Botanical Garden and the RHS give only outdoor hardiness (zones 9a to 13b; zones 9 to 12; H1B). UMD's general night low for foliage houseplants is 60 F (16 C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, UMD's general figures for foliage houseplants, not species-specific. Outdoor hardiness is in hardiness."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Platycerium bifurcatum (Cav.) C.Chr. (wfo-0001227002): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Platycerium%20bifurcatum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-alcicorne",
+      "publisher": "World Flora Online",
+      "title": "Platycerium alcicorne (two candidates, both placed by WFO under Platycerium alcicorne, not under P. bifurcatum): WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Platycerium%20alcicorne",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Platycerium bifurcatum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7126767",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 7126767",
+      "url": "https://api.gbif.org/v1/species/7126767/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Platycerium bifurcatum (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/platycerium-bifurcatum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Platycerium bifurcatum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291406",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Platycerium bifurcatum, elkhorn fern (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/13234/platycerium-bifurcatum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-common-staghorn-fern",
+      "publisher": "ASPCA",
+      "title": "Common Staghorn Fern (Platycerium bifurcatum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/common-staghorn-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-platycerium-alcicorne",
+      "publisher": "ASPCA",
+      "title": "Platycerium Alcicorne (Platycerium alcicorne) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/platycerium-alcicorne",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "Pet safety is backed by the ASPCA's own species entry (non-toxic for dogs, cats and horses), and light, soil mix, mounting and watering approach are backed by two or three sources. There is no species-specific indoor temperature (UMD's general figures are used), toxicity to people is unknown, and the staghorn name Platycerium alcicorne is treated differently by the sources. Watering of a mounted plant is described as a method only, with no schedule."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

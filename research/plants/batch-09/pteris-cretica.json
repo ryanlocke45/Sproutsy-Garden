@@ -1,0 +1,717 @@
+{
+  "schema_version": "1.0",
+  "id": "pteris-cretica",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Pteris cretica",
+    "authorship": "L.",
+    "family": "Pteridaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001107406",
+    "gbif_key": 5275404,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Pteris trifolia",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Cretan brake fern",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Ribbon fern",
+      "sources": [
+        "mbg",
+        "gbif"
+      ]
+    },
+    {
+      "name": "Table fern",
+      "sources": [
+        "mbg"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": [
+      {
+        "text": "Missouri Botanical Garden describes a slow-growing evergreen fern with pale green, arching fronds, each bearing one to five pairs of simple or forked leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a tufted evergreen fern with long-stalked, upright fronds divided into three to five pairs of narrow, dark green leaflets, narrower on the spore-bearing fronds.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Missouri Botanical Garden says it is slow growing.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a tufted habit that takes 5 to 10 years to reach maturity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Missouri Botanical Garden describes pale green, arching fronds.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes dark green leaflets on erect fronds.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "The RHS says the genus has short or long rhizomes.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "No source used here describes flowers or fruit for this plant; the RHS notes spore-bearing fronds.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "mature_size_indoors": [
+      {
+        "text": "Missouri Botanical Garden says it typically reaches 18 to 24 inches (45 to 60 cm) tall and as wide.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says about 60 cm tall in its description, while its table gives 0.5 to 1 m high and 0.1 to 0.5 m wide.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "The Old World tropics and subtropics. Kew's checklist, via GBIF, lists many countries across Europe, Africa, and Asia, and marks places in the Americas, Hawaii and elsewhere as introduced.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Missouri Botanical Garden says bright indirect light to shade, and to avoid direct sun.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS lists partial or full shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets. No page about this plant gives an indoor range.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says to grow it indoors in a warm, humid place.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "Missouri Botanical Garden gives zones 9 to 12 in its summary, but its text limits outdoor survival to frost-free zones 10 to 12.",
+          "basis": "conflicting",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: can go outdoors in summer, minimum about 5 to 10 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "High humidity.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says a humidified room or a tray of wet pebbles suits it.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Missouri Botanical Garden wants an evenly damp soil that drains freely and is rich in organic material.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests damp, free-draining soil enriched with leaf mould, or for a container under glass a mix with limestone chips added; the pH should be neutral to alkaline.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Missouri Botanical Garden says clay pots help keep the roots cool.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Missouri Botanical Garden says to keep the soil evenly moist and never let the roots dry out.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used here gives a check method for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "Missouri Botanical Garden says to water regularly while it is growing and then ease off a little from fall to late winter.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "signs_of_overwatering": [
+        {
+          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        }
+      ]
+    },
+    "fertilising": {
+      "text": "No source used here gives fertiliser advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": [
+      {
+        "text": "Missouri Botanical Garden says the fronds can be cut to the base to renew the plant.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says dead or damaged fronds can be removed as needed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "spores",
+        "how": {
+          "text": "The RHS says to sow spores as soon as they are ripe.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "rhizome division",
+        "how": {
+          "text": "The RHS says to divide the rhizomes in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "No source used here gives seasonal care for this plant beyond the winter watering note.",
+        "basis": "unknown",
+        "sources": []
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Scale insects are listed as a possible pest.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides; yellowing, stunting or dieback from sap-sucking; honeydew and black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists mealybugs as a possible pest.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists aphids as a possible pest.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Eelworms (nematodes)",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says that under glass it may be susceptible to eelworms.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says leaf spots may occur.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice for fungal leaf spots on houseplants: pick off and destroy spotted leaves, keep leaf surfaces from staying wet, and improve air circulation.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Rust",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says rust may occur.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Sooty mould",
+        "signs": {
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says sooty mould may be a problem.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": [
+      {
+        "text": "The RHS says it is generally pest-free outdoors.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Silver Table Fern (Pteris sp.)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-silver-table-fern"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's only Pteris entry lists the plant as non-toxic and names no principle, so nothing is known for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA's only Pteris entry lists the plant as non-toxic and gives no clinical signs, so nothing is known for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here describes any risk to people: neither the Missouri Botanical Garden page nor the RHS page lists a hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Names shared with toxic ASPCA entries. 'Brake fern' is also the ASPCA's name for bracken (Pteridium aquilinum), toxic to horses (thiaminase; weight loss, staggering, tremors), and 'ribbon fern' echoes the ASPCA's 'Ribbon Plant' entry for Dracaena, toxic to dogs and cats (saponins; vomiting, depression, drooling). A second 'Ribbon Plant' entry is for the spider plant (Chlorophytum comosum), listed as non-toxic. The ASPCA has no entry for Pteris cretica itself: its only Pteris entry is 'Silver Table Fern' (Pteris sp.), listed as non-toxic to dogs, cats and horses, and 'table fern' is a name used by Missouri Botanical Garden for this plant.",
+      "sources": [
+        "aspca-brake-fern",
+        "aspca-bracken-fern",
+        "aspca-ribbon-plant",
+        "aspca-ribbon-plant-chlorophytum-comosum",
+        "aspca-silver-table-fern",
+        "mbg"
+      ],
+      "resolution": "The match is genus, and a non-toxic finding never carries over from a genus entry, so every animal is 'not-stated' (not 'safe'). The app must look pet safety up by scientific name, and must not read the bracken or Dracaena entries as this fern."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "Missouri Botanical Garden's summary gives USDA zones 9 to 12, but its culture text restricts outdoor survival to frost-free zones 10 to 12.",
+      "sources": [
+        "mbg"
+      ],
+      "resolution": "Both figures are reported; outdoor hardiness is not used for indoor care."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "No page about this plant gives an indoor temperature range. Missouri Botanical Garden gives zones 9 to 12 (or 10 to 12) and the RHS rates it H1C (5 to 10 C). UMD's general night low for foliage houseplants is 60 F (16 C).",
+      "sources": [
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, UMD's general figures for foliage houseplants, not species-specific. Outdoor hardiness is in hardiness."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden gives 18 to 24 inches (45 to 60 cm) tall and wide. The RHS description says about 60 cm tall, but its table gives 0.5 to 1 m high and only 0.1 to 0.5 m wide.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports both; the RHS table and its description do not match."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Pteris cretica L. (wfo-0001107406): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pteris%20cretica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Pteris cretica, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5275404",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 5275404",
+      "url": "https://api.gbif.org/v1/species/5275404/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Pteris cretica, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5275404/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Pteris cretica (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285685",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Pteris cretica (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/100589/pteris-cretica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-silver-table-fern",
+      "publisher": "ASPCA",
+      "title": "Silver Table Fern (Pteris sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/silver-table-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-brake-fern",
+      "publisher": "ASPCA",
+      "title": "Brake Fern (Pteridium aquilinum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brake-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bracken-fern",
+      "publisher": "ASPCA",
+      "title": "Bracken Fern (Pteridium aquilinum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bracken-fern",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon-plant",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Dracaena spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon-plant-chlorophytum-comosum",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant-chlorophytum-comosum",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "NC State has no page for this plant (404), so every care claim rests on Missouri Botanical Garden or the RHS alone and only a few facts (high humidity, scale, native range) have two sources. The ASPCA has only a genus entry (Silver Table Fern), so pet safety is not-stated; 'brake fern' and 'ribbon' names match toxic entries. There is no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice and nothing on toxicity to people. Cultivar pages were not read, so the cultivar list is empty."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
