@@ -187,6 +187,20 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   pages that disagree are a conflict, never a `confirmed` claim.
 - **Keep the research cache outside the repository.** Leave `RESEARCH_CACHE` unset (the default is ~/.cache).
 
+## Lessons from the batch-7 check (apply every time)
+
+- **Check every common name you record, including ones from the RHS or MBG**, with `aspca_lookup.py`. "Castor oil
+  plant" for Fatsia matches the ASPCA's Castor Bean (Ricinus communis, toxic to all three animals), and a person could
+  confuse the two. Every such clash goes in the safety.aspca conflicts entry, toxic ones first.
+- **A synonym that is another catalogue species' accepted name goes in a conflicts entry, not in `taxonomy.synonyms`.**
+  The app searches synonyms, so "Ficus benjamina Thunb." on ficus-microcarpa would also find the weeping fig
+  (README rule 6). Check each synonym against catalogue.json.
+- **A synonym belongs to the plant WFO and GBIF place it under.** If both put a name under a different species
+  (Bombax glabrum → Pachira glabra), it is not this plant's synonym. Record any trade confusion as a conflict.
+- **Fill `ideal_c` whenever a cited page gives a day range** (the day-and-night ruling). Leaving it empty drops a sourced
+  fact.
+- **Say where clinical signs come from** when they come from a genus or related-species ASPCA entry.
+
 ## What to report back
 
 For each plant, report:
