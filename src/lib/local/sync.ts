@@ -1,7 +1,7 @@
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { realRemote, supabase } from '../supabase';
-import { blobGet, emit, localReplaceHousehold, type Snapshot } from './db';
-import { MAX_ATTEMPTS, allEntries, removeEntry, updateEntry, type OutboxEntry, type Table } from './outbox';
+import { blobGet, emit, localReplaceHousehold, wipeGeneration, type Snapshot } from './db';
+import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, type OutboxEntry, type Table } from './outbox';
 
 export type RemoteResult = { ok: true } | { ok: false; offline: boolean };
 
@@ -20,19 +20,31 @@ const LIVE_TABLES: Table[] = ['categories', 'plants', 'care_events', 'plant_phot
 const DEBOUNCE_MS = 800;
 const RESUME_MIN_GAP_MS = 30_000;
 
-/** Sends the queue in order. Returns how many entries went and how many are held. */
-export async function drainOutbox(remote: Remote): Promise<{ sent: number; held: number }> {
+let drainLock: Promise<unknown> = Promise.resolve();
+
+/** Sends the queue in order. Only one drain runs at a time, whoever calls it. */
+export function drainOutbox(remote: Remote): Promise<{ sent: number; held: number }> {
+  const run = drainLock.then(() => drainNow(remote));
+  drainLock = run.catch(() => undefined);
+  return run;
+}
+
+async function drainNow(remote: Remote): Promise<{ sent: number; held: number }> {
   let sent = 0;
   const blocked = new Set<string>(); // rows with a held or just-refused entry: their later ops wait
-  const entries = (await allEntries()).sort((a, b) => a.id - b.id);
-  for (const e of entries) {
+  const ids = (await allEntries()).sort((a, b) => a.id - b.id).map((e) => e.id);
+  for (const id of ids) {
+    const e = await getEntry(id); // re-read: it may have been dropped or discarded since the list was made
+    if (!e) continue;
     if (e.held) { if (e.rowId) blocked.add(e.rowId); continue; }
     if (e.rowId && blocked.has(e.rowId)) continue;
     const result = await send(remote, e);
     if (result === 'sent') { await removeEntry(e.id); sent++; continue; }
     if (result.offline) break;
-    const attempts = e.attempts + 1;
-    await updateEntry({ ...e, attempts, held: attempts >= MAX_ATTEMPTS });
+    await patchEntry(e.id, (cur) => {
+      const attempts = cur.attempts + 1;
+      return { ...cur, attempts, held: attempts >= MAX_ATTEMPTS };
+    });
     if (e.rowId) blocked.add(e.rowId);
   }
   const held = (await allEntries()).filter((e) => e.held).length;
@@ -61,28 +73,34 @@ async function send(remote: Remote, e: OutboxEntry): Promise<'sent' | { offline:
 
 /** Replaces the local household copy with the server's, except rows that still have unsent changes. */
 export async function pullHousehold(remote: Remote, householdId: string): Promise<void> {
+  const generation = wipeGeneration();
   const snapshot = await remote.snapshot(householdId);
   const keep = new Set<string>();
   for (const e of await allEntries()) if (e.rowId) keep.add(e.rowId);
-  await localReplaceHousehold(householdId, snapshot, keep);
+  await localReplaceHousehold(householdId, snapshot, keep, generation);
   emit(GARDEN_CHANGED);
 }
 
 /**
  * Keeps the phone copy fresh: any change to the household's shared tables, coming back online, or
  * reopening the app triggers send-then-pull (debounced). Payloads are never applied directly.
- * Returns a function that stops it.
+ * Returns a function that stops it and resolves once any run in progress has finished.
  */
-export function startSync(householdId: string): () => void {
+export function startSync(householdId: string): () => Promise<void> {
   let timer: ReturnType<typeof setTimeout> | null = null;
   let lastRun = Date.now();
   let running = false;
   let again = false;
   let stopped = false;
+  let current: Promise<void> = Promise.resolve();
 
-  const run = async () => {
-    if (running) { again = true; return; }
+  const run = (): Promise<void> => {
+    if (running) { again = true; return current; }
     running = true;
+    current = runOnce();
+    return current;
+  };
+  const runOnce = async () => {
     try {
       await drainOutbox(realRemote);
       if (!stopped) await pullHousehold(realRemote, householdId);
@@ -118,11 +136,13 @@ export function startSync(householdId: string): () => void {
   window.addEventListener('online', trigger);
   trigger(); // first pull on start
 
-  return () => {
+  // Stopping waits for a run in progress; sign-out awaits it before forgetAll.
+  return async () => {
     stopped = true;
     if (timer) clearTimeout(timer);
     document.removeEventListener('visibilitychange', onResume);
     window.removeEventListener('online', trigger);
     void supabase.removeChannel(channel);
+    await current;
   };
 }

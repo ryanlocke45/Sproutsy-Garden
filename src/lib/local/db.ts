@@ -11,6 +11,9 @@ const VERSION = 1;
 const ROW_TABLES: RowTable[] = ['categories', 'plants', 'care_events', 'plant_photos'];
 
 let opened: Promise<IDBDatabase> | null = null;
+// Bumped by forgetAll. Work that started before a wipe checks it so it can't write back afterwards.
+let generation = 0;
+export const wipeGeneration = () => generation;
 
 function open(): Promise<IDBDatabase> {
   opened ??= new Promise((resolve, reject) => {
@@ -95,11 +98,14 @@ export async function localDelete(table: RowTable, id: string): Promise<void> {
  * Replaces this household's local copy with `snapshot`, except rows whose id is in `keepIds`
  * (they have unsent changes: the local version stays, and a row deleted locally is not brought back).
  */
-export async function localReplaceHousehold(householdId: string, snapshot: Snapshot, keepIds: Set<string>): Promise<void> {
+export async function localReplaceHousehold(
+  householdId: string, snapshot: Snapshot, keepIds: Set<string>, expectedGeneration: number = generation,
+): Promise<void> {
   const incoming: Record<RowTable, Row[]> = {
     categories: snapshot.categories, plants: snapshot.plants, care_events: snapshot.events, plant_photos: snapshot.photos,
   };
   await inTx([...ROW_TABLES, 'members'], async (tx) => {
+    if (expectedGeneration !== generation) return; // the phone was wiped (sign-out) while this was fetched
     for (const t of ROW_TABLES) {
       const store = tx.objectStore(t);
       const current = await byHousehold(tx, t, householdId);
@@ -125,6 +131,7 @@ export async function blobDelete(path: string): Promise<void> {
 
 /** Wipes everything on this phone (sign-out). */
 export async function forgetAll(): Promise<void> {
+  generation++;
   const db = await open();
   const names = Array.from(db.objectStoreNames);
   await inTx(names, (tx) => { for (const n of names) tx.objectStore(n).clear(); });

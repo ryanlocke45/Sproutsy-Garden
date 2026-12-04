@@ -38,8 +38,17 @@ export async function removeEntry(id: number): Promise<void> {
   emit(OUTBOX_CHANGED);
 }
 
-export async function updateEntry(entry: OutboxEntry): Promise<void> {
-  await inTx(['outbox'], (tx) => { tx.objectStore('outbox').put(entry); });
+export async function getEntry(id: number): Promise<OutboxEntry | undefined> {
+  return inTx(['outbox'], (tx) => done(tx.objectStore('outbox').get(id)) as Promise<OutboxEntry | undefined>);
+}
+
+/** Read-modify-write in one transaction; does nothing if the entry was removed meanwhile. */
+export async function patchEntry(id: number, change: (e: OutboxEntry) => OutboxEntry): Promise<void> {
+  await inTx(['outbox'], async (tx) => {
+    const store = tx.objectStore('outbox');
+    const e = (await done(store.get(id))) as OutboxEntry | undefined;
+    if (e) store.put(change(e));
+  });
   emit(OUTBOX_CHANGED);
 }
 
