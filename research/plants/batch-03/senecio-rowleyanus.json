@@ -188,8 +188,8 @@
         }
       },
       {
-        "name": "String of bananas (Curio radicans)",
-        "id": "senecio-radicans",
+        "name": "String of bananas (Senecio radicans; NC State uses the name Curio radicans)",
+        "id": "curio-radicans",
         "how_to_tell_apart": {
           "text": "NC State lists Curio radicans as a plant filling a similar niche, but none of the sources used here describes how to tell the two apart.",
           "basis": "unknown",
@@ -268,7 +268,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "No source used here describes how to check the mix before watering this plant. UMD's finger test is meant for most houseplants and UMD names succulents as an exception, so it is not offered here.",
+        "text": "No source used here describes how to check the mix before watering this plant.",
         "basis": "unknown",
         "sources": []
       },
@@ -710,7 +710,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Senecio rowleyanus or Curio rowleyanus (or any name searched, such as string of pearls). Its three genus-level entries for Senecio species (ragwort, golden ragwort and groundsel) list dogs, cats and horses as toxic. No ASPCA entry covers the genus Curio.",
+      "description": "The ASPCA has no entry for Senecio rowleyanus or Curio rowleyanus (or any name searched, such as string of pearls). Its three genus-level entries for Senecio species (ragwort, golden ragwort and groundsel) list dogs, cats and horses as toxic. No ASPCA entry covers the genus Curio. NC State also calls the plant poisonous to people and animals and tags it as a problem for cats, dogs and horses; that is not an ASPCA finding.",
       "sources": [
         "aspca-golden-ragwort",
         "aspca-groundsel",

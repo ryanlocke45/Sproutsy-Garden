@@ -225,7 +225,7 @@
         "name": "Heartleaf philodendron (Philodendron hederaceum)",
         "id": "philodendron-hederaceum",
         "how_to_tell_apart": {
-          "text": "GBIF lists 'arrowhead philodendron' among the names for this plant, but no source used here describes how to tell it apart from a philodendron.",
+          "text": "NC State lists Philodendron hederaceum, Anthurium and Epipremnum aureum as plants it is often confused with, and GBIF lists 'arrowhead philodendron' among its names, but no source used here describes how to tell it apart from them.",
           "basis": "unknown",
           "sources": []
         }
@@ -234,8 +234,8 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright indirect light, kept out of direct sun. NC State says direct sun tends to burn or bleach the foliage, Missouri Botanical Garden says to protect it from direct sun, and the RHS asks for bright indirect light for green-leaved plants and bright filtered light for variegated ones.",
-      "basis": "confirmed",
+      "text": "Bright indirect light. NC State's text says to avoid full sun, which burns or bleaches the foliage, and Missouri Botanical Garden says to protect it from direct sun; NC State's attributes, however, list partial shade (direct sun for part of the day, 2 to 6 hours). The RHS asks for bright indirect light for green-leaved plants and bright filtered light for variegated ones (see conflicts).",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "mbg",
@@ -346,7 +346,7 @@
       ]
     },
     "repotting": {
-      "text": "NC State says that moving it to fresh pots every few years, with some root trimming, keeps it a manageable size. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets and water thoroughly. UMD says pot-bound plants should move to a larger pot.",
+      "text": "NC State says that moving it to fresh pots every few years, with some root trimming, keeps it a manageable size. UMD's general method: loosen or trim circling roots, set the plant in a new pot with fresh mix, firm the mix to remove air pockets and water thoroughly. UMD says pot-bound plants should move to a larger pot.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -673,11 +673,19 @@
         "rhs"
       ],
       "resolution": "The NC State and Missouri Botanical Garden figures are given first, with the RHS's larger figures named."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says to avoid full sun, whereas its attribute list gives partial shade, with direct sun for 2 to 6 hours of the day.",
+      "sources": [
+        "ncsu"
+      ],
+      "resolution": "Recorded as bright indirect light kept out of strong direct sun; the attribute line is named here."
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO, GBIF and Kew's checklist, and the ASPCA names the species directly in three entries (toxic to dogs and cats, and to horses in two). Light, watering approach, soil, humidity, pests and diseases are confirmed by two or three of NC State, Missouri Botanical Garden and the RHS, but the temperature summary is disputed (the RHS gives a 15 °C winter minimum, NC State and Missouri Botanical Garden only USDA zones), no source gives an ideal indoor range, and size differs. The ASPCA's Green Gold Naphthysis entry omits horses. Watering signs, most pest and disease actions, feeding and repotting detail come from UMD's general houseplant pages, not from sources about this plant. Penn State and UF have no page for it. Set to medium, not high, because the minimum rests on one source."
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist, and the ASPCA names the species directly in three entries (toxic to dogs and cats, and to horses in two). Watering approach, soil, humidity, pests and diseases are confirmed by two or three of NC State, Missouri Botanical Garden and the RHS, but the temperature summary and the light attributes are disputed (the RHS gives a 15 °C winter minimum, NC State and Missouri Botanical Garden only USDA zones), no source gives an ideal indoor range, and size differs. The ASPCA's Green Gold Naphthysis entry omits horses. Watering signs, most pest and disease actions, feeding and repotting detail come from UMD's general houseplant pages, not from sources about this plant. Penn State and UF have no page for it. Set to medium, not high, because the minimum rests on one source."
   },
   "sources": [
     {

@@ -65,7 +65,9 @@ def wfo(name):
     q = urllib.parse.quote(name)
     d = get(f"https://list.worldfloraonline.org/matching_rest.php?input_string={q}")
     if not isinstance(d, dict) or "_error" in d:
-        return {"matched": False, "error": (d or {}).get("_error")}
+        # A service failure is not "unmatched": stop, and leave catalogue.json as it was.
+        raise SystemExit(f"WFO's matching service did not answer for {name!r} "
+                         f"({(d or {}).get('_error')}); catalogue.json was not changed. Try again later.")
     m, homonyms = d.get("match"), []
     if not m:
         # Several names spelled alike (homonyms, different authors). Take the one

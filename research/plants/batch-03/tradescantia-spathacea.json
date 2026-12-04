@@ -258,17 +258,19 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and Missouri Botanical Garden both rate it for USDA zones 9 to 11. No source used here gives an indoor temperature range.",
-        "basis": "confirmed",
+        "text": "NC State and Missouri Botanical Garden both rate it for USDA zones 9 to 11, and the RHS rates it H1B. No source about this plant gives an indoor temperature range; UMD's general page says foliage plants grow best at 70 to 80 °F by day and 60 to 68 °F at night (see conflicts).",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
-          "mbg"
+          "mbg",
+          "rhs",
+          "umd-temp"
         ]
       },
       "ideal_c": null,
       "minimum_c": 16,
       "hardiness": {
-        "text": "The RHS rates it H1B: it can go outside in summer where temperatures stay above roughly 10 to 15 °C. minimum_c uses 16 °C, the lower end of the 60 to 68 °F night range UMD gives for foliage plants, because it is the warmest minimum any cited page gives.",
+        "text": "The RHS rates it H1B: it can go outside in summer where temperatures stay above roughly 10 to 15 °C. minimum_c uses 16 °C, the lower end of the 60 to 68 °F night range UMD gives for foliage plants, the low end of UMD's best night range, kept under the safety-first rule (the RHS band and USDA zones are colder).",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -361,7 +363,7 @@
       ]
     },
     "repotting": {
-      "text": "None of the plant-specific sources used here gives repotting advice. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
+      "text": "None of the plant-specific sources used here gives repotting advice. UMD's general method: loosen or trim circling roots, set the plant in a new pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
       "basis": "single-source",
       "sources": [
         "umd-repot",
@@ -754,13 +756,14 @@
     },
     {
       "field": "growing_conditions.temperature",
-      "description": "No source gives an indoor temperature range. NC State and Missouri Botanical Garden give USDA zones 9 to 11, and the RHS gives H1B (about 10 to 15 °C in summer).",
+      "description": "No source about this plant gives an indoor temperature range. NC State and Missouri Botanical Garden give USDA zones 9 to 11, the RHS gives H1B (about 10 to 15 °C in summer), and UMD's general page gives foliage plants 60 to 68 °F (16 to 20 °C) at night.",
       "sources": [
         "ncsu",
         "mbg",
-        "rhs"
+        "rhs",
+        "umd-temp"
       ],
-      "resolution": "minimum_c uses the top of the RHS band, 15 °C, as the cautious number; USDA zone 9 is colder than that and is not used as an indoor minimum."
+      "resolution": "minimum_c is 16 °C, the low end of UMD's best night range for foliage plants, kept under the safety-first rule. The RHS band and USDA zone 9 are colder and are not used as an indoor minimum."
     },
     {
       "field": "growing_conditions.soil",
@@ -813,7 +816,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO, GBIF and Kew's checklist. The ASPCA has no entry for the species under any name searched (including Rhoeo and Moses-in-the-cradle), so toxicity comes from entries for other Tradescantia species (related-species match; toxic findings carried over for safety, no non-toxic claim). Identification, size, range and propagation are confirmed by NC State, Missouri Botanical Garden and the RHS, but light, soil, container, watering approach and the disease picture disagree and are recorded. No source gives an indoor temperature range or a humidity need, so the minimum rests on the RHS hardiness band and humidity is unknown. Penn State and UF have no page for it. Repotting rests on UMD's general houseplant pages."
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist. The ASPCA has no entry for the species under any name searched (including Rhoeo and Moses-in-the-cradle), so toxicity comes from entries for other Tradescantia species (related-species match; toxic findings carried over for safety, no non-toxic claim). Identification, size, range and propagation are confirmed by NC State, Missouri Botanical Garden and the RHS, but light, soil, container, watering approach and the disease picture disagree and are recorded. No source about this plant gives an indoor temperature range or a humidity need, so the minimum (16 °C) and the humidity statement rest on UMD's general temperature page. Penn State and UF have no page for it. Repotting rests on UMD's general houseplant pages."
   },
   "sources": [
     {

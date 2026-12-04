@@ -302,7 +302,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "NC State says the mix should dry out completely before it is watered again. No source for this plant describes a way to test dryness. UMD's finger test is meant for most houseplants and UMD names succulents as an exception, so it is not offered here.",
+        "text": "NC State says the mix should dry out completely before it is watered again. No source for this plant describes a way to test dryness.",
         "basis": "single-source",
         "sources": [
           "ncsu"

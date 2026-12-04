@@ -211,3 +211,33 @@ tradescantia-fluminensis and tradescantia-spathacea (N1, N2); scindapsus-pictus 
 ceropegia-linearis-subsp-woodii (N6). Optional tidying: N7, N8 (syngonium, rhaphidophora, epipremnum and the seven
 repotting claims) and REPORT.md (N9). The coordinator should re-run `tools/taxonomy.py` so `catalogue.json` follows the
 corrected Senecio radicans ruling (N4).
+
+
+## Fix round 2
+
+After the fixes: `validate.py` reports 10/10 records valid; `copycheck.py` 0 copied runs of 10+ words; `copycheck.py
+--n 7` 0 copied runs of 7+ words. Counts recomputed from the JSON: 587 claims (167 confirmed, 303 single-source, 37
+conflicting, 6 estimated, 74 unknown). REPORT.md table and totals updated.
+
+- **N1 fixed.** Fluminensis and spathacea: `temperature.summary` is `conflicting` (sources ncsu, mbg, rhs, umd-temp) and
+  now names UMD's general 70 to 80 F day and 60 to 68 F night range; the temperature conflict's description, sources
+  and resolution say minimum_c is 16 C from the low end of UMD's night range; `research_confidence.reason` says the
+  minimum and the humidity statement rest on UMD's general page.
+- **N2 fixed.** Both `hardiness` texts now say "the low end of UMD's best night range, kept under the safety-first rule
+  (the RHS band and USDA zones are colder)".
+- **N3 fixed.** The `rhs-argyraeus` title now reads "satin potho [sic]". The common name is unchanged.
+- **N4 fixed in the record.** The look-alike is named "String of bananas (Senecio radicans; NC State uses the name
+  Curio radicans)". `catalogue.json` is outside batch-03/ and is left for the coordinator to regenerate with
+  `tools/taxonomy.py`.
+- **N5 fixed.** The `safety.aspca` conflict in senecio now records NC State's pet and people remark and says it is not an
+  ASPCA finding.
+- **N6 fixed.** The UMD sentence was removed from ceropegia's and senecio's `check_before_watering`; each now says only
+  what NC State says (ceropegia) or that no source describes a check (senecio).
+- **N7 not applied (optional).** Syngonium and epipremnum keep 15 C from the RHS because UMD's page is not cited in them;
+  the 1 C gap is accepted.
+- **N8 fixed.** Syngonium `light` is `conflicting` with a new conflict (NC State text versus its partial-shade
+  attribute) and the confidence reason is updated. Syngonium's look-alike entry now names NC State's often-confused list
+  (still `unknown`). Rhaphidophora `check_before_watering` is single-source NC State (UMD's 2 inch method dropped).
+  Epipremnum `toxic_principles` is single-source NC State (the E. aureum ASPCA entry stays in `safety.aspca`).
+  "clean pot" is now "new pot" in all seven repotting claims. Epipremnum summary now says "glossy green leaves".
+- **N9 fixed.** REPORT.md concern 3, the source-gaps bullet and the status line are updated.

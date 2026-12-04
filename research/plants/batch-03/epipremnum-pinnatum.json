@@ -159,7 +159,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "An evergreen climbing vine of the arum family, native to tropical Asia and the Pacific, grown indoors for glossy dark green leaves that become larger and deeply divided as the plant matures. NC State says plants once sold as E. pinnatum 'Aureum' are now a separate species, E. aureum (golden pothos).",
+      "text": "An evergreen climbing vine of the arum family, native to tropical Asia and the Pacific, grown indoors for glossy green leaves that become larger and deeply divided as the plant matures. NC State says plants once sold as E. pinnatum 'Aureum' are now a separate species, E. aureum (golden pothos).",
       "basis": "single-source",
       "sources": [
         "ncsu"
@@ -325,7 +325,7 @@
       ]
     },
     "repotting": {
-      "text": "NC State says repotting may be needed roughly every two to three years. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets and water thoroughly. UMD says pot-bound plants should move to a larger pot.",
+      "text": "NC State says repotting may be needed roughly every two to three years. UMD's general method: loosen or trim circling roots, set the plant in a new pot with fresh mix, firm the mix to remove air pockets and water thoroughly. UMD says pot-bound plants should move to a larger pot.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -531,10 +531,9 @@
       ]
     },
     "toxic_principles": {
-      "text": "Insoluble calcium oxalate crystals: the ASPCA gives them for the related Epipremnum aureum, and NC State gives calcium oxalate crystals for this species.",
-      "basis": "confirmed",
+      "text": "NC State gives calcium oxalate crystals for this species.",
+      "basis": "single-source",
       "sources": [
-        "aspca-devils-ivy",
         "ncsu"
       ]
     },

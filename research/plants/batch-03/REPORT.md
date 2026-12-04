@@ -1,6 +1,6 @@
 # Batch 03 research report (10 trailing and upright-foliage records)
 
-Status: DONE_WITH_CONCERNS after fix round 1 (all records valid, copycheck clean at 7 and 10 words; concerns below).
+Status: DONE_WITH_CONCERNS after fix round 2 (all records valid, copycheck clean at 7 and 10 words; concerns below).
 
 Validator output (`python3 -I tools/validate.py batch-03/*.json`):
 
@@ -18,7 +18,7 @@ ok   batch-03/tradescantia-zebrina.json
 10/10 records valid
 ```
 
-`python3 -I tools/copycheck.py batch-03/*.json`: 0 copied run(s) of 10+ words. `python3 -I tools/copycheck.py --n 7 batch-03/*.json`: 0 copied run(s) of 7+ words. Claim counts below were recomputed from the JSON by script after the fix round (587 claims: 172 confirmed, 301 single-source, 34 conflicting, 6 estimated, 74 unknown).
+`python3 -I tools/copycheck.py batch-03/*.json`: 0 copied run(s) of 10+ words. `python3 -I tools/copycheck.py --n 7 batch-03/*.json`: 0 copied run(s) of 7+ words. Claim counts below were recomputed from the JSON by script after the fix round (587 claims: 167 confirmed, 303 single-source, 37 conflicting, 6 estimated, 74 unknown, after fix round 2).
 
 Every record: last_verified 2026-12-04; provenance human_reviewed false; no fixed watering schedules. Confidence after fix round 1: eight `medium`, two `low` (epipremnum-pinnatum, rhaphidophora-tetrasperma); syngonium-podophyllum moved from `high` to `medium`. Only pages fetched with tools/ scripts are cited, and every cited URL was checked against a fetched page that returned HTTP 200. WFO is cited by its matching-service URL (the wfo-ID pages are blocked by the proxy). The lessons from the batch-2 check were applied to every record: UMD's shared pages were re-read for each plant (the root-rot, mealybug, scale, whitefly, gnat, bacterial and excess-light wording follows what each page says), `unknown` was written only after the cited pages were searched, RHS "Pets" lines are never used as pet values, light and position-attribute conflicts are recorded, and `minimum_c` uses every cited page (UMD's temperature page is now cited for humidity only, in tradescantia-fluminensis, tradescantia-spathacea and scindapsus-pictus; its 16 C night figure sets minimum_c 16 for the first two).
 
@@ -32,12 +32,12 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 | ceropegia-linearis-subsp-woodii | ASPCA, NC State 2, RHS, UMD 6, Kew, WFO 2, GBIF | 21 | 26 | 0 | 1 | 6 | 3 | medium |
 | senecio-rowleyanus | ASPCA 3, NC State 2, MBG, RHS, UMD 5, Kew, WFO 3, GBIF | 23 | 23 | 5 | 2 | 6 | 8 | medium |
 | tradescantia-zebrina | ASPCA 5, NC State 3, MBG, RHS, UMD 11, WFO, GBIF | 20 | 30 | 4 | 1 | 10 | 8 | medium |
-| tradescantia-fluminensis | ASPCA 4, NC State 2, MBG, RHS, UMD 12, Kew, WFO, GBIF | 15 | 40 | 6 | 0 | 11 | 11 | medium |
-| tradescantia-spathacea | ASPCA 5, NC State 2, MBG, RHS, UMD 13, Kew, WFO, GBIF | 22 | 31 | 4 | 0 | 9 | 8 | medium |
-| syngonium-podophyllum | ASPCA 3, NC State, MBG, RHS, UMD 9, Kew, WFO, GBIF | 25 | 20 | 3 | 0 | 7 | 5 | medium |
+| tradescantia-fluminensis | ASPCA 4, NC State 2, MBG, RHS, UMD 12, Kew, WFO, GBIF | 14 | 40 | 7 | 0 | 11 | 11 | medium |
+| tradescantia-spathacea | ASPCA 5, NC State 2, MBG, RHS, UMD 13, Kew, WFO, GBIF | 21 | 31 | 5 | 0 | 9 | 8 | medium |
+| syngonium-podophyllum | ASPCA 3, NC State, MBG, RHS, UMD 9, Kew, WFO, GBIF | 24 | 20 | 4 | 0 | 7 | 6 | medium |
 | scindapsus-pictus | ASPCA 3, NC State, MBG, RHS 2, UMD 12, Kew, WFO, GBIF | 23 | 25 | 6 | 0 | 5 | 9 | medium |
-| epipremnum-pinnatum | ASPCA 5, NC State, RHS, UMD 8, Kew, WFO, GBIF | 4 | 41 | 1 | 0 | 6 | 7 | low |
-| rhaphidophora-tetrasperma | ASPCA 2, NC State, RHS 3, UMD 11, Kew, WFO, GBIF | 5 | 42 | 0 | 2 | 7 | 3 | low |
+| epipremnum-pinnatum | ASPCA 5, NC State, RHS, UMD 8, Kew, WFO, GBIF | 3 | 42 | 1 | 0 | 6 | 7 | low |
+| rhaphidophora-tetrasperma | ASPCA 2, NC State, RHS 3, UMD 11, Kew, WFO, GBIF | 4 | 43 | 0 | 2 | 7 | 3 | low |
 
 (The ASPCA count includes entries cited only in a conflict, such as the Rosary Pea, Prayer Plant, Money Tree and Swiss Cheese Plant entries, which are name collisions and not matches.)
 
@@ -61,13 +61,13 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 - Kew's checklist (via GBIF) has no distribution rows for tradescantia-zebrina and senecio-rowleyanus.
 - UMD's aphid and spider-mite pages returned HTTP 403, so aphid and mite damage and control are `unknown` where no species source describes them; the UMD thrips page is at a different URL and was not used.
 - No ASPCA entry exists for ceropegia, tradescantia-zebrina, tradescantia-spathacea, epipremnum-pinnatum or rhaphidophora-tetrasperma under any name searched. Human toxicity has no source for ceropegia and hoya-kerrii.
-- No source gives a humidity need for ceropegia, scindapsus-pictus, tradescantia-fluminensis and tradescantia-spathacea, and none gives an indoor temperature range for the two tradescantias, epipremnum-pinnatum or ceropegia.
+- No source gives a humidity need for ceropegia, scindapsus-pictus, tradescantia-fluminensis and tradescantia-spathacea, and no source about the plant gives an indoor temperature range for the two tradescantias, epipremnum-pinnatum or ceropegia (the two tradescantias use UMD's general night range of 60 to 68 F, giving minimum_c 16).
 
 ## Concerns
 
 1. **Senecio / Curio / Kleinia**: WFO's own index is inconsistent (Senecio rowleyanus and Kleinia rowleyana both accepted). The record keeps the catalogue name and records the others as synonyms; a botanist should decide the genus before the app uses it.
 2. **Ceropegia provisional ruling**: follows tools/name-decisions.tsv; a botanist should confirm.
-3. **minimum_c from RHS bands**: for ceropegia, the two tradescantias and epipremnum-pinnatum the only number is the top of an RHS H-band (10 or 15 C). That follows batch-02's ficus-benjamina and the RESEARCHER.md safety-first rule, but it is a hardiness band, not an indoor minimum.
+3. **minimum_c from RHS bands**: for ceropegia and epipremnum-pinnatum the only number is the top of an RHS H-band (10 or 15 C); the two tradescantias use 16 C, the low end of UMD's general night range for foliage plants. That follows batch-02's ficus-benjamina and the RESEARCHER.md safety-first rule, but it is a hardiness band or a general range, not a plant-specific indoor minimum.
 4. **Name collisions that touch pet safety**: sweetheart plant (hoya vs heartleaf philodendron), rosary vine and rosary pea, inch plant and wandering jew, zebra plant and prayer plant (Calathea, non-toxic), money plant (Pachira, non-toxic), taro vine and pothos (Epipremnum aureum, toxic), silver vine, and mini monstera (Monstera and Philodendron entries). Each is a recorded conflict; the app should look up pet safety by scientific name only.
 5. **epipremnum-pinnatum RHS page** may describe golden pothos; the RHS filing and the `money plant` name are unexplained.
 6. **ASPCA misspelling and genus-less entries**: "flumeninsis" is treated as T. fluminensis; "Albiflora spp." is not treated as a match and its non-toxic result is not carried over.
