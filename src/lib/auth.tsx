@@ -121,6 +121,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const uid = user?.id ?? null;
   const name = displayNameOf(user);
+  // A notice belongs to the person it was made for: a new sign-in, a sign-out or an expired session clears it.
+  useEffect(() => { setHouseholdNotice(null); }, [uid]);
 
   // Waits for a sync run in progress, but never lets a stalled network hang a sign-out or a household switch.
   const stopSyncCapped = useCallback(async () => {
@@ -234,9 +236,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   // after its pull: so on the same debounce and resume gap as the sync, never more often.
   const checkHousehold = useCallback(async () => {
     if (navigator.onLine === false) return;
-    const { data, error } = await supabase.rpc('my_household_id');
-    if (error) { logKind('auth: household check', error); return; }
-    if (typeof data === 'string' && data !== switcher.target()) void runSwitch(data, 'removed');
+    const next = await switcher.acceptAnswer(async () => {
+      const { data, error } = await supabase.rpc('my_household_id');
+      if (error) { logKind('auth: household check', error); return null; }
+      return typeof data === 'string' ? data : null;
+    });
+    if (next) void runSwitch(next, 'removed');
   }, [switcher, runSwitch]);
   const checkRef = useRef(checkHousehold);
   useEffect(() => { checkRef.current = checkHousehold; }, [checkHousehold]);

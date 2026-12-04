@@ -589,3 +589,43 @@ test('every dialog, the member list and the invite fit phones and tablets, portr
   }
   await a.context().close();
 });
+
+test('a household check still on its way when the person signs out changes nothing, and the next person sees no notice', async ({ page }, info) => {
+  onlyPixel(info);
+  watch(page, 'page'); pageNames.set(page, 'page');
+  const first = uniqueEmail('late');
+  await signUp(page, first, 'Lena');
+  const answered = page.waitForResponse((r) => /\/rpc\/my_household_id/.test(r.url()));
+  await answered; // the check that follows the first pull
+  // From now on the answer is held until the test lets it go.
+  let release: () => void = () => undefined;
+  const hold = new Promise<void>((r) => { release = r; });
+  let held = false;
+  await page.route('**/rpc/my_household_id', async (route) => { held = true; await hold; await route.continue().catch(() => undefined); });
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect.poll(() => held, { timeout: 5000 }).toBe(true);
+
+  await page.getByRole('navigation', { name: copy.nav.label }).getByRole('link', { name: copy.nav.profile }).click();
+  await page.getByRole('button', { name: copy.profile.signOut, exact: true }).click();
+  await expect(page.getByRole('button', { name: copy.auth.signIn, exact: true })).toBeVisible({ timeout: 10_000 });
+  release();
+  await page.waitForTimeout(1500);
+
+  // Nothing was written for the person who signed out: no remembered household, no owner mark on the phone copy.
+  expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('plant_household_')))).toEqual([]);
+  expect(await page.evaluate(() => new Promise<number>((resolve, reject) => {
+    const open = indexedDB.open('plant-app');
+    open.onerror = () => reject(open.error);
+    open.onsuccess = () => { const r = open.result.transaction('meta').objectStore('meta').count(); r.onsuccess = () => { open.result.close(); resolve(r.result); }; };
+  }))).toBe(0);
+
+  // The next person signs in and sees no "no longer in that household" notice.
+  const second = uniqueEmail('late2');
+  await createConfirmedUser(second, PASSWORD);
+  await page.getByLabel(copy.auth.email).fill(second);
+  await page.getByLabel(copy.auth.password, { exact: true }).fill(PASSWORD);
+  await page.getByRole('button', { name: copy.auth.signIn, exact: true }).click();
+  await expect(page.getByText(copy.home.empty)).toBeVisible();
+  await expect(page.getByText(copy.household.removedCalm)).toHaveCount(0);
+  await expect(page.getByText(/no longer in that household/)).toHaveCount(0);
+});

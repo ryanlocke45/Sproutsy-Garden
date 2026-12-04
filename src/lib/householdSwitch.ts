@@ -35,6 +35,18 @@ export function createSwitcher() {
     /** Where the app is, or is going. A request for this household needs nothing done. */
     target: () => switchingTo ?? current,
     isSwitching: () => switchingTo !== null,
+    /**
+     * Asks `fetchId` which household the person is in and returns the one to switch to, or null when nothing should
+     * happen: it is the household already shown, or the answer arrived late (signed out, or another switch started or
+     * is running meanwhile), so it describes a state that is no longer current.
+     */
+    async acceptAnswer(fetchId: () => Promise<string | null>): Promise<string | null> {
+      const before = epoch;
+      const answer = await fetchId();
+      if (answer === null || before !== epoch || switchingTo !== null) return null;
+      const shown = current;
+      return shown === null || answer === shown ? null : answer;
+    },
     /** Sign-out (or sign-in of someone else): ends any switch in progress. */
     cancel() { epoch++; switchingTo = null; current = null; },
 

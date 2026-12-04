@@ -86,3 +86,38 @@ describe('switching household', () => {
     expect(s.isSwitching()).toBe(false);
   });
 });
+
+describe('an answer to "which household am I in?" that arrives late', () => {
+  const answer = (id: string | null, wait = 5) => async () => { await tick(wait); return id; };
+
+  it('starts a switch only when it names another household than the one shown', async () => {
+    const s = createSwitcher(); s.setCurrent('h');
+    expect(await s.acceptAnswer(answer('other'))).toBe('other');
+    expect(await s.acceptAnswer(answer('h'))).toBeNull();
+    expect(await s.acceptAnswer(answer(null))).toBeNull();
+  });
+
+  it('is ignored when the person signed out while it was on its way', async () => {
+    const s = createSwitcher(); s.setCurrent('h');
+    const p = s.acceptAnswer(answer('other', 20));
+    await tick(1);
+    s.cancel();
+    expect(await p).toBeNull();
+  });
+
+  it('is ignored when nobody is signed in or shown (no household to compare with)', async () => {
+    const s = createSwitcher();
+    expect(await s.acceptAnswer(answer('other'))).toBeNull();
+  });
+
+  it('is ignored when a switch started meanwhile (a join) or is still running', async () => {
+    const s = createSwitcher(); s.setCurrent('old');
+    const p = s.acceptAnswer(answer('old-answer', 20));
+    await tick(1);
+    void s.switchTo('joined', fakes().deps);
+    expect(await p).toBeNull();
+    const running = s.switchTo('x', fakes({ stopSync: async () => tick(30) }).deps);
+    expect(await s.acceptAnswer(answer('y'))).toBeNull();
+    await running;
+  });
+});
