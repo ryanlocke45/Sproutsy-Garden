@@ -27,6 +27,7 @@
       }
     ],
     "sources": [
+      "wfo",
       "gbif"
     ]
   },
@@ -226,8 +227,8 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright, indirect light; direct sun scorches the leaves (NC State, MBG), and MBG says too much shade stops flowering. The RHS says bright, indirect light for indoors.",
-      "basis": "confirmed",
+      "text": "Bright, indirect light (NC State, MBG, RHS). NC State's text says direct sun can scorch the leaves; MBG says to avoid full sun and that too much shade stops flowering. NC State's attribute list allows 2 to 6 hours of direct sun, and the RHS gives partial shade as its position.",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "mbg",
@@ -236,7 +237,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State prefers 65 to 80 °F (about 18 to 27 °C) and no cold draughts or sudden changes. The RHS says to keep it above 18 °C in winter. MBG gives a minimum of 60 °F (about 16 °C) in winter.",
+        "text": "NC State prefers 65 to 80 °F (about 18 to 27 °C) and no cold draughts or sudden changes. The RHS says to keep it above 18 °C in winter and rates it H1A (under glass all year, minimum above 15 °C). MBG gives a minimum of 60 °F (about 16 °C) in winter.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -250,12 +251,11 @@
       ],
       "minimum_c": 18,
       "hardiness": {
-        "text": "USDA zones 11 and 12 (NC State, MBG); RHS band H1A, under glass all year with a minimum above 15 °C in UK conditions.",
+        "text": "USDA zones 11 and 12, according to NC State and MBG.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       }
     },
@@ -278,7 +278,7 @@
       ]
     },
     "container_and_drainage": {
-      "text": "MBG recommends pot shards in the base of the container, while UMD's general repotting guidance says not to put gravel in the bottom and to use the drainage hole with a shard cover and a free-draining mix.",
+      "text": "MBG recommends pot shards in the base of the container, while UMD's general repotting guidance says not to put gravel in the bottom and to use the drainage hole with a shard cover and a free-draining mix. UMD's repotting page also lists anthuriums among the epiphytes whose roots may rot if grown in ordinary potting mix.",
       "basis": "conflicting",
       "sources": [
         "mbg",
@@ -319,11 +319,10 @@
         ]
       },
       "signs_of_underwatering": {
-        "text": "MBG says foliage may scorch in dry or draughty places; NC State's genus page says leaf tips turn brown if humidity is too low.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting and curling leaves; over a long dry spell, yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
-          "ncsu-g"
+          "umd-drought"
         ]
       }
     },
@@ -385,11 +384,10 @@
       }
     ],
     "seasonal_care": {
-      "text": "MBG says it needs no winter dormancy and prefers bright indirect light in winter; the RHS says to keep it above 18 °C and water sparingly.",
-      "basis": "confirmed",
+      "text": "MBG says it needs no winter dormancy and prefers bright indirect light in winter.",
+      "basis": "single-source",
       "sources": [
-        "mbg",
-        "rhs"
+        "mbg"
       ]
     }
   },
@@ -405,17 +403,25 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State, MBG and the RHS name mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name mealybugs as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
           ]
         }
       },
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. NC State, MBG and the RHS name scale as a pest of this plant.",
+          "text": "UMD lists this kind of plant under fern scale, an armoured scale: as the males multiply they dust stems and leaves with white, snow-like specks, and moderate infestations cause yellow spots on the leaves and possibly early leaf drop. UMD also lists it under soft scale, whose main sign is honeydew on leaves or on surfaces below the plant.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -426,6 +432,14 @@
           "basis": "single-source",
           "sources": [
             "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name scale as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
           ]
         }
       },
@@ -446,12 +460,26 @@
         }
       },
       {
-        "name": "Aphids and whitefly",
+        "name": "Aphids",
         "signs": {
-          "text": "NC State lists aphids and MBG lists whitefly; neither describes the signs.",
-          "basis": "confirmed",
+          "text": "NC State lists aphids as a pest to watch for but does not describe the signs.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Whitefly",
+        "signs": {
+          "text": "MBG lists whitefly as a pest to watch for but does not describe the signs.",
+          "basis": "single-source",
+          "sources": [
             "mbg"
           ]
         },
@@ -469,11 +497,9 @@
         "name": "Root rot",
         "signs": {
           "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
-          "basis": "confirmed",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rots",
-            "ncsu",
-            "rhs"
+            "umd-root-rots"
           ]
         },
         "action": {
@@ -481,6 +507,15 @@
           "basis": "single-source",
           "sources": [
             "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS say too much water can cause root rot, and MBG says rots may occur.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs",
+            "mbg"
           ]
         }
       },
@@ -495,8 +530,15 @@
             "rhs"
           ]
         },
-        "action": {
+        "likely_causes": {
           "text": "NC State says it occurs when air circulation is poor or the foliage gets wet.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Improve air movement and keep water off the leaves, which follows from the cause NC State gives.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -551,6 +593,30 @@
         },
         "action": {
           "text": "Give indirect light and avoid cold draughts (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Brown leaf tips from low humidity",
+        "signs": {
+          "text": "NC State's genus page says leaf tips turn brown if humidity is too low.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-g"
+          ]
+        },
+        "likely_causes": {
+          "text": "Air that is too dry (NC State genus page).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-g"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity: NC State gives 60 to 80 per cent as the preferred range.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -616,7 +682,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming Anthurium andraeanum or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. NC State names calcium oxalate crystals for this plant.",
+      "text": "The ASPCA has no entry naming Anthurium andraeanum or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. NC State names calcium oxalate crystals for this plant and tags it a problem for cats and dogs, and the RHS says it is harmful to humans and pets if eaten.",
       "basis": "confirmed",
       "sources": [
         "aspca-flamingo",
@@ -624,7 +690,8 @@
         "aspca-painters",
         "aspca-pigtail",
         "aspca-tail",
-        "ncsu"
+        "ncsu",
+        "rhs"
       ]
     },
     "clinical_signs": {
@@ -690,7 +757,17 @@
         "ncsu",
         "rhs"
       ],
-      "resolution": "Both are given as the sources' advice; UMD's general guidance is lighter feeding."
+      "resolution": "Both are given as the sources' advice; the app should not present one interval as settled."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says direct sun can scorch the leaves, but its attribute list allows 2 to 6 hours of direct sun. MBG says to avoid full sun without saying it scorches, and the RHS gives partial shade as the position.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record says bright, indirect light and no strong direct sun, which the texts of all three support; it attributes scorching only to NC State."
     },
     {
       "field": "growing_conditions.container_and_drainage",
@@ -725,7 +802,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. NC State, MBG and the RHS each cover the species, so light, humidity, soil, repotting and size are confirmed by at least two publishers; UF has only a genus-level page, used for no fact here. Temperature minimum (18 °C), watering approach, feeding interval and drainage advice conflict between sources. The ASPCA has no entry for the species or genus, so the pet findings come from five entries for the related A. scherzeranum (toxic to dogs and cats, and horses via one entry). Penn State had no usable page."
+    "reason": "The name is verified in WFO and GBIF. NC State, MBG and the RHS each cover the species, so light, humidity, soil, repotting and size are confirmed by at least two publishers; UF has only a genus-level page, used for no fact here. Light, temperature minimum (18 °C), watering approach, feeding interval and drainage advice conflict between sources. The ASPCA has no entry for the species or genus, so the pet findings come from five entries for the related A. scherzeranum (toxic to dogs and cats, and horses via one entry). Penn State had no usable page."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -735,6 +812,13 @@
     "reviewed_on": null
   },
   "sources": [
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
     {
       "id": "umd-root-rots",
       "publisher": "University of Maryland Extension",
@@ -803,6 +887,13 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Anthurium andraeanum distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/2872695/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Anthurium andraeanum Linden ex André (wfo-0000221364): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Anthurium%20andraeanum",
       "accessed": "2026-12-04"
     },
     {

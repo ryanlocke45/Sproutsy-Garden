@@ -93,7 +93,7 @@
     {
       "name": "'Borneo Giant'",
       "description": {
-        "text": "Up to 15 ft tall, upright and clumping, with large, bright green, rippled leaves about 3 ft long and 4 ft wide (NC State genus page).",
+        "text": "A giant selection said to reach 15 ft, upright and clumping, with big rippled bright green leaves of roughly 3 by 4 ft (NC State genus page).",
         "basis": "single-source",
         "sources": [
           "ncsu-g"
@@ -130,9 +130,10 @@
     },
     "leaves": {
       "text": "Thick, heart-shaped, wavy-edged green leaves with prominent veins on rigid stalks; MBG gives blades up to 3 to 6 ft long and 3 to 4 ft wide, and the RHS up to 1.2 m long on stalks to 1.2 m.",
-      "basis": "single-source",
+      "basis": "confirmed",
       "sources": [
-        "mbg"
+        "mbg",
+        "rhs"
       ]
     },
     "stems_and_roots": {
@@ -151,7 +152,7 @@
       ]
     },
     "mature_size_indoors": {
-      "text": "No source gives an indoor size. MBG says 12 to 15 ft tall and 6 to 8 ft wide in good conditions outdoors; the RHS gives 1.5 to 2.5 m tall and wide. NC State's Alocasia page says a potted plant typically does not reach full height.",
+      "text": "No source gives an indoor size. MBG's summary gives 12 to 15 ft tall and 6 to 8 ft wide in good conditions outdoors, though its text says a spread of 6 to 10 ft; the RHS gives 1.5 to 2.5 m tall and wide. NC State's Alocasia page says a potted plant typically does not reach full height.",
       "basis": "conflicting",
       "sources": [
         "mbg",
@@ -160,8 +161,8 @@
       ]
     },
     "native_range": {
-      "text": "Kew's checklist (via GBIF) gives native rows for the Bismarck Archipelago, Borneo, Maluku, New Guinea, the Philippines, Queensland, the Solomon Islands and Sulawesi; the RHS says central Malesia to north-east Australia. MBG says it is unclear where the plant originally grew, because it has naturalised widely.",
-      "basis": "conflicting",
+      "text": "Kew's checklist (via GBIF) gives native rows for the Bismarck Archipelago, Borneo, Maluku, New Guinea, the Philippines, Queensland, the Solomon Islands and Sulawesi; the RHS says central Malesia to north-east Australia; MBG's summary line gives Australia, Malesia and Papuasia, though its text adds that the exact original range is unclear because the plant has naturalised widely.",
+      "basis": "confirmed",
       "sources": [
         "kew",
         "rhs",
@@ -193,30 +194,35 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Part shade or bright filtered light; the leaves often scorch in full sun, and MBG says the stalks weaken in too much shade. The RHS says bright, indirect light indoors.",
-      "basis": "confirmed",
+      "text": "Part shade or bright filtered light: MBG says the leaves often scorch in full sun and the stalks weaken in too much shade, and the RHS says bright, indirect light indoors. UF's page on elephant ears as a group says most prefer full sun, and NC State's Alocasia genus page says the genus prefers a shaded site.",
+      "basis": "conflicting",
       "sources": [
         "mbg",
-        "rhs"
+        "rhs",
+        "uf-ee",
+        "ncsu-g"
       ]
     },
     "temperature": {
       "summary": {
-        "text": "MBG says to overwinter plants in a cool but sunny, humid spot around 60 to 65 °F (about 16 to 18 °C). The RHS says to keep it above 15 °C and rates it H1A (under glass all year, above 15 °C).",
+        "text": "NC State's Alocasia genus page says it grows best where annual daytime temperatures run 68 to 77 °F (20 to 25 °C). MBG says to overwinter plants in a cool but sunny, humid spot around 60 to 65 °F (about 16 to 18 °C). The RHS says to keep it above 15 °C and rates it H1A (under glass all year, above 15 °C).",
         "basis": "conflicting",
         "sources": [
+          "ncsu-g",
           "mbg",
           "rhs"
         ]
       },
-      "ideal_c": null,
-      "minimum_c": 16,
+      "ideal_c": [
+        20,
+        25
+      ],
+      "minimum_c": 20,
       "hardiness": {
-        "text": "USDA zones 9 to 11 (MBG); RHS band H1A, under glass all year with a minimum above 15 °C in UK conditions.",
-        "basis": "confirmed",
+        "text": "USDA zones 9 to 11, according to MBG.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       }
     },
@@ -229,7 +235,7 @@
       ]
     },
     "soil": {
-      "text": "Rich, moist soil that is still well drained; the RHS suggests a houseplant compost without peat, gritted for drainage, and MBG says organically rich soil.",
+      "text": "Rich, moist soil that is still well drained; the RHS suggests a houseplant compost without peat, gritted for drainage, and MBG says organically rich soil and adds that the plant tolerates wet soil and even periodic flooding.",
       "basis": "confirmed",
       "sources": [
         "mbg",
@@ -255,7 +261,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -293,7 +299,7 @@
       ]
     },
     "pruning": {
-      "text": "The RHS gives no pruning advice for this species.",
+      "text": "The RHS says no pruning is required.",
       "basis": "single-source",
       "sources": [
         "rhs"
@@ -365,17 +371,25 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. MBG and the RHS name mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "MBG and the RHS name mealybugs as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
           ]
         }
       },
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. MBG names scale as a pest of this plant.",
+          "text": "UMD lists this kind of plant under fern scale, an armoured scale: as the males multiply they dust stems and leaves with white, snow-like specks, and moderate infestations cause yellow spots on the leaves and possibly early leaf drop.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -386,6 +400,13 @@
           "basis": "single-source",
           "sources": [
             "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "MBG names scale as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
           ]
         }
       },
@@ -421,21 +442,13 @@
           "sources": [
             "umd-root-rots"
           ]
-        }
-      },
-      {
-        "name": "Rot named for this plant",
-        "signs": {
+        },
+        "likely_causes": {
           "text": "NC State's Alocasia genus page links overwatering to root rot and to leaf spots.",
           "basis": "single-source",
           "sources": [
             "ncsu-g"
           ]
-        },
-        "action": {
-          "text": "No source used here gives control advice for it on this plant.",
-          "basis": "unknown",
-          "sources": []
         }
       }
     ],
@@ -481,7 +494,7 @@
           ]
         },
         "action": {
-          "text": "Move it into brighter, filtered light (MBG, RHS).",
+          "text": "Move it into brighter, filtered light (MBG).",
           "basis": "single-source",
           "sources": [
             "mbg"
@@ -538,11 +551,13 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. MBG also names calcium oxalates for this species.",
+      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. MBG also names calcium oxalates for this species. In line with the ASPCA, NC State's genus page tags Alocasia a problem for cats, dogs and horses, and the RHS says this species is toxic to pets.",
       "basis": "confirmed",
       "sources": [
         "aspca-alocasia",
-        "mbg"
+        "mbg",
+        "ncsu-g",
+        "rhs"
       ]
     },
     "clinical_signs": {
@@ -553,7 +568,7 @@
       ]
     },
     "people": {
-      "text": "Harmful to people if eaten, and the sap can irritate skin and eyes: the RHS says toxic if eaten and a skin and eye irritant, and advises gloves. NC State's genus page rates Alocasia poison severity medium and lists painful irritation of the mouth and throat, nausea, vomiting and diarrhoea. The RHS and MBG also say this species is grown as a food crop in the tropics but is unsafe to eat uncooked, because the raw plant contains calcium oxalates. This record gives no advice on eating it.",
+      "text": "Harmful to people if eaten, and the sap can irritate skin and eyes: the RHS says toxic if eaten and a skin and eye irritant, and advises gloves. NC State's genus page rates Alocasia poison severity medium and says it poisons by ingestion, skin contact and eye injury, with a sore, irritated mouth, lips, tongue and throat from chewing it, trouble speaking, nausea, diarrhoea, vomiting, delirium and death; people with rheumatism, arthritis, gout, kidney stones or hyperacidity are told to be especially cautious. The RHS and MBG also say this species is grown as a food crop in the tropics but is unsafe to eat uncooked, because the raw plant contains calcium oxalates. This record gives no advice on eating it.",
       "basis": "confirmed",
       "sources": [
         "rhs",
@@ -565,57 +580,62 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry naming Alocasia macrorrhizos. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear' and 'taro' are shared with Colocasia, Caladium and Xanthosoma, and the ASPCA has an 'Elephant-Ear Begonia' entry for a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together.",
+      "description": "The ASPCA has no entry naming Alocasia macrorrhizos. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear', 'taro' and 'ape' are shared with Colocasia, Caladium and Xanthosoma (the ASPCA's 'Elephant Ears (Caladium hortulanum)' entry also lists 'Ape' as a name), and the ASPCA has an 'Elephant-Ear Begonia' entry for a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together.",
       "sources": [
         "aspca-alocasia",
         "aspca-elephant-ear-begonia",
+        "aspca-elephant-ears-cal",
         "uf-ee"
       ],
-      "resolution": "Match is genus; the toxic findings carry over for safety. The app should look pet safety up by the scientific name and never by 'elephant ear' or 'taro'."
+      "resolution": "Match is genus; the toxic findings carry over for safety. The app should look pet safety up by the scientific name and never by 'elephant ear', 'taro' or 'ape'."
     },
     {
       "field": "common_names",
-      "description": "'Giant elephant's ear' and 'taro' (RHS) are also used for other plants: Colocasia esculenta is taro, and UF treats Alocasia, Colocasia and Xanthosoma as the elephant ears.",
+      "description": "'Giant elephant's ear', 'taro' (RHS) and 'ape' (GBIF) are also used for other plants: Colocasia esculenta is taro, and UF treats Alocasia, Colocasia and Xanthosoma as the elephant ears.",
       "sources": [
         "rhs",
         "uf-ee",
-        "mbg"
+        "mbg",
+        "gbif-vern",
+        "aspca-elephant-ears-cal"
       ],
       "resolution": "The names are recorded as given by the sources for this species, with the note that they are shared. The app should not match on them alone."
     },
     {
       "field": "growing_conditions.temperature.summary",
-      "description": "MBG's overwintering range is 60 to 65 °F (about 16 to 18 °C); the RHS says keep above 15 °C.",
+      "description": "NC State's genus page gives annual daytime temperatures of 68 to 77 °F (20 to 25 °C); MBG's overwintering range is 60 to 65 °F (about 16 to 18 °C); the RHS says keep above 15 °C.",
       "sources": [
+        "ncsu-g",
         "mbg",
         "rhs"
       ],
-      "resolution": "minimum_c is 16, the higher figure (the low end of MBG's range). The RHS gives 15."
+      "resolution": "minimum_c is 20 and ideal_c is 20 to 25, the highest minimum any cited page gives (the NC State genus page), under the safety-first rule. The genus-level figure is advice for the genus, not a measured limit for this species; MBG's 16 to 18 and the RHS's 15 are lower."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "MBG and the RHS give part shade or bright filtered light. UF's page on elephant ears says most of them prefer full sun, and NC State's genus page says Alocasia prefers a shaded site.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "uf-ee",
+        "ncsu-g"
+      ],
+      "resolution": "The record says bright filtered light and shelter from strong sun, which the species pages support; UF's full-sun remark is about the elephant ears as a group."
     },
     {
       "field": "identification.mature_size_indoors",
-      "description": "MBG gives 12 to 15 ft tall and 6 to 8 ft wide; the RHS gives 1.5 to 2.5 m (about 5 to 8 ft) tall and wide. NC State's genus page gives leaf blades of 3 to 6 ft long for this species and says potted plants usually stay smaller.",
+      "description": "MBG's summary gives 12 to 15 ft tall and 6 to 8 ft wide (its text says a spread of 6 to 10 ft); the RHS gives 1.5 to 2.5 m (about 5 to 8 ft) tall and wide. NC State's genus page gives leaf blades of 3 to 6 ft long for this species and says potted plants usually stay smaller.",
       "sources": [
         "mbg",
         "rhs",
         "ncsu-g"
       ],
       "resolution": "The sources are shown as given. The app should say it is a very large plant and not promise a size."
-    },
-    {
-      "field": "identification.native_range",
-      "description": "Kew's checklist (via GBIF) lists native rows for central Malesia to Queensland. MBG says the original native region is unclear.",
-      "sources": [
-        "kew",
-        "mbg",
-        "rhs"
-      ],
-      "resolution": "The record gives Kew's rows and flags MBG's doubt."
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. MBG and the RHS cover the species directly, so light, humidity, soil, watering approach, feeding and hardiness are confirmed by two publishers. NC State has no species page, only an entry on its Alocasia genus page, and the genus page is used only where labelled. UF has no species page, and Penn State had no usable page. Size and native range conflict, and the minimum temperature (16 °C) is the low end of MBG's overwintering range, against the RHS's 15 °C. The ASPCA has no entry for the species, so the pet findings come from its Alocasia genus entry (toxic to dogs, cats and horses). Edibility is reported only as MBG and the RHS state it."
+    "reason": "The name is verified in WFO and GBIF. MBG and the RHS cover the species directly, so light, humidity, soil, watering approach, feeding and hardiness are confirmed by two publishers. NC State has no species page, only an entry on its Alocasia genus page, and the genus page is used only where labelled. UF has no species page, and Penn State had no usable page. Light and size conflict, and the minimum temperature (20 °C, with an ideal of 20 to 25 °C) is the NC State genus page's figure, against MBG's 16 to 18 °C and the RHS's 15 °C. The ASPCA has no entry for the species, so the pet findings come from its Alocasia genus entry (toxic to dogs, cats and horses). Edibility is reported only as MBG and the RHS state it."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -700,6 +720,13 @@
       "publisher": "Royal Horticultural Society",
       "title": "Alocasia macrorrhizos, giant taro (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/197177/alocasia-macrorrhizos/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-elephant-ears-cal",
+      "publisher": "ASPCA",
+      "title": "Elephant Ears (Caladium hortulanum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ears-caladium-hortulanum",
       "accessed": "2026-12-04"
     },
     {

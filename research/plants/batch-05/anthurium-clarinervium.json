@@ -12,6 +12,7 @@
     "name_check": "verified",
     "synonyms": [],
     "sources": [
+      "wfo",
       "gbif"
     ]
   },
@@ -40,10 +41,11 @@
       ]
     },
     "leaves": {
-      "text": "Backward-curving, deeply lobed, velvety leaves of dark green marked by pale veins, about 13 cm long on stalks to 15 cm. NC State's genus page describes the species as having large, glossy, velvety, heart-shaped dark green leaves with white veins.",
-      "basis": "single-source",
+      "text": "Velvety dark green leaves marked by pale veins. The RHS describes them as backward-curving and deeply lobed, about 13 cm long on stalks to 15 cm; NC State's genus page, in its short entry for this species, calls them large, glossy and heart-shaped.",
+      "basis": "confirmed",
       "sources": [
-        "rhs"
+        "rhs",
+        "ncsu-g"
       ]
     },
     "stems_and_roots": {
@@ -126,10 +128,11 @@
       ]
     },
     "container_and_drainage": {
-      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
+      "text": "UMD's general guidance for houseplants: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water. UMD's repotting page also lists anthuriums among the epiphytes whose roots may rot if they are grown in ordinary potting mix.",
       "basis": "single-source",
       "sources": [
-        "umd-watering"
+        "umd-watering",
+        "umd-repotting"
       ]
     }
   },
@@ -143,7 +146,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix kept evenly moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down first.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -224,17 +227,24 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. The RHS names mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS names mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
           ]
         }
       },
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. The RHS names scale insects as a pest of this plant.",
+          "text": "UMD lists this kind of plant under fern scale, an armoured scale: as the males multiply they dust stems and leaves with white, snow-like specks, and moderate infestations cause yellow spots on the leaves and possibly early leaf drop. UMD also lists it under soft scale, whose main sign is honeydew on leaves or on surfaces below the plant.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -246,6 +256,13 @@
           "sources": [
             "umd-scale"
           ]
+        },
+        "likely_causes": {
+          "text": "The RHS names scale insects as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
         }
       }
     ],
@@ -254,10 +271,9 @@
         "name": "Root rot",
         "signs": {
           "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
-          "basis": "confirmed",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rots",
-            "rhs"
+            "umd-root-rots"
           ]
         },
         "action": {
@@ -266,12 +282,19 @@
           "sources": [
             "umd-root-rots"
           ]
+        },
+        "likely_causes": {
+          "text": "The RHS warns that root rot may develop if the plant is overwatered.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
         }
       }
     ],
     "disorders": [
       {
-        "name": "Too much sun",
+        "name": "Too much sun (general)",
         "signs": {
           "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
           "basis": "single-source",
@@ -280,14 +303,14 @@
           ]
         },
         "likely_causes": {
-          "text": "The RHS recommends bright, indirect light for this plant.",
+          "text": "UMD's general guidance: strong direct sun on a plant that is adapted to shade.",
           "basis": "single-source",
           "sources": [
             "umd-excess-light"
           ]
         },
         "action": {
-          "text": "Move the plant out of strong direct sun; UMD's general advice is to give shade-loving plants less exposure.",
+          "text": "UMD's general advice is to give shade-loving plants less exposure.",
           "basis": "single-source",
           "sources": [
             "umd-excess-light"
@@ -351,14 +374,15 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming Anthurium clarinervium or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates.",
-      "basis": "single-source",
+      "text": "The ASPCA has no entry naming Anthurium clarinervium or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. The RHS also says the plant is harmful to humans and pets if eaten.",
+      "basis": "confirmed",
       "sources": [
         "aspca-flamingo",
         "aspca-oilcloth",
         "aspca-painters",
         "aspca-pigtail",
-        "aspca-tail"
+        "aspca-tail",
+        "rhs"
       ]
     },
     "clinical_signs": {
@@ -406,7 +430,7 @@
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. The RHS is the only species page: NC State has only a one-line entry on its Anthurium genus page, and Missouri Botanical Garden, UF and Penn State have no usable species page. All care claims are single-source (RHS), and the 18 °C minimum is the RHS's own winter figure. The ASPCA has no entry for the species or genus, so pet findings come from five entries for the related A. scherzeranum (toxic to dogs and cats, and horses via one entry). The catalogue's common name has no source."
+    "reason": "The name is verified in WFO and GBIF. The RHS is the only species page: NC State has only a one-line entry on its Anthurium genus page, and Missouri Botanical Garden, UF and Penn State have no usable species page. All care claims are single-source (RHS), and the 18 °C minimum is the RHS's own winter figure. The ASPCA has no entry for the species or genus, so pet findings come from five entries for the related A. scherzeranum (toxic to dogs and cats, and horses via one entry). The catalogue's common name has no source."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -473,6 +497,13 @@
       "accessed": "2026-12-04"
     },
     {
+      "id": "ncsu-g",
+      "publisher": "NC State Extension",
+      "title": "Anthurium, genus page with a short entry for A. clarinervium (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/anthurium/",
+      "accessed": "2026-12-04"
+    },
+    {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Anthurium clarinervium, clear-veined flamingo flower (RHS Plant Profile)",
@@ -484,6 +515,13 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Anthurium clarinervium distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/2872501/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Anthurium clarinervium Matuda (wfo-0000223197): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Anthurium%20clarinervium",
       "accessed": "2026-12-04"
     },
     {

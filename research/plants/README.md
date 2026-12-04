@@ -135,5 +135,9 @@ as `epipremnum-aureum`). The import step, not built yet, will:
 
 ## Not done yet
 
-- Batches 4 to 19 (batches 1-3 drafted; batch 1 checked twice, batch 2 being re-checked, batch 3 awaiting its check).
+- Batches 6 to 19 (batches 1-4 checked, fixed, re-checked and fixed again; batch 5 fixed once and awaiting its re-check).
+- Regenerate catalogue.json (WFO answers again). It still holds `curio-radicans` (batch 12, now `senecio-radicans`), and
+  `alocasia-mortfontanensis` carries the WFO id of the input name "Alocasia amazonica" (wfo-0000839475) instead of
+  the id for A. × mortfontanensis (wfo-0000949596). For a ruled name, the WFO result should be looked up by the
+  ruling's name.
 - A botanist's review of the name rulings and of each record.

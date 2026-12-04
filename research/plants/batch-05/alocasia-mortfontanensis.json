@@ -34,6 +34,7 @@
     ],
     "sources": [
       "wfo",
+      "wfo-amazonica",
       "gbif"
     ]
   },
@@ -74,8 +75,8 @@
     {
       "name": "'Polly'",
       "description": {
-        "text": "A compact form up to about 2 ft tall with large dark green leaves and silvery-green veins; the RHS gives 10 to 50 cm in height and spread, purple leaf undersides and occasional yellow spathe flowers, and lists 'Alocasia Polly' as a synonym.",
-        "basis": "confirmed",
+        "text": "A compact form. NC State says up to about 2 ft tall, with large dark green leaves and silvery-green veins; the RHS gives 10 to 50 cm in height and spread, purple leaf undersides and occasional yellow spathe flowers, and lists 'Alocasia Polly' as a synonym.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "rhs-polly"
@@ -85,7 +86,7 @@
     {
       "name": "'Bambino'",
       "description": {
-        "text": "A dwarf form with glossy, arrowhead-shaped dark green leaves and bold light green or white veins.",
+        "text": "A small selection with shiny, dark green, arrowhead-shaped leaves marked by striking pale green or white veins.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -129,17 +130,17 @@
     },
     "stems_and_roots": {
       "text": "Rhizomatous (RHS, NC State); NC State says new plants come as offsets from the base.",
-      "basis": "single-source",
-      "sources": [
-        "ncsu"
-      ]
-    },
-    "flowers": {
-      "text": "Small cream-white spadix inside a light green spathe, rarely produced on houseplants; the RHS says its 'Polly' form occasionally gives yellow spathe flowers.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "rhs-polly"
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Small cream-white spadix inside a light green spathe, rarely produced on houseplants.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
       ]
     },
     "mature_size_indoors": {
@@ -198,11 +199,10 @@
       "ideal_c": null,
       "minimum_c": 16,
       "hardiness": {
-        "text": "USDA zones 10 to 12 (NC State); RHS band H1A, which is under glass all year with a minimum above 15 °C in UK conditions.",
-        "basis": "confirmed",
+        "text": "USDA zones 10 to 12, according to NC State.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "rhs"
+          "ncsu"
         ]
       }
     },
@@ -241,7 +241,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -361,10 +361,18 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State and the RHS name mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS name mealybugs as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
           ]
         }
       },
@@ -400,21 +408,13 @@
           "sources": [
             "umd-root-rots"
           ]
-        }
-      },
-      {
-        "name": "Rot named for this plant",
-        "signs": {
+        },
+        "likely_causes": {
           "text": "NC State says overwatering may cause root rot.",
           "basis": "single-source",
           "sources": [
             "ncsu"
           ]
-        },
-        "action": {
-          "text": "No source used here gives control advice for it on this plant.",
-          "basis": "unknown",
-          "sources": []
         }
       },
       {
@@ -509,10 +509,12 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this hybrid; its genus entry Alocasia spp. names insoluble calcium oxalates.",
-      "basis": "single-source",
+      "text": "The ASPCA has no entry naming this hybrid; its genus entry Alocasia spp. names insoluble calcium oxalates. In line with the ASPCA, NC State tags the plant a problem for cats and dogs and the RHS says it is toxic to pets.",
+      "basis": "confirmed",
       "sources": [
-        "aspca-alocasia"
+        "aspca-alocasia",
+        "ncsu",
+        "rhs"
       ]
     },
     "clinical_signs": {
@@ -523,7 +525,7 @@
       ]
     },
     "people": {
-      "text": "Poisonous to people. NC State rates the poison severity medium: ingestion can cause pain in the mouth, lips, tongue and throat, difficulty speaking, nausea, vomiting, diarrhoea and delirium, and the sap can irritate the skin and injure the eyes; people with gout, kidney stones, arthritis or rheumatism are told to be especially careful. The RHS says toxic if eaten and a skin and eye irritant, and advises gloves.",
+      "text": "Poisonous to people. NC State rates the poison severity medium: ingestion can cause pain in the mouth, lips, tongue and throat, difficulty speaking, nausea, diarrhoea, vomiting, delirium and possibly death, and contact can cause dermatitis and eye injury; people with gout, kidney stones, arthritis or rheumatism are told to be especially careful. The RHS says toxic if eaten and a skin and eye irritant, and advises gloves.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -534,15 +536,16 @@
   "conflicts": [
     {
       "field": "taxonomy.scientific_name",
-      "description": "The plant is sold as 'Alocasia amazonica'. GBIF accepts Alocasia ×mortfontanensis André and lists ×amazonica as its synonym. NC State titles its page A. x mortfontanensis ('previously known as A. x amazonica'). The RHS accepts Alocasia × amazonica and lists Alocasia amazonica as a synonym. The WFO matching result for A. mortfontanensis has no placement.",
+      "description": "The plant is sold as 'Alocasia amazonica'. GBIF accepts Alocasia ×mortfontanensis André and lists ×amazonica as its synonym. NC State titles its page A. x mortfontanensis ('previously known as A. x amazonica'). The RHS accepts Alocasia × amazonica and lists Alocasia amazonica as a synonym. WFO's matching service returns Alocasia mortfontanensis André (wfo-0000949596, no placement) for the hybrid's own name, and a different, also unplaced name, Alocasia amazonica Reark (wfo-0000839475), for the sold name.",
       "sources": [
         "gbif",
         "gbif-syn",
         "ncsu",
         "rhs",
-        "wfo"
+        "wfo",
+        "wfo-amazonica"
       ],
-      "resolution": "Follows the provisional ruling in tools/name-decisions.tsv: use Alocasia × mortfontanensis, with Alocasia × amazonica and Alocasia amazonica recorded as synonyms. A botanist should confirm the ruling."
+      "resolution": "Follows the provisional ruling in tools/name-decisions.tsv: use Alocasia × mortfontanensis, with Alocasia × amazonica and Alocasia amazonica recorded as synonyms. The record's WFO id is the one for Alocasia mortfontanensis André, because that is the name the record uses; wfo-0000839475 belongs to the separate name 'Alocasia amazonica Reark', so it is not used. A botanist should confirm the ruling."
     },
     {
       "field": "safety.aspca",
@@ -580,6 +583,15 @@
         "rhs-polly"
       ],
       "resolution": "Both ranges are shown; size depends on the cultivar and the app should not promise one."
+    },
+    {
+      "field": "cultivars[0].description",
+      "description": "NC State gives about 2 ft (about 60 cm) for 'Polly'; the RHS gives 10 to 50 cm in height and spread.",
+      "sources": [
+        "ncsu",
+        "rhs-polly"
+      ],
+      "resolution": "Both figures are given; the app should not promise a size."
     },
     {
       "field": "common_names",
@@ -685,6 +697,13 @@
       "publisher": "World Flora Online",
       "title": "Alocasia mortfontanensis André (wfo-0000949596): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Alocasia%20mortfontanensis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-amazonica",
+      "publisher": "World Flora Online",
+      "title": "Alocasia amazonica Reark (wfo-0000839475): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Alocasia%20amazonica",
       "accessed": "2026-12-04"
     },
     {

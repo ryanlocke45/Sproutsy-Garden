@@ -281,7 +281,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix kept evenly moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down first.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -367,40 +367,6 @@
           "basis": "unknown",
           "sources": []
         }
-      },
-      {
-        "name": "Mealybugs",
-        "signs": {
-          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        },
-        "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. No source used here names mealybugs as a pest of this plant.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
-      },
-      {
-        "name": "Scale insects",
-        "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. No source used here names scale as a pest of this species.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
-        "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
       }
     ],
     "diseases": [
@@ -465,9 +431,10 @@
         },
         "action": {
           "text": "Lift and store the tubers dry, warm and frost-free (NC State, MBG).",
-          "basis": "single-source",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "mbg"
           ]
         }
       },
@@ -549,7 +516,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "Calcium oxalate crystals: the ASPCA's three Caladium hortulanum entries name insoluble calcium oxalates or calcium oxalate crystals, and NC State names calcium oxalate crystals and unidentified compounds.",
+      "text": "Calcium oxalate crystals: the ASPCA's three Caladium hortulanum entries name insoluble calcium oxalates or calcium oxalate crystals, and NC State names calcium oxalate crystals and unidentified compounds. NC State also tags the plant a problem for cats, dogs and horses and says livestock or pets that eat it may die.",
       "basis": "confirmed",
       "sources": [
         "aspca-caladium",
@@ -690,20 +657,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-mealybugs",
-      "publisher": "University of Maryland Extension",
-      "title": "Mealybugs on Indoor Plants",
-      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-scale",
-      "publisher": "University of Maryland Extension",
-      "title": "Scale Insects on Indoor Plants",
-      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

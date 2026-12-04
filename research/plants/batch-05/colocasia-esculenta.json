@@ -50,6 +50,7 @@
       }
     ],
     "sources": [
+      "wfo",
       "gbif"
     ]
   },
@@ -336,7 +337,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix kept evenly moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down first.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -428,51 +429,18 @@
       {
         "name": "General pest and disease pressure",
         "signs": {
-          "text": "NC State and MBG both say there are no serious insect or disease problems.",
+          "text": "NC State and MBG both say there are no serious insect or disease problems, and the RHS describes the plant as generally disease-free.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg"
+            "mbg",
+            "rhs"
           ]
         },
         "action": {
           "text": "No advice needed according to those pages.",
           "basis": "unknown",
           "sources": []
-        }
-      },
-      {
-        "name": "Mealybugs",
-        "signs": {
-          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they can cause yellowing, stunting and dieback and leave honeydew that grows sooty mould.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        },
-        "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. No source used here names mealybugs as a pest of this plant.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
-      },
-      {
-        "name": "Scale insects",
-        "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. No source used here names scale as a pest of this species.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
-        "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
         }
       }
     ],
@@ -551,13 +519,14 @@
       ]
     },
     "toxic_principles": {
-      "text": "Insoluble calcium oxalates (the ASPCA's three entries); NC State also names calcium oxalate crystals.",
+      "text": "Insoluble calcium oxalates (the ASPCA's three entries); NC State also names calcium oxalate crystals. NC State tags the plant a problem for cats, dogs and horses, and the RHS says it is harmful if eaten by humans and pets.",
       "basis": "confirmed",
       "sources": [
         "aspca-elephant-ears-col",
         "aspca-malanga",
         "aspca-taro-col",
-        "ncsu"
+        "ncsu",
+        "rhs"
       ]
     },
     "clinical_signs": {
@@ -570,7 +539,7 @@
       ]
     },
     "people": {
-      "text": "Poisonous to people if eaten raw: NC State rates the severity medium, with pain and swelling of the mouth, tongue and lips, drooling, vomiting and difficulty swallowing, and says all parts are poisonous unless cooked. The RHS says harmful if eaten and a skin and eye irritant, and advises gloves, whereas NC State says it does not cause contact dermatitis. Taro is a food crop (NC State, MBG, RHS say it is a staple or crop in tropical Asia and Hawaii), and NC State and MBG say cooking removes the poison, but this record is not advice to eat it.",
+      "text": "Poisonous to people if eaten raw: NC State rates the severity medium, with pain and swelling of the mouth, tongue and lips, drooling, vomiting and difficulty swallowing, and says all parts are poisonous unless cooked. The RHS says harmful if eaten and a skin and eye irritant, and advises gloves, whereas NC State says it does not cause contact dermatitis. Taro is a food crop: MBG says it is grown commercially for food in Hawaii, with poi made from the tubers. NC State says the poisons are neutralised by thorough drying or cooking, or by steeping in water, but this record is not advice to eat it.",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -580,15 +549,6 @@
     }
   },
   "conflicts": [
-    {
-      "field": "health.diseases[0].signs",
-      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
-      "sources": [
-        "rhs",
-        "umd-root-rots"
-      ],
-      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
-    },
     {
       "field": "safety.aspca",
       "description": "The ASPCA lists Colocasia esculenta under three entries: 'Elephant Ears (Colocasia esculenta)' (dogs, cats, horses), 'Malanga' and 'Taro (Colocasia esculenta)' (dogs and cats only). Its 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' entries are for a different genus, and 'Caladium' and 'Malanga' are given as extra names on the Colocasia entries. The ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, and an 'Alocasia' entry.",
@@ -663,7 +623,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. NC State, MBG and the RHS each have a page for the species, so identification, growth, watering approach, feeding and division are confirmed by at least two publishers. Light, minimum temperature (21 °C, the RHS's level to stay evergreen), soil drainage, pests and skin irritation conflict between sources. UF has only a group page. Penn State had no usable page. The ASPCA lists the species directly under three entries, and horses are toxic through one of them. Edibility is reported only as NC State, MBG and the RHS state it, with no advice to eat it."
+    "reason": "The name is verified in WFO and GBIF. NC State, MBG and the RHS each have a page for the species, so identification, growth, watering approach, feeding and division are confirmed by at least two publishers. Light, minimum temperature (21 °C, the RHS's level to stay evergreen), soil drainage and skin irritation conflict between sources. UF has only a group page. Penn State had no usable page. The ASPCA lists the species directly under three entries, and horses are toxic through one of them. Edibility is reported only as NC State, MBG and the RHS state it, with no advice to eat it."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -716,20 +676,6 @@
       "accessed": "2026-12-04"
     },
     {
-      "id": "umd-mealybugs",
-      "publisher": "University of Maryland Extension",
-      "title": "Mealybugs on Indoor Plants",
-      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-scale",
-      "publisher": "University of Maryland Extension",
-      "title": "Scale Insects on Indoor Plants",
-      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
       "id": "aspca-alocasia",
       "publisher": "ASPCA",
       "title": "Alocasia (Elephant's Ear), Alocasia spp. (Toxic and Non-Toxic Plant List)",
@@ -776,6 +722,13 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Colocasia esculenta distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/5330776/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Colocasia esculenta (L.) Schott (wfo-0000917419): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Colocasia%20esculenta",
       "accessed": "2026-12-04"
     },
     {

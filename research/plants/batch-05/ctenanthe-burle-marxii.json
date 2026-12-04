@@ -207,9 +207,11 @@
       ]
     },
     "pruning": {
-      "text": "No source used here gives pruning advice for this plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-cten"
+      ]
     },
     "repotting": {
       "text": "The RHS says to repot every year, in late spring or early summer.",
@@ -260,27 +262,17 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. The RHS names mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
           ]
-        }
-      },
-      {
-        "name": "Scale insects",
-        "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. No source used here names scale as a pest of this species.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
         },
-        "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+        "likely_causes": {
+          "text": "The RHS names mealybugs as a pest of this plant.",
           "basis": "single-source",
           "sources": [
-            "umd-scale"
+            "rhs-cten"
           ]
         }
       }
@@ -392,13 +384,23 @@
   "conflicts": [
     {
       "field": "common_names",
-      "description": "The catalogue's common name for this plant is 'never-never plant'. NC State and the RHS give that name for Ctenanthe oppenheimiana (the RHS for its 'Tricolor' form), a different species. GBIF (Catalogue of Life) gives 'fishbone prayer plant' for C. burle-marxii.",
+      "description": "The catalogue's common name for this plant is 'never-never plant'. NC State and the RHS give that name for Ctenanthe oppenheimiana (the RHS for its 'Tricolor' form), a different species. GBIF (Catalogue of Life) gives 'fishbone prayer plant' for C. burle-marxii, and also the Portuguese 'nunca-nunca' (never-never), which is the same name the catalogue uses and which GBIF attaches to this species.",
       "sources": [
         "ncsu-opp",
         "rhs-opp-tri",
         "gbif-vern"
       ],
-      "resolution": "'Never-never plant' is not recorded as a name for this species, because no source used gives it for this species. The app should not treat that name as identifying this plant, and should not take any fact from a C. oppenheimiana page."
+      "resolution": "'Never-never plant' is not recorded as an English name for this species, because only GBIF's Portuguese 'nunca-nunca' gives it for this species, while NC State and the RHS give the English name for C. oppenheimiana. The app should not treat that name as identifying this plant, and should not take any fact from a C. oppenheimiana page."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The only common name recorded, 'fishbone prayer plant', contains 'prayer plant', which is also the ASPCA's name for Calathea insignis (entries 'Prayer Plant' and 'Red Veined Prayer', non-toxic to dogs, cats and horses), and the ASPCA's 'Calathea' entry covers another genus. The ASPCA has no entry for Ctenanthe or this species.",
+      "sources": [
+        "aspca-prayer-plant",
+        "aspca-calathea",
+        "gbif-vern"
+      ],
+      "resolution": "'Prayer plant' and 'calathea' name different, non-toxic plants and must not be used to look up this plant. The record stays 'not-listed': that does not mean safe, and the non-toxic findings for those plants do not carry over."
     },
     {
       "field": "growing_conditions.temperature.summary",
@@ -422,7 +424,7 @@
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "The name is verified in WFO and GBIF. The only page about this species is the RHS profile; NC State and Missouri Botanical Garden have none, and Penn State and UF have none. Almost every care claim is single-source (RHS), so identification, light, humidity, soil, feeding, repotting and propagation each rest on one publisher, and the water checks, signs and pest advice are UMD's general houseplant pages, not species advice. Minimum temperature has no species source: the RHS gives a hardiness band only, so the figure is UMD's general range. The ASPCA has no entry for the genus or the species, so pet safety is not listed (not the same as safe), and human toxicity has no source. The catalogue's common name 'never-never plant' belongs to a different species and is not recorded. Cultivar names have no descriptions. Not for use in the app until improved."
+    "reason": "The name is verified in WFO and GBIF. The only page about this species is the RHS profile; NC State and Missouri Botanical Garden have none, and Penn State and UF have none. Almost every care claim is single-source (RHS), so identification, light, humidity, soil, feeding, pruning, repotting and propagation each rest on one publisher, and the water checks, signs and pest advice are UMD's general houseplant pages, not species advice. Minimum temperature has no species source: the RHS gives a hardiness band only, so the figure is UMD's general range. The ASPCA has no entry for the genus or the species, so pet safety is not listed (not the same as safe), and human toxicity has no source. The catalogue's common name 'never-never plant' belongs to a different species and is not recorded. Cultivar names have no descriptions. Not for use in the app until improved."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -489,10 +491,17 @@
       "accessed": "2026-12-04"
     },
     {
-      "id": "umd-scale",
-      "publisher": "University of Maryland Extension",
-      "title": "Scale Insects on Indoor Plants",
-      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "id": "aspca-prayer-plant",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-calathea",
+      "publisher": "ASPCA",
+      "title": "Calathea (Calathea spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
       "accessed": "2026-12-04"
     },
     {

@@ -37,18 +37,7 @@
       ]
     }
   ],
-  "cultivars": [
-    {
-      "name": "'Sarian' (A. zebrina × A. micholitziana)",
-      "description": {
-        "text": "A hybrid with A. micholitziana, 5 to 10 ft tall, with dark green arrow-shaped leaves, bright white main veins and wavy margins. NC State lists it as a separate entry, and it is not this species.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu-g"
-        ]
-      }
-    }
-  ],
+  "cultivars": [],
   "identification": {
     "summary": {
       "text": "A tough rhizomatous perennial houseplant with glossy dark green, arrow-shaped leaves on boldly striped stalks.",
@@ -95,14 +84,24 @@
       ]
     },
     "native_range": {
-      "text": "The RHS gives the Philippines. Kew's checklist (via GBIF) has no native rows for this name; the only distribution row is an introduced record for Taiwan.",
-      "basis": "conflicting",
+      "text": "The RHS gives the Philippines.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
-        "kew"
+        "rhs"
       ]
     },
     "look_alikes": [
+      {
+        "name": "Alocasia 'Sarian' (a hybrid of A. zebrina and A. micholitziana)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's genus page lists 'Sarian' as a separate hybrid entry, 5 to 10 ft tall with dark green arrow-shaped leaves, bright white main veins and wavy margins; it is not this species.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-g"
+          ]
+        }
+      },
       {
         "name": "Alocasia macrorrhizos",
         "id": "alocasia-macrorrhizos",
@@ -125,14 +124,18 @@
     },
     "temperature": {
       "summary": {
-        "text": "The RHS says to keep it above 15 °C and rates it H1A (under glass all year, above 15 °C).",
-        "basis": "single-source",
+        "text": "NC State's Alocasia genus page says it grows best where annual daytime temperatures run 68 to 77 °F (20 to 25 °C). The RHS says to keep it above 15 °C and rates it H1A (under glass all year, above 15 °C).",
+        "basis": "conflicting",
         "sources": [
+          "ncsu-g",
           "rhs"
         ]
       },
-      "ideal_c": null,
-      "minimum_c": 15,
+      "ideal_c": [
+        20,
+        25
+      ],
+      "minimum_c": 20,
       "hardiness": {
         "text": "RHS band H1A: under glass all year, with a minimum above 15 °C in UK conditions.",
         "basis": "single-source",
@@ -173,7 +176,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -290,10 +293,17 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. The RHS names mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS names mealybugs as a pest of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
           ]
         }
       },
@@ -329,21 +339,13 @@
           "sources": [
             "umd-root-rots"
           ]
-        }
-      },
-      {
-        "name": "Rot named for this plant",
-        "signs": {
+        },
+        "likely_causes": {
           "text": "NC State's Alocasia genus page links overwatering to root rot and to leaf spots.",
           "basis": "single-source",
           "sources": [
             "ncsu-g"
           ]
-        },
-        "action": {
-          "text": "No source used here gives control advice for it on this plant.",
-          "basis": "unknown",
-          "sources": []
         }
       }
     ],
@@ -419,10 +421,12 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates.",
-      "basis": "single-source",
+      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. NC State's genus page tags Alocasia a problem for cats, dogs and horses, and the RHS says this species is toxic to pets, in line with the ASPCA.",
+      "basis": "confirmed",
       "sources": [
-        "aspca-alocasia"
+        "aspca-alocasia",
+        "ncsu-g",
+        "rhs"
       ]
     },
     "clinical_signs": {
@@ -433,7 +437,7 @@
       ]
     },
     "people": {
-      "text": "Harmful to people if eaten, and the sap can irritate skin and eyes: the RHS says toxic if eaten and a skin and eye irritant, and advises gloves. NC State's genus page rates Alocasia poison severity medium and lists painful irritation of the mouth and throat, nausea, vomiting and diarrhoea.",
+      "text": "Harmful to people if eaten, and the sap can irritate skin and eyes: the RHS says toxic if eaten and a skin and eye irritant, and advises gloves. NC State's genus page rates Alocasia poison severity medium and says it poisons by ingestion, skin contact and eye injury, with a sore, irritated mouth, lips, tongue and throat from chewing it, trouble speaking, nausea, diarrhoea, vomiting, delirium and death; people with rheumatism, arthritis, gout, kidney stones or hyperacidity are told to be especially cautious.",
       "basis": "confirmed",
       "sources": [
         "rhs",
@@ -462,6 +466,15 @@
       "resolution": "The record follows WFO's placed entry (wfo-0000950431) and its authorship. The two sources agree on the name but not on who published it; a botanist should check."
     },
     {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State's genus page gives annual daytime temperatures of 68 to 77 °F (20 to 25 °C); the RHS says keep above 15 °C.",
+      "sources": [
+        "ncsu-g",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 20 and ideal_c is 20 to 25, the highest minimum any cited page gives (the NC State genus page), under the safety-first rule. That figure is genus advice, not a measured limit for this species; the RHS's 15 °C is lower."
+    },
+    {
       "field": "growing_conditions.light",
       "description": "The RHS position field says full sun or partial shade facing west or east, but its cultivation text says bright, indirect light. NC State's genus page says shade.",
       "sources": [
@@ -478,20 +491,11 @@
         "ncsu-g"
       ],
       "resolution": "Both are shown; the stripe colour is described differently by each."
-    },
-    {
-      "field": "identification.native_range",
-      "description": "The RHS gives the Philippines. Kew's checklist (via GBIF) has no native rows, and the only row is an introduced record for Taiwan.",
-      "sources": [
-        "rhs",
-        "kew"
-      ],
-      "resolution": "The record gives the RHS's Philippines as a single-source statement and flags that Kew gives no native range for this name."
     }
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "The name is verified in WFO and GBIF, but they differ on authorship. The RHS is the only page on the species; NC State has only a short entry on its Alocasia genus page, and there is no Missouri Botanical Garden, UF or Penn State species page. Nearly every care claim is single-source (RHS), light and stem colour conflict, flowers have no source, and the minimum of 15 °C is the RHS's own figure. The ASPCA has no entry for the species, so the pet findings come from its Alocasia genus entry (toxic to dogs, cats and horses)."
+    "reason": "The name is verified in WFO and GBIF, but they differ on authorship. The RHS is the only page on the species; NC State has only a short entry on its Alocasia genus page, and there is no Missouri Botanical Garden, UF or Penn State species page. Nearly every care claim is single-source (RHS), light and stem colour conflict, flowers have no source, and the minimum of 20 °C (ideal 20 to 25 °C) is the NC State genus page's figure, against the RHS's 15 °C. The ASPCA has no entry for the species, so the pet findings come from its Alocasia genus entry (toxic to dogs, cats and horses)."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -576,13 +580,6 @@
       "publisher": "University of Florida IFAS",
       "title": "Elephant Ears (UF/IFAS Gardening Solutions), a page on Alocasia, Colocasia and Xanthosoma together",
       "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/elephant-ears/",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "kew",
-      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
-      "title": "Alocasia zebrina distribution rows (GBIF)",
-      "url": "https://api.gbif.org/v1/species/11344748/distributions?limit=300",
       "accessed": "2026-12-04"
     },
     {

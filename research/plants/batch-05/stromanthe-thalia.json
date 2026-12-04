@@ -56,7 +56,7 @@
     {
       "name": "'Triostar'",
       "description": {
-        "text": "The best-known cultivar: olive-green leaves marked with white, cream and pink, with undersides that are solid pink to burgundy with pink variegation. It is sold as 'Tristar' and 'Tricolor' as well, and the RHS also lists 'Tricolour' as a synonym.",
+        "text": "The best-known cultivar: olive-green leaves splashed with white, cream and pink, with undersides in solid pink to burgundy marked with pink streaks. It is sold as 'Tristar' and 'Tricolor' as well, and the RHS also lists 'Tricolour' as a synonym.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -220,7 +220,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix kept evenly moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down first.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -313,10 +313,18 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State and MBG name mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name mealybugs as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
           ]
         }
       },
@@ -369,22 +377,14 @@
           "sources": [
             "umd-root-rots"
           ]
-        }
-      },
-      {
-        "name": "Rot named for this plant",
-        "signs": {
+        },
+        "likely_causes": {
           "text": "NC State and MBG both list root and stem rot among the plant's problems, and NC State ties it to overwatering.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
             "mbg"
           ]
-        },
-        "action": {
-          "text": "No source used here gives control advice for it on this plant.",
-          "basis": "unknown",
-          "sources": []
         }
       }
     ],
@@ -462,9 +462,11 @@
       "sources": []
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry for Stromanthe, for S. sanguinea or for 'Triostar'. Its calathea and maranta entries are a different genus and are not applied. No source used gives a toxic principle.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No source used here names a toxic principle. NC State tags the plant 'pet friendly'; that is a NC State tag, not an ASPCA finding, and the ASPCA has no entry for Stromanthe, for S. sanguinea or for 'Triostar'. Its calathea and maranta entries are a different genus and are not applied.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
     },
     "clinical_signs": {
       "text": "No source used here lists clinical signs for this plant.",
@@ -478,6 +480,16 @@
     }
   },
   "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The record's names include \"calathea 'Triostar'\" (the RHS's synonym for the cultivar), and the RHS Triostar page says such plants are often called 'prayer plants'. The ASPCA uses 'Calathea' (Calathea spp.) and 'Prayer Plant' (Calathea insignis) for different plants and lists them non-toxic to dogs, cats and horses. The ASPCA has no entry for Stromanthe or its names.",
+      "sources": [
+        "rhs-tri",
+        "aspca-calathea",
+        "aspca-prayer-plant"
+      ],
+      "resolution": "'Calathea' and 'prayer plant' name different plants, so their non-toxic status does not carry over; the record stays 'not-listed', which does not mean safe. The app should look pet safety up by scientific name only."
+    },
     {
       "field": "taxonomy.synonyms",
       "description": "NC State, MBG (citing The Plant List) and GBIF treat Stromanthe sanguinea as a synonym of S. thalia. The RHS lists S. sanguinea as the correct (accepted) name and has no entry for S. thalia. The plant is sold as S. sanguinea.",
@@ -533,7 +545,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "Name verified in WFO and GBIF, and the sanguinea/thalia split is recorded. Four horticultural publishers cover the species (NC State, MBG, RHS, UF), so humidity, hardiness and size are confirmed. Light, soil pH and watering approach conflict between sources. There is no species minimum temperature: the 16 °C figure is UMD's general range. The ASPCA has no entry for the genus or species, so pet safety is not listed, which is not the same as safe; NC State's 'pet friendly' tag is not an ASPCA finding and is not used. Human toxicity has no source. Penn State had no usable page."
+    "reason": "Name verified in WFO and GBIF, and the sanguinea/thalia split is recorded. Four horticultural publishers cover the species (NC State, MBG, RHS, UF), so humidity, hardiness and size are confirmed. Light, soil pH and watering approach conflict between sources. There is no species minimum temperature: the 16 °C figure is UMD's general range. The ASPCA has no entry for the genus or species, so pet safety is not listed, which is not the same as safe; NC State's 'pet friendly' tag is recorded as a NC State tag, not an ASPCA finding. Human toxicity has no source. Penn State had no usable page."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -618,6 +630,20 @@
       "publisher": "Royal Horticultural Society",
       "title": "Stromanthe sanguinea (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/17841/stromanthe-sanguinea/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer-plant",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-calathea",
+      "publisher": "ASPCA",
+      "title": "Calathea (Calathea spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
       "accessed": "2026-12-04"
     },
     {

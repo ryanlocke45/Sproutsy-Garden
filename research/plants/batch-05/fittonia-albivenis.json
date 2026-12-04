@@ -58,6 +58,7 @@
       }
     ],
     "sources": [
+      "wfo",
       "gbif"
     ]
   },
@@ -202,16 +203,16 @@
       ]
     },
     "mature_size_indoors": {
-      "text": "Up to about 8 in (20 cm) tall and 1.5 ft (45 cm) wide.",
-      "basis": "confirmed",
+      "text": "NC State's figure of up to about 8 in (20 cm) tall and 18 in (45 cm) wide is for the plant in its native habitat. MBG's text repeats up to 8 in tall and a 1.5 ft area, while its summary table, the nearer figure for a cultivated plant, gives 0.25 to 0.5 ft tall and 0.5 to 1 ft wide (about 8 to 15 cm tall and 15 to 30 cm wide).",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "mbg"
       ]
     },
     "native_range": {
-      "text": "Kew's checklist (via GBIF) gives native rows for Bolivia, northern Brazil, Colombia, Ecuador, Peru and Venezuela. NC State gives Bolivia, northern Brazil, Colombia, Peru and Venezuela, MBG says Colombia and Peru, and the RHS says Peru.",
-      "basis": "conflicting",
+      "text": "Peru is named by all four sources; Kew's checklist (via GBIF) gives the fullest list: Bolivia, northern Brazil, Colombia, Ecuador, Peru and Venezuela. NC State omits Ecuador, MBG names Colombia and Peru, and the RHS names only Peru, so the shorter lists differ in coverage rather than disagree.",
+      "basis": "confirmed",
       "sources": [
         "kew",
         "ncsu",
@@ -255,8 +256,8 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright, indirect light or dappled shade; direct sun scorches or shrivels the leaves (NC State, MBG, RHS: indirect light). MBG suggests an east or north window.",
-      "basis": "confirmed",
+      "text": "Bright, indirect light or dappled shade; NC State says the leaves shrivel in direct sun and NC State and MBG both say the foliage scorches in direct sun. MBG suggests an east or north window. NC State's attribute list nonetheless allows 2 to 6 hours of direct sun, and the RHS pages give east-, south- or west-facing aspects with partial shade.",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "mbg",
@@ -276,12 +277,11 @@
       "ideal_c": null,
       "minimum_c": 15,
       "hardiness": {
-        "text": "USDA zones 11 and 12 (NC State, MBG); RHS band H1A, under glass all year with a minimum above 15 °C in UK conditions.",
+        "text": "USDA zones 11 and 12, according to NC State and MBG.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs-arg"
+          "mbg"
         ]
       }
     },
@@ -304,11 +304,10 @@
       ]
     },
     "container_and_drainage": {
-      "text": "NC State says the roots are shallow, so a small pot suits it. UMD's general guidance: water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
-      "basis": "confirmed",
+      "text": "NC State says the roots are shallow, so a small pot suits it.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "umd-watering"
+        "ncsu"
       ]
     }
   },
@@ -324,7 +323,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule; UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix just moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down. UMD also says to water thoroughly so the excess drains through the base, tip out whatever collects in the saucer, and never leave the pot standing in water.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -362,11 +361,13 @@
       ]
     },
     "pruning": {
-      "text": "Pinch the stem tips to keep the plant bushy and dense (NC State, MBG); MBG says many growers also pinch off the flower buds.",
-      "basis": "confirmed",
+      "text": "Pinch the stem tips to keep the plant bushy and dense (NC State, MBG); MBG says many growers also pinch off the flower buds. Both RHS pages say no pruning is required.",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
-        "mbg"
+        "mbg",
+        "rhs-arg",
+        "rhs-ver"
       ]
     },
     "repotting": {
@@ -401,10 +402,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "The RHS says to keep it barely moist in winter; MBG says room temperature should stay above 55 °F.",
-      "basis": "confirmed",
+      "text": "MBG says room temperature should stay above 55 °F (about 13 °C).",
+      "basis": "single-source",
       "sources": [
-        "rhs-arg",
         "mbg"
       ]
     }
@@ -421,17 +421,25 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants. NC State and MBG name mealybugs as a pest of this plant.",
+          "text": "UMD's general advice: isolate infested plants, dab light infestations with alcohol on a cotton swab, use houseplant insecticidal soap or a registered houseplant spray on heavy ones, and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name mealybugs as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
           ]
         }
       },
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunted growth. NC State and MBG name scale as a pest of this plant.",
+          "text": "UMD lists this kind of plant under fern scale, an armoured scale: as the males multiply they dust stems and leaves with white, snow-like specks, and moderate infestations cause yellow spots on the leaves and possibly early leaf drop.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -442,6 +450,14 @@
           "basis": "single-source",
           "sources": [
             "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name scale as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
           ]
         }
       },
@@ -483,11 +499,9 @@
         "name": "Root rot",
         "signs": {
           "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
-          "basis": "confirmed",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rots",
-            "ncsu",
-            "mbg"
+            "umd-root-rots"
           ]
         },
         "action": {
@@ -495,6 +509,14 @@
           "basis": "single-source",
           "sources": [
             "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause root rot, and MBG says rots may occur if the plant is overwatered.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
           ]
         }
       },
@@ -551,10 +573,33 @@
           ]
         },
         "action": {
-          "text": "Keep it out of draughts and direct sun (NC State). MBG says a humidifier, a wet pebble tray or misting can raise humidity.",
-          "basis": "confirmed",
+          "text": "Keep it out of draughts and direct sun (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Withering from dry air (MBG's reading)",
+        "signs": {
+          "text": "MBG says withering leaves can mean the humidity needs to rise.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Humidity that is too low (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG says a humidifier, a wet pebble tray or misting can raise humidity.",
+          "basis": "single-source",
+          "sources": [
             "mbg"
           ]
         }
@@ -636,10 +681,11 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA lists the nerve plant (as Fittonia verschaffeltii) as non-toxic to dogs, cats and horses, so it names no toxic principle.",
-      "basis": "single-source",
+      "text": "The ASPCA lists the nerve plant (as Fittonia verschaffeltii) as non-toxic to dogs, cats and horses, so it names no toxic principle. NC State's tags for this plant also say non-toxic for cats, dogs and horses.",
+      "basis": "confirmed",
       "sources": [
-        "aspca-nerve"
+        "aspca-nerve",
+        "ncsu"
       ]
     },
     "clinical_signs": {
@@ -698,15 +744,35 @@
       "resolution": "minimum_c is 15, the RHS's H1A band, which is the highest figure; MBG's is lower (13 °C). The RHS figure is a band for UK conditions and not a measured species minimum."
     },
     {
-      "field": "identification.native_range",
-      "description": "Kew's list is the longest (Bolivia, northern Brazil, Colombia, Ecuador, Peru, Venezuela); NC State omits Ecuador; MBG says Colombia and Peru; the RHS says Peru.",
+      "field": "growing_conditions.light",
+      "description": "NC State's text and MBG say direct sun scorches the leaves, but NC State's attribute list allows 2 to 6 hours of direct sun, and the RHS Argyroneura and Verschaffeltii Group pages give east-, south- or west-facing aspects with partial shade.",
       "sources": [
-        "kew",
         "ncsu",
         "mbg",
-        "rhs-arg"
+        "rhs-arg",
+        "rhs-ver"
       ],
-      "resolution": "The record gives Kew's list."
+      "resolution": "The record says bright, indirect light and no strong direct sun, which the cultivation text of NC State and MBG supports; the RHS aspects are not read as permission for strong sun."
+    },
+    {
+      "field": "care.pruning",
+      "description": "NC State and MBG say to pinch the stem tips for a bushy plant; both RHS pages say no pruning is required.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-arg",
+        "rhs-ver"
+      ],
+      "resolution": "Both are given. Pinching is optional shaping, not a need."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State's 8 in tall and 18 in wide is for the plant in its native habitat. MBG's text gives up to 8 in tall and a 1.5 ft area, while its summary table gives 0.25 to 0.5 ft tall and 0.5 to 1 ft wide.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are shown; no source gives a measured indoor size."
     },
     {
       "field": "taxonomy.synonyms",
@@ -731,7 +797,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in GBIF and in the WFO result recorded in the catalogue; the live WFO check timed out, so no WFO page is cited. NC State and MBG cover the species and the RHS covers its two groups, so light, soil, water approach, pests and propagation are confirmed by at least two publishers. Humidity conflicts between NC State and MBG/RHS, and the minimum temperature (15 °C, the RHS's H1A band) is a band and not a measured limit, while MBG says 13 °C. The ASPCA lists the plant as non-toxic through the synonym Fittonia verschaffeltii. People's toxicity has no source. UF and Penn State had no usable page. NC State's fixed watering frequency was not used."
+    "reason": "The name is verified in WFO and GBIF. NC State and MBG cover the species and the RHS covers its two groups, so light, soil, water approach, pests and propagation are confirmed by at least two publishers. Light, humidity and pruning conflict between sources, and the minimum temperature (15 °C, the RHS's H1A band) is a band and not a measured limit, while MBG says 13 °C. The ASPCA lists the plant as non-toxic through the synonym Fittonia verschaffeltii. People's toxicity has no source. UF and Penn State had no usable page. NC State's fixed watering frequency was not used."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -823,6 +889,13 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Fittonia albivenis distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/5574508/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Fittonia albivenis (Lindl. ex Veitch) Brummitt (wfo-0000691246): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Fittonia%20albivenis",
       "accessed": "2026-12-04"
     },
     {
