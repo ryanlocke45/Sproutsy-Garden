@@ -1342,7 +1342,7 @@
         "id": "philodendron-hederaceum",
         "name": "Philodendron hederaceum var. hederaceum",
         "status": "provisional",
-        "rationale": "'Micans' is a cultivar or form, not a species: WFO and GBIF both place it in P. hederaceum. Covered as a cultivar in the P. hederaceum record, never as its own plant."
+        "rationale": "'Micans' is not a separate species: WFO places P. micans K.Koch under P. hederaceum var. hederaceum, and NC State and the RHS list Philodendron micans as a synonym. No source used describes 'Micans' as a cultivar, so it is recorded as a synonym in the P. hederaceum record, never as its own plant."
       },
       "in_scope": false,
       "duplicate_of_input": "Philodendron hederaceum",

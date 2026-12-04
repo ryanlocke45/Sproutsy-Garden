@@ -88,8 +88,8 @@ Grove Plant Care (an installed plugin) is used only to find primary sources. It 
 6. **No duplicates from alternative names.**
    - One record per accepted name. The id is the accepted scientific name, lowercase and hyphenated: `epipremnum-aureum`.
    - Old names and trade names go in `taxonomy.synonyms`, so search finds them.
-   - A cultivar or form sold as if it were a species (for example *Philodendron* 'Micans') is merged into its species
-     record as a cultivar.
+   - A name sold as if it were a separate species is merged into its species record: as a cultivar where a source
+     describes it as one, otherwise as a synonym (*Philodendron* 'Micans' is a synonym of *P. hederaceum*).
 7. **Names are checked against two independent lists**, World Flora Online and GBIF:
    - Where they agree, `name_check` is `verified`.
    - Where they disagree, the record follows WFO (whose flowering-plant backbone is shared with Kew's Plants of the
@@ -111,7 +111,7 @@ Grove Plant Care (an installed plugin) is used only to find primary sources. It 
 
 - **187 candidates**, of which **184 are in scope**:
   - Meyer lemon and calamondin are deferred until their names are settled;
-  - *Philodendron* 'Micans' is merged into *P. hederaceum*.
+  - *Philodendron* 'Micans' is merged into *P. hederaceum* as a synonym.
 - **169 names verified** (WFO and GBIF agree). **18 have a provisional ruling.**
 - **19 batches of up to 10.** Batch 1 holds the ten most common houseplants.
 - Groups follow the app's browse groups: trailing, upright-foliage, succulents-cacti, ferns, palms, flowering,
