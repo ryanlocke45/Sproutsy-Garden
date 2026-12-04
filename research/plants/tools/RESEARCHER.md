@@ -152,6 +152,20 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
 - **Every part of a disorder claim needs a page.** A cause, symptom or remedy that no cited page names for this plant
   comes out.
 
+## Lessons from the batch-5 re-check (apply every time)
+
+- **`safety.toxic_principles` holds the toxic principle only** (for example, calcium oxalate crystals). Pet remarks from
+  publishers other than the ASPCA go in the `safety.aspca` conflicts entry, with the source named: an NC State genus tag,
+  an RHS "toxic to pets" line, or "may cause death in livestock or pets". They never change an ASPCA value. A
+  non-ASPCA "pet friendly" line never makes a not-listed plant safe.
+- **No food-preparation methods.** For a plant people eat (taro), say only what the sources say about it being toxic
+  raw and edible after preparation. Never give the steps for drying, steeping or cooking.
+- **Don't add a premise the page doesn't give.** "Keep evenly moist", "give shade-lovers less sun" and similar lines
+  need a cited page for this plant (or one that names it).
+- **A remedy you inferred from a cause is `estimated`,** not `single-source`.
+- **Compatible advice is not a conflict.** Two pages that say different but compatible things (pinch tips, cut back
+  leggy stems) are two claims, not a conflict.
+
 ## What to report back
 
 For each plant, report:
