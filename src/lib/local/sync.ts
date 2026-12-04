@@ -1,0 +1,128 @@
+import type { RealtimeChannel } from '@supabase/supabase-js';
+import { realRemote, supabase } from '../supabase';
+import { blobGet, emit, localReplaceHousehold, type Snapshot } from './db';
+import { MAX_ATTEMPTS, allEntries, removeEntry, updateEntry, type OutboxEntry, type Table } from './outbox';
+
+export type RemoteResult = { ok: true } | { ok: false; offline: boolean };
+
+export interface Remote {
+  upsert(table: Table, row: object): Promise<RemoteResult>;
+  remove(table: Table, id: string): Promise<RemoteResult>;
+  upload(path: string, blob: Blob): Promise<RemoteResult>;
+  removeObjects(paths: string[]): Promise<RemoteResult>;
+  download(path: string): Promise<Blob | null>;
+  snapshot(householdId: string): Promise<Snapshot>;
+}
+
+export const GARDEN_CHANGED = 'plant:garden-changed';
+
+const LIVE_TABLES: Table[] = ['categories', 'plants', 'care_events', 'plant_photos'];
+const DEBOUNCE_MS = 800;
+const RESUME_MIN_GAP_MS = 30_000;
+
+/** Sends the queue in order. Returns how many entries went and how many are held. */
+export async function drainOutbox(remote: Remote): Promise<{ sent: number; held: number }> {
+  let sent = 0;
+  const blocked = new Set<string>(); // rows with a held or just-refused entry: their later ops wait
+  const entries = (await allEntries()).sort((a, b) => a.id - b.id);
+  for (const e of entries) {
+    if (e.held) { if (e.rowId) blocked.add(e.rowId); continue; }
+    if (e.rowId && blocked.has(e.rowId)) continue;
+    const result = await send(remote, e);
+    if (result === 'sent') { await removeEntry(e.id); sent++; continue; }
+    if (result.offline) break;
+    const attempts = e.attempts + 1;
+    await updateEntry({ ...e, attempts, held: attempts >= MAX_ATTEMPTS });
+    if (e.rowId) blocked.add(e.rowId);
+  }
+  const held = (await allEntries()).filter((e) => e.held).length;
+  return { sent, held };
+}
+
+async function send(remote: Remote, e: OutboxEntry): Promise<'sent' | { offline: boolean }> {
+  const op = e.op;
+  let r: RemoteResult;
+  if (op.kind === 'upsert') {
+    // created_by is filled by the database on insert and can't change; sending it on an update by
+    // another member would be refused by row security (ruling R8).
+    const { created_by: _omit, ...row } = op.row;
+    r = await remote.upsert(op.table, row);
+  } else if (op.kind === 'delete') {
+    r = await remote.remove(op.table, op.id);
+  } else if (op.kind === 'upload') {
+    const blob = await blobGet(op.path);
+    if (!blob) return 'sent'; // the photo was removed before it could go: nothing to send
+    r = await remote.upload(op.path, blob);
+  } else {
+    r = await remote.removeObjects(op.paths);
+  }
+  return r.ok ? 'sent' : { offline: r.offline };
+}
+
+/** Replaces the local household copy with the server's, except rows that still have unsent changes. */
+export async function pullHousehold(remote: Remote, householdId: string): Promise<void> {
+  const snapshot = await remote.snapshot(householdId);
+  const keep = new Set<string>();
+  for (const e of await allEntries()) if (e.rowId) keep.add(e.rowId);
+  await localReplaceHousehold(householdId, snapshot, keep);
+  emit(GARDEN_CHANGED);
+}
+
+/**
+ * Keeps the phone copy fresh: any change to the household's shared tables, coming back online, or
+ * reopening the app triggers send-then-pull (debounced). Payloads are never applied directly.
+ * Returns a function that stops it.
+ */
+export function startSync(householdId: string): () => void {
+  let timer: ReturnType<typeof setTimeout> | null = null;
+  let lastRun = Date.now();
+  let running = false;
+  let again = false;
+  let stopped = false;
+
+  const run = async () => {
+    if (running) { again = true; return; }
+    running = true;
+    try {
+      await drainOutbox(realRemote);
+      if (!stopped) await pullHousehold(realRemote, householdId);
+    } catch {
+      console.warn('sync: run failed');
+    } finally {
+      running = false;
+      lastRun = Date.now();
+      if (again && !stopped) { again = false; trigger(); }
+    }
+  };
+  const trigger = () => {
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(() => {
+      timer = null;
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+      void run();
+    }, DEBOUNCE_MS);
+  };
+
+  let channel: RealtimeChannel = supabase.channel(`garden-live:${householdId}`);
+  for (const table of LIVE_TABLES) {
+    channel = channel.on('postgres_changes', { event: '*', schema: 'public', table, filter: `household_id=eq.${householdId}` }, trigger);
+  }
+  channel.subscribe();
+
+  const onResume = () => {
+    if (document.visibilityState !== 'visible') return;
+    if (Date.now() - lastRun < RESUME_MIN_GAP_MS) return;
+    trigger();
+  };
+  document.addEventListener('visibilitychange', onResume);
+  window.addEventListener('online', trigger);
+  trigger(); // first pull on start
+
+  return () => {
+    stopped = true;
+    if (timer) clearTimeout(timer);
+    document.removeEventListener('visibilitychange', onResume);
+    window.removeEventListener('online', trigger);
+    void supabase.removeChannel(channel);
+  };
+}

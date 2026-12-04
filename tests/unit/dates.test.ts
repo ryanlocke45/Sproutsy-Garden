@@ -39,4 +39,8 @@ describe.each(ZONES)('dates in %s', (zone) => {
     expect(dayOf('2026-12-04T00:10:00')).toBe('2026-12-04');
     expect(dayOf(new Date(2026, 11, 4, 23, 50).toISOString())).toBe('2026-12-04');
   });
+  it('dayOf of a Z timestamp just after UTC midnight is the local day', () => {
+    const expected = zone === 'America/Toronto' ? '2026-12-04' : '2026-12-05';
+    expect(dayOf('2026-12-05T02:30:00Z')).toBe(expected);
+  });
 });
