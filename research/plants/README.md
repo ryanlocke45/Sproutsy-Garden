@@ -22,6 +22,7 @@ app must not present it as verified.
 | `tools/validate.py` | Checks records against the schema and the research rules below. |
 | `tools/aspca_lookup.py` | Finds every ASPCA list entry for a plant (cat, dog and horse lists). |
 | `tools/find_pages.py` | Finds a plant's Missouri Botanical Garden Plant Finder and RHS pages. |
+| `tools/copycheck.py` | Reports any run of 10 or more words that a record shares with the pages it cites, so copied text is caught. It must report 0. |
 | `tools/fetch_text.py` | Fetches a source page as readable text for a researcher. Copies are cached outside the repository and never committed. |
 
 All tools use only the Python standard library (no dependencies). Run them from this folder:
@@ -29,6 +30,7 @@ All tools use only the Python standard library (no dependencies). Run them from 
 ```bash
 python3 -I tools/taxonomy.py > /dev/null    # re-check names, rewrite catalogue.json
 python3 -I tools/validate.py                # check every record
+python3 -I tools/copycheck.py batch-*/*.json # look for text copied from the sources
 ```
 
 ## Sources and whether they can be reached (checked 4 Dec 2026)

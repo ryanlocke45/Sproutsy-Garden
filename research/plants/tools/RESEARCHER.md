@@ -72,8 +72,39 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
    source. Otherwise say that no source used describes the difference.
 10. **Confidence:** set `research_confidence` using the README's table. The reason says what is weak.
 11. Set `last_verified` and every `accessed` to the date you read the pages. Set `provenance.human_reviewed: false`.
-12. Run `python3 -I tools/validate.py batch-NN/<id>.json` until it passes. A validator error is fixed in the record,
+12. Run `python3 -I tools/validate.py batch-NN/<id>.json` and `python3 -I tools/copycheck.py batch-NN/<id>.json` until both
+    pass. A validator error is fixed in the record,
     never by loosening the validator.
+
+## Lessons from the batch-1 check (apply every time)
+
+- **Copying.** Measurements and cultivar descriptions are where copying slips in ("4 to 8 inches long and 2 to 3
+  inches wide"). Rephrase them too: convert units, reorder, summarise. `copycheck.py` must report 0.
+- **Minimum temperature, safety first.**
+  - `minimum_c` is the *highest* minimum any cited source gives. For example, if NC State says to bring the plant in
+    below 60 °F (16 °C) and the RHS code implies 10 °C, use 16.
+  - Record the spread as a conflict.
+  - The RHS rating goes in `temperature.hardiness`. Read RHS free-text notes such as "no less than 18 °C" too.
+- **ASPCA.**
+  - Search every synonym and old genus as well as the accepted name (pothos is also listed as "Marble Queen" under
+    *Scindapsus aureus*).
+  - `listed_as` holds only entries that name this plant, its synonyms or (for a genus match) its genus. An entry
+    whose scientific name is a different species, such as "Indian Rubber Plant", given as *Ficus benjamina*, is
+    explained in the conflicts entry. It is not listed as the plant's own name.
+  - When you change `match`, re-read every text that mentions the listing (toxic_principles,
+    research_confidence.reason, REPORT.md) so nothing still says "not listed".
+- **NC State's poison section is about people.** Its "Poison Symptoms" sit under "Poisonous to Humans". Use them in
+  `safety.people`, not as pet signs. Pet signs come from the ASPCA.
+- **Scale insects.**
+  - Honeydew and sooty mould are signs of *soft* scale.
+  - Armoured scales, such as fern scale (*Pinnaspis aspidistrae*), show white flecks or covers and yellow spotting
+    (UMD).
+  - Give the signs the source gives for the scale actually named.
+- **Light.** NC State's light attributes, such as "Partial Shade (2–6 hours of direct sun)", and the RHS "Position"
+  often contradict "no direct sun" in the text. Record that as a conflict.
+- **Confidence.** `high` needs light and watering both `confirmed`. `validate.py` enforces this.
+- **Cite the URL you read.** For GBIF and Kew, cite the API URL you fetched, including `?limit=300`. For WFO, cite
+  the matching-service URL. Never cite a page that refused you.
 
 ## What to report back
 

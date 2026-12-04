@@ -149,6 +149,12 @@ def rules(rec, errors):
             errors.append(f"sources.{s['id']}: accessed {s['accessed']} after last_verified {last}")
     if last > datetime.date.today().isoformat():
         errors.append("last_verified is in the future")
+    if rec["research_confidence"]["level"] == "high":
+        core = {"growing_conditions.light": rec["growing_conditions"]["light"]["basis"],
+                "care.watering.approach": rec["care"]["watering"]["approach"]["basis"]}
+        weak = [k for k, b in core.items() if b != "confirmed"]
+        if weak:
+            errors.append(f"research_confidence: 'high' needs light and watering confirmed; {weak} are not")
     cat = CATALOGUE.get(rec["id"])
     if not cat:
         errors.append(f"id {rec['id']} is not an in-scope catalogue entry")
