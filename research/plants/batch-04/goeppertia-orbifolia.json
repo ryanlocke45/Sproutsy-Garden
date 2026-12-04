@@ -55,7 +55,7 @@
   "cultivars": [],
   "identification": {
     "summary": {
-      "text": "An evergreen, clump-forming perennial of the prayer-plant family, grown indoors for large, round, glossy leaves striped in silvery green. Most trade listings still call it Calathea orbifolia.",
+      "text": "An evergreen, clump-forming perennial of the prayer-plant family, grown indoors for large, round, glossy leaves striped in silvery green.",
       "basis": "confirmed",
       "sources": [
         "ncsu-orb",
@@ -178,7 +178,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule. UMD says this works for most plants but has exceptions; this plant's own sources ask for an evenly moist mix, so treat the test as a guide and not as a rule.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -192,29 +192,26 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State says overwatering can cause root rot and that wetting the foliage can cause leaf spot. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
-        "basis": "confirmed",
+        "text": "NC State says overwatering can cause root rot and that wetting the foliage can cause leaf spot.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-orb",
-          "umd-overwatered"
+          "ncsu-orb"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State links curling leaves to too little water or low humidity. UMD's general signs for dry houseplants include wilting and curling leaves, and with long dryness yellowing, browning and leaf drop.",
-        "basis": "confirmed",
+        "text": "NC State links curling leaves to too little water or low humidity.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-orb",
-          "umd-drought"
+          "ncsu-orb"
         ]
       }
     },
     "fertilising": {
-      "text": "Feed monthly while the plant is growing: NC State says monthly in the growing season and the RHS says a balanced liquid fertiliser monthly. UMD's general advice is to skip feeding in winter.",
+      "text": "Feed monthly while the plant is growing: NC State says monthly in the growing season, and the RHS says a balanced liquid fertiliser monthly.",
       "basis": "confirmed",
       "sources": [
         "ncsu-orb",
-        "rhs-orb",
-        "umd-fertilizer"
+        "rhs-orb"
       ]
     },
     "pruning": {
@@ -245,11 +242,10 @@
       }
     ],
     "seasonal_care": {
-      "text": "Keep it just moist in winter and avoid cold drafts and temperature swings.",
-      "basis": "confirmed",
+      "text": "Keep it just moist in winter (RHS).",
+      "basis": "single-source",
       "sources": [
-        "rhs-orb",
-        "ncsu-orb"
+        "rhs-orb"
       ]
     }
   },
@@ -322,10 +318,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State).",
-          "basis": "single-source",
+          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu-orb"
+            "ncsu-orb",
+            "rhs-orb"
           ]
         },
         "action": {
@@ -372,11 +369,10 @@
           ]
         },
         "likely_causes": {
-          "text": "Low humidity or fluoride in tap water (NC State); UMD's general guidance lists brown leaf tips among the signs of dissolved-mineral build-up in the mix.",
-          "basis": "confirmed",
+          "text": "Low humidity or fluoride in tap water (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu-orb",
-            "umd-watering"
+            "ncsu-orb"
           ]
         },
         "action": {
@@ -436,9 +432,11 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
-      "basis": "unknown",
-      "sources": []
+      "text": "NC State tags the plant as non-toxic for cats and dogs, and names no toxic principle. This is not an ASPCA finding: the ASPCA has no entry for this species.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-orb"
+      ]
     },
     "clinical_signs": {
       "text": "No page used here lists clinical signs for this plant.",
@@ -487,6 +485,15 @@
         "rhs-orb"
       ],
       "resolution": "The app says division during the warm growing season, spring to summer."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -510,20 +517,6 @@
       "accessed": "2026-12-04"
     },
     {
-      "id": "umd-overwatered",
-      "publisher": "University of Maryland Extension",
-      "title": "Overwatered Indoor Plants",
-      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-drought",
-      "publisher": "University of Maryland Extension",
-      "title": "Drought Stress to Indoor Plants",
-      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
       "id": "umd-root-rot",
       "publisher": "University of Maryland Extension",
       "title": "Root Rots of Indoor Plants",
@@ -542,13 +535,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Whiteflies on Indoor Plants",
       "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-fertilizer",
-      "publisher": "University of Maryland Extension",
-      "title": "Fertilizer for Indoor Plants",
-      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

@@ -167,8 +167,8 @@
       ]
     },
     "native_range": {
-      "text": "Brazil: Kew's checklist (via GBIF) lists north-east, south-east and west-central Brazil as native and Colombia and Mexico's Gulf coast as introduced. Missouri Botanical Garden says Brazil, while NC State's attribute list says Colombia and parts of Mexico.",
-      "basis": "conflicting",
+      "text": "Brazil: Kew's checklist (via GBIF) lists north-east, south-east and west-central Brazil as native, and Colombia and Mexico's Gulf coast as introduced. Missouri Botanical Garden says Brazil, and NC State's origin field says Brazil; NC State's separate distribution field lists Colombia and parts of Mexico, which matches Kew's introduced range.",
+      "basis": "confirmed",
       "sources": [
         "kew-mar",
         "mbg-mar",
@@ -310,7 +310,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule. UMD says this works for most plants but has exceptions; this plant's own sources ask for an evenly moist mix, so treat the test as a guide and not as a rule.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -335,22 +335,19 @@
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State and Missouri Botanical Garden both say low humidity harms it. Browning leaf tips are noted by Missouri Botanical Garden. UMD's general signs for dry houseplants include wilting, curling, browning and leaf drop.",
-        "basis": "confirmed",
+        "text": "NC State says the plant is intolerant of low humidity.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-mar",
-          "mbg-mar",
-          "umd-drought"
+          "ncsu-mar"
         ]
       }
     },
     "fertilising": {
-      "text": "Missouri Botanical Garden says to fertilise monthly during the growing season and to cut it back strongly from autumn to late winter; the RHS says to feed monthly. NC State says too much fertiliser burns the leaves.",
+      "text": "Feed monthly while the plant is growing (Missouri Botanical Garden and the RHS).",
       "basis": "confirmed",
       "sources": [
         "mbg-mar",
-        "rhs-mar",
-        "ncsu-mar"
+        "rhs-mar"
       ]
     },
     "pruning": {
@@ -404,11 +401,11 @@
       }
     ],
     "seasonal_care": {
-      "text": "Water less and cut fertiliser back from autumn to late winter (Missouri Botanical Garden; NC State and the RHS on watering).",
+      "text": "Water less from autumn to late winter (NC State, Missouri Botanical Garden and the RHS).",
       "basis": "confirmed",
       "sources": [
-        "mbg-mar",
         "ncsu-mar",
+        "mbg-mar",
         "rhs-mar"
       ]
     }
@@ -466,11 +463,12 @@
           ]
         },
         "likely_causes": {
-          "text": "Poorly drained soil (NC State, Missouri Botanical Garden).",
-          "basis": "confirmed",
+          "text": "Poorly drained soil (NC State, Missouri Botanical Garden). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
             "ncsu-mar",
-            "mbg-mar"
+            "mbg-mar",
+            "rhs-mar"
           ]
         },
         "action": {
@@ -666,16 +664,6 @@
       "resolution": "The app says roughly 15 to 30 cm tall and up to 45 cm wide, noting the disagreement between and within sources."
     },
     {
-      "field": "identification.native_range",
-      "description": "NC State's attribute list gives 'Columbia and parts of Mexico' for distribution; Missouri Botanical Garden says Brazil; Kew's checklist (via GBIF) lists Brazil as native and Colombia and Mexico (Gulf) as introduced.",
-      "sources": [
-        "ncsu-mar",
-        "mbg-mar",
-        "kew-mar"
-      ],
-      "resolution": "Brazil is recorded as the native range; Colombia and Mexico as introduced, per Kew."
-    },
-    {
       "field": "care.propagation[1].how",
       "description": "NC State's attribute list names root cuttings as the recommended propagation strategy, while its own description says to propagate by rhizomatous division. Missouri Botanical Garden says cuttings or division and the RHS says basal cuttings, division or seed.",
       "sources": [
@@ -694,11 +682,20 @@
         "ncsu-mar"
       ],
       "resolution": "minimum_c uses 16 °C, the highest figure any source gives (the top of the RHS band is 15 °C); no ideal range is stated by any source."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-mar",
+        "rhs-mar"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. NC State, Missouri Botanical Garden and the RHS all cover the plant and agree on light, humidity, moisture and division. They disagree on leaf-vein colour and size, and NC State's attribute list contradicts its own text on distribution and propagation. The ASPCA has no entry for this species: the prayer-plant entries are filed under Calathea insignis, so pet findings are 'not-stated' with a related-species match. No page gives an ideal temperature range, clinical signs, toxic principles or human toxicity. minimum_c (16 °C) comes from Missouri Botanical Garden's 60 °F guidance."
+    "reason": "The name is verified in WFO and GBIF. NC State, Missouri Botanical Garden and the RHS all cover the plant and agree on light, humidity, moisture and division. They disagree on leaf-vein colour and size, and NC State's attribute list contradicts its own text on propagation (root cuttings against division). The ASPCA has no entry for this species: the prayer-plant entries are filed under Calathea insignis, so pet findings are 'not-stated' with a related-species match. No page gives an ideal temperature range, clinical signs, toxic principles or human toxicity. minimum_c (16 °C) comes from Missouri Botanical Garden's 60 °F guidance."
   },
   "schema_version": "1.0",
   "last_verified": "2026-12-04",
@@ -721,13 +718,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-drought",
-      "publisher": "University of Maryland Extension",
-      "title": "Drought Stress to Indoor Plants",
-      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

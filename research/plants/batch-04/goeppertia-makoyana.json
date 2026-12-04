@@ -195,10 +195,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State says to hold it at 65 to 75 °F (18 to 24 °C) and avoid low or fluctuating temperatures and cold drafts.",
-        "basis": "single-source",
+        "text": "NC State says to hold it at 65 to 75 °F (18 to 24 °C) and avoid low or fluctuating temperatures and cold drafts. The RHS asks for draught-free conditions and rates it H1A, meaning it must stay under glass all year above 15 °C.",
+        "basis": "conflicting",
         "sources": [
-          "ncsu-mak"
+          "ncsu-mak",
+          "rhs-mak"
         ]
       },
       "ideal_c": [
@@ -251,7 +252,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule. UMD says this works for most plants but has exceptions; this plant's own sources ask for an evenly moist mix, so treat the test as a guide and not as a rule.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -266,20 +267,17 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State says overwatering can cause root rot and that the plant dislikes wet soil. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
-        "basis": "confirmed",
+        "text": "NC State says overwatering can cause root rot and that the plant dislikes wet soil.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-mak",
-          "umd-overwatered"
+          "ncsu-mak"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State says the plant dislikes dry soil, and NC State and Missouri Botanical Garden both say leaves roll or brown in low humidity. UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
-        "basis": "confirmed",
+        "text": "NC State says the plant dislikes dry soil, and that leaves roll or brown in low humidity.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-mak",
-          "mbg-mak",
-          "umd-drought"
+          "ncsu-mak"
         ]
       }
     },
@@ -291,11 +289,10 @@
       ]
     },
     "pruning": {
-      "text": "The RHS says no pruning is needed; NC State recommends gently wiping dust from the leaves with a damp cloth.",
-      "basis": "conflicting",
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
       "sources": [
-        "rhs-mak",
-        "ncsu-mak"
+        "rhs-mak"
       ]
     },
     "repotting": {
@@ -319,7 +316,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "Reduce watering from fall to late winter and stop fertilising in winter (NC State); Missouri Botanical Garden agrees on the water, and adds that the plant has no need for true dormancy.",
+      "text": "Water less from fall to late winter (NC State and Missouri Botanical Garden); Missouri Botanical Garden adds that the plant has no need for true dormancy.",
       "basis": "confirmed",
       "sources": [
         "ncsu-mak",
@@ -380,10 +377,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering and wet soil (NC State).",
-          "basis": "single-source",
+          "text": "Overwatering and wet soil (NC State). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu-mak"
+            "ncsu-mak",
+            "rhs-mak"
           ]
         },
         "action": {
@@ -474,9 +472,11 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
-      "basis": "unknown",
-      "sources": []
+      "text": "NC State tags the plant as non-toxic for cats, dogs and horses, and names no toxic principle. This is not an ASPCA finding: the ASPCA has no entry for this species.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-mak"
+      ]
     },
     "clinical_signs": {
       "text": "No page used here lists clinical signs for this plant.",
@@ -522,13 +522,22 @@
       "resolution": "The app advises bright, indirect light with no direct sun, and notes that the RHS says low light is tolerated."
     },
     {
-      "field": "care.pruning",
-      "description": "The RHS says no pruning is required, while NC State recommends wiping dust from the leaves; they address different tasks and do not contradict each other.",
+      "field": "growing_conditions.temperature",
+      "description": "NC State gives 65 to 75 °F (about 18 to 24 °C). The RHS gives no recommended range, only the H1A rating (above 15 °C under glass all year). Missouri Botanical Garden gives no figure.",
       "sources": [
-        "rhs-mak",
-        "ncsu-mak"
+        "ncsu-mak",
+        "rhs-mak"
       ],
-      "resolution": "The app says no pruning is needed beyond removing dead leaves, and that leaves benefit from a gentle wipe."
+      "resolution": "minimum_c uses 18 °C, the highest minimum any cited page gives (the lower end of NC State's range); the RHS figure of above 15 °C is the lower one."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-mak",
+        "rhs-mak"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -549,20 +558,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-overwatered",
-      "publisher": "University of Maryland Extension",
-      "title": "Overwatered Indoor Plants",
-      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-drought",
-      "publisher": "University of Maryland Extension",
-      "title": "Drought Stress to Indoor Plants",
-      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

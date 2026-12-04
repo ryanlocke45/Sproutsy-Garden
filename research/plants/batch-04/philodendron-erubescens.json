@@ -55,7 +55,7 @@
     {
       "name": "'Prince of Orange'",
       "description": {
-        "text": "A compact, bushy, non-vining plant whose new leaves open orange, turn coppery and finish deep green.",
+        "text": "A compact, bushy, non-vining form; new leaves open orange, then take on a coppery cast before turning deep green.",
         "basis": "single-source",
         "sources": [
           "ncsu-eru"
@@ -75,7 +75,7 @@
     {
       "name": "'Tangerine'",
       "description": {
-        "text": "A hybrid between P. 'Moonlight' and P. erubescens 'Prince of Orange': upright, compact and narrow, with leaves in greenish orange to pale orange and bronze.",
+        "text": "Bred from P. 'Moonlight' and P. erubescens 'Prince of Orange'; upright, compact and narrow, with leaves from greenish orange through pale orange to bronze.",
         "basis": "single-source",
         "sources": [
           "ncsu-eru"
@@ -230,11 +230,10 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State says overwatering can cause root rot. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
-        "basis": "confirmed",
+        "text": "NC State says overwatering can cause root rot.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-eru",
-          "umd-overwatered"
+          "ncsu-eru"
         ]
       },
       "signs_of_underwatering": {
@@ -246,11 +245,10 @@
       }
     },
     "fertilising": {
-      "text": "The RHS says a balanced liquid fertiliser once a month during growth. UMD's general advice is to feed only from March to September, and not in winter.",
-      "basis": "confirmed",
+      "text": "The RHS says a balanced liquid fertiliser once a month during growth.",
+      "basis": "single-source",
       "sources": [
-        "rhs-eru",
-        "umd-fertilizer"
+        "rhs-eru"
       ]
     },
     "pruning": {
@@ -302,11 +300,10 @@
       }
     ],
     "seasonal_care": {
-      "text": "Water sparingly outside the growing season (RHS); UMD's general advice is to skip fertiliser in winter.",
-      "basis": "confirmed",
+      "text": "Water sparingly outside the growing season (RHS).",
+      "basis": "single-source",
       "sources": [
-        "rhs-eru",
-        "umd-fertilizer"
+        "rhs-eru"
       ]
     }
   },
@@ -379,10 +376,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State).",
-          "basis": "single-source",
+          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu-eru"
+            "ncsu-eru",
+            "rhs-eru"
           ]
         },
         "action": {
@@ -396,27 +394,24 @@
       {
         "name": "Leaf spot",
         "signs": {
-          "text": "NC State says the plant is susceptible to leaf spot diseases; UMD's general signs are tan, reddish-brown or black round spots that can merge.",
-          "basis": "confirmed",
+          "text": "UMD's general signs of leaf spot: tan, reddish-brown or black round spots that can merge.",
+          "basis": "single-source",
           "sources": [
-            "ncsu-eru",
             "umd-leaf-spot"
           ]
         },
         "likely_causes": {
-          "text": "NC State links it to water touching the leaves, and UMD says infection is less likely with lower humidity, drier leaves and better air movement.",
-          "basis": "confirmed",
+          "text": "NC State links it to water touching the leaves.",
+          "basis": "single-source",
           "sources": [
-            "ncsu-eru",
-            "umd-leaf-spot"
+            "ncsu-eru"
           ]
         },
         "action": {
-          "text": "NC State says to water at the base of the plant and keep water off the leaves; UMD adds removing spotted leaves and improving air circulation.",
-          "basis": "confirmed",
+          "text": "NC State says to water at the base of the plant and keep water off the leaves.",
+          "basis": "single-source",
           "sources": [
-            "ncsu-eru",
-            "umd-leaf-spot"
+            "ncsu-eru"
           ]
         }
       }
@@ -494,7 +489,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry naming Philodendron erubescens. Its 'Philodendron Pertusum' entry (toxic to dogs, cats and horses) and its 'Variegated Philodendron' entry (dogs and cats) are filed under the genus (Philodendron spp), so they are genus matches. The ASPCA's 'Red Emerald' and 'Red Princess' entries, whose names NC State and the RHS use for cultivars of this species, are filed under Philodendron bipennifolium, a different species, and report dogs and cats as toxic. NC State's name 'red-leaf philodendron' is not an ASPCA entry name.",
+      "description": "The ASPCA has no entry naming Philodendron erubescens. Its 'Philodendron Pertusum' entry (toxic to dogs, cats and horses) and its 'Variegated Philodendron' entry (dogs and cats) are filed under the genus (Philodendron spp), so they are genus matches. The ASPCA's 'Red Emerald' and 'Red Princess' entries, whose name 'Red Emerald' is also a cultivar of this species in NC State's list (NC State's list has no 'Red Princess'; it has 'Pink Princess' and 'White Princess', which could be confused with it, and the RHS page names no cultivar), are filed under Philodendron bipennifolium, a different species, and report dogs and cats as toxic. NC State's name 'red-leaf philodendron' is not an ASPCA entry name.",
       "sources": [
         "aspca-pertusum",
         "aspca-variegated",
@@ -539,6 +534,15 @@
         "rhs-eru"
       ],
       "resolution": "The app says a well-drained, organic-rich mix and mentions the RHS's peat-free advice."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -559,13 +563,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-overwatered",
-      "publisher": "University of Maryland Extension",
-      "title": "Overwatered Indoor Plants",
-      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
       "accessed": "2026-12-04"
     },
     {
@@ -601,13 +598,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-fertilizer",
-      "publisher": "University of Maryland Extension",
-      "title": "Fertilizer for Indoor Plants",
-      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

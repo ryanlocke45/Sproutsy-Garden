@@ -220,3 +220,101 @@ No per-record findings. The RHS page for this species does not say "Generally di
   with the spread recorded as a conflict in roseopicta, zebrina, orbifolia and insignis. Maranta uses 16 (MBG 60 °F)
   and says why.
 - Copycheck at 10 and 7 words: nothing copied.
+
+## Fix round 1
+
+Applied after the checker's report, by the researcher. Only batch-04/ was changed; no commits. After the fixes:
+`python3 -I tools/validate.py batch-04/*.json` reports `10/10 records valid`; `python3 -I tools/copycheck.py batch-04/*.json`
+reports `0 copied run(s) of 10+ words`; `python3 -I tools/copycheck.py --n 7 batch-04/*.json` reports
+`0 copied run(s) of 7+ words`. REPORT.md was updated and its claim counts recomputed from the JSON.
+
+Recurring findings
+
+- **R1: fixed.** `signs_of_underwatering` is now `single-source` (NC State) in insignis, makoyana, orbifolia, roseopicta,
+  zebrina and maranta, with the UMD and MBG clauses removed. The same shape in other fields was removed too: every
+  `confirmed` claim that joined a species-page fact to a different UMD fact (the six `signs_of_overwatering` claims,
+  orbifolia's brown-leaf cause, monstera's `check_before_watering` and low-light action, bipinnatifidum's container
+  claim and salt-flush action, erubescens' leaf-spot signs, cause and action) now keeps one fact and one publisher. A script
+  found no `confirmed` claim left with fewer than two non-UMD publishers.
+- **R2: fixed.** `seasonal_care` and `fertilising` were split or narrowed: roseopicta, zebrina, makoyana, maranta,
+  insignis and orbifolia state only what two publishers both say; bipinnatifidum fertilising and erubescens
+  fertilising and seasonal_care are `single-source` (RHS); monstera seasonal_care is `single-source` (RHS). The winter
+  fertiliser cut-back (MBG only, maranta) is no longer recorded.
+- **R3: fixed.** The RHS line "Generally disease-free" is a conflict in the nine records whose RHS page says it
+  (`health.diseases[0].likely_causes`, now `conflicting`, with the RHS added as a source). gloriosum is exempt.
+- **R4: fixed.** A conflict whose field resolves to a `confirmed` claim now turns that claim `conflicting` (soil in
+  insignis, erubescens and monstera; propagation in orbifolia and maranta; temperature summaries; size claims).
+- **R5: fixed.** orbifolia and roseopicta (NC State: non-toxic for cats and dogs) and makoyana and zebrina (cats, dogs and
+  horses) carry a `single-source` (NC State) claim in `safety.toxic_principles`, saying it is not an ASPCA finding. The
+  ASPCA values stay `not-stated`.
+- **R6: fixed.** `check_before_watering` in the six Marantaceae records says UMD's test has exceptions and that the plant's
+  own sources ask for an evenly moist mix.
+- **R7: fixed.** erubescens 'Prince of Orange' and 'Tangerine' were reworded.
+- **R8: fixed (already so worded).** The three bipinnatifidum claims that rest on NC State's Philodendron genus page already
+  say "genus page" in their text; the confidence reason says so as well. No change was needed beyond keeping them
+  `single-source`.
+
+goeppertia-insignis
+
+- **IN1: fixed.** `safety.aspca.listed_as` and `sources` now list all six entries; the four filed under Calathea insignis
+  with other plants' common names are marked as not counted for the match.
+- **IN2: fixed.** "It is sold mostly as Calathea lancifolia" was deleted. No fetched page says it.
+
+goeppertia-makoyana
+
+- **MA1: fixed.** New `growing_conditions.temperature` conflict (NC State 18 C against the RHS H1A, above 15 C); the summary
+  is `conflicting`; `minimum_c` stays 18.
+- **MA2: fixed** (R5 and R3 above). Also: the pruning "conflict" was not a disagreement, so it was removed and pruning
+  is the RHS's single-source statement.
+
+goeppertia-orbifolia
+
+- **OR1: fixed.** The trade-listings clause was deleted.
+
+goeppertia-roseopicta
+
+- **RO1: fixed.** New light conflict and `conflicting` claim (NC State's attribute list allows 2 to 6 hours of direct sun;
+  MBG tolerates some early-morning or diffused sun).
+- **RO2: fixed.** Pruning now says "The RHS says no pruning is required" (`single-source`, RHS). NC State's dust-wiping
+  remark is no longer recorded, since it is not a pruning fact.
+- **RO3: fixed** (R1 to R5).
+
+goeppertia-zebrina
+
+- **ZE1: fixed.** New light conflict, claim `conflicting`, as RO1.
+- **ZE2: fixed.** Repotting is `single-source` (NC State, every 2 years); the unsupported UMD "one size larger" sentence was
+  removed.
+
+maranta-leuconeura
+
+- **MR1: fixed.** I re-read NC State's attribute list: "Country Or Region Of Origin: Brazil" and "Distribution: Columbia and
+  parts of Mexico". The native-range claim is now `confirmed` (Kew, MBG, NC State origin field) and says the distribution
+  field matches Kew's introduced range; the false conflict was deleted, and the confidence reason and report were
+  corrected. The real propagation inconsistency (NC State's attribute list: root cuttings, against its text: division)
+  stays a conflict.
+
+monstera-adansonii
+
+- **MO1: fixed.** `listed_as` now includes the Philodendron Pertusum entry that the record cites, marked as a genus entry used
+  only in a conflict.
+
+philodendron-bipinnatifidum
+
+- **BI1: fixed.** `minimum_c` is 18 (NC State's genus page, 65 to 85 F, labelled as genus advice); the species pages' 16 C is
+  recorded in the temperature conflict, and the genus page is cited on the summary.
+- **BI2: fixed, with one point of disagreement.** I re-read the RHS page: its "Synonyms" line reads "Philodendron selloum", so
+  the species match through that synonym stands. The conflicts, `listed_as` and confidence reason now say plainly that the
+  synonym is single-source (RHS only), that NC State's own synonym is P. selloanum, and that WFO and GBIF place the plant in
+  Philodendron while NC State places it in Thaumatophyllum. No WFO page for "selloum" is cited, since none was fetched. I did
+  not lower the match to `related-species`: the checker's own fix allowed either, and the toxic values carry over regardless.
+- **BI3: fixed** (R4, R8).
+
+philodendron-erubescens
+
+- **ER1: fixed.** I re-read both pages: NC State lists 'Red Emerald' but no 'Red Princess' (it has 'Pink Princess' and
+  'White Princess'), and the RHS page names no cultivar. The conflict now says so.
+- **ER2: fixed** (R7).
+
+philodendron-gloriosum
+
+- No findings; unchanged apart from the shared `fixes` (minimum_c unchanged).

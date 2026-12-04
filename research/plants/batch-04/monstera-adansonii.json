@@ -220,11 +220,10 @@
         ]
       },
       "check_before_watering": {
-        "text": "Penn State's Monstera page (mainly about M. deliciosa) says to water thoroughly and wait until the upper inch or two (2.5 to 5 cm) of mix has dried out. UMD's general method for houseplants is to test about 2 inches (5 cm) down with a finger, or to lift the pot and feel its weight, rather than follow a schedule.",
-        "basis": "confirmed",
+        "text": "Penn State's Monstera page (mainly about M. deliciosa) says to water thoroughly and wait until the upper inch or two (2.5 to 5 cm) of mix has dried out.",
+        "basis": "single-source",
         "sources": [
-          "psu-mons",
-          "umd-watering"
+          "psu-mons"
         ]
       },
       "seasonal_adjustment": {
@@ -327,11 +326,10 @@
       }
     ],
     "seasonal_care": {
-      "text": "Water sparingly in winter (RHS). UMD's general advice is not to fertilise houseplants in winter.",
-      "basis": "confirmed",
+      "text": "Water sparingly in winter (RHS).",
+      "basis": "single-source",
       "sources": [
-        "rhs-mons",
-        "umd-fertilizer"
+        "rhs-mons"
       ]
     }
   },
@@ -412,11 +410,12 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and Penn State both link overwatering to root rot in this plant or genus.",
-          "basis": "confirmed",
+          "text": "NC State and Penn State both link overwatering to root rot in this plant or genus. The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
             "ncsu-mons",
-            "psu-mons"
+            "psu-mons",
+            "rhs-mons"
           ]
         },
         "action": {
@@ -487,11 +486,10 @@
           ]
         },
         "action": {
-          "text": "UMD says to put the plant nearer a bright window or supplement it with a lamp. Penn State's Monstera page says the plant becomes leggy in lower light.",
-          "basis": "confirmed",
+          "text": "UMD says to put the plant nearer a bright window or supplement it with a lamp.",
+          "basis": "single-source",
           "sources": [
-            "umd-low-light",
-            "psu-mons"
+            "umd-low-light"
           ]
         }
       }
@@ -512,7 +510,8 @@
       "listed_as": [
         "Ceriman (listed as Monstera deliciosa, a different species)",
         "Cutleaf Philodendron (same)",
-        "Swiss Cheese Plant (same)"
+        "Swiss Cheese Plant (same)",
+        "Philodendron Pertusum (filed under Philodendron spp, a genus; cited only in a conflict, not used for the match)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -617,6 +616,15 @@
         "umd-fertilizer"
       ],
       "resolution": "Two of three say no winter feeding, so the app shows growing-season feeding and names Penn State's winter feeding as the outlier; flagged for review."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-mons",
+        "rhs-mons"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {

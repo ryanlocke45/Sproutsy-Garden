@@ -171,8 +171,8 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright, indirect light or partial shade, out of direct sun. NC State and the RHS say bright indirect or filtered light, and Missouri Botanical Garden says bright shade, avoiding afternoon sun but tolerating some early morning or diffused sun. Too little light fades the colour and direct sun scorches (NC State).",
-      "basis": "confirmed",
+      "text": "Bright, indirect light or partial shade, out of strong direct sun. NC State and the RHS say bright indirect or filtered light, but NC State's attribute list gives partial shade with 2 to 6 hours of direct sun; Missouri Botanical Garden says bright shade, avoiding afternoon sun but tolerating some early-morning or diffused sun. Too little light fades the colour and direct sun scorches (NC State).",
+      "basis": "conflicting",
       "sources": [
         "ncsu-zeb",
         "mbg-zeb",
@@ -241,7 +241,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule. UMD says this works for most plants but has exceptions; this plant's own sources ask for an evenly moist mix, so treat the test as a guide and not as a rule.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -256,20 +256,17 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State says overwatering can cause root rot. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
-        "basis": "confirmed",
+        "text": "NC State says overwatering can cause root rot.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-zeb",
-          "umd-overwatered"
+          "ncsu-zeb"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State says leaves curl from too little water or low humidity, and Missouri Botanical Garden says they roll or brown in low humidity. UMD's general signs for dry houseplants include wilting, curling, browning and leaf drop.",
-        "basis": "confirmed",
+        "text": "NC State says leaves curl from too little water or low humidity.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-zeb",
-          "mbg-zeb",
-          "umd-drought"
+          "ncsu-zeb"
         ]
       }
     },
@@ -289,11 +286,10 @@
       ]
     },
     "repotting": {
-      "text": "NC State says to repot every 2 years. UMD's general advice is to move to a pot one size larger when roots fill the container.",
-      "basis": "confirmed",
+      "text": "NC State says to repot every 2 years.",
+      "basis": "single-source",
       "sources": [
-        "ncsu-zeb",
-        "umd-repotting"
+        "ncsu-zeb"
       ]
     },
     "propagation": [
@@ -310,10 +306,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "Reduce watering in winter (Missouri Botanical Garden, RHS), fertilise only while growing (NC State, RHS), and bring a summer outdoor plant in before nights fall below 60 °F (NC State).",
+      "text": "Reduce watering in winter (Missouri Botanical Garden and the RHS).",
       "basis": "confirmed",
       "sources": [
-        "ncsu-zeb",
         "mbg-zeb",
         "rhs-zeb"
       ]
@@ -389,10 +384,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State).",
-          "basis": "single-source",
+          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu-zeb"
+            "ncsu-zeb",
+            "rhs-zeb"
           ]
         },
         "action": {
@@ -508,9 +504,11 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
-      "basis": "unknown",
-      "sources": []
+      "text": "NC State tags the plant as non-toxic for cats, dogs and horses, and names no toxic principle. This is not an ASPCA finding: the ASPCA has no entry for this species.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-zeb"
+      ]
     },
     "clinical_signs": {
       "text": "No page used here lists clinical signs for this plant.",
@@ -558,6 +556,16 @@
       "resolution": "The app describes dark green velvety leaves with pale stripes along the veins, noting that the RHS words the contrast the other way."
     },
     {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright indirect light or partial shade, yet its attribute list allows 2 to 6 hours of direct sun. Missouri Botanical Garden tolerates some early-morning or diffused sun. The RHS says bright indirect or filtered light.",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ],
+      "resolution": "The app advises bright, indirect light and no hot direct sun, noting that a little early-morning sun is tolerated according to Missouri Botanical Garden."
+    },
+    {
       "field": "growing_conditions.temperature",
       "description": "NC State and Missouri Botanical Garden say 65 to 75 °F (about 18 to 24 °C); NC State's lower limit for bringing plants outdoors is 60 °F (about 16 °C); the RHS says no lower than 16 °C.",
       "sources": [
@@ -566,11 +574,20 @@
         "rhs-zeb"
       ],
       "resolution": "minimum_c uses 18 °C, the highest minimum any source gives (the lower end of the 65 to 75 °F range); the lowest figure is 16 °C."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-zeb",
+        "rhs-zeb"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF (Calathea zebrina is a WFO synonym). NC State, Missouri Botanical Garden (under Calathea zebrina) and the RHS each cover the plant and mostly agree. The ASPCA has only the genus entry 'Calathea spp.' (non-toxic), so pet findings are 'not-stated' with a genus match, and the name 'zebra plant' collides with the ASPCA's Aphelandra and Cryptanthus entries. Toxic principles, clinical signs and human toxicity have no source. Leaf colour wording differs between publishers, and minimum_c (18 °C) is the lower end of a recommended range."
+    "reason": "The name is verified in WFO and GBIF (Calathea zebrina is a WFO synonym). NC State, Missouri Botanical Garden (under Calathea zebrina) and the RHS each cover the plant and mostly agree. The ASPCA has only the genus entry 'Calathea spp.' (non-toxic), so pet findings are 'not-stated' with a genus match, and the name 'zebra plant' collides with the ASPCA's Aphelandra and Cryptanthus entries. Toxic principles, clinical signs and human toxicity have no source. Leaf colour wording differs between publishers, and minimum_c (18 °C) is the lower end of a recommended range. Light advice differs slightly between NC State's text and attribute list, and Missouri Botanical Garden."
   },
   "schema_version": "1.0",
   "last_verified": "2026-12-04",
@@ -586,20 +603,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-overwatered",
-      "publisher": "University of Maryland Extension",
-      "title": "Overwatered Indoor Plants",
-      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-drought",
-      "publisher": "University of Maryland Extension",
-      "title": "Drought Stress to Indoor Plants",
-      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {
@@ -621,13 +624,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Whiteflies on Indoor Plants",
       "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-repotting",
-      "publisher": "University of Maryland Extension",
-      "title": "Potting and Repotting Indoor Plants",
-      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

@@ -106,7 +106,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "An evergreen, clump-forming perennial of the prayer-plant family grown for long, wavy, pale green leaves marked with dark blotches like rattlesnake skin, and purple beneath. It is sold mostly as Calathea lancifolia.",
+      "text": "An evergreen, clump-forming perennial of the prayer-plant family grown for long, wavy, pale green leaves marked with dark blotches like rattlesnake skin, and purple beneath.",
       "basis": "confirmed",
       "sources": [
         "ncsu-ins",
@@ -305,7 +305,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule. UMD says this works for most plants but has exceptions; this plant's own sources ask for an evenly moist mix, so treat the test as a guide and not as a rule.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -321,24 +321,22 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State says overwatering can lead to root rot, wetting the leaves can cause fungal leaf spots, and yellowing can come from over- or underwatering. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
-        "basis": "confirmed",
+        "text": "NC State says overwatering can lead to root rot, wetting the leaves can cause fungal leaf spots, and yellowing can come from over- or underwatering.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-ins",
-          "umd-overwatered"
+          "ncsu-ins"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State says yellow leaves can come from underwatering as well as overwatering, and that leaf edges and tips brown or curl in low humidity. UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
-        "basis": "confirmed",
+        "text": "NC State says yellow leaves can come from underwatering as well as overwatering, and that leaf edges and tips brown or curl in low humidity.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-ins",
-          "umd-drought"
+          "ncsu-ins"
         ]
       }
     },
     "fertilising": {
-      "text": "A balanced fertiliser once a month in the growing season (NC State, Missouri Botanical Garden and the RHS); NC State and Missouri Botanical Garden add that feeding and watering are cut back in winter.",
+      "text": "A balanced fertiliser once a month in the growing season (NC State, Missouri Botanical Garden and the RHS).",
       "basis": "confirmed",
       "sources": [
         "ncsu-ins",
@@ -375,7 +373,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "Reduce watering and feeding in winter, when growth slows (NC State and Missouri Botanical Garden); humidity is hardest to maintain then.",
+      "text": "Reduce watering and feeding in winter, when growth slows (NC State and Missouri Botanical Garden).",
       "basis": "confirmed",
       "sources": [
         "ncsu-ins",
@@ -453,10 +451,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State).",
-          "basis": "single-source",
+          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu-ins"
+            "ncsu-ins",
+            "rhs-ins"
           ]
         },
         "action": {
@@ -562,15 +561,23 @@
       "listed": true,
       "match": "species",
       "listed_as": [
-        "Calathea Lancifolia 2 (listed as Maranta insignis, a synonym)",
-        "Calathea Lancifolia 3 (listed as Calathea insignis, a synonym)"
+        "Calathea Lancifolia 2 (filed under Maranta insignis, a synonym)",
+        "Calathea Lancifolia 3 (filed under Calathea insignis, a synonym)",
+        "Caeroba (filed under Calathea insignis; an ambiguous name, not counted for the match)",
+        "Maranta (same)",
+        "Prayer Plant (same)",
+        "Red Veined Prayer (same)"
       ],
       "dogs": "non-toxic",
       "cats": "non-toxic",
       "horses": "non-toxic",
       "sources": [
         "aspca-lan2",
-        "aspca-lan3"
+        "aspca-lan3",
+        "aspca-caeroba",
+        "aspca-maranta",
+        "aspca-prayer",
+        "aspca-redveined"
       ]
     },
     "toxic_principles": {
@@ -606,7 +613,7 @@
         "aspca-redveined",
         "wfo-calins"
       ],
-      "resolution": "The species match rests only on the two Lancifolia entries, whose names clearly refer to this plant. The other four are not counted as this plant's entries. The app must not read 'prayer plant', 'peacock plant', 'zebra plant' or 'maranta' as meaning this plant; look up pet safety by scientific name only."
+      "resolution": "The species match rests only on the two Lancifolia entries, whose names clearly refer to this plant. The other four are listed in listed_as for completeness and give the same non-toxic result, but they are not counted as this plant's entries. The app must not read 'prayer plant', 'peacock plant', 'zebra plant' or 'maranta' as meaning this plant; look up pet safety by scientific name only."
     },
     {
       "field": "taxonomy.synonyms",
@@ -657,6 +664,15 @@
         "mbg-lan"
       ],
       "resolution": "The name is recorded because NC State gives it; search by common name must not decide pet safety."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-ins",
+        "rhs-ins"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -677,20 +693,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-overwatered",
-      "publisher": "University of Maryland Extension",
-      "title": "Overwatered Indoor Plants",
-      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-drought",
-      "publisher": "University of Maryland Extension",
-      "title": "Drought Stress to Indoor Plants",
-      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

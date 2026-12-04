@@ -185,16 +185,17 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and Missouri Botanical Garden both say to bring a container plant indoors once temperatures fall below 60 °F (16 °C). Missouri Botanical Garden adds that indoor plants like daytime temperatures above 70 °F (21 °C) in summer and above 60 °F (16 °C) in winter. The RHS rates it H2 (about 1 to 5 °C), a much lower figure.",
+        "text": "NC State and Missouri Botanical Garden both say to bring a container plant indoors once temperatures fall below 60 °F (16 °C). Missouri Botanical Garden adds that indoor plants like daytime temperatures above 70 °F (21 °C) in summer and above 60 °F (16 °C) in winter. NC State's page on the genus gives 65 to 85 °F (18 to 29 °C) as the ideal range for philodendrons in general. The RHS rates this species H2 (about 1 to 5 °C), a much lower figure.",
         "basis": "conflicting",
         "sources": [
           "ncsu-bip",
           "mbg-bip",
-          "rhs-bip"
+          "rhs-bip",
+          "ncsu-phil"
         ]
       },
       "ideal_c": null,
-      "minimum_c": 16,
+      "minimum_c": 18,
       "hardiness": {
         "text": "The RHS rates it H2, meaning it copes with low temperatures but not with being frozen.",
         "basis": "single-source",
@@ -221,11 +222,10 @@
       ]
     },
     "container_and_drainage": {
-      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water. NC State adds that the plant dislikes salt build-up, so flush the soil regularly.",
-      "basis": "confirmed",
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
       "sources": [
-        "umd-watering",
-        "ncsu-bip"
+        "umd-watering"
       ]
     }
   },
@@ -274,11 +274,10 @@
       }
     },
     "fertilising": {
-      "text": "The RHS says to apply a balanced liquid fertiliser monthly while the plant is growing. UMD's general advice for houseplants is to feed only from March to September and not in winter.",
-      "basis": "confirmed",
+      "text": "The RHS says to apply a balanced liquid fertiliser monthly while the plant is growing.",
+      "basis": "single-source",
       "sources": [
-        "rhs-bip",
-        "umd-fertilizer"
+        "rhs-bip"
       ]
     },
     "pruning": {
@@ -407,11 +406,12 @@
           ]
         },
         "likely_causes": {
-          "text": "Overly damp or overly moist soil (NC State and Missouri Botanical Garden).",
-          "basis": "confirmed",
+          "text": "Overly damp or overly moist soil (NC State and Missouri Botanical Garden). The RHS, however, lists the plant as generally disease-free.",
+          "basis": "conflicting",
           "sources": [
             "ncsu-bip",
-            "mbg-bip"
+            "mbg-bip",
+            "rhs-bip"
           ]
         },
         "action": {
@@ -507,11 +507,10 @@
           ]
         },
         "action": {
-          "text": "NC State suggests flushing the soil regularly, letting rain fall on it, or watering with distilled water; UMD's general advice is to leach the pot with plenty of clear water every four to six months.",
-          "basis": "confirmed",
+          "text": "NC State suggests flushing the soil regularly, letting rain fall on it, or watering with distilled water.",
+          "basis": "single-source",
           "sources": [
-            "ncsu-bip",
-            "umd-watering"
+            "ncsu-bip"
           ]
         }
       }
@@ -531,7 +530,7 @@
       "listed": true,
       "match": "species",
       "listed_as": [
-        "Lacy Tree Philodendron (listed as Philodendron selloum, a synonym)",
+        "Lacy Tree Philodendron (filed under Philodendron selloum, a synonym given only by the RHS)",
         "Tree Philodendron (same)"
       ],
       "dogs": "toxic",
@@ -571,7 +570,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for the name Philodendron bipinnatifidum. Its 'Lacy Tree Philodendron' and 'Tree Philodendron' entries are filed under Philodendron selloum, which the RHS lists as a synonym, so they count as species matches. Its 'Horsehead Philodendron' entry names Lacy Tree Philodendron and Selloum as extra common names but is filed under Philodendron bipennifolium, a different species. NC State's common names 'Heartleaf Philodendron' and 'Panda Plant' are also ASPCA names for other plants (P. hederaceum and P. bipennifolium). All of these entries report toxic results.",
+      "description": "The ASPCA has no entry for the name Philodendron bipinnatifidum. Its 'Lacy Tree Philodendron' and 'Tree Philodendron' entries are filed under Philodendron selloum, which the RHS lists as a synonym, so they count as species matches. Its 'Horsehead Philodendron' entry names Lacy Tree Philodendron and Selloum as extra common names but is filed under Philodendron bipennifolium, a different species. NC State's common names 'Heartleaf Philodendron' and 'Panda Plant' are also ASPCA names for other plants (P. hederaceum and P. bipennifolium). All of these entries report toxic results. The synonym link rests on the RHS alone (single-source): NC State gives Philodendron selloanum, not selloum, and WFO's matching service for the name 'Philodendron selloum' was not fetched, so no WFO page is cited for it.",
       "sources": [
         "aspca-lacy",
         "aspca-treephil",
@@ -583,7 +582,7 @@
     },
     {
       "field": "taxonomy.synonyms",
-      "description": "WFO and GBIF both accept Philodendron bipinnatifidum, and WFO also returns a second candidate with a different author string (Schott ex Kunth). NC State lists Thaumatophyllum bipinnatifidum and Philodendron selloanum as previous names, and its genus page lists Thaumatophyllum and Meconostigma as former names of Philodendron. The RHS lists Philodendron selloum as a synonym. The catalogue notes the plant may be Thaumatophyllum bipinnatifidum.",
+      "description": "WFO and GBIF both accept Philodendron bipinnatifidum, and WFO also returns a second candidate with a different author string (Schott ex Kunth). NC State lists Thaumatophyllum bipinnatifidum and Philodendron selloanum as previous names, and its genus page lists Thaumatophyllum and Meconostigma as former names of Philodendron. The RHS lists Philodendron selloum as a synonym. The catalogue notes the plant may be Thaumatophyllum bipinnatifidum. In short, WFO and GBIF place the plant in Philodendron, while NC State treats it as Thaumatophyllum bipinnatifidum.",
       "sources": [
         "wfo-bip",
         "gbif-bip",
@@ -634,13 +633,14 @@
     },
     {
       "field": "growing_conditions.temperature",
-      "description": "NC State and Missouri Botanical Garden: bring it indoors below 60 °F (16 °C), with 60 °F also given as the winter indoor floor. The RHS rates it H2 (1 to 5 °C).",
+      "description": "NC State and Missouri Botanical Garden: bring it indoors below 60 °F (16 °C), with 60 °F also given as the winter indoor floor. NC State's genus page gives 65 to 85 °F (18 to 29 °C) as the ideal range for philodendrons generally. The RHS rates this species H2 (1 to 5 °C).",
       "sources": [
         "ncsu-bip",
         "mbg-bip",
-        "rhs-bip"
+        "rhs-bip",
+        "ncsu-phil"
       ],
-      "resolution": "minimum_c uses the highest figure, 16 °C (safety first); the RHS band is shown as the outdoor hardiness rating."
+      "resolution": "minimum_c uses the highest figure any cited page gives, 18 °C (65 °F, from NC State's genus page, so genus advice and not specific to this species); the species pages give 16 °C. The RHS band is shown as the outdoor hardiness rating."
     },
     {
       "field": "growing_conditions.humidity",
@@ -659,11 +659,20 @@
         "aspca-treephil"
       ],
       "resolution": "No difference is described by any source; the two are separate records and must not be merged."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu-bip",
+        "rhs-bip"
+      ],
+      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF (WFO returns a second candidate with another author string, and NC State records Thaumatophyllum bipinnatifidum as a previous name; a botanist should confirm). NC State, Missouri Botanical Garden and the RHS all cover the species, and the ASPCA has species-level entries under the synonym Philodendron selloum, so pet safety rests on the ASPCA with the synonym link supplied by the RHS. Size, native range, light, temperature and humidity conflict between sources. Kew's checklist has no distribution rows. Propagation, pruning and repotting rely on NC State's genus page. There is no Penn State, UF or UMD page for the species; UMD's general houseplant pages cover checks, pests and disease. minimum_c (16 °C) is the highest figure any page gives."
+    "reason": "The name is verified in WFO and GBIF (WFO returns a second candidate with another author string, and NC State records Thaumatophyllum bipinnatifidum as a previous name; a botanist should confirm). NC State, Missouri Botanical Garden and the RHS all cover the species, and the ASPCA has species-level entries under the synonym Philodendron selloum, so pet safety rests on the ASPCA with the synonym link supplied by the RHS. Size, native range, light, temperature and humidity conflict between sources. Kew's checklist has no distribution rows. Propagation, pruning and repotting rely on NC State's genus page. There is no Penn State, UF or UMD page for the species; UMD's general houseplant pages cover checks, pests and disease. minimum_c (18 °C) is the highest figure any page gives, and comes from NC State's genus page. The species match to the ASPCA's Philodendron selloum entries depends on a synonym given only by the RHS."
   },
   "schema_version": "1.0",
   "last_verified": "2026-12-04",
@@ -714,13 +723,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-fertilizer",
-      "publisher": "University of Maryland Extension",
-      "title": "Fertilizer for Indoor Plants",
-      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
       "accessed": "2026-12-04"
     },
     {
