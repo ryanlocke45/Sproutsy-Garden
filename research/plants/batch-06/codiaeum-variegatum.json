@@ -272,25 +272,33 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and MBG say to bring plants indoors when night temperatures near 50 F (10 C) and give USDA zones 11 to 12; UF says frost or freezing damages it; the RHS rates it H1B (minimum about 10 to 15 C). No source gives an ideal range.",
+        "text": "NC State and MBG say to bring plants indoors when night temperatures near 50 F (10 C); UF says frost or freezing damages it. No source gives an ideal range.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
-          "uf",
-          "rhs-pictum"
+          "uf"
         ]
       },
       "ideal_c": null,
       "minimum_c": 10,
-      "hardiness": {
-        "text": "USDA zones 11 to 12 (NC State, MBG).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      }
+      "hardiness": [
+        {
+          "text": "USDA zones 11 to 12 (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: a minimum of about 10 to 15 C, growable outdoors in summer in the UK.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-pictum"
+          ]
+        }
+      ]
     },
     "humidity": {
       "text": "MBG, UF and the RHS say it likes high or warm, humid conditions (MBG suggests a wet pebble tray), but NC State says low to medium relative humidity, while also suggesting a wet pebble bed.",

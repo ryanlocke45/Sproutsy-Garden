@@ -135,14 +135,23 @@
         "rhs"
       ]
     },
-    "growth_habit": {
-      "text": "NC State and the RHS describe an upright, bushy shrub or small tree.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    },
+    "growth_habit": [
+      {
+        "text": "NC State and the RHS describe an upright, bushy shrub or small tree.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says young plants cling to other trees as epiphytes, becoming ground-rooted with age, and that growth is rapid.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "leaves": {
       "text": "Palmately compound leaves of glossy, leathery, oblong to elliptic leaflets that radiate from the leafstalk. The count of leaflets is given as 5 to 18 (NC State), 7 to 16 (MBG) and 5 or more (RHS), and leaflets reach about 30 cm (12 in) long (MBG, RHS); NC State says 6 to 12 in on outdoor plants and 4 to 6 in indoors. The RHS says young plants have fewer, smaller leaflets.",
       "basis": "confirmed",
@@ -152,14 +161,23 @@
         "rhs"
       ]
     },
-    "stems_and_roots": {
-      "text": "NC State and MBG both say wild plants are tree-sized.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "NC State and MBG both say wild plants are tree-sized.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes a thin green trunk that later becomes woody and grey-brown.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "flowers": {
       "text": "Small red to pinkish-red flowers in umbels or racemes held on long stalks (to about 0.6 m, MBG) that spread like octopus tentacles, followed by small black or purplish drupes; indoor plants seldom flower or fruit (NC State, MBG).",
       "basis": "confirmed",
@@ -212,12 +230,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State says above 60 F (16 C), with a preferred range of 65 to 90 F (18 to 32 C), and to avoid cold drafts and heating vents. MBG gives USDA zones 10 to 12 and the RHS rates it H1B.",
+        "text": "NC State says above 60 F (16 C), with a preferred range of 65 to 90 F (18 to 32 C), and to avoid cold drafts and heating vents.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       },
       "ideal_c": [
@@ -225,14 +242,23 @@
         32
       ],
       "minimum_c": 18,
-      "hardiness": {
-        "text": "USDA zones 10 to 12 (NC State, MBG).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      }
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 12 (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: a minimum of 10 to 15 C, growable outdoors in summer in the UK.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
     },
     "humidity": {
       "text": "High humidity: NC State says it likes it, and MBG says it does well in warm, humidified spots.",
@@ -260,14 +286,23 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Water regularly but moderately while the plant is growing (MBG; NC State says regularly).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Water regularly but moderately while the plant is growing (MBG; NC State says regularly).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says to use rainwater or filtered water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
         "basis": "single-source",
@@ -302,14 +337,30 @@
       "basis": "unknown",
       "sources": []
     },
-    "pruning": {
-      "text": "NC State and MBG say pruning can keep its size in check.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "pruning": [
+      {
+        "text": "NC State and MBG say pruning can keep its size in check.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it can be cut back in winter.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required, so pruning is optional.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "repotting": {
       "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
       "basis": "single-source",
@@ -360,14 +411,30 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "NC State and MBG say it can stand outdoors in a sheltered place in summer.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "NC State and MBG say it can stand outdoors in a sheltered place in summer.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it must come back indoors for winter and be kept from cold drafts and heating vents.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says to reduce watering from autumn to late winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [

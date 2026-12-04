@@ -130,15 +130,24 @@
         "mbg"
       ]
     },
-    "leaves": {
-      "text": "Narrow, glossy, dark green leaves arranged in spirals or whorls.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "leaves": [
+      {
+        "text": "Narrow, glossy, dark green leaves arranged in spirals or whorls.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG gives the leaves as narrow lance-shaped to elliptic, about 4 to 6 in (10 to 15 cm) long, with parallel veins.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "stems_and_roots": {
       "text": "NC State describes a slim trunk with smooth grey bark that roughens as the plant ages.",
       "basis": "single-source",
@@ -188,12 +197,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State recommends room temperatures of 65 to 75 F (18 to 24 C) and says to avoid cold drafts and sudden changes. MBG says not below 65 F (18 C) and that the plant is sensitive to cold and likes steady year-round temperatures. The RHS hardiness band is H1B (10 to 15 C).",
+        "text": "NC State recommends room temperatures of 65 to 75 F (18 to 24 C) and says to avoid cold drafts and sudden changes. MBG says not below 65 F (18 C) and that the plant is sensitive to cold and likes steady year-round temperatures.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       },
       "ideal_c": [
@@ -201,23 +209,48 @@
         24
       ],
       "minimum_c": 18,
-      "hardiness": {
-        "text": "USDA zones 11 to 12 (NC State, MBG).",
+      "hardiness": [
+        {
+          "text": "USDA zones 11 to 12 (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B (10 to 15 C): a plant that can be put outside in summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "High humidity (NC State, MBG); both suggest setting the pot on a tray of wet pebbles.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg"
         ]
+      },
+      {
+        "text": "NC State also suggests a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG also suggests regular misting.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
       }
-    },
-    "humidity": {
-      "text": "High humidity (NC State, MBG); both suggest setting the pot on a tray of wet pebbles.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    ],
     "soil": {
       "text": "A well-drained, moist mix. NC State suggests adding perlite or sand for drainage; MBG recommends a loamy, peaty mix; the RHS recommends a peat-free, loam-based compost.",
       "basis": "conflicting",
@@ -330,13 +363,22 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "The RHS says water sparingly in winter and pot on in spring.",
-      "basis": "single-source",
-      "sources": [
-        "rhs"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "The RHS says water sparingly in winter and pot on in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says to keep the plant out of drafts and at a steady temperature all year, never below 65 F (18 C).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [
@@ -606,21 +648,6 @@
           "basis": "single-source",
           "sources": [
             "rhs"
-          ]
-        }
-      },
-      {
-        "name": "Cold or drafty position",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "action": {
-          "text": "MBG says to keep the plant out of drafts and at a steady temperature all year, never below 65 F (18 C).",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
           ]
         }
       }

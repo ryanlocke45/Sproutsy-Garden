@@ -126,14 +126,23 @@
         "rhs"
       ]
     },
-    "stems_and_roots": {
-      "text": "Rhizomatous (MBG, RHS).",
-      "basis": "confirmed",
-      "sources": [
-        "mbg",
-        "rhs"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "Rhizomatous (MBG, RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says the roots are shallow, so tall leaves can make a pot top-heavy.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "flowers": {
       "text": "Fragrant, tubular, white (NC State, MBG) to pinkish (NC State, RHS) flowers on an upright spike, which appear only occasionally or rarely on indoor plants (all three sources); NC State adds that fleshy red berries follow.",
       "basis": "confirmed",
@@ -188,12 +197,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State says to bring it indoors below 55 F (13 C). MBG gives USDA zones 10 to 11 and says it likes warm spots, and the RHS rates it H1B. No species page gives an ideal range. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "NC State says to bring it indoors below 55 F (13 C). MBG says it likes warm spots. No species page gives an ideal range. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
-          "rhs",
           "umd-temp"
         ]
       },
@@ -202,13 +210,22 @@
         27
       ],
       "minimum_c": 16,
-      "hardiness": {
-        "text": "USDA zones 10 to 11 (MBG).",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 11 (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: a minimum of 10 to 15 C, growable outdoors in summer in the UK, and it adds a frost-free, sheltered spot outdoors.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
     },
     "humidity": {
       "text": "No source gives a humidity target; NC State lists humidity among the challenges the plant tolerates.",
@@ -326,14 +343,30 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to bring it indoors below 55 F (13 C).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says to cut watering sharply from autumn to winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [

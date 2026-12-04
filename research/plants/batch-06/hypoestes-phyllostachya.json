@@ -174,14 +174,23 @@
         "rhs"
       ]
     },
-    "growth_habit": {
-      "text": "Dense, mounding to spreading growth; the stems are green. NC State and MBG say pinching the tips keeps it bushy.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "growth_habit": [
+      {
+        "text": "Dense, mounding to spreading growth; the stems are green. NC State and MBG say pinching the tips keeps it bushy.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it grows leggy if starved of light.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "leaves": {
       "text": "Ovate, opposite, soft leaves roughly 1 to 3 in (2.5 to 7.5 cm) long (MBG: up to 2 in), green and spotted with pink, rose, lavender, red or white.",
       "basis": "confirmed",
@@ -240,12 +249,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "No species page gives a minimum or ideal temperature. NC State and MBG give USDA zones 10 to 11 and the RHS rates it H1B (grown outdoors in summer only in the UK). UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "No species page gives a minimum or ideal temperature. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
-          "rhs",
           "umd-temp"
         ]
       },
@@ -254,22 +262,40 @@
         27
       ],
       "minimum_c": 16,
-      "hardiness": {
-        "text": "USDA zones 10 to 11 (NC State, MBG).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      }
-    },
-    "humidity": {
-      "text": "The RHS says moderate to high humidity.",
-      "basis": "single-source",
-      "sources": [
-        "rhs"
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 11 (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: it needs protection when the minimum falls below 10 to 15 C and can be grown outdoors in summer in the UK.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
       ]
     },
+    "humidity": [
+      {
+        "text": "The RHS says moderate to high humidity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: most homes are too dry, especially in winter, and grouping plants, a pebble tray or a humidifier helps all houseplants except succulents; UMD doubts that misting really raises humidity.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
     "soil": {
       "text": "Rich, well-drained mix: MBG says organically rich and medium-moist, the RHS a loam-based mix that drains well, NC State soil high in organic matter with good drainage.",
       "basis": "confirmed",
@@ -571,21 +597,6 @@
           "basis": "single-source",
           "sources": [
             "umd-low-light"
-          ]
-        }
-      },
-      {
-        "name": "Dry indoor air",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "action": {
-          "text": "UMD's general guidance for houseplants: most homes are too dry, especially in winter, and grouping plants, a pebble tray or a humidifier helps all houseplants except succulents; UMD doubts that misting really raises humidity.",
-          "basis": "single-source",
-          "sources": [
-            "umd-temp"
           ]
         }
       },

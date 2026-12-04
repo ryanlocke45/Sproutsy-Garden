@@ -86,14 +86,30 @@
     },
     {
       "name": "Variegata",
-      "description": {
-        "text": "Leaves carry a cream stripe along their length (NC State, UF).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "uf"
-        ]
-      }
+      "description": [
+        {
+          "text": "Leaves carry a cream stripe along their length (NC State, UF).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        {
+          "text": "UF says the stripe runs down the leaves and that the cultivar is becoming more popular.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        {
+          "text": "NC State describes soft-tipped, flexible, pale green leaves about 30 to 46 cm long with wide cream stripes.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ]
     }
   ],
   "identification": {
@@ -107,14 +123,30 @@
         "uf"
       ]
     },
-    "growth_habit": {
-      "text": "Upright, often with several stems: NC State calls it multi-stemmed and open, and the RHS says several trunks grow from near the ground.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    },
+    "growth_habit": [
+      {
+        "text": "Upright, often with several stems: NC State calls it multi-stemmed and open, and the RHS says several trunks grow from near the ground.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says training can shape it as either a tree or a shrub.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      {
+        "text": "NC State rates growth as rapid.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "leaves": {
       "text": "Stiff, leathery, spineless, pale green to blue-green sword-like leaves in spiral rosettes, with soft tips (NC State, MBG, UF). Lengths given: 30 to 46 cm (NC State), about 1.2 m on mature plants (MBG, UF) and up to 1 m (RHS); MBG gives up to about 7.5 cm wide.",
       "basis": "conflicting",
@@ -125,24 +157,49 @@
         "rhs"
       ]
     },
-    "stems_and_roots": {
-      "text": "A thick, woody trunk (NC State) that thickens and roughens with age (MBG).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
-    "flowers": {
-      "text": "Large, creamy-white, bell-shaped flowers in clusters on stalks about 0.6 to 0.9 m tall, in late spring or summer. Houseplants rarely flower (NC State, MBG).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs",
-        "uf"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "A thick, woody trunk (NC State) that thickens and roughens with age (MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the plant's older name referred to a trunk like an elephant's foot.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Large, creamy-white, bell-shaped flowers in clusters on stalks about 0.6 to 0.9 m tall, in late spring or summer. Houseplants rarely flower (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      },
+      {
+        "text": "UF says flowers appear once the plant is about 8 to 10 ft tall and attract hummingbirds and moths.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      {
+        "text": "NC State describes oval, fleshy brown fruit.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "mature_size_indoors": {
       "text": "No source gives a height for an indoor plant; NC State and MBG say a container plant is much smaller than one outdoors, and MBG adds that pot size affects plant size. Outdoors: 15 to 30 ft (4.6 to 9 m) tall and 15 to 25 ft wide (NC State, MBG), usually under 20 ft but up to 30 ft (UF), or 8 to 12 m tall and 4 to 8 m wide (RHS).",
       "basis": "conflicting",
@@ -179,12 +236,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and UF both say it prefers 70 to 90 F (21 to 32 C), that cold or freezing weather damages it, and that potted plants must come indoors in cold weather; NC State sets the point at below 50 F (10 C) and says to avoid cold drafts and sudden changes. The RHS rates it H2. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "NC State and UF both say it prefers 70 to 90 F (21 to 32 C), that cold or freezing weather damages it, and that potted plants must come indoors in cold weather; NC State sets the point at below 50 F (10 C) and says to avoid cold drafts and sudden changes. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
           "uf",
-          "rhs",
           "umd-temp"
         ]
       },
@@ -193,16 +249,24 @@
         32
       ],
       "minimum_c": 16,
-      "hardiness": {
-        "text": "USDA zones 10 to 12 (NC State), 9 to 10 (MBG) or 9b to 11 (UF); RHS rating H2, a minimum range of 1 to 5 C that tolerates low temperatures but not freezing.",
-        "basis": "conflicting",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "uf",
-          "rhs"
-        ]
-      }
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 12 (NC State), 9 to 10 (MBG) or 9b to 11 (UF).",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2: a minimum range of 1 to 5 C, tolerating low temperatures but not freezing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
     },
     "humidity": {
       "text": "NC State says normal indoor humidity is adequate.",
@@ -276,14 +340,23 @@
         "rhs"
       ]
     },
-    "pruning": {
-      "text": "Pruning is rarely or not normally needed (RHS, UF).",
-      "basis": "confirmed",
-      "sources": [
-        "rhs",
-        "uf"
-      ]
-    },
+    "pruning": [
+      {
+        "text": "Pruning is rarely or not normally needed (RHS, UF).",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "uf"
+        ]
+      },
+      {
+        "text": "The RHS says that in spring you can take off any damaged foliage and finished flower stems.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "repotting": {
       "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
       "basis": "single-source",
@@ -356,15 +429,31 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "Potted plants can spend summer outdoors (MBG, RHS) but must be brought in before frost or cold spells (MBG, UF).",
-      "basis": "confirmed",
-      "sources": [
-        "mbg",
-        "rhs",
-        "uf"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "Potted plants can spend summer outdoors (MBG, RHS) but must be brought in before frost or cold spells (MBG, UF).",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      },
+      {
+        "text": "NC State says to bring it indoors below 50 F (10 C).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to move it to a frost-free place over winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [

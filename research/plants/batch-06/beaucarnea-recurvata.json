@@ -125,24 +125,42 @@
         "uf"
       ]
     },
-    "stems_and_roots": {
-      "text": "A large, swollen, flask-like base (caudex) that stores water (NC State, MBG); the RHS calls it a bulbous, trunk-like stem.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
-    "flowers": {
-      "text": "Creamy white flowers in clusters, rare on houseplants.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "A large, swollen, flask-like base (caudex) that stores water (NC State, MBG); the RHS calls it a bulbous, trunk-like stem.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says that on tree-sized outdoor plants the caudex reaches about 7 ft (2.1 m) across.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Creamy white flowers in clusters, rare on houseplants.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says outdoor plants in Florida flower in spring or summer, some two or three times a year, and that spent seed clusters can be eased off by hand to tidy the plant.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
     "mature_size_indoors": {
       "text": "NC State and MBG say 6 to 8 ft (1.8 to 2.4 m) tall and 3 to 5 ft (0.9 to 1.5 m) wide as a houseplant; the RHS says a maximum of 1.5 to 2.5 m tall and 1 to 1.5 m wide, taking 20 to 50 years. Outdoors it reaches about 30 ft (NC State, MBG) or up to about 20 ft in Florida (UF).",
       "basis": "conflicting",
@@ -179,12 +197,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State says it is hardy to 50 F (10 C) and does well in heated indoor air; MBG says it likes sunny, warm, dry spots and overwinters well with furnace heat; the RHS rates it H1C. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "NC State says it is hardy to 50 F (10 C) and does well in heated indoor air; MBG says it likes sunny, warm, dry spots and overwinters well with furnace heat. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
-          "rhs",
           "umd-temp"
         ]
       },
@@ -193,16 +210,24 @@
         27
       ],
       "minimum_c": 16,
-      "hardiness": {
-        "text": "USDA zones 10a to 11b (NC State), zone 10 in MBG's text but 10 to 11 in its summary, and zones 10A to 11 (UF); RHS rating H1C, a minimum range of 5 to 10 C that can be grown outdoors in summer in the UK.",
-        "basis": "conflicting",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "uf",
-          "rhs"
-        ]
-      }
+      "hardiness": [
+        {
+          "text": "USDA zones 10a to 11b (NC State), zone 10 in MBG's text but 10 to 11 in its summary, and zones 10A to 11 (UF).",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: a minimum range of 5 to 10 C, growable outdoors in summer in the UK.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
     },
     "humidity": {
       "text": "No source gives a humidity target; NC State and MBG both say it copes well with heated indoor air.",
@@ -231,15 +256,24 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Drought-tolerant (NC State, MBG, UF). In summer water deeply (NC State) or regularly (MBG), but let the mix dry out between waterings (both).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "uf"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Drought-tolerant (NC State, MBG, UF). In summer water deeply (NC State) or regularly (MBG), but let the mix dry out between waterings (both).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
         "basis": "single-source",
@@ -312,15 +346,31 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "uf"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf"
+        ]
+      },
+      {
+        "text": "MBG says it overwinters well with furnace heat.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it prefers dry winters.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [

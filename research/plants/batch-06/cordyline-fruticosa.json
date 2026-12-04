@@ -223,14 +223,23 @@
         "mbg"
       ]
     },
-    "stems_and_roots": {
-      "text": "Stem sections sold as \"ti logs\" can be rooted (NC State, MBG).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "Stem sections sold as \"ti logs\" can be rooted (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it is rhizomatous with white roots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "flowers": {
       "text": "Fragrant white to pale lavender flowers in panicles up to about 12 in (30 cm) long, followed by red berries; potted houseplants rarely flower or fruit.",
       "basis": "confirmed",
@@ -408,14 +417,23 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "NC State and MBG say to cut back watering from late autumn or autumn to late winter.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "NC State and MBG say to cut back watering from late autumn or autumn to late winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG says the winter minimum is 65 F (18 C).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [

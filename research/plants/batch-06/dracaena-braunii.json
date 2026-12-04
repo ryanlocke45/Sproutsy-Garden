@@ -124,14 +124,23 @@
         "rhs-sanderiana"
       ]
     },
-    "leaves": {
-      "text": "Narrow, lance-shaped, bright green leaves spaced well apart along the stems (NC State, MBG).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "leaves": [
+      {
+        "text": "Narrow, lance-shaped, bright green leaves spaced well apart along the stems (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes the variegated form as having glossy leaves striped white lengthways.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-sanderiana"
+        ]
+      }
+    ],
     "stems_and_roots": {
       "text": "Slim, upright stems with clear nodes that look like bamboo canes (MBG); NC State and MBG both say the stems are trained into shapes such as spirals and braids (MBG adds hearts and loops).",
       "basis": "confirmed",
@@ -191,12 +200,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "No species page gives a minimum or ideal temperature. NC State gives USDA zones 10a to 10b, MBG says zones 10 to 12 in its text but 9 to 12 in its summary, and the RHS rates it H1B. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "No species page gives a minimum or ideal temperature. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
-          "rhs-sanderiana",
           "umd-temp"
         ]
       },
@@ -205,15 +213,23 @@
         27
       ],
       "minimum_c": 16,
-      "hardiness": {
-        "text": "USDA zones 10 to 12 (MBG text) or 10a to 10b (NC State), with MBG's summary line saying 9 to 12; RHS rating H1B, a minimum range of 10 to 15 C that can be grown outdoors in summer in the UK.",
-        "basis": "conflicting",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs-sanderiana"
-        ]
-      }
+      "hardiness": [
+        {
+          "text": "USDA zones 10 to 12 (MBG text) or 10a to 10b (NC State), with MBG's summary line saying 9 to 12.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: a minimum of 10 to 15 C, growable outdoors in summer in the UK.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-sanderiana"
+          ]
+        }
+      ]
     },
     "humidity": {
       "text": "Neither NC State nor MBG gives a humidity target; both say low humidity can brown the leaf tips.",
@@ -284,13 +300,22 @@
         "ncsu"
       ]
     },
-    "pruning": {
-      "text": "MBG says to cut older, lanky stems back to the base to bring new growth.",
-      "basis": "single-source",
-      "sources": [
-        "mbg"
-      ]
-    },
+    "pruning": [
+      {
+        "text": "MBG says to cut older, lanky stems back to the base to bring new growth.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is needed unless growth is weak, when it should be cut back hard in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-sanderiana"
+        ]
+      }
+    ],
     "repotting": {
       "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
       "basis": "single-source",
@@ -550,21 +575,6 @@
           "text": "No source used here gives a separate remedy.",
           "basis": "unknown",
           "sources": []
-        }
-      },
-      {
-        "name": "Weak growth",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "action": {
-          "text": "The RHS says no pruning is needed unless growth is weak, when it should be cut back hard in spring.",
-          "basis": "single-source",
-          "sources": [
-            "rhs-sanderiana"
-          ]
         }
       },
       {

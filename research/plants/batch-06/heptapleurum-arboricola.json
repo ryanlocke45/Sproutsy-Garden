@@ -243,34 +243,57 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State says it can go outside in a sheltered place when temperatures will not fall below 60 F (16 C), and MBG says indoor temperatures should not fall below 60 F (16 C) in winter. The RHS rates it H1C.",
+        "text": "NC State says it can go outside in a sheltered place when temperatures will not fall below 60 F (16 C), and MBG says indoor temperatures should not fall below 60 F (16 C) in winter.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       },
       "ideal_c": null,
       "minimum_c": 16,
-      "hardiness": {
-        "text": "USDA zones 9b to 12 (NC State) or 10 to 12 (MBG); RHS rating H1C, a minimum range of 5 to 10 C that can be grown outdoors in summer in the UK.",
-        "basis": "conflicting",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      }
-    },
-    "humidity": {
-      "text": "High humidity (NC State, MBG); both suggest a tray of wet pebbles.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
+      "hardiness": [
+        {
+          "text": "USDA zones 9b to 12 (NC State) or 10 to 12 (MBG).",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: a minimum range of 5 to 10 C, growable outdoors in summer in the UK.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
       ]
     },
+    "humidity": [
+      {
+        "text": "High humidity (NC State, MBG); both suggest a tray of wet pebbles.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to keep the water level on the pebble tray below the pebble tops.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG suggests misting as well.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "soil": {
       "text": "A well-drained mix: rich in organic matter (NC State), peaty (MBG) or standard houseplant compost (RHS).",
       "basis": "confirmed",
@@ -280,13 +303,22 @@
         "rhs"
       ]
     },
-    "container_and_drainage": {
-      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
-      "basis": "single-source",
-      "sources": [
-        "umd-watering"
-      ]
-    }
+    "container_and_drainage": [
+      {
+        "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      {
+        "text": "NC State adds that on a pebble tray the water level should stay below the pebble tops so the pot does not stand in water.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
   },
   "care": {
     "watering": {
@@ -393,14 +425,30 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to put it outdoors in summer only when temperatures will not fall below 60 F (16 C).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says to reduce watering a little from autumn to late winter and to keep indoor winter temperatures above 60 F (16 C).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [
