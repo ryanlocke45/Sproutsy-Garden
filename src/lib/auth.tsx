@@ -25,7 +25,7 @@ export type Auth = {
   /** Signed in, but the household couldn't be found (no connection or a server error) and none is cached. */
   householdFailed: boolean;
   /** The failure is a household switch that could not finish (Try again finishes it), not a lookup. */
-  switchFailed: boolean;
+  switchFailed: 'self' | 'removed' | null;
   retryHousehold(): void;
   /** Tries one send (waits at most 3 s) and returns how many changes are still unsent or held on this phone. */
   pendingChanges(): Promise<number>;
@@ -82,7 +82,7 @@ function writeCached(uid: string, id: string | null): void {
 
 // A household switch that has started but not finished: the wipe could fail, or the app could close in the middle.
 // The next start (or Try again) finishes it. Only an id and a flag, no personal data.
-const pendingKey = (uid: string) => `plant_household_switch_${uid}`;
+const pendingKey = (uid: string) => `plant_switch_pending_${uid}`;
 type PendingSwitch = { id: string; notify: 'removed' | 'self' };
 function readPending(uid: string): PendingSwitch | null {
   try {
@@ -95,14 +95,14 @@ function readPending(uid: string): PendingSwitch | null {
 function writePending(uid: string, v: PendingSwitch | null): void {
   try { if (v) localStorage.setItem(pendingKey(uid), JSON.stringify(v)); else localStorage.removeItem(pendingKey(uid)); } catch { /* storage unavailable */ }
 }
-// The "changes could not be saved" notice stays through a reload until dismissed: only the kind and the count.
-const noticeKey = (uid: string) => `plant_household_notice_${uid}`;
+// The notice about leaving a household (and any changes lost) stays through a reload until dismissed: only the kind and the count.
+const noticeKey = (uid: string) => `plant_notice_${uid}`;
 function readNotice(uid: string): HouseholdNotice | null {
   try {
     const raw = localStorage.getItem(noticeKey(uid));
     if (!raw) return null;
     const v = JSON.parse(raw) as Partial<HouseholdNotice>;
-    const lostOk = v.lost === 'unknown' || (typeof v.lost === 'number' && v.lost > 0);
+    const lostOk = v.lost === 'unknown' || (typeof v.lost === 'number' && v.lost >= 0);
     return (v.kind === 'removed' || v.kind === 'lost') && lostOk ? { kind: v.kind, lost: v.lost as number | 'unknown' } : null;
   } catch { return null; }
 }
@@ -128,7 +128,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   // Which household the app shows or is moving to, and the rules for moving (one at a time; a late answer can't win).
   const switcher = useRef(createSwitcher()).current;
   const [householdNotice, setHouseholdNotice] = useState<HouseholdNotice | null>(null);
-  const [switchFailed, setSwitchFailed] = useState(false);
+  const [switchFailed, setSwitchFailed] = useState<'self' | 'removed' | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -176,15 +176,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       claim: async () => { await claimLocalCopy(uid); }, // forgetAll also cleared the owner record: it is still this person's phone
       show: ({ id, loaded, failed }) => {
         if (id !== null) writePending(uid, null); // finished
-        setHouseholdId(id); setHouseholdLoaded(loaded); setHouseholdFailed(failed); setSwitchFailed(failed);
+        setHouseholdId(id); setHouseholdLoaded(loaded); setHouseholdFailed(failed); setSwitchFailed(failed ? notify : null);
       },
     });
     if (result.status === 'switched' || result.status === 'failed') {
       const notice: HouseholdNotice | null = notify === 'removed' ? { kind: 'removed', lost: result.lost }
         : result.lost !== 0 ? { kind: 'lost', lost: result.lost } : null;
-      if (notice) {
+      if (notice) { // memory and storage always hold the same notice (a retried switch replaces the first attempt's)
         setHouseholdNotice(notice);
-        if (notice.lost !== 0) writeNotice(uid, notice);
+        writeNotice(uid, notice);
       }
     }
     if (result.status === 'failed') logKind('auth: switch household', 'failed');
@@ -201,12 +201,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   // After sign-in: claim the phone copy (wiping another person's), find or create the household, keep the offline copy.
   useEffect(() => {
     switcher.bindUser(uid); // a different person ends a household switch made for the one before
-    if (!uid) { setHouseholdId(null); setHouseholdLoaded(false); setHouseholdFailed(false); return; }
+    if (!uid) { setHouseholdId(null); setHouseholdLoaded(false); setHouseholdFailed(false); setSwitchFailed(null); return; }
     if (switcher.isSwitching()) return; // the switch sets the household itself; the cached id is the old one's until it finishes
     let alive = true;
     const started = switcher.epoch();
     const stale = () => !alive || started !== switcher.epoch(); // a household switch or sign-out happened meanwhile
     setHouseholdFailed(false);
+    setSwitchFailed(null);
     void (async () => {
       await claimLocalCopy(uid);
       if (stale()) return;
@@ -280,12 +281,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   // after its pull: so on the same debounce and resume gap as the sync, never more often.
   const checkHousehold = useCallback(async () => {
     if (navigator.onLine === false) return;
-    const next = await switcher.acceptAnswer(async () => {
+    await switcher.acceptAnswer(async () => {
       const { data, error } = await supabase.rpc('my_household_id');
       if (error) { logKind('auth: household check', error); return null; }
       return typeof data === 'string' ? data : null;
-    });
-    if (next) void runSwitch(next, 'removed');
+    }, (next) => { void runSwitch(next, 'removed'); });
   }, [switcher, runSwitch]);
   const checkRef = useRef(checkHousehold);
   useEffect(() => { checkRef.current = checkHousehold; }, [checkHousehold]);

@@ -8,7 +8,7 @@ import {
   leaveHousehold, nameProblem, readHouseholdName, removeMember, renameHousehold, setDisplayName, setNotice, peekNotice, clearNotice,
   type ActionError, type JoinError, type Notice,
 } from '@/lib/household';
-import { allEntries } from '@/lib/local/outbox';
+import { allEntries, heldEntries } from '@/lib/local/outbox';
 import { pullHousehold } from '@/lib/local/sync';
 import { hrefFor } from '@/lib/route';
 import { unsentBeforeSignOut } from '@/lib/signOutCheck';
@@ -133,8 +133,8 @@ function InviteCard({ online }: { online: boolean }) {
   );
 }
 
-function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, onJoined }: {
-  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; nothingQueued: () => Promise<boolean>; onJoined: (householdId: string) => Promise<'switched' | 'same' | 'failed'>;
+function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, whyUnsent, onJoined }: {
+  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; nothingQueued: () => Promise<boolean>; whyUnsent: () => Promise<string>; onJoined: (householdId: string) => Promise<'switched' | 'same' | 'failed'>;
 }) {
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
@@ -146,7 +146,7 @@ function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, onJoined }
   const run = async (bring: boolean, sent: boolean) => {
     setAsking(false); setBusy(true); setError(null);
     try {
-      if (!(await (sent ? nothingQueued() : ensureAllSent()))) return setError(copy.household.unsent);
+      if (!(await (sent ? nothingQueued() : ensureAllSent()))) return setError(await whyUnsent());
       const result = await joinWithCode(code, bring);
       if (!result.ok) return setError(errorText(result.error));
       setNotice('joined');
@@ -161,7 +161,7 @@ function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, onJoined }
     if (plantCount === 0) return run(false, false); // one send, then the count right before joining
     setBusy(true);
     try {
-      if (!(await ensureAllSent())) return setError(copy.household.unsent);
+      if (!(await ensureAllSent())) return setError(await whyUnsent());
     } finally { setBusy(false); }
     setAsking(true);
   };
@@ -213,6 +213,18 @@ export default function HouseholdScreen() {
   const isOwner = me?.role === 'owner';
   const isMember = me?.role === 'member';
 
+  // Until the member list is on the phone the screen can't tell owner from member. It asks once itself, and says so when
+  // it can't (offline, or the pull failed) instead of waiting for ever.
+  const [membersTry, setMembersTry] = useState(0);
+  const [membersFailed, setMembersFailed] = useState(false);
+  useEffect(() => {
+    if (me || !householdId || !online) return;
+    let alive = true;
+    setMembersFailed(false);
+    pullHousehold(realRemote, householdId).catch((e: unknown) => { logKind('household: load members', e); if (alive) setMembersFailed(true); });
+    return () => { alive = false; };
+  }, [me, householdId, online, membersTry]);
+
   const loadName = useCallback(() => {
     if (!householdId) return;
     readHouseholdName(householdId).then((n) => { if (n !== null) setName(n); }, (e: unknown) => logKind('household: read name', e));
@@ -226,11 +238,16 @@ export default function HouseholdScreen() {
 
   // Joining and leaving wipe this phone's copy of the old garden, so anything still unsent must reach the cloud first.
   const ensureAllSent = useCallback(async () => (await unsentBeforeSignOut(pendingChanges)) === 0, [pendingChanges]);
+  // What is true about the changes that stop a join or leave: offline, still being sent, or refused and held.
+  const whyUnsent = useCallback(async () => {
+    if (!navigator.onLine) return copy.household.unsent;
+    try { return (await heldEntries()).length > 0 ? copy.household.unsentHeld : copy.household.stillSending; } catch { return copy.household.stillSending; }
+  }, []);
   const nothingQueued = useCallback(async () => { try { return (await allEntries()).length === 0; } catch { return false; } }, []);
 
   const leave = async () => {
     setLeaving(false); setError(null); setLeaveBusy(true);
-    if (!(await ensureAllSent())) { setLeaveBusy(false); return setError(copy.household.unsent); }
+    if (!(await ensureAllSent())) { setLeaveBusy(false); return setError(await whyUnsent()); }
     try {
       const id = await leaveHousehold();
       setNotice('left');
@@ -275,9 +292,15 @@ export default function HouseholdScreen() {
       />
 
       {!me ? (
-        <p role="status" className="flex items-center gap-2 rounded-md bg-leaf-50 p-4 text-small text-leaf-800">
-          <Loader2 size={18} className="flex-none animate-spin" aria-hidden="true" />{copy.household.loadingMembers}
-        </p>
+        <div role="status" className="flex items-center gap-2 rounded-md bg-leaf-50 p-4 text-small text-leaf-800">
+          {!online ? <><CloudOff size={18} className="flex-none" aria-hidden="true" />{copy.household.membersOffline}</>
+            : membersFailed ? (
+              <span className="flex flex-1 flex-wrap items-center gap-3">
+                <span className="flex-1">{copy.household.membersFailed}</span>
+                <Button variant="soft" onClick={() => setMembersTry((n) => n + 1)}>{copy.app.tryAgain}</Button>
+              </span>
+            ) : <><Loader2 size={18} className="flex-none animate-spin" aria-hidden="true" />{copy.household.loadingMembers}</>}
+        </div>
       ) : (<>
       <Card className="p-5">
         <h2 className="mb-3 font-display text-name font-medium">{copy.household.membersHeading}</h2>
@@ -304,7 +327,7 @@ export default function HouseholdScreen() {
       </Card>
 
       {isOwner && <InviteCard online={online} />}
-      {!isMember && <JoinCard online={online} plantCount={plants.length} ensureAllSent={ensureAllSent} nothingQueued={nothingQueued} onJoined={refreshHousehold} />}
+      {!isMember && <JoinCard online={online} plantCount={plants.length} ensureAllSent={ensureAllSent} nothingQueued={nothingQueued} whyUnsent={whyUnsent} onJoined={refreshHousehold} />}
       </>)}
 
       {removing && (

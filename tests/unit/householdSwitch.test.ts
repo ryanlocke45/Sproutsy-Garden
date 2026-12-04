@@ -89,36 +89,49 @@ describe('switching household', () => {
 
 describe('an answer to "which household am I in?" that arrives late', () => {
   const answer = (id: string | null, wait = 5) => async () => { await tick(wait); return id; };
+  const run = async (s: ReturnType<typeof createSwitcher>, fetchId: () => Promise<string | null>) => {
+    const started: string[] = [];
+    await s.acceptAnswer(fetchId, (id) => { started.push(id); });
+    return started;
+  };
 
   it('starts a switch only when it names another household than the one shown', async () => {
     const s = createSwitcher(); s.setCurrent('h');
-    expect(await s.acceptAnswer(answer('other'))).toBe('other');
-    expect(await s.acceptAnswer(answer('h'))).toBeNull();
-    expect(await s.acceptAnswer(answer(null))).toBeNull();
+    expect(await run(s, answer('other'))).toEqual(['other']);
+    expect(await run(s, answer('h'))).toEqual([]);
+    expect(await run(s, answer(null))).toEqual([]);
   });
 
   it('is ignored when the person signed out while it was on its way', async () => {
     const s = createSwitcher(); s.setCurrent('h');
-    const p = s.acceptAnswer(answer('other', 20));
+    const p = run(s, answer('other', 20));
     await tick(1);
     s.cancel();
-    expect(await p).toBeNull();
+    expect(await p).toEqual([]);
   });
 
   it('is ignored when nobody is signed in or shown (no household to compare with)', async () => {
-    const s = createSwitcher();
-    expect(await s.acceptAnswer(answer('other'))).toBeNull();
+    expect(await run(createSwitcher(), answer('other'))).toEqual([]);
   });
 
   it('is ignored when a switch started meanwhile (a join) or is still running', async () => {
     const s = createSwitcher(); s.setCurrent('old');
-    const p = s.acceptAnswer(answer('old-answer', 20));
+    const p = run(s, answer('old-answer', 20));
     await tick(1);
     void s.switchTo('joined', fakes().deps);
-    expect(await p).toBeNull();
+    expect(await p).toEqual([]);
     const running = s.switchTo('x', fakes({ stopSync: async () => tick(30) }).deps);
-    expect(await s.acceptAnswer(answer('y'))).toBeNull();
+    expect(await run(s, answer('y'))).toEqual([]);
     await running;
+  });
+
+  it('starts the switch in the same step as the check: nothing can cancel in between', async () => {
+    const s = createSwitcher(); s.setCurrent('h');
+    let stateAtStart = '';
+    await s.acceptAnswer(answer('other'), () => { stateAtStart = `${s.epoch()}:${s.isSwitching()}`; void s.switchTo('other', fakes().deps); });
+    // the start callback ran with no gap after the check, so it saw the epoch the check saw and began the switch itself
+    expect(stateAtStart).toBe('0:false');
+    expect(s.isSwitching()).toBe(true);
   });
 });
 

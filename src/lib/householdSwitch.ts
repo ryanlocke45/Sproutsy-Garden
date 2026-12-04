@@ -37,16 +37,17 @@ export function createSwitcher() {
     target: () => switchingTo ?? current,
     isSwitching: () => switchingTo !== null,
     /**
-     * Asks `fetchId` which household the person is in and returns the one to switch to, or null when nothing should
-     * happen: it is the household already shown, or the answer arrived late (signed out, or another switch started or
-     * is running meanwhile), so it describes a state that is no longer current.
+     * Asks `fetchId` which household the person is in. When the answer names another household than the one shown,
+     * `start` is called with it, in the same step as the check (nothing can cancel in between). Nothing happens when
+     * the answer arrived late (signed out, or another switch started or is running meanwhile), because it then
+     * describes a state that is no longer current.
      */
-    async acceptAnswer(fetchId: () => Promise<string | null>): Promise<string | null> {
+    async acceptAnswer(fetchId: () => Promise<string | null>, start: (id: string) => void): Promise<void> {
       const before = epoch;
       const answer = await fetchId();
-      if (answer === null || before !== epoch || switchingTo !== null) return null;
-      const shown = current;
-      return shown === null || answer === shown ? null : answer;
+      if (answer === null || before !== epoch || switchingTo !== null) return;
+      if (current === null || answer === current) return;
+      start(answer);
     },
     /** The person signed in now. A different person ends any switch made for the one before, so it can't claim the phone copy for them. */
     bindUser(id: string | null) { if (id !== user) { user = id; this.cancel(); } },

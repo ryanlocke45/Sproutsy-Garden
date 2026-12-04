@@ -23,6 +23,8 @@ function watch(page: Page, name: string): string[] {
   watched.push({ name, problems });
   page.on('pageerror', (e) => problems.push(`pageerror: ${e.name} @ -`));
   page.on('console', (m) => {
+    // The browser's own note when a reload closes the realtime socket while it is still connecting is not the app's.
+    if (/WebSocket is closed before the connection is established/.test(m.text())) return;
     if (m.type() === 'error' || m.type() === 'warning') problems.push(`${m.type()}: ${m.text()} @ ${m.location().url}`);
   });
   return problems;
@@ -358,7 +360,7 @@ test('unsent changes stop a join, and nothing on the phone is wiped', async ({ b
 
   await openHousehold(b);
   await joinWith(b, code);
-  await expect(b.getByText(copy.household.unsent)).toBeVisible();
+  await expect(b.getByText(copy.household.unsentHeld)).toBeVisible();
   await expect(b.getByRole('dialog')).toHaveCount(0); // the "bring plants" question is not even asked
   expect(await localGarden(b)).toEqual(before);
   const { data } = await admin().from('household_members').select('user_id').eq('household_id', owner.householdId);
@@ -499,6 +501,13 @@ test('removed while the app was closed: the next start wipes the old household f
   expect(await rowsOfHousehold(second, owner.householdId)).toBe(0); // nothing of the other household stays on the phone
   expect((await localGarden(second)).plants).toEqual([]);
   await expect(second.getByText(copy.household.removedCalm)).toBeVisible();
+  // The calm notice also stays through a reload until it is closed.
+  await second.reload();
+  await expect(second.getByText(copy.household.removedCalm)).toBeVisible();
+  await second.getByRole('button', { name: copy.common.close }).click();
+  await second.reload();
+  await expect(second.getByText(copy.home.empty)).toBeVisible();
+  await expect(second.getByText(copy.household.removedCalm)).toHaveCount(0);
   await context.close();
 });
 
@@ -638,26 +647,98 @@ test('a household check still on its way when the person signs out changes nothi
   await expect(page.getByText(/no longer in that household/)).toHaveCount(0);
 });
 
-test('a switch that fails shows its own message, and Try again finishes it, wipe included', async ({ browser }, info) => {
-  onlyPixel(info);
+/** B is removed from a household while the first wipe of the phone copy is made to fail: the switch fails and the load-failed screen shows. */
+async function failedRemovalSwitch(browser: Browser, info: TestInfo) {
   const b = await newPerson(browser, info, 'B', 'Pixel 7');
   const owner = await apiPerson('fail-owner', 'Olive');
   const member = await joinedMember(b, owner, 'Fay');
   await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBeGreaterThan(0);
-  // The first wipe of the phone copy fails (as a full disk or a closed database would).
   await b.evaluate(() => {
     const original = IDBObjectStore.prototype.clear;
     IDBObjectStore.prototype.clear = function failOnce() { IDBObjectStore.prototype.clear = original; throw new Error('disk full'); };
   });
   await owner.client.rpc('remove_household_member', { p_user_id: member.id });
   await b.evaluate(() => window.dispatchEvent(new Event('online')));
-  await expect(b.getByText(copy.household.errors.failed)).toBeVisible({ timeout: 15_000 });
-  await expect(b.getByText(copy.household.catchUp)).toBeVisible();
+  await expect(b.getByText(copy.household.switchFailedRemovedTitle)).toBeVisible({ timeout: 15_000 });
   allow(b, /warning: auth: switch household/);
+  return { b, owner };
+}
+
+test('a switch that fails shows its own message, and Try again finishes it, wipe included', async ({ browser }, info) => {
+  onlyPixel(info);
+  const { b, owner } = await failedRemovalSwitch(browser, info);
+  await expect(b.getByText(copy.household.switchFailedRemovedHint)).toBeVisible(); // the person made no change: no "your change went through"
   await b.getByRole('button', { name: copy.app.tryAgain }).click();
   await expect(b.getByRole('heading', { name: copy.household.title, level: 1 })).toBeVisible({ timeout: 15_000 });
   await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBe(0); // the old household is gone from the phone
   await expect.poll(async () => (await localGarden(b)).categories).toBe(7);
+  await expect(b.getByText(copy.household.removedCalm)).toBeVisible();
+  await b.reload(); // the stored notice is the one that was recounted on the retry
+  await expect(b.getByText(copy.household.removedCalm)).toBeVisible();
+  allow(b, /WebSocket connection/); // the reload closes the realtime socket while it is still connecting
+  await b.context().close();
+});
+
+test("the next person never sees the last person's switch failure", async ({ browser }, info) => {
+  onlyPixel(info);
+  const { b } = await failedRemovalSwitch(browser, info);
+  // The session ends (as when it expires), and someone else signs in on this phone, whose household lookup fails.
+  await b.evaluate(async () => {
+    const load = (path: string) => import(/* @vite-ignore */ path);
+    const sb = await load('/src/lib/supabase.ts');
+    await sb.supabase.auth.signOut({ scope: 'local' });
+  });
+  const other = uniqueEmail('next');
+  await createConfirmedUser(other, PASSWORD);
+  await expect(b.getByRole('button', { name: copy.auth.signIn, exact: true })).toBeVisible();
+  await b.route('**/rpc/ensure_household', (route) => route.abort('failed'));
+  await b.getByLabel(copy.auth.email).fill(other);
+  await b.getByLabel(copy.auth.password, { exact: true }).fill(PASSWORD);
+  await b.getByRole('button', { name: copy.auth.signIn, exact: true }).click();
+  await expect(b.getByText(copy.app.loadFailed)).toBeVisible({ timeout: 15_000 });
+  await expect(b.getByText(copy.household.switchFailedRemovedTitle)).toHaveCount(0);
+  allow(b, /Failed to load resource|ERR_FAILED|warning: auth: ensure household/);
+  await b.context().close();
+});
+
+test('the members stop loading with a message when the phone is offline or the pull fails, and Try again works', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('mload-owner', 'Olive');
+  await joinedMember(b, owner, 'Mia');
+  let mode: 'ok' | 'fail' = 'ok';
+  await b.route('**/rest/v1/household_members*', (route) => (mode === 'fail' ? route.fulfill({ status: 500, json: { message: 'x' } }) : route.continue()));
+  await expect(b.getByRole('button', { name: copy.household.leave, exact: true })).toBeVisible();
+  mode = 'fail';
+  await b.getByRole('button', { name: copy.household.leave, exact: true }).click();
+  await b.getByRole('dialog').getByRole('button', { name: copy.household.leaveConfirm, exact: true }).click();
+  await expect(b.getByText(copy.household.membersFailed)).toBeVisible({ timeout: 15_000 });
+  await expect(b.getByText(copy.household.loadingMembers)).toHaveCount(0);
+  await b.context().setOffline(true);
+  await expect(b.getByText(copy.household.membersOffline)).toBeVisible();
+  await b.context().setOffline(false);
+  await expect(b.getByText(copy.household.membersFailed)).toBeVisible({ timeout: 10_000 }); // back online: tried again, failed again
+  mode = 'ok';
+  await expect(b.getByRole('button', { name: copy.app.tryAgain })).toBeVisible();
+  await b.getByRole('button', { name: copy.app.tryAgain }).click();
+  await expect(b.getByLabel(copy.household.codeInput)).toBeVisible({ timeout: 10_000 });
+  allow(b, /Failed to load resource|ERR_INTERNET_DISCONNECTED|WebSocket connection|warning: (sync: run failed|household: refresh members|household: load members)/);
+  await b.context().close();
+});
+
+test('online, changes that are still being sent give a true message, not "connect to the internet"', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('sending-owner', 'Olive');
+  const code = await inviteCode(owner.client);
+  await signUp(b, uniqueEmail('sending'), 'Sid');
+  await b.route('**/rest/v1/plants*', (route) => route.abort('failed')); // sends fail like a bad connection: queued, not refused
+  await seedPlant(b, 'Sid fern', false);
+  await openHousehold(b);
+  await joinWith(b, code);
+  await expect(b.getByText(copy.household.stillSending)).toBeVisible({ timeout: 10_000 });
+  await expect(b.getByText(copy.household.unsent)).toHaveCount(0);
+  allow(b, /Failed to load resource|ERR_FAILED|warning: sync: run failed/);
   await b.context().close();
 });
 
@@ -675,7 +756,7 @@ test('the unsent check runs again right before joining: a change queued while th
   await expect(b.getByRole('dialog', { name: copy.household.bringTitle(1) })).toBeVisible();
   await seedHeld(b); // a change appears while the question is open
   await b.getByRole('button', { name: copy.household.bring, exact: true }).click();
-  await expect(b.getByText(copy.household.unsent)).toBeVisible();
+  await expect(b.getByText(copy.household.unsentHeld)).toBeVisible();
   expect(joins).toBe(0);
   expect((await localGarden(b)).plants).toEqual(['Rex fern']);
   await b.context().close();

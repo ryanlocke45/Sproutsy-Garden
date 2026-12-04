@@ -165,6 +165,13 @@ export const copy = {
     switchLostUnknown: "Some changes made just now may not have been saved.",
     catchUp: 'Your change went through. This phone will catch up the next time it syncs.',
     loadingMembers: 'Loading your household',
+    membersOffline: 'Connect to the internet to load your household.',
+    membersFailed: "We couldn't load your household.",
+    switchFailedRemovedTitle: "You're no longer in that household, but we couldn't finish moving this phone to your own garden.",
+    switchFailedRemovedHint: 'Tap Try again to finish.',
+    switchFailedSelfHint: 'Your change went through. Tap Try again to finish moving this phone.',
+    stillSending: 'Some changes are still being sent. Try again in a moment.',
+    unsentHeld: "Some changes couldn't be saved yet. Open the notice at the top to try them again or discard them, then try again.",
     unsent: "Some of your changes haven't reached the cloud yet. Connect to the internet and try again.",
     errors: {
       invalid_code: "That code isn't right, or it has expired. Check it and try again.",
