@@ -1,0 +1,118 @@
+import { useState } from 'react';
+import { Eye, EyeOff, KeyRound, Loader2, LogOut } from 'lucide-react';
+import { copy } from '@/copy';
+import { useAuth } from '@/lib/auth';
+import { supabase } from '@/lib/supabase';
+import { passwordProblem } from '@/lib/passwordRules';
+import { hrefFor } from '@/lib/route';
+import { logKind } from '@/lib/safeLog';
+import { Button } from '@/ui/Button';
+import { Card } from '@/ui/Card';
+import { PasswordRules } from './SignIn';
+
+const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
+const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
+
+function ChangePassword() {
+  const { user } = useAuth();
+  const [current, setCurrent] = useState('');
+  const [next, setNext] = useState('');
+  const [confirm, setConfirm] = useState('');
+  const [show, setShow] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [done, setDone] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const type = show ? 'text' : 'password';
+
+  const submit = async () => {
+    setError(null); setDone(false);
+    if (!current || !next || !confirm) return setError(copy.profile.fillAll);
+    const problem = passwordProblem(next);
+    if (problem) return setError(copy.auth.problemFor[problem]);
+    if (next !== confirm) return setError(copy.profile.mismatch);
+    if (next === current) return setError(copy.profile.sameAsCurrent);
+    if (!user?.email) return setError(copy.profile.noSession);
+
+    setBusy(true);
+    try {
+      // Re-check the current password so a stolen session alone can't replace it.
+      const { error: reauth } = await supabase.auth.signInWithPassword({ email: user.email, password: current });
+      if (reauth) {
+        const refused = (reauth as { code?: string }).code === 'invalid_credentials';
+        if (!refused) logKind('change password: re-check', reauth);
+        return setError(refused ? copy.profile.wrongCurrent : copy.profile.updateFailed);
+      }
+      const { error: update } = await supabase.auth.updateUser({ password: next });
+      if (update) { logKind('change password: update', update); return setError(copy.profile.updateFailed); }
+      // Other signed-in devices are signed out; this one stays.
+      await supabase.auth.signOut({ scope: 'others' }).catch(() => undefined);
+      setDone(true); setCurrent(''); setNext(''); setConfirm('');
+    } catch (err) {
+      logKind('change password', err);
+      setError(copy.profile.updateFailed);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <Card className="p-5">
+      <h3 className="mb-4 flex items-center gap-2 font-display text-name font-medium"><KeyRound size={18} aria-hidden="true" />{copy.profile.changePassword}</h3>
+      <form onSubmit={(e) => { e.preventDefault(); void submit(); }} noValidate>
+        <div className="mb-3">
+          <label htmlFor="current-pw" className={LABEL}>{copy.profile.currentPassword}</label>
+          <div className="relative">
+            <input id="current-pw" type={type} className={`${INPUT} pr-12`} value={current} onChange={(e) => setCurrent(e.target.value)} autoComplete="current-password" />
+            <button type="button" onClick={() => setShow(!show)} aria-label={show ? copy.profile.hidePasswords : copy.profile.showPasswords}
+              className="absolute right-0.5 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full text-muted">
+              {show ? <EyeOff size={20} /> : <Eye size={20} />}
+            </button>
+          </div>
+        </div>
+        <div className="mb-3">
+          <label htmlFor="new-pw" className={LABEL}>{copy.profile.newPassword}</label>
+          <input id="new-pw" type={type} className={INPUT} value={next} onChange={(e) => setNext(e.target.value)} autoComplete="new-password" />
+          <PasswordRules password={next} testId="new-pw-rules" />
+        </div>
+        <div className="mb-4">
+          <label htmlFor="confirm-pw" className={LABEL}>{copy.profile.confirmPassword}</label>
+          <input id="confirm-pw" type={type} className={INPUT} value={confirm} onChange={(e) => setConfirm(e.target.value)} autoComplete="new-password" />
+        </div>
+        {error && <p role="alert" className="mb-3 rounded-sm bg-attention/10 p-3 text-small text-attention">{error}</p>}
+        {done && <p role="status" className="mb-3 rounded-sm bg-leaf-50 p-3 text-small text-leaf-800">{copy.profile.passwordUpdated}</p>}
+        <Button type="submit" variant="soft" block disabled={busy} icon={busy ? <Loader2 size={18} className="animate-spin" aria-hidden="true" /> : undefined}>
+          {copy.profile.updatePassword}
+        </Button>
+      </form>
+    </Card>
+  );
+}
+
+export default function Profile() {
+  const { user, displayName, signOut } = useAuth();
+  const [signingOut, setSigningOut] = useState(false);
+
+  const out = async () => {
+    setSigningOut(true);
+    try { await signOut(); window.location.hash = hrefFor('home'); } catch (err) { logKind('sign out', err); setSigningOut(false); }
+  };
+
+  return (
+    <section className="space-y-4 pt-4">
+      <h1 className="font-display text-title font-medium text-leaf-900">{copy.profile.title}</h1>
+      <h2 className="font-display text-heading font-medium">{copy.profile.account}</h2>
+      <Card className="p-5">
+        <p className="text-caption font-semibold text-muted">{copy.profile.signedInAs}</p>
+        {displayName && <p className="font-display text-name font-medium">{displayName}</p>}
+        <p className="text-small text-muted">{user?.email}</p>
+      </Card>
+      <ChangePassword />
+      <Card className="p-5">
+        <p className="mb-3 text-small text-muted">{copy.profile.signOutNote}</p>
+        <Button variant="ghost" block disabled={signingOut} onClick={() => void out()} icon={<LogOut size={18} aria-hidden="true" />}>
+          {copy.profile.signOut}
+        </Button>
+      </Card>
+    </section>
+  );
+}

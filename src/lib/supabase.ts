@@ -4,9 +4,24 @@ import type { Snapshot } from './local/db';
 import { classify, classifyStorage } from './local/classify';
 import { fetchAllPages } from './local/paging';
 
+const REMEMBER_KEY = 'plant_remember_me';
+
+/** The sign-in lives in localStorage when "remember me" is on (the default) and in sessionStorage otherwise. */
+const memory = new Map<string, string>(); // where there is no browser storage (unit tests in Node)
+const hasStorage = () => typeof localStorage !== 'undefined';
+const sessionStore = (): Storage => (localStorage.getItem(REMEMBER_KEY) === '0' ? sessionStorage : localStorage);
+const rememberAwareStorage = {
+  getItem: (key: string): string | null => (hasStorage() ? sessionStore().getItem(key) : memory.get(key) ?? null),
+  setItem: (key: string, value: string): void => { if (hasStorage()) sessionStore().setItem(key, value); else memory.set(key, value); },
+  removeItem: (key: string): void => {
+    if (hasStorage()) { localStorage.removeItem(key); sessionStorage.removeItem(key); } else memory.delete(key);
+  },
+};
+
 export const supabase = createClient(
   import.meta.env.VITE_SUPABASE_URL as string,
   import.meta.env.VITE_SUPABASE_ANON_KEY as string,
+  { auth: { storage: rememberAwareStorage } },
 );
 
 export const PHOTO_BUCKET = 'plant-photos';
@@ -56,3 +71,20 @@ export const realRemote: Remote = {
     return out as unknown as Snapshot;
   },
 };
+
+// ---- sign-in session: "remember me" and signing out of this device ----
+
+/** Whether this device keeps the sign-in after the tab or app is closed. '0' is an explicit "don't". */
+export function setRememberMe(enabled: boolean): void {
+  try { localStorage.setItem(REMEMBER_KEY, enabled ? '1' : '0'); } catch { /* storage unavailable */ }
+}
+
+/** How the sign-in form's box starts: as last chosen on this device, else ticked (default on). */
+export function rememberMeDefault(): boolean {
+  try { return localStorage.getItem(REMEMBER_KEY) !== '0'; } catch { return true; }
+}
+
+/** Signs out this device only; ending a local session never needs the network. */
+export async function signOutThisDevice(): Promise<void> {
+  await supabase.auth.signOut({ scope: 'local' }).catch(() => undefined);
+}
