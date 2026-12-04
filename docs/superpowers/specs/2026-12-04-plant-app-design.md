@@ -174,7 +174,7 @@ The goal is about 15 seconds per plant.
 ### 5.8 Growth timeline (the headline feature)
 
 - Each plant has a **vertical, chronological photo diary**, oldest at the top ("Day 1") and newest at the bottom. It opens scrolled to the newest photo, with a jump-to-start button.
-- **Above each photo** is the plant's age on that photo's date, **counted from the acquisition date, not the upload date.** Example: bought December 4, next photo December 20 → **"Day 16"**.
+- **Above each photo** is the plant's age on that photo's date, **counted from the acquisition date, not the upload date.** The acquisition day itself is **Day 1**. Example: bought December 4, next photo December 20 → **"Day 17"**. *(The owner's example said Day 16. Counting the first day as Day 1 makes it 17. Settled when writing the stage 1 plan, and raised with the owner.)*
 - **Age format:** "Day N" for the first 90 days. After that "4 months", "1 year 3 months" (with the day count in smaller text). If the acquisition date is approximate (only a month, or only a year), the age is prefixed with "about".
 - **Acquisition date:** defaults to the day the plant is added and can always be changed. For an older plant, the person sets it back (exact or approximate), and every age label updates.
 - **Photo date:** defaults to when the photo was taken. It's read from the photo itself when chosen from the library, and it can be edited. Photos dated before the acquisition date show "Before it joined your garden".
