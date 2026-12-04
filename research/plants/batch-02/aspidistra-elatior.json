@@ -88,7 +88,7 @@
     {
       "name": "'China Star'",
       "description": {
-        "text": "Heavily speckled leaves. NC State's size figure for them (about 8-10 ft long) looks like an error and is not repeated.",
+        "text": "Heavily speckled leaves. NC State gives them as 8 to 10 ft long, which is several times the 20-24 in it gives for the species' leaf on the same page, so the unit looks wrong and the size is not repeated.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -148,7 +148,7 @@
     {
       "name": "'Mangetsu'",
       "description": {
-        "text": "Green and white striped leaves with white speckles.",
+        "text": "Leaves striped in green and white and flecked with white.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -227,12 +227,11 @@
       ]
     },
     "leaves": {
-      "text": "Glossy, leathery, lance-shaped leaves rise straight from the soil on long stalks, up to about 50-60 cm (20-24 in) long and 10 cm (4 in) wide, dark green and sometimes variegated.",
+      "text": "Glossy, leathery, lance-shaped, dark green leaves (sometimes variegated) rise straight from the soil on long stalks. NC State says the whole leaf with its stalk often reaches 20-24 in (about 50-60 cm), and Missouri Botanical Garden gives leaves up to 24 in long and 4 in wide.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "mbg",
-        "rhs"
+        "mbg"
       ]
     },
     "stems_and_roots": {
@@ -397,7 +396,7 @@
       ]
     },
     "repotting": {
-      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen or trim circling roots and water well. No species source gives repotting timing.",
+      "text": "UMD's general steps: put a shard over the drainage hole, set the root ball an inch or two below the rim, cut circling roots and remove dead brown roots, then water thoroughly and wait until the top of the mix is dry before watering again. No species source gives timing.",
       "basis": "single-source",
       "sources": [
         "umd-repot"
@@ -476,7 +475,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -490,7 +489,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones; discard heavy infestations.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -522,7 +521,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots whose outer layer slips off.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -537,7 +536,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot. Discard badly rotted plants.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"

@@ -264,3 +264,83 @@ over. https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-pl
 - **NC State human poison** is kept in `people` and not used as pet signs, except DF5.
 - **Confidence**: medium everywhere, consistent with the README table.
 - **validate.py** and **copycheck.py**: clean (above).
+
+## Fix round 1
+
+Applied by the researcher on 2026-12-04. Every page re-read for these fixes was fetched again with
+`tools/fetch_text.py` (UMD root-rot, mealybug, fungus-gnat, leaf-spot, repotting and temperature pages; the NC State,
+UF, MBG and RHS pages named below). Results: `python3 -I tools/validate.py batch-02/*.json` gives `10/10 records valid`;
+`python3 -I tools/copycheck.py batch-02/*.json` gives 0 copied runs at 10 words, and `--n 7` gives 0 at 7 words.
+REPORT.md counts were recomputed from the JSON.
+
+Shared fixes. R3/R9: the UMD root-rot, mealybug, leaf-spot, fungus-gnat and repotting wording was rewritten to say only
+what each page says (root-rot management: avoid excess water, clean or new pots, sterile mix, separate infected plants,
+discard severely infected ones; mealybugs: no "leaf joints"; leaf spot: no "yellow rims"; repotting: shard, circling and
+dead roots, no "slightly larger pot"; gnats: dry the mix, Bti drench, sticky traps monitor). R4/R1/R2/R5/R6/R7/R8 are
+fixed per record below.
+
+| Id | Result |
+|---|---|
+| A1 | Fixed, but not as proposed. NC State does give a size: "the entire leaf often reaches 20"-24" long" (leaf with its petiole), blade over 6 in, 3-6 in wide. The claim now cites ncsu and mbg only (RHS dropped, it gives no leaf size) and reports both figures. No conflict entry, because 20-24 in and MBG's 24 in agree. |
+| A2 | Fixed (R3). |
+| A3 | Fixed: 'Mangetsu' reworded. |
+| A4 | Fixed: 'China Star' comment now gives the reason (8 to 10 ft against 20-24 in for the species on the same NC State page). |
+| DI1 | Fixed: all nine NC State cultivars described (added 'Hilo', 'Perfection', 'Superba', 'Tropical Tiki', 'Tropic Marianne'). |
+| DI2 | Fixed: flowers claim from NC State, MBG and UF (white spadix in a pale spathe, rare indoors). |
+| DI3 | Fixed: spider-mite signs and action from UF (pale leaves, web-like film; isolate, water jet). |
+| DI4 | Fixed: pruning is `conflicting` (RHS none, UF cut tall forms, NC State gloves only) with a conflicts entry. |
+| DI5 | Fixed (R3). |
+| DI6 | Fixed: 'amoena' cites NC State and the ASPCA Charming Dieffenbachia entry. |
+| DI7 | Fixed: pet statement removed from `safety.people`, wording changed; the NC State pet remark is recorded as a conflict (`safety.people`). |
+| DI8 | Fixed: "per side" wording removed (R6). |
+| DI9 | Fixed: toxic principles cite all nine entries and say calcium oxalate in all, with the enzyme in six; signs cite the Gold entry too. |
+| DI10 | Fixed: aphids cite NC State, MBG and RHS. |
+| DI11 | Fixed: RHS "generally disease-free" added, recorded as conflicts on both disease claims. |
+| DF1 | Fixed (R4): the RHS pet line removed from `people`. |
+| DF2 | Fixed: pruning from the RHS. |
+| DF3 | Fixed: propagation (ncsu, rhs stem cuttings; rhs seed) and pests now cite the RHS, upgraded to confirmed where two publishers list them. |
+| DF4 | Fixed (R3). |
+| DF5 | Fixed: `people` is NC State's "poisonous to humans" list, flagged as worded for cats, dogs and humans together; pet signs stay ASPCA only. |
+| DF6 | Fixed: leaf size reported per source. |
+| DF7 | Fixed: `seasonal_care` now one fact (reduce watering). |
+| DF8 | Fixed: "perhaps the narrowest". |
+| DF9 | Fixed: reasoning reworded (found at --n 7). |
+| DR1 | Fixed (R4). |
+| DR2 | Fixed: 'Bicolor', 'Colorama', 'Magenta' cite NC State only (single-source). |
+| DR3 | Fixed: pruning reworded. |
+| DR4 | Not fixed. `gbif_key` stays 10818704 (D. marginata) because that is the key in catalogue.json, which the checker confirmed matches and which this folder cannot change; the variety's own key 5304437 is cited as a source and used for the native range, and the reason now says so. Source: https://api.gbif.org/v1/species/5304437. The coordinator can say if the key should change. |
+| DR5 | Fixed: "Malaysian Dracaena (listed as Dracaena reflexa)" added to `listed_as` and to the common names. |
+| DR6 | Fixed: `seasonal_care` no longer says "evenly moist the rest of the year". |
+| DR7 | Fixed. |
+| DR8 | Fixed: 'Tricolor' is `conflicting` (NC State, UF, MBG describe it differently) with a conflicts entry. |
+| FB1 | Fixed: `minimum_c` 16 (UMD night 60 F), `ideal_c` [21, 27] (UMD day 70-80 F, general houseplant advice), summary `conflicting` with the RHS H1C band, conflicts entry added. A short run found at --n 7 was reworded. |
+| H1 | Fixed: 'Krimson Queen', 'Krimson Princess' and 'Compacta' described from NC State. |
+| H2 | Fixed: `mature_size_indoors` is `conflicting` (MBG 2-4 ft indoors, RHS to 5 m; "trellis or hoop" removed) with a conflicts entry. |
+| H3 | Fixed (R3). |
+| H4 | Fixed: humidity `conflicting` (NC State high, RHS moderate) with a conflicts entry. |
+| H5 | Fixed: the light conflict now mentions the RHS "bright filtered light" under glass. |
+| PA1 | Fixed: flowers from NC State, MBG and RHS. |
+| PA2 | Fixed: pruning from the RHS. |
+| PA3 | Fixed (R3). |
+| PA4 | Fixed in the record (NC State and RHS titles are argyraea; argyreia is their former name). `tools/name-decisions.tsv` has the same slip but is outside batch-02, so it is not edited; it is noted in REPORT.md. |
+| PA5 | Fixed: the RHS terrarium remark removed from humidity; the claim is MBG only. |
+| PC1 | Fixed: all 12 NC State cultivars described. |
+| PC2 | Fixed: pruning `conflicting` (MBG cut back, RHS none) with a conflicts entry. |
+| PC3 | Fixed (R3). |
+| PC4 | Fixed: leaves, flowers and size now cite NC State, MBG and RHS. |
+| PC5 | Fixed: the RHS position (full sun, partial shade) added to the light conflict. |
+| PC6 | Fixed: light text reworded. |
+| PO1 | Fixed: 'Alba', 'Gold Tip', 'Minima', 'Obtipan Green', 'USA', 'Variegata' described from NC State, and 'Marble', 'Minima', 'Variegata' from UF. |
+| PO2 | Fixed (R3). |
+| PO3 | Fixed: `growth_habit` no longer gives a height; heights stay in the size claim and its conflict. |
+| PI1 | Fixed: light `conflicting` (Penn State and NC State text vs NC State attribute and RHS position) with a conflicts entry. |
+| PI2 | Fixed: pruning from the RHS. |
+| PI3 | Fixed (R3). |
+| PI4 | Fixed: all 11 ASPCA Pilea entries are cited (seven more fetched: Coolwort, Creeping Charlie, Creeping Pilea, Panamiga, Pilea Microphylla, Pilea Mucosa, Watermelon Pilea); all non-toxic, so `match` stays related-species and all animals stay not-stated. |
+| PI5 | Fixed: the conflict now warns that "friendship plant" is also an NC State common name for this plant while the ASPCA entry of that name is P. involucrata. |
+| PI6 | Fixed: leaf colour reworded to match NC State (green) and the RHS (mid-green). |
+| PI7 | Fixed: `people` records NC State's "safe for children (and pets)" as NC State's own unverified statement. |
+| PI8 | Fixed: humidity `conflicting` with a conflicts entry. |
+| R9 | Fixed (shared UMD wording, see above). |
+
+Findings I disagree with: none outright. A1 was fixed differently, because the 20-24 in figure is in the NC State page.

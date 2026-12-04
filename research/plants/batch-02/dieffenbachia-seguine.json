@@ -15,7 +15,7 @@
         "name": "Dieffenbachia amoena",
         "sources": [
           "ncsu",
-          "mbg"
+          "aspca-charming-dieffenbachia"
         ]
       },
       {
@@ -78,7 +78,7 @@
     {
       "name": "'Camille'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Stays to about 3 ft, with pale yellow leaves edged in white.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -88,7 +88,7 @@
     {
       "name": "'Exotica' (also 'Arvida')",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Mostly creamy-white leaves with small green splashes, thin green edges and a creamy-white midrib.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -96,9 +96,19 @@
       }
     },
     {
-      "name": "'Tropic Snow'",
+      "name": "'Hilo'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Dark green leaves marked with lighter green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Perfection'",
+      "description": {
+        "text": "Heavily variegated leaves about 8 in long.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -108,7 +118,47 @@
     {
       "name": "'Rudolph Roehrs'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Yellow leaves blotched creamy white, with a dark green midrib and edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Superba'",
+      "description": {
+        "text": "Thick leaves with white variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tropical Tiki'",
+      "description": {
+        "text": "Dark and light green leaves splashed with white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tropic Marianne'",
+      "description": {
+        "text": "Green and white variegated leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tropic Snow'",
+      "description": {
+        "text": "About 6 ft tall, with small leaves heavily variegated in cream and green.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -118,7 +168,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "A bold tropical foliage plant grown for large, patterned leaves on a thick, upright, cane-like stem. All parts are poisonous.",
+      "text": "A bold tropical foliage plant grown for large, patterned leaves on a thick, upright, cane-like stem. Its sap is poisonous.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -135,7 +185,7 @@
       ]
     },
     "leaves": {
-      "text": "Large oblong leaves, up to about 30 cm (12 in) long, with white, cream or yellow blotches on green. Quick check from NC State: more than 8 lateral veins on each side, usually around 20-30.",
+      "text": "Large oblong leaves, up to about 30 cm (12 in) long, with white, cream or yellow blotches on green. NC State's quick check is to count the main side veins: more than 8, commonly about 20.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -152,9 +202,13 @@
       ]
     },
     "flowers": {
-      "text": "No source used here describes the flower in detail; it is an arum-type spathe and spadix and rare indoors.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Rarely flowers as a houseplant. NC State describes a white spadix inside a pale green to white spathe, Missouri Botanical Garden describes white calla-like blooms that may be followed by red berries, and UF says the blooms are seldom seen indoors and not showy.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-dieffenbachia"
+      ]
     },
     "mature_size_indoors": {
       "text": "About 1-2.5 m (3-8 ft) tall for NC State, and UF notes compact forms of around 30 cm (12 in) and others of 2-2.5 m (6-8 ft).",
@@ -178,7 +232,7 @@
         "name": "Aglaonema",
         "id": null,
         "how_to_tell_apart": {
-          "text": "NC State: Aglaonema has only about 5-8 lateral veins per side, whereas Dieffenbachia has more than 8, typically 20-30.",
+          "text": "NC State: Aglaonema usually has 5-8 main veins, whereas Dieffenbachia has more than 8, around 20-30.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -311,15 +365,16 @@
       ]
     },
     "pruning": {
-      "text": "Wear gloves because the sap irritates (NC State). Stem tips or sections can be cut for propagation (RHS).",
-      "basis": "confirmed",
+      "text": "The RHS says no pruning is required, while UF says tall forms should be cut back now and then for a fuller shape. NC State mentions only wearing gloves because the sap irritates the skin.",
+      "basis": "conflicting",
       "sources": [
-        "ncsu",
-        "rhs"
+        "rhs",
+        "uf-dieffenbachia",
+        "ncsu"
       ]
     },
     "repotting": {
-      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen or trim circling roots and water well. No species source gives timing.",
+      "text": "UMD's general steps: put a shard over the drainage hole, set the root ball an inch or two below the rim, cut circling roots and remove dead brown roots, then water thoroughly and wait until the top of the mix is dry before watering again. No species source gives timing.",
       "basis": "single-source",
       "sources": [
         "umd-repot"
@@ -374,9 +429,11 @@
       {
         "name": "Spider mites",
         "signs": {
-          "text": "No source used here describes mite damage on dieffenbachia.",
-          "basis": "unknown",
-          "sources": []
+          "text": "UF: leaves look pale and a web-like film appears under them.",
+          "basis": "single-source",
+          "sources": [
+            "uf-dieffenbachia"
+          ]
         },
         "likely_causes": {
           "text": "NC State, Missouri Botanical Garden and UF list spider mites.",
@@ -388,15 +445,17 @@
           ]
         },
         "action": {
-          "text": "No source used here gives mite control for dieffenbachia.",
-          "basis": "unknown",
-          "sources": []
+          "text": "UF: isolate the plant, then cut mite numbers by moving it outdoors and hosing it with a strong jet of water; labelled pesticides may be needed.",
+          "basis": "single-source",
+          "sources": [
+            "uf-dieffenbachia"
+          ]
         }
       },
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -411,7 +470,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -446,7 +505,7 @@
       {
         "name": "Fungus gnats",
         "signs": {
-          "text": "UMD: small dark flies around the pot and larvae in wet potting mix.",
+          "text": "UMD: tiny dark flies seen around lamps and windows; the larvae breed in moist potting mix and live on fungus growing in wet mix. UMD calls them annoying but harmless to plants.",
           "basis": "single-source",
           "sources": [
             "umd-gnats"
@@ -461,7 +520,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry between drinks and use sticky traps for the adults.",
+          "text": "Dry out the potting mix, since the larvae die when it dries, and change the watering routine so it does not stay wet. Yellow sticky traps monitor the adults, and Bti soil drenches labelled for indoor plants control larvae.",
           "basis": "single-source",
           "sources": [
             "umd-gnats"
@@ -471,15 +530,19 @@
       {
         "name": "Aphids and whiteflies",
         "signs": {
-          "text": "No source used here describes the damage.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "likely_causes": {
-          "text": "NC State lists aphids and whiteflies.",
+          "text": "The RHS warns that aphids may attack, new growth especially.",
           "basis": "single-source",
           "sources": [
-            "ncsu"
+            "rhs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists aphids and whiteflies; Missouri Botanical Garden and the RHS list aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
           ]
         },
         "action": {
@@ -493,22 +556,23 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
           ]
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden list rots.",
-          "basis": "confirmed",
+          "text": "NC State and Missouri Botanical Garden list root rot and rots, and the RHS says the plant is generally disease-free.",
+          "basis": "conflicting",
           "sources": [
             "ncsu",
-            "mbg"
+            "mbg",
+            "rhs"
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -518,22 +582,23 @@
       {
         "name": "Fungal leaf spot",
         "signs": {
-          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
           ]
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden list leaf spot.",
-          "basis": "confirmed",
+          "text": "NC State and Missouri Botanical Garden list leaf spot, and the RHS says the plant is generally disease-free.",
+          "basis": "conflicting",
           "sources": [
             "ncsu",
-            "mbg"
+            "mbg",
+            "rhs"
           ]
         },
         "action": {
-          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -619,25 +684,31 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA names insoluble calcium oxalates and a proteolytic enzyme.",
+      "text": "Every ASPCA entry names calcium oxalate (insoluble crystals in most); six entries also name a proteolytic enzyme.",
       "basis": "single-source",
       "sources": [
         "aspca-dieffenbachia",
         "aspca-dumbcane",
         "aspca-charming-dieffenbachia",
-        "aspca-exotica"
+        "aspca-exotica",
+        "aspca-giant-dumb-cane",
+        "aspca-spotted-dumb-cane",
+        "aspca-tropic-snow",
+        "aspca-gold-dieffenbachia",
+        "aspca-variable-dieffenbachia"
       ]
     },
     "clinical_signs": {
-      "text": "Oral irritation and burning, swelling of the mouth, drooling, vomiting and difficulty swallowing (ASPCA). The Charming Dieffenbachia entry says vomiting does not occur in horses.",
+      "text": "Oral irritation and burning, swelling of the mouth, drooling, vomiting and difficulty swallowing (ASPCA). The Charming and Gold Dieffenbachia entries say vomiting does not occur in horses.",
       "basis": "single-source",
       "sources": [
         "aspca-dieffenbachia",
-        "aspca-charming-dieffenbachia"
+        "aspca-charming-dieffenbachia",
+        "aspca-gold-dieffenbachia"
       ]
     },
     "people": {
-      "text": "Sap is a strong irritant: burning and swelling of lips, tongue and throat, trouble speaking and swallowing, nausea, vomiting, diarrhoea, skin irritation, and eye damage if sap gets in the eyes (NC State). Missouri Botanical Garden and the RHS agree that it is toxic and irritating. NC State also says it may be fatal to pets and livestock, which the ASPCA does not say.",
+      "text": "Sap is a strong irritant: burning and swelling of lips, tongue and throat, trouble speaking and swallowing, nausea, vomiting, diarrhoea, skin irritation, and eye damage if sap gets in the eyes (NC State). Missouri Botanical Garden says the sap scalds the mouth and throat, numbing them and possibly paralysing the vocal cords, and irritates skin and eyes; the RHS says it is toxic if eaten and an irritant to skin and eyes. (NC State adds a line about pets and livestock that the ASPCA does not support; see conflicts.)",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -676,6 +747,45 @@
         "rhs"
       ],
       "resolution": "The record uses 15 C, the highest figure, as the minimum."
+    },
+    {
+      "field": "care.pruning",
+      "description": "The RHS says no pruning is required; UF says tall forms should be pruned back occasionally; NC State gives no pruning advice beyond wearing gloves.",
+      "sources": [
+        "rhs",
+        "uf-dieffenbachia",
+        "ncsu"
+      ],
+      "resolution": "Pruning is optional and mainly for shape on tall plants."
+    },
+    {
+      "field": "health.diseases[0].likely_causes",
+      "description": "NC State names leaf spot, root rot and blight, and Missouri Botanical Garden names leaf spot, rots and blight; the RHS says the plant is generally disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record lists the diseases and reports the RHS view as a disagreement."
+    },
+    {
+      "field": "health.diseases[1].likely_causes",
+      "description": "Same disagreement for leaf spot: NC State and Missouri Botanical Garden list it, the RHS says generally disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record lists leaf spot and reports the RHS view as a disagreement."
+    },
+    {
+      "field": "safety.people",
+      "description": "NC State says the plant could kill pets and livestock; the ASPCA lists it as toxic with oral irritation, drooling and vomiting, not fatal.",
+      "sources": [
+        "ncsu",
+        "aspca-dieffenbachia"
+      ],
+      "resolution": "Pet values and signs follow the ASPCA only."
     },
     {
       "field": "safety.aspca.horses",
@@ -859,7 +969,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and every ASPCA entry for the genus and its synonyms agrees on toxicity to dogs and cats. Watering, humidity, soil, propagation and the main pests are confirmed by two or more publishers. Native range, light and minimum temperature differ between sources; the RHS lists the species name status as unresolved, and the ASPCA has no entry under the accepted name. The UF page is genus level. Flowers have no source."
+    "reason": "The name is verified in WFO and GBIF, and every ASPCA entry for the genus and its synonyms agrees on toxicity to dogs and cats. Watering, humidity, soil, propagation and the main pests are confirmed by two or more publishers. Native range, light and minimum temperature differ between sources; the RHS lists the species name status as unresolved, and the ASPCA has no entry under the accepted name. The UF page is genus level."
   },
   "last_verified": "2026-12-04",
   "provenance": {

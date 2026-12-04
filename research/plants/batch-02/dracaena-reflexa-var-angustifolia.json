@@ -83,7 +83,8 @@
     {
       "name": "Malaysian dracaena",
       "sources": [
-        "ncsu"
+        "ncsu",
+        "aspca-malaysian-dracaena"
       ]
     },
     {
@@ -104,10 +105,9 @@
       "name": "'Bicolor'",
       "description": {
         "text": "Grey-green leaves edged in pink or red.",
-        "basis": "confirmed",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "rhs"
+          "ncsu"
         ]
       }
     },
@@ -115,10 +115,9 @@
       "name": "'Colorama'",
       "description": {
         "text": "Pink-tinted leaves striped in white and green; about 1.5-1.8 m (5-6 ft) tall.",
-        "basis": "confirmed",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "rhs"
+          "ncsu"
         ]
       }
     },
@@ -126,10 +125,9 @@
       "name": "'Magenta'",
       "description": {
         "text": "Green leaves with magenta-red edges, giving a palm-like look.",
-        "basis": "confirmed",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "rhs"
+          "ncsu"
         ]
       }
     },
@@ -146,8 +144,8 @@
     {
       "name": "'Tricolor'",
       "description": {
-        "text": "Green leaves with white and pink edges (NC State); Missouri Botanical Garden says a thin yellow stripe on each leaf.",
-        "basis": "confirmed",
+        "text": "Descriptions differ: NC State says variegated green leaves bordered white and pink, UF says white leaves edged in pink, and Missouri Botanical Garden says a thin yellow stripe on each leaf.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
@@ -223,7 +221,7 @@
         "name": "Corn plant (Dracaena fragrans)",
         "id": "dracaena-fragrans",
         "how_to_tell_apart": {
-          "text": "Missouri Botanical Garden calls this dragon tree's leaves the narrowest of the dracaenas sold, about 1 cm wide, while it gives corn plant leaves as about 7 cm wide.",
+          "text": "Missouri Botanical Garden says this dragon tree has perhaps the narrowest leaves of the dracaenas sold, about 1/2 in wide, whereas it gives corn plant leaves about 3 in wide.",
           "basis": "single-source",
           "sources": [
             "mbg",
@@ -246,7 +244,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "Cold-tender. NC State rates it for USDA zones 10a-12b and UF says only zones 10b-11 can grow it outdoors. Missouri Botanical Garden says it tolerates a wide range of indoor temperatures but not drafts. No source gives an ideal indoor range.",
+        "text": "Cold-tender. NC State rates it for USDA zones 10a-12b and UF says only zones 10b-11 can grow it outdoors. Missouri Botanical Garden says ordinary indoor temperatures suit it across a broad span, but drafts do not. No source gives an ideal indoor range.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -265,7 +263,7 @@
       }
     },
     "humidity": {
-      "text": "Missouri Botanical Garden suggests standing the pot on a bed of wet pebbles to raise humidity. No other source gives a humidity need.",
+      "text": "Missouri Botanical Garden suggests setting the pot over damp pebbles to raise humidity. No other source gives a humidity need.",
       "basis": "single-source",
       "sources": [
         "mbg"
@@ -338,7 +336,7 @@
       ]
     },
     "pruning": {
-      "text": "Little pruning is needed (RHS), though it can be cut down to size, and cut stems usually branch into two or more shoots (NC State). A tall plant can be trimmed by removing the crown and rooting it (Missouri Botanical Garden).",
+      "text": "Pruning is optional. The RHS says little is needed beyond shortening weak stems in spring, NC State says it can be cut down to size and a pruned stem usually grows two or more branches, and Missouri Botanical Garden says a tall plant can lose its crown, which can then be rooted.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -347,7 +345,7 @@
       ]
     },
     "repotting": {
-      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen or trim circling roots and water well. No species source gives repotting timing.",
+      "text": "UMD's general steps: put a shard over the drainage hole, set the root ball an inch or two below the rim, cut circling roots and remove dead brown roots, then water thoroughly and wait until the top of the mix is dry before watering again. No species source gives timing.",
       "basis": "single-source",
       "sources": [
         "umd-repot"
@@ -377,7 +375,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "Reduce watering from autumn to late winter; keep the mix evenly moist the rest of the year.",
+      "text": "Reduce watering from autumn to late winter (Missouri Botanical Garden).",
       "basis": "single-source",
       "sources": [
         "mbg"
@@ -389,7 +387,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -405,7 +403,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones; discard heavy infestations.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -487,7 +485,7 @@
       {
         "name": "Leaf spot",
         "signs": {
-          "text": "UMD's general description of fungal leaf spots: tan, reddish-brown or black round spots that can merge into large dead patches.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -501,7 +499,7 @@
           ]
         },
         "action": {
-          "text": "Pick off spotted leaves, water early in the day, keep leaves dry and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -567,7 +565,7 @@
           "sources": [
             "umd-low-light"
           ],
-          "reasoning": "UMD's general remedy for low light is moving plants nearer a light source or adding artificial light; applying it to colour loss is our inference."
+          "reasoning": "UMD's general low-light advice is to bring the plant nearer a bright source or add lamps; using it for colour loss is our inference."
         }
       }
     ],
@@ -590,7 +588,8 @@
         "Red-Marginated Dracaena",
         "Straight-Margined Dracaena",
         "Dracaena (listed as Dracaena spp.)",
-        "Ribbon Plant (listed as Dracaena spp.)"
+        "Ribbon Plant (listed as Dracaena spp.)",
+        "Malaysian Dracaena (listed as Dracaena reflexa)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -625,11 +624,10 @@
       ]
     },
     "people": {
-      "text": "NC State rates the poison severity for people as low, listing mouth and stomach irritation, nausea, vomiting and diarrhoea, with sap able to irritate skin. The RHS says it is harmful if eaten.",
-      "basis": "confirmed",
+      "text": "NC State's 'poisonous to humans' entry rates severity as low and lists irritation of the mouth and stomach, nausea, vomiting and diarrhoea, with sap able to irritate skin.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     }
   },
@@ -668,6 +666,16 @@
         "aspca-lance-pleomele"
       ],
       "resolution": "An animal counts as toxic if any entry that names this plant, its synonym D. marginata, or its genus says so, so horses are toxic. The Lance Pleomele entry is not used: a non-toxic result never overrides a toxic one and its misspelt genus ties it to no particular plant."
+    },
+    {
+      "field": "cultivars[4].description",
+      "description": "'Tricolor' is described as variegated green leaves bordered white and pink (NC State), white leaves edged in pink (UF) and a thin yellow stripe on each leaf (Missouri Botanical Garden).",
+      "sources": [
+        "ncsu",
+        "uf-dragon-tree",
+        "mbg"
+      ],
+      "resolution": "All three are reported; none is preferred."
     },
     {
       "field": "safety.toxic_principles",
@@ -860,7 +868,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name rests on a provisional ruling: WFO treats Dracaena marginata Lam. as a synonym of D. reflexa var. angustifolia, while GBIF accepts D. marginata (key 10818704, which has no distribution rows) and also lists the variety separately (key 5304437, used for the native range). Nearly every source, including the ASPCA, uses D. marginata, and the ASPCA entries naming it are treated as species-level matches. Identification, size, soil and pests are confirmed by two to four publishers. Light and the watering approach carry recorded conflicts. There is no Penn State page. Humidity, propagation and the seasonal care rest on one source. One ASPCA entry (Lance Pleomele) contradicts the rest and is unresolved."
+    "reason": "The name rests on a provisional ruling: WFO treats Dracaena marginata Lam. as a synonym of D. reflexa var. angustifolia, while GBIF accepts D. marginata (key 10818704, which has no distribution rows) and also lists the variety separately (key 5304437, used for the native range). Nearly every source, including the ASPCA, uses D. marginata, and the ASPCA entries naming it are treated as species-level matches. Identification, size, soil and pests are confirmed by two to four publishers. Light and the watering approach carry recorded conflicts. There is no Penn State page. Humidity, propagation and the seasonal care rest on one source. The 'Tricolor' cultivar is described differently by NC State, UF and Missouri Botanical Garden. The record keeps the catalogue's GBIF key 10818704 (D. marginata) and cites the variety's own key 5304437 as a second source. One ASPCA entry (Lance Pleomele) contradicts the rest and is unresolved."
   },
   "last_verified": "2026-12-04",
   "provenance": {

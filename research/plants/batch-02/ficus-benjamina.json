@@ -328,17 +328,22 @@
     },
     "temperature": {
       "summary": {
-        "text": "Cold-tender. NC State says it cannot take cold or drafts and is very frost-sensitive, and both NC State and Missouri Botanical Garden rate it hardy only in USDA zones 10-12. No source used here gives an ideal indoor temperature range.",
-        "basis": "confirmed",
+        "text": "Cold-tender. NC State says it cannot take cold or drafts and is very frost-sensitive, and both NC State and Missouri Botanical Garden rate it hardy only in USDA zones 10-12. No species source gives an ideal indoor range; UMD's general advice for foliage houseplants is 70-80 F (21-27 C) by day and 60-68 F (16-20 C) at night, while the RHS band H1C implies a floor near 5 C (see conflicts).",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
-          "mbg"
+          "mbg",
+          "umd-temp-humidity",
+          "rhs"
         ]
       },
-      "ideal_c": null,
-      "minimum_c": 5,
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
       "hardiness": {
-        "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above about 5-10 C (41-50 F). The 5 C used as the minimum is the bottom of that band, the only number any source gives.",
+        "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above about 5-10 C (41-50 F). The record's minimum is the higher UMD night figure, not this band.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -424,7 +429,7 @@
       ]
     },
     "repotting": {
-      "text": "UMD's general steps: use a slightly larger pot with drainage, loosen or trim circling roots, firm in fresh mix and water well. No species source gives a repotting schedule.",
+      "text": "UMD's general steps: put a shard over the drainage hole, set the root ball an inch or two below the rim, cut circling roots and remove dead brown roots, then water thoroughly and wait until the top of the mix is dry before watering again. No species source gives timing.",
       "basis": "single-source",
       "sources": [
         "umd-repot"
@@ -467,7 +472,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems, leaf undersides and in leaf joints; sticky honeydew and black sooty mould; yellowing and stunted growth.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -483,7 +488,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves. For heavy infestations use insecticidal soap or another product labelled for houseplants, repeating as needed. Discard badly infested plants.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -565,7 +570,7 @@
       {
         "name": "Leaf spots and dieback",
         "signs": {
-          "text": "UMD's general description of fungal leaf spots: tan, reddish-brown or black round spots that can merge and kill whole leaves, with leaf drop in severe cases.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -580,7 +585,7 @@
           ]
         },
         "action": {
-          "text": "Pick off spotted leaves, water early in the day, keep leaves dry and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -595,7 +600,7 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS says it may be susceptible to honey fungus; the other sources do not mention it.",
+          "text": "Only the RHS names honey fungus as a possible problem for this fig.",
           "basis": "single-source",
           "sources": [
             "rhs"
@@ -691,6 +696,17 @@
     }
   },
   "conflicts": [
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "The RHS hardiness band H1C implies it survives down to about 5 C (41 F). UMD's general advice for foliage houseplants is a night temperature of 60-68 F (16-20 C). NC State and Missouri Botanical Garden give only outdoor zones 10-12.",
+      "sources": [
+        "rhs",
+        "umd-temp-humidity",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Safety first: the record uses 16 C (60 F), the highest minimum any cited page gives, because a tropical fig is easily chilled; 5 C is the greenhouse-hardiness floor, not a recommended room temperature. UMD's range is general houseplant advice, not specific to this fig."
+    },
     {
       "field": "growing_conditions.light",
       "description": "NC State: bright indirect light, though it survives shade, and its light attributes run from deep shade to full sun. Missouri Botanical Garden: bright indirect light, or sun with some afternoon shade. The RHS, for glasshouses: full or filtered light, position full sun.",
@@ -835,7 +851,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF and the ASPCA names the species itself. Identification, size, soil, pruning and the main pests are confirmed by two or three publishers. There is no UF or Penn State page for weeping fig, so humidity, container, repotting and the watering signs rest on UMD's general houseplant pages, and an ideal temperature range, clinical signs beyond one ASPCA entry, humidity and repotting have no species source. Light is a recorded conflict. The 5 C minimum comes only from the RHS H1C band; NC State gives no number."
+    "reason": "The name is verified in WFO and GBIF and the ASPCA names the species itself. Identification, size, soil, pruning and the main pests are confirmed by two or three publishers. There is no UF or Penn State page for weeping fig, so humidity, container, repotting and the watering signs rest on UMD's general houseplant pages, and clinical signs beyond one ASPCA entry, humidity and repotting have no species source. Light is a recorded conflict. The 16 C minimum is UMD's general night figure for foliage houseplants (the RHS H1C band implies 5 C); both are recorded as a conflict, and no species source gives a room temperature."
   },
   "last_verified": "2026-12-04",
   "provenance": {

@@ -204,7 +204,7 @@
       ]
     },
     "leaves": {
-      "text": "Glossy, strap-shaped leaves arranged in a spiral that clasp the stem, arching over as they lengthen. Indoors they run roughly 40-60 cm (16-24 in) long and 7-10 cm (3-4 in) wide, plain green or striped in white, yellow or lime.",
+      "text": "Glossy, strap-shaped leaves arranged in a spiral that clasp the stem, arching over as they lengthen. Missouri Botanical Garden says they typically reach 2 ft long and 3 in wide indoors, the RHS gives up to 40 cm long, and NC State gives more than 6 in long and 3-6 in wide. They are plain green or striped in white, yellow or lime.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -251,7 +251,7 @@
         "name": "Madagascar dragon tree (Dracaena reflexa var. angustifolia, sold as D. marginata)",
         "id": "dracaena-reflexa-var-angustifolia",
         "how_to_tell_apart": {
-          "text": "Missouri Botanical Garden describes the dragon tree's leaves as the narrowest of any dracaena sold, about 1 cm wide with thin reddish edges. Corn plant leaves are far broader, around 7 cm.",
+          "text": "Missouri Botanical Garden says the dragon tree has perhaps the narrowest leaves of the dracaenas sold, about 1/2 in wide with thin reddish edges, whereas it gives corn plant leaves about 3 in wide.",
           "basis": "single-source",
           "sources": [
             "mbg",
@@ -408,9 +408,11 @@
       ]
     },
     "pruning": {
-      "text": "No source used here gives pruning advice for corn plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is needed (RHS); weak stems can be cut back to about 15 cm in spring and the piece used as a cutting.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "Pot on into a bigger container once the plant is rising out of its pot or roots emerge through the drainage hole (NC State); the RHS suggests topdressing or potting on in spring.",
@@ -424,20 +426,32 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "NC State gives stem cuttings as the way to propagate it.",
+          "text": "Root stem cuttings (NC State); the RHS says leafless stem sections and semi-ripe cuttings, rooted in summer with bottom heat.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says sow seed in spring.",
           "basis": "single-source",
           "sources": [
-            "ncsu"
+            "rhs"
           ]
         }
       }
     ],
     "seasonal_care": {
-      "text": "Winter heating dries the air, which browns leaf tips, so run a humidifier then. Missouri Botanical Garden says the pot can summer outdoors but should come back inside before nights fall below 10 C.",
+      "text": "Give less water in winter (NC State, RHS); Missouri Botanical Garden says to reduce it from autumn to late winter.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "mbg"
+        "mbg",
+        "rhs"
       ]
     }
   },
@@ -446,21 +460,22 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems, leaf undersides and leaf joints; sticky honeydew with black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
           ]
         },
         "likely_causes": {
-          "text": "NC State names mealybugs, including longtailed mealybug, as a pest of corn plant.",
-          "basis": "single-source",
+          "text": "NC State names mealybugs, including longtailed mealybug, and the RHS lists mealybugs.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "rhs"
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for more; discard heavy infestations.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -475,11 +490,12 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden both list thrips.",
+          "text": "NC State, Missouri Botanical Garden and the RHS list thrips.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg"
+            "mbg",
+            "rhs"
           ]
         },
         "action": {
@@ -498,10 +514,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Missouri Botanical Garden lists scale, NC State links fern scale, and UMD names corn plant (Dracaena) as a host of both brown soft scale and fern scale.",
+          "text": "Missouri Botanical Garden and the RHS list scale, NC State links fern scale, and UMD names corn plant (Dracaena) as a host of both brown soft scale and fern scale.",
           "basis": "confirmed",
           "sources": [
             "mbg",
+            "rhs",
             "ncsu",
             "umd-scale"
           ]
@@ -522,10 +539,11 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "Missouri Botanical Garden lists spider mites.",
-          "basis": "single-source",
+          "text": "Missouri Botanical Garden lists spider mites and the RHS lists glasshouse red spider mite.",
+          "basis": "confirmed",
           "sources": [
-            "mbg"
+            "mbg",
+            "rhs"
           ]
         },
         "action": {
@@ -539,7 +557,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots whose outer layer slips off.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -553,7 +571,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot. Discard badly rotted plants.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -563,7 +581,7 @@
       {
         "name": "Leaf spot",
         "signs": {
-          "text": "UMD's general description of fungal leaf spots: tan, reddish-brown or black round spots that merge into larger dead patches.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -577,7 +595,7 @@
           ]
         },
         "action": {
-          "text": "Pick off spotted leaves, water early in the day, keep leaves dry and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -652,7 +670,7 @@
           "sources": [
             "umd-low-light"
           ],
-          "reasoning": "UMD's general remedy for low light is to move plants closer to a light source or add artificial light; applying it to narrow leaves is our inference."
+          "reasoning": "UMD's general low-light advice is to bring the plant nearer a bright source or add lamps; using it for narrow leaves is our inference."
         }
       }
     ],
@@ -704,7 +722,7 @@
       ]
     },
     "clinical_signs": {
-      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils.",
+      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils (ASPCA).",
       "basis": "single-source",
       "sources": [
         "aspca-corn-plant",
@@ -713,11 +731,10 @@
       ]
     },
     "people": {
-      "text": "NC State rates the poison severity for people as low, listing mouth and stomach irritation, vomiting and drooling, with the sap able to irritate skin. The RHS says it is harmful if eaten.",
-      "basis": "confirmed",
+      "text": "NC State's 'poisonous to humans' entry rates severity as low and lists mouth and stomach irritation, vomiting, appetite loss, depression, drooling and breathing difficulty; it adds that the sap may irritate skin. The page words these signs for cats, dogs and humans together.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     }
   },
@@ -930,7 +947,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF and the ASPCA names the species and its old name D. deremensis. Identification, soil, humidity and watering approach are confirmed by several publishers. Light and temperature carry recorded conflicts, which keeps confidence at medium. There is no Penn State page, and UF's corn plant note is brief, so propagation and pests rest on one or two sources. Pruning has no source. One ASPCA entry (Lance Pleomele) contradicts the rest and is unresolved."
+    "reason": "The name is verified in WFO and GBIF and the ASPCA names the species and its old name D. deremensis. Identification, soil, humidity and watering approach are confirmed by several publishers. Light and temperature carry recorded conflicts, which keeps confidence at medium. There is no Penn State page, and UF's corn plant note is brief, so some pest and propagation claims rest on one or two publishers. Pruning is from the RHS alone. One ASPCA entry (Lance Pleomele) contradicts the rest and is unresolved."
   },
   "last_verified": "2026-12-04",
   "provenance": {

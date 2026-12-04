@@ -674,7 +674,7 @@
         "id": "peperomia-argyraea",
         "name": "Peperomia argyraea",
         "status": "provisional",
-        "rationale": "WFO accepts the original spelling argyraea; argyreia is a later spelling variant still used by GBIF, NC State and the ASPCA. Both spellings are searchable."
+        "rationale": "WFO accepts the original spelling argyraea; argyreia is a later spelling variant still used by GBIF and the ASPCA. NC State uses argyraea and lists argyreia as a former name. Both spellings are searchable."
       },
       "in_scope": true,
       "duplicate_of_input": null,

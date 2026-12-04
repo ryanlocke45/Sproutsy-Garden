@@ -64,9 +64,9 @@
   ],
   "cultivars": [
     {
-      "name": "'Emerald Ripple'",
+      "name": "'Abricos'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Dark green leaves edged in pink, orange and red.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -74,9 +74,29 @@
       }
     },
     {
-      "name": "'Red Ripple'",
+      "name": "'Burbella'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Rounded dark grey leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Burgundy'",
+      "description": {
+        "text": "Red-green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Emerald Ripple'",
+      "description": {
+        "text": "Green and cream rippled leaves, a trailing habit and small white flowers.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -86,7 +106,7 @@
     {
       "name": "'Frost'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Small, pointed, silvery green leaves.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -96,7 +116,7 @@
     {
       "name": "'Pink Lady'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Pink and green variegated leaves.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -104,9 +124,39 @@
       }
     },
     {
-      "name": "'Variegata'",
+      "name": "'Quito'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Deeply ridged foliage in orange, pink and bronze.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Red Luna' (also 'Luna Red')",
+      "description": {
+        "text": "Dark red leaves with deep grooves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Red Ripple'",
+      "description": {
+        "text": "Bright purplish-red leaves that turn light green as they mature.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rosso'",
+      "description": {
+        "text": "Slim, pointed dark green leaves, red beneath.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -116,7 +166,17 @@
     {
       "name": "'Silver'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Round, silvery green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Medium green leaves with white and cream variegation.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -143,10 +203,12 @@
       ]
     },
     "leaves": {
-      "text": "Heart-shaped, strongly furrowed leaves about 4 cm (1.5 in) across, dark green and sometimes silvery, held on red or pink stalks.",
-      "basis": "single-source",
+      "text": "Dark green, heart-shaped leaves with a puckered, thick texture, about 1.5 in (4 cm) long in Missouri Botanical Garden's account and up to 5 cm across for the RHS, held on long red-tinged stalks.",
+      "basis": "confirmed",
       "sources": [
-        "ncsu"
+        "ncsu",
+        "mbg",
+        "rhs"
       ]
     },
     "stems_and_roots": {
@@ -157,10 +219,12 @@
       ]
     },
     "flowers": {
-      "text": "Creamy flower spikes like slim tails (NC State).",
-      "basis": "single-source",
+      "text": "Tiny whitish-green to cream flowers on slim, tail-like spikes, in summer to early autumn (Missouri Botanical Garden) or spring to autumn (RHS); not showy.",
+      "basis": "confirmed",
       "sources": [
-        "ncsu"
+        "ncsu",
+        "mbg",
+        "rhs"
       ]
     },
     "mature_size_indoors": {
@@ -168,7 +232,8 @@
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "mbg"
+        "mbg",
+        "rhs"
       ]
     },
     "native_range": {
@@ -212,7 +277,7 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright indirect light, such as sun filtered through a thin curtain or a north or east window, with no direct afternoon sun. It tolerates low light for months. NC State's light attribute (partial shade, 2-6 hours of direct sun) goes further than that (see conflicts).",
+      "text": "Bright indirect light, for example behind a thin curtain or in a north or east window, away from direct afternoon sun, and it copes with low light for months. NC State's light attribute (partial shade with 2-6 hours of direct sun) and the RHS position (full sun or partial shade) allow more (see conflicts).",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -320,12 +385,15 @@
       ]
     },
     "pruning": {
-      "text": "No source used here gives pruning advice for this plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Missouri Botanical Garden says to cut back foliage as needed to keep its shape; the RHS says no pruning is required.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
     },
     "repotting": {
-      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen circling roots and water well. No species source gives timing.",
+      "text": "UMD's general steps: put a shard over the drainage hole, set the root ball an inch or two below the rim, cut circling roots and remove dead brown roots, then water thoroughly and wait until the top of the mix is dry before watering again. No species source gives timing.",
       "basis": "single-source",
       "sources": [
         "umd-repot"
@@ -380,7 +448,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -395,7 +463,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -449,7 +517,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -464,7 +532,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -474,7 +542,7 @@
       {
         "name": "Leaf spots",
         "signs": {
-          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -489,7 +557,7 @@
           ]
         },
         "action": {
-          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -578,7 +646,7 @@
   "conflicts": [
     {
       "field": "growing_conditions.light",
-      "description": "Missouri Botanical Garden and the RHS advise bright indirect light. NC State's light attribute lists partial shade with 2-6 hours of direct sun, while its text says medium light through a thin curtain.",
+      "description": "Missouri Botanical Garden and the RHS cultivation note advise bright indirect light. NC State's light attribute lists partial shade with 2-6 hours of direct sun, while its text says medium light through a thin curtain, and the RHS position line says full sun or partial shade.",
       "sources": [
         "mbg",
         "rhs",
@@ -594,6 +662,15 @@
         "rhs"
       ],
       "resolution": "The record uses 16 C, the highest figure, as the minimum."
+    },
+    {
+      "field": "care.pruning",
+      "description": "Missouri Botanical Garden says to cut foliage back as needed to maintain shape; the RHS says no pruning is required.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Pruning is optional."
     },
     {
       "field": "growing_conditions.humidity",
@@ -736,7 +813,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and all five ASPCA entries (species and cultivar names) say non-toxic to dogs and cats, horses from one entry. Propagation, watering approach, mealybug and rot problems and the native range are confirmed by two or three publishers. Light, minimum temperature and humidity differ between sources. There is no Penn State or UF page. Pruning and human toxicity have no source."
+    "reason": "The name is verified in WFO and GBIF, and all five ASPCA entries (species and cultivar names) say non-toxic to dogs and cats, horses from one entry. Propagation, watering approach, mealybug and rot problems and the native range are confirmed by two or three publishers. Light, minimum temperature and humidity differ between sources. There is no Penn State or UF page. Human toxicity has no source."
   },
   "last_verified": "2026-12-04",
   "provenance": {

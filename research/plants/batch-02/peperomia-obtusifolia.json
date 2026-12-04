@@ -68,7 +68,7 @@
     {
       "name": "'Alba'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Young plants are creamy white with red-tinged stems; leaves turn green as they mature.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -78,7 +78,7 @@
     {
       "name": "'Gold Tip'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Marbled variegated leaves with gold tips.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -88,18 +88,28 @@
     {
       "name": "'Minima'",
       "description": {
-        "text": "A dwarf form.",
+        "text": "A dwarf form with compact, dense green leaves, about half the size of the species (UF).",
         "basis": "confirmed",
         "sources": [
-          "uf-florida-peperomia",
-          "ncsu"
+          "ncsu",
+          "uf-florida-peperomia"
         ]
       }
     },
     {
       "name": "'Obtipan Green'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Short, upright, clumping habit with emerald green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'USA'",
+      "description": {
+        "text": "Leaves variegated with patches in a mix of tones.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -109,7 +119,7 @@
     {
       "name": "'Variegata'",
       "description": {
-        "text": "Variegated foliage.",
+        "text": "Dark green and grey-green leaves bordered in cream.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -120,7 +130,7 @@
     {
       "name": "'Marble'",
       "description": {
-        "text": "Listed by UF as a cultivar; it gives no description.",
+        "text": "Leaves sectored in dark green, creamy white and grey-green.",
         "basis": "single-source",
         "sources": [
           "uf-florida-peperomia"
@@ -139,7 +149,7 @@
       ]
     },
     "growth_habit": {
-      "text": "Compact, slightly sprawling mound, roughly 30-60 cm (12-24 in) tall.",
+      "text": "Compact, slightly sprawling mound.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -333,7 +343,7 @@
       ]
     },
     "repotting": {
-      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen circling roots and water well.",
+      "text": "UMD's general steps: put a shard over the drainage hole, set the root ball an inch or two below the rim, cut circling roots and remove dead brown roots, then water thoroughly and wait until the top of the mix is dry before watering again. No species source gives timing.",
       "basis": "single-source",
       "sources": [
         "umd-repot"
@@ -399,7 +409,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -414,7 +424,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -469,7 +479,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -484,7 +494,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -494,7 +504,7 @@
       {
         "name": "Leaf spots",
         "signs": {
-          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -509,7 +519,7 @@
           ]
         },
         "action": {
-          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"

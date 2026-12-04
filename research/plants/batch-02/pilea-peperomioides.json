@@ -79,7 +79,7 @@
       ]
     },
     "leaves": {
-      "text": "Round, fleshy, peltate leaves (stalk attached near the centre of the blade) up to about 10 cm (4 in) across, bright green and slightly domed.",
+      "text": "Round, fleshy, peltate leaves (stalk attached near the centre of the blade) up to about 10 cm (4 in) across, mid to dark green (NC State and the RHS call it green and mid-green).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -135,8 +135,8 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright indirect light, away from direct sun. NC State, Penn State and the RHS agree; the RHS says partial shade. Too little light makes it leggy.",
-      "basis": "confirmed",
+      "text": "Bright indirect light, away from direct sun (Penn State, NC State text). NC State's light attribute (partial shade with 2-6 hours of direct sun, or dappled) and the RHS position (partial shade, east or south aspect) differ (see conflicts). Too little light makes it leggy.",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "rhs",
@@ -168,8 +168,8 @@
       }
     },
     "humidity": {
-      "text": "Moderate to high humidity, but it copes with ordinary home air (NC State). The RHS says it needs high humidity.",
-      "basis": "confirmed",
+      "text": "NC State says moderate to high humidity but tolerant of ordinary home air; the RHS says it requires high humidity.",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "rhs"
@@ -237,9 +237,11 @@
       ]
     },
     "pruning": {
-      "text": "No source used here gives pruning advice for this plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is required (RHS).",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "Penn State suggests a pot about 5 cm (2 in) larger than the roots; UMD's general steps are to loosen circling roots and water well.",
@@ -336,7 +338,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -351,7 +353,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -387,7 +389,7 @@
       {
         "name": "Fungus gnats",
         "signs": {
-          "text": "UMD: small dark flies around the pot and larvae in wet potting mix.",
+          "text": "UMD: tiny dark flies seen around lamps and windows; the larvae breed in moist potting mix and live on fungus growing in wet mix. UMD calls them annoying but harmless to plants.",
           "basis": "single-source",
           "sources": [
             "umd-gnats"
@@ -402,7 +404,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry between drinks and use sticky traps for the adults.",
+          "text": "Dry out the potting mix, since the larvae die when it dries, and change the watering routine so it does not stay wet. Yellow sticky traps monitor the adults, and Bti soil drenches labelled for indoor plants control larvae.",
           "basis": "single-source",
           "sources": [
             "umd-gnats"
@@ -434,7 +436,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -448,7 +450,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -458,7 +460,7 @@
       {
         "name": "Leaf spots",
         "signs": {
-          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "text": "UMD's general description of fungal leaf spots: roughly circular tan, reddish-brown or black spots that can run together into large lesions; severe infections cause leaf drop and dieback.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -473,7 +475,7 @@
           ]
         },
         "action": {
-          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "text": "Pick off and destroy spotted leaves, water early in the day so leaves dry quickly, space plants so air can circulate, and keep conditions drier.",
           "basis": "single-source",
           "sources": [
             "umd-leaf-spot"
@@ -540,7 +542,14 @@
         "Aluminum Plant",
         "Artillery Plant",
         "Clearweed",
-        "Friendship Plant"
+        "Friendship Plant",
+        "Coolwort",
+        "Creeping Charlie",
+        "Creeping Pilea",
+        "Panamiga",
+        "Pilea Microphylla",
+        "Pilea Mucosa",
+        "Watermelon Pilea"
       ],
       "dogs": "not-stated",
       "cats": "not-stated",
@@ -549,7 +558,14 @@
         "aspca-aluminum-plant",
         "aspca-artillery-plant",
         "aspca-clearweed",
-        "aspca-friendship-plant"
+        "aspca-friendship-plant",
+        "aspca-coolwort",
+        "aspca-creeping-charlie",
+        "aspca-creeping-pilea",
+        "aspca-panamiga",
+        "aspca-pilea-microphylla",
+        "aspca-pilea-mucosa",
+        "aspca-watermelon-pilea"
       ]
     },
     "toxic_principles": {
@@ -563,23 +579,51 @@
       "sources": []
     },
     "people": {
-      "text": "No source used here gives human toxicity for this plant. NC State's remark that it is safe for pets and children is the site's own and is not backed by an ASPCA entry.",
-      "basis": "unknown",
-      "sources": []
+      "text": "NC State describes it as safe for children (and pets) but gives no toxicity detail or poison entry. The statement is the site's own and no other source here confirms it.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
     }
   },
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Pilea peperomioides or its common names (missionary plant, coin plant, pancake plant, UFO plant). It lists other Pilea species as non-toxic: Aluminum Plant (P. cadierei), Artillery Plant (P. microphylla), Clearweed (P. pumila) and Friendship Plant (P. involucrata). NC State says this plant is safe for pets and children.",
+      "description": "The ASPCA has no entry for Pilea peperomioides or its common names (missionary plant, coin plant, pancake plant, UFO plant). It lists eleven entries for other Pilea species, all non-toxic (Aluminum Plant, Watermelon Pilea, Artillery Plant, Pilea Microphylla, Pilea Mucosa, Clearweed, Coolwort, Creeping Charlie, Creeping Pilea, Friendship Plant, Panamiga). Beware that 'friendship plant' is also a common name NC State uses for this plant, but the ASPCA's Friendship Plant is Pilea involucrata, so the name could wrongly show it as non-toxic. NC State says this plant is safe for pets and children.",
       "sources": [
         "aspca-aluminum-plant",
         "aspca-artillery-plant",
         "aspca-clearweed",
         "aspca-friendship-plant",
-        "ncsu"
+        "ncsu",
+        "aspca-coolwort",
+        "aspca-creeping-charlie",
+        "aspca-creeping-pilea",
+        "aspca-panamiga",
+        "aspca-pilea-microphylla",
+        "aspca-pilea-mucosa",
+        "aspca-watermelon-pilea"
       ],
       "resolution": "Not an ASPCA clearance: animals are recorded as not stated, because related-species entries cannot make this plant non-toxic. NC State's statement is a single, unverified claim."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Penn State and NC State's text advise bright indirect light away from direct sun. NC State's light attribute lists partial shade with 2-6 hours of direct sun (and dappled), and the RHS position is partial shade with an east or south aspect.",
+      "sources": [
+        "psu-pilea",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record advises bright indirect light and notes the partial-shade entries."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State: moderate to high humidity, tolerant of ordinary home air. The RHS: requires high humidity.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Not reconciled; moderate to high."
     },
     {
       "field": "growing_conditions.temperature.summary",
@@ -731,11 +775,60 @@
       "title": "Friendship Plant (Pilea involucrata) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/friendship-plant",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-coolwort",
+      "publisher": "ASPCA",
+      "title": "Coolwort (Pilea pumila) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coolwort",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-creeping-charlie",
+      "publisher": "ASPCA",
+      "title": "Creeping Charlie (Pilea nummulariifolia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/creeping-charlie",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-creeping-pilea",
+      "publisher": "ASPCA",
+      "title": "Creeping Pilea (Pilea nummulariifolia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/creeping-pilea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-panamiga",
+      "publisher": "ASPCA",
+      "title": "Panamiga (Pilea involucrata) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/panamiga",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pilea-microphylla",
+      "publisher": "ASPCA",
+      "title": "Pilea Microphylla (Pilea microphylla) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pilea-microphylla",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pilea-mucosa",
+      "publisher": "ASPCA",
+      "title": "Pilea Mucosa (Pilea microphylla) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pilea-mucosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-watermelon-pilea",
+      "publisher": "ASPCA",
+      "title": "Watermelon Pilea (Pilea cadierei) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/watermelon-pilea",
+      "accessed": "2026-12-04"
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. Light, humidity, soil, propagation and the main pests are confirmed by NC State, Penn State and the RHS. Pet safety is unknown: the ASPCA has no entry for the species, only non-toxic entries for other Pilea species, so nothing is claimed. Missouri Botanical Garden has no page for this plant, so some claims rest on one publisher. The Penn State page covers the genus with a species section. Watering is stated only as a principle, with no source giving a species-specific method."
+    "reason": "The name is verified in WFO and GBIF. Soil, propagation and the main pests are confirmed by NC State, Penn State and the RHS. Pet safety is unknown: the ASPCA has no entry for the species, only non-toxic entries for other Pilea species (eleven entries), so nothing is claimed. Light and humidity differ between sources. Missouri Botanical Garden has no page for this plant, so some claims rest on one publisher. The Penn State page covers the genus with a species section. Watering is stated only as a principle, with no source giving a species-specific method."
   },
   "last_verified": "2026-12-04",
   "provenance": {

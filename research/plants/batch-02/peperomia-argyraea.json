@@ -73,7 +73,7 @@
     {
       "name": "'Costa Rica'",
       "description": {
-        "text": "Has a maroon dimple at the base of each leaf.",
+        "text": "Each leaf carries a maroon dent where the blade meets the stalk.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -126,9 +126,13 @@
       ]
     },
     "flowers": {
-      "text": "No source used here describes the flowers.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Tiny greenish-white to cream flowers in slim spikes about 3-4 in long, held on red stalks above the leaves in summer. They are not showy (NC State, Missouri Botanical Garden, RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
     },
     "mature_size_indoors": {
       "text": "About 15-20 cm (6-8 in) tall.",
@@ -209,11 +213,10 @@
       }
     },
     "humidity": {
-      "text": "Missouri Botanical Garden says high humidity in summer; the RHS suggests it for terrariums.",
-      "basis": "confirmed",
+      "text": "Missouri Botanical Garden says it likes high humidity in summer. No other source gives a humidity need; the RHS only calls it suited to terrariums.",
+      "basis": "single-source",
       "sources": [
-        "mbg",
-        "rhs"
+        "mbg"
       ]
     },
     "soil": {
@@ -285,9 +288,11 @@
       ]
     },
     "pruning": {
-      "text": "No source used here gives pruning advice for this plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is required (RHS).",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "It thrives slightly pot-bound (NC State). UMD's general steps: go up one pot size and loosen circling roots.",
@@ -366,7 +371,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -381,7 +386,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -457,7 +462,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -472,7 +477,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -526,7 +531,7 @@
       ]
     },
     "people": {
-      "text": "No source used here says whether this plant is harmful to people; NC State's note that it is not toxic to cats or dogs is about pets.",
+      "text": "No source used here says whether this plant is harmful to people; NC State's remark about cats and dogs concerns pets, not people.",
       "basis": "unknown",
       "sources": []
     }
@@ -534,7 +539,7 @@
   "conflicts": [
     {
       "field": "taxonomy.name_check",
-      "description": "WFO accepts Peperomia argyraea Hott. and treats P. argyreia as a synonym; GBIF, NC State's synonym list, Missouri Botanical Garden and the ASPCA mostly use argyreia. The catalogue entry carries a provisional ruling to use argyraea.",
+      "description": "WFO accepts Peperomia argyraea Hott. and treats P. argyreia as a synonym. NC State and the RHS also title their pages argyraea and list argyreia as a former name, while GBIF, Missouri Botanical Garden (page titled argyreia) and the ASPCA use argyreia. The catalogue entry carries a provisional ruling to use argyraea.",
       "sources": [
         "wfo",
         "gbif"
@@ -678,7 +683,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is provisional: WFO accepts argyraea while GBIF, NC State, Missouri Botanical Garden and the ASPCA use argyreia, and both were searched. All three ASPCA entries say non-toxic to dogs, cats and horses. Watering, light, propagation and the rot problem are confirmed by two or three publishers. Kew's checklist has no distribution rows under this name, so native range rests on three garden sources. There is no Penn State page and UF only names the plant. Flowers, pruning and human toxicity have no source."
+    "reason": "The name is provisional: WFO, NC State and the RHS use argyraea while GBIF, Missouri Botanical Garden and the ASPCA use argyreia, and both were searched. All three ASPCA entries say non-toxic to dogs, cats and horses. Watering, light, propagation and the rot problem are confirmed by two or three publishers. Kew's checklist has no distribution rows under this name, so native range rests on three garden sources. There is no Penn State page and UF only names the plant. Human toxicity and fertiliser-specific advice have no species source."
   },
   "last_verified": "2026-12-04",
   "provenance": {

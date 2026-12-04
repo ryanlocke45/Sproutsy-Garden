@@ -68,7 +68,7 @@
     {
       "name": "'Compacta' (Krinkle Kurl, Hindu rope plant)",
       "description": {
-        "text": "Twisted, curled leaves.",
+        "text": "Leaves fold over on themselves, giving a rope-like look.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -79,7 +79,7 @@
     {
       "name": "'Krimson Queen' (Tricolor)",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Green leaf centres ringed by creamy-white to pink margins.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -89,7 +89,7 @@
     {
       "name": "'Krimson Princess'",
       "description": {
-        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "text": "Green leaves marked with pink and white and edged in dark green.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -99,7 +99,7 @@
     {
       "name": "'Variegata'",
       "description": {
-        "text": "Variegated foliage.",
+        "text": "Leaves with creamy-white margins, sometimes tinged pink (NC State); Missouri Botanical Garden and UF also list it.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -165,11 +165,11 @@
       ]
     },
     "mature_size_indoors": {
-      "text": "Climbing to about 5 m (RHS); indoors it is kept within bounds with a trellis or hoop.",
-      "basis": "confirmed",
+      "text": "Missouri Botanical Garden says 2-4 ft (about 60-120 cm) indoors, while the RHS gives a vigorous climber to 5 m under glass or outdoors. NC State gives no height.",
+      "basis": "conflicting",
       "sources": [
-        "rhs",
-        "ncsu"
+        "mbg",
+        "rhs"
       ]
     },
     "native_range": {
@@ -196,7 +196,7 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright light. NC State and UF say bright indirect light, and UF warns against too much direct sun; Missouri Botanical Garden asks for at least half a day of direct sun, tolerating filtered light; and the RHS position is full sun (see conflicts). No flowers usually points to too little light (UF).",
+      "text": "Bright light. NC State and UF say bright indirect light, and UF warns against too much direct sun; Missouri Botanical Garden asks for at least half a day of direct sun, tolerating filtered light; and the RHS position is full sun, though its cultivation note says bright filtered light under glass (see conflicts). No flowers usually points to too little light (UF).",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -228,8 +228,8 @@
       }
     },
     "humidity": {
-      "text": "It likes humid air (NC State suggests a humidifier or pebble tray) and the RHS says moderate humidity.",
-      "basis": "confirmed",
+      "text": "NC State says it loves high humidity (a humidifier or wet pebbles help), while the RHS says moderate humidity is enough.",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "rhs"
@@ -356,7 +356,7 @@
       {
         "name": "Mealybugs",
         "signs": {
-          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "text": "A cottony white coating is usually the earliest clue. Mealybugs rest on leaf undersides and stems, or sometimes on the pot's outer surface; their sap-feeding yellows leaves, stunts growth and can cause dieback, and the honeydew they secrete feeds black sooty mould.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -373,7 +373,7 @@
           ]
         },
         "action": {
-          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "text": "Isolate the plant. For a light infestation dab each mealybug with a cotton swab dipped in household alcohol, keeping it off the leaves; for a heavy one spray with an insecticidal soap made for indoor use or a registered houseplant spray, and plan to repeat. Discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -428,7 +428,7 @@
       {
         "name": "Fungus gnats",
         "signs": {
-          "text": "UMD: small dark flies around the pot and larvae in wet potting mix.",
+          "text": "UMD: tiny dark flies seen around lamps and windows; the larvae breed in moist potting mix and live on fungus growing in wet mix. UMD calls them annoying but harmless to plants.",
           "basis": "single-source",
           "sources": [
             "umd-gnats"
@@ -443,7 +443,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry between drinks and use sticky traps for the adults.",
+          "text": "Dry out the potting mix, since the larvae die when it dries, and change the watering routine so it does not stay wet. Yellow sticky traps monitor the adults, and Bti soil drenches labelled for indoor plants control larvae.",
           "basis": "single-source",
           "sources": [
             "umd-gnats"
@@ -455,7 +455,7 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "text": "UMD's general signs: leaves yellow, brown and die back and growth is poor, with wilting even though the mix is damp; the roots darken and go soft.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -469,7 +469,7 @@
           ]
         },
         "action": {
-          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "text": "UMD's management advice: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, and throw away severely infected plants.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -584,7 +584,7 @@
     },
     {
       "field": "growing_conditions.light",
-      "description": "NC State and UF advise bright indirect light, and UF warns about too much direct sun. Missouri Botanical Garden asks for at least half a day of direct sun and the RHS position says full sun.",
+      "description": "NC State and UF advise bright indirect light, and UF warns about too much direct sun. Missouri Botanical Garden asks for at least half a day of direct sun and the RHS position says full sun, although the RHS cultivation note says bright filtered light under glass.",
       "sources": [
         "ncsu",
         "uf-hoya",
@@ -592,6 +592,24 @@
         "rhs"
       ],
       "resolution": "Not reconciled; the record reports all four."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden: 2-4 ft indoors. The RHS: up to 5 m.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both are reported; indoors the plant is usually kept short by pruning and support."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State says it loves high humidity; the RHS says maintain moderate humidity.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Not reconciled; moderate to high."
     },
     {
       "field": "growing_conditions.temperature",
