@@ -1,0 +1,888 @@
+{
+  "schema_version": "1.0",
+  "id": "dracaena-braunii",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Dracaena braunii",
+    "authorship": "Engl.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000765694",
+    "gbif_key": 5304712,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Dracaena sanderiana",
+        "sources": [
+          "wfo-sand",
+          "gbif-syn",
+          "ncsu",
+          "mbg",
+          "rhs-sanderiana"
+        ]
+      },
+      {
+        "name": "Pleomele braunii",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Pleomele sanderiana",
+        "sources": [
+          "ncsu",
+          "gbif-syn-sand"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "wfo-sand",
+      "gbif",
+      "gbif-sand"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "lucky bamboo",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "ribbon plant",
+      "sources": [
+        "ncsu",
+        "rhs-sanderiana"
+      ]
+    },
+    {
+      "name": "Chinese water bamboo",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "friendship bamboo",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "water bamboo",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Belgian evergreen",
+      "sources": [
+        "rhs-sanderiana"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Silver Ribbon",
+      "description": {
+        "text": "Leaves with a slight twist and green striping.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "White Stripe",
+      "description": {
+        "text": "Dark green leaves rimmed in creamy white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical, evergreen, woody-stemmed plant from west-central Africa that is sold as lucky bamboo and grown as a houseplant either in a pot of mix or in water over pebbles; it is not a bamboo.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": {
+      "text": "Slow-growing and upright with open, airy foliage (NC State, MBG); the RHS calls it a thin, upright shrub on stems like canes.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "leaves": {
+      "text": "Narrow, lance-shaped, bright green leaves spaced well apart along the stems: over 15 cm long (NC State), up to about 18 cm long and 4 cm wide (MBG). The RHS describes the variegated form with glossy leaves striped white lengthways.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Slim, upright stems with clear nodes that look like bamboo canes (MBG); NC State and MBG both say the stems are trained into shapes such as spirals and braids (MBG adds hearts and loops).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Small white flowers in clusters, which rarely appear on indoor plants (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "MBG gives up to about 5 ft (1.5 m) tall with an equal spread; the RHS gives a maximum of 1 to 1.5 m tall but only 0.1 to 0.5 m wide. NC State gives no size.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "native_range": {
+      "text": "West-central tropical Africa. Kew's checklist (via GBIF) lists Cameroon, Congo, Equatorial Guinea and Gabon under D. braunii, and Angola, Cameroon, the Central African Republic, Congo, DR Congo and Gabon under D. sanderiana (Trinidad and Tobago as introduced). NC State says west-central tropical Africa to northeast Angola; MBG's summary line says Cameroon, while its text says tropical western Africa; the RHS says Congo.",
+      "basis": "conflicting",
+      "sources": [
+        "kew",
+        "kew-sand",
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Dracaena fragrans",
+        "id": "dracaena-fragrans",
+        "how_to_tell_apart": {
+          "text": "NC State says lucky bamboo is often confused with Dracaena fragrans, but no source used here describes how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light is best (NC State, MBG), and too much direct sun scorches the leaves (MBG). The RHS says a bright spot sheltered from hot direct sun. The attribute lists differ: NC State gives dappled sun to deep shade (under 2 hours of direct sun), MBG part shade to full shade, the RHS partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "No species page gives a minimum or ideal temperature. NC State gives USDA zones 10a to 10b, MBG says zones 10 to 12 in its text but 9 to 12 in its summary, and the RHS rates it H1B. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-sanderiana",
+          "umd-temp"
+        ]
+      },
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 10 to 12 (MBG text) or 10a to 10b (NC State), with MBG's summary line saying 9 to 12; RHS rating H1B, a minimum range of 10 to 15 C that can be grown outdoors in summer in the UK.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-sanderiana"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Neither NC State nor MBG gives a humidity target; both say low humidity can brown the leaf tips.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "For a plant in a pot, a moist mix (NC State), evenly moist soil (MBG) or a moist but well-drained, peat-free loam-based compost (RHS). NC State's attributes call the drainage 'occasionally wet' and give a loam texture.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Two growing methods are described, both as culture rather than a watering routine. In a pot, UMD's general advice for houseplants is to let the excess drain freely, empty the saucer afterwards and never leave the pot sitting in water. Grown in water, NC State and MBG say the roots need a base such as pebbles to anchor in; NC State says to use chlorine-free water and adds that the pebbles also weigh the container down. Neither gives a way to check how much water to hold.",
+      "basis": "confirmed",
+      "sources": [
+        "umd-watering",
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "For a plant in a pot, keep the mix moist (NC State) or evenly moist (MBG). For a plant grown in water, NC State says to use chlorine-free water, and MBG says heavily treated water, chlorine for example, can brown leaf tips and that filtered or rain water may help. NC State gives a reason for changing the water, to stop mosquitoes, but this record gives no timetable.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "For a pot of mix, UMD's general method for houseplants is to push a finger about 2 in (5 cm) into the mix, or lift the pot and judge how light it feels, and water when the mix has dried at that depth. No source used here gives a check for a plant grown in water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No source used here describes a seasonal change in watering.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can yellow the leaves and rot the stems. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No species page describes underwatering. UMD's general signs: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "NC State says to give a weak liquid fertiliser.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "pruning": {
+      "text": "MBG says to cut older, lanky stems back to the base to bring new growth; the RHS says no pruning is needed unless growth is weak, when it should be cut back hard in spring.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs-sanderiana"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State lists stem cuttings as the recommended method; the RHS says semi-ripe or hardwood cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-sanderiana"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says it does well in containers outdoors in partial shade in summer, and in bright, indirect light indoors all year.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State (longtailed mealybug) and the RHS name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-sanderiana"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage. UMD lists 'corn plant (Dracaena)' and 'snake plant (Sansevieria/Dracaena)', genus-level entries, among host houseplants of brown soft scale and fern scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State (fern scale) and the RHS name scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-sanderiana"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mites",
+        "signs": {
+          "text": "No source used here describes the signs of mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for mites and lists false spider mites among the problems.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Banded greenhouse thrips",
+        "signs": {
+          "text": "No source used here describes the signs of thrips.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips as a common insect problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for thrips.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Stem rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links stem rot to overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "NC State says there are no serious diseases and the RHS calls it generally disease-free; MBG calls it generally problem free.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-sanderiana",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "NC State and MBG say the tips brown.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity (NC State, MBG); MBG also names wrong lighting and heavily treated water, chlorine being its example.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG says filtered or rain water may help.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Yellow leaves",
+        "signs": {
+          "text": "NC State says the leaves yellow.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scorched foliage",
+        "signs": {
+          "text": "MBG says the leaves scorch.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much direct sun (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG says bright, indirect light is best.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Dracaena (listed as Dracaena spp., genus entry)",
+        "Ribbon Plant (listed as Dracaena spp., genus entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-corn-plant"
+      ],
+      "match": "genus"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names saponins.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-corn-plant"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils (ASPCA).",
+      "basis": "single-source",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-corn-plant"
+      ]
+    },
+    "people": {
+      "text": "NC State says the plant has low-severity poison characteristics and tags it as poisonous if ingested and a problem for children; it gives no symptoms for people.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "MBG says about 5 ft tall with an equal spread; the RHS says up to 1 to 1.5 m tall but only 0.1 to 0.5 m wide.",
+      "sources": [
+        "mbg",
+        "rhs-sanderiana"
+      ],
+      "resolution": "Both are reported; the RHS figures are a maximum and the RHS page is for the variegated form."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's rows differ under the two names (D. braunii: Cameroon, Congo, Equatorial Guinea, Gabon; D. sanderiana: Angola, Cameroon, CAR, Congo, DR Congo, Gabon). MBG's summary line says Cameroon but its text says tropical western Africa.",
+      "sources": [
+        "kew",
+        "kew-sand",
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ],
+      "resolution": "The record reports all of them as west-central tropical Africa, naming the sources separately."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State, MBG and the RHS all want bright light without hot sun, but their attribute lists give deep shade or full shade (NC State, MBG) and a bright spot (RHS, prose).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ],
+      "resolution": "The record recommends bright, indirect light and no hot direct sun, which the three prose passages support."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "No species page gives a minimum temperature. The RHS band H1B implies 10 to 15 C; UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C).",
+      "sources": [
+        "rhs-sanderiana",
+        "umd-temp",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range, which is the highest minimum among the cited sources; it is a recommended range for foliage houseplants, not a measured tolerance for this plant. ideal_c 21 to 27 C is UMD's daytime range."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "NC State says zones 10a to 10b; MBG says zones 10 to 12 in its text but 9 to 12 in its summary line.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ],
+      "resolution": "The record reports each; zones describe outdoor winter cold, not a houseplant minimum."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State's attributes give 'occasionally wet' drainage and a loam texture; the RHS says moist but well-drained, peat-free loam-based compost.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs-sanderiana"
+      ],
+      "resolution": "The record asks for a moist mix that still drains; it does not mean standing water, which NC State and UMD link to rotting."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for this plant by name (Dracaena braunii, D. sanderiana, lucky bamboo). Its genus entries 'Dracaena' and 'Ribbon Plant' (both Dracaena spp.) list dogs and cats as toxic (saponins) and say nothing about horses. The ASPCA's Corn Plant entry (Dracaena fragrans, a different species) lists dogs, cats and horses as toxic. The 'Lance Pleomele' entry (scientific name misspelt 'Draceana spp.') lists all three as non-toxic. The ASPCA 'Bamboo' entry (Phyllostachys aurea) is non-toxic, but lucky bamboo is not a bamboo.",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-corn-plant",
+        "aspca-lance-pleomele",
+        "aspca-bamboo",
+        "ncsu",
+        "rhs-sanderiana"
+      ],
+      "resolution": "For safety the toxic genus and related-species findings are applied: dogs, cats and horses toxic (the horse finding comes from a related species, not from the genus entries). A non-toxic finding never carries over, so the Lance Pleomele and Bamboo entries are not used. The app must say the ASPCA has no entry for lucky bamboo itself but lists the genus Dracaena as toxic. NC State and the RHS also say it is harmful to pets, which agrees."
+    },
+    {
+      "field": "common_names",
+      "description": "'Lucky bamboo' is not a bamboo (NC State, MBG), and the ASPCA 'Bamboo' entry is a true bamboo. 'Ribbon plant' is also the ASPCA's name for a Dracaena spp. genus entry. 'Dracaena' covers many species, and MBG's own common-name line for this plant is simply 'dracaena'.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-bamboo",
+        "aspca-ribbon-plant",
+        "rhs-sanderiana"
+      ],
+      "resolution": "Common names are searchable, but the app must look pet safety up by this record id, never by 'lucky bamboo', 'bamboo' or 'ribbon plant'."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO accepts Dracaena braunii Engl. and treats D. sanderiana Sander as its synonym. GBIF accepts both D. braunii Engl. (key 5304712, with D. sanderiana Sander as a synonym) and D. sanderiana Mast. (key 7431653, a differently authored name that GBIF treats as a separate species). The RHS lists D. sanderiana (v) as the correct name and gives D. braunii an unresolved status; NC State, MBG and the RHS profile all use D. sanderiana, and every page here is filed under that name.",
+      "sources": [
+        "wfo",
+        "wfo-sand",
+        "gbif",
+        "gbif-sand",
+        "rhs-sanderiana",
+        "rhs-braunii",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Provisional ruling (tools/name-decisions.tsv): use D. braunii, as WFO does. gbif_key is 5304712, GBIF's key for D. braunii Engl., which lists D. sanderiana Sander as a synonym; the catalogue's key 7431653 (D. sanderiana Mast.) is cited as an extra source. The care pages are for D. sanderiana, which WFO treats as the same plant as D. braunii; GBIF's split means that is not certain."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dracaena sanderiana (North Carolina Extension Gardener Plant Toolbox); the page for the name Dracaena braunii leads here",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena sanderiana, lucky bamboo (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282309&isprofile=1&basic=Dracaena%20sanderiana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-sanderiana",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dracaena sanderiana (v), Belgian evergreen (RHS Plant Profile; the variegated form)",
+      "url": "https://www.rhs.org.uk/plants/6097/dracaena-sanderiana-v/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-braunii",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dracaena braunii (RHS Plant Profile; name status unresolved, almost no content)",
+      "url": "https://www.rhs.org.uk/plants/341735/dracaena-braunii/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena braunii: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5304712/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-sand",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena sanderiana Mast.: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/7431653/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dracaena braunii Engl. (wfo-0000765694): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20braunii",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-sand",
+      "publisher": "World Flora Online",
+      "title": "Dracaena sanderiana Sander: WFO name matching service, which places it as a synonym of D. braunii",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20sanderiana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dracaena braunii Engl., GBIF Backbone Taxonomy (accepted there; D. sanderiana Sander is its synonym)",
+      "url": "https://api.gbif.org/v1/species/5304712",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-sand",
+      "publisher": "GBIF",
+      "title": "Dracaena sanderiana Mast., GBIF Backbone Taxonomy (the catalogue key; accepted there as a separate species)",
+      "url": "https://api.gbif.org/v1/species/7431653",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Dracaena braunii, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5304712/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn-sand",
+      "publisher": "GBIF",
+      "title": "Dracaena sanderiana Mast., synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/7431653/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Dracaena braunii, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5304712/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dracaena",
+      "publisher": "ASPCA",
+      "title": "Dracaena (Dracaena spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon-plant",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Dracaena spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-corn-plant",
+      "publisher": "ASPCA",
+      "title": "Corn Plant (Dracaena fragrans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lance-pleomele",
+      "publisher": "ASPCA",
+      "title": "Lance Pleomele (scientific name given as \"Draceana spp.\") (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lance-pleomele",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bamboo",
+      "publisher": "ASPCA",
+      "title": "Bamboo (Phyllostachys aurea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is ruled on, not verified: WFO and GBIF disagree (the live WFO check succeeded). The ASPCA has no entry for the plant itself, so safety rests on genus-level Dracaena entries (dogs and cats toxic) and a related species (horses toxic). The species pages are NC State, MBG and an RHS page for the variegated form; the RHS page filed under D. braunii is empty. No species page gives a temperature, so minimum_c is UMD's general recommended range; light, size, native range and hardiness are recorded conflicts, and no source gives a watering check or a seasonal change for the plant. Water culture is recorded as a growing method only."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

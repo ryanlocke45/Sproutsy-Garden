@@ -1,0 +1,884 @@
+{
+  "schema_version": "1.0",
+  "id": "dracaena-reflexa",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Dracaena reflexa",
+    "authorship": "Lam.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000765906",
+    "gbif_key": 5304436,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Pleomele reflexa",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Dracaena cernua",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Pleomele porteana",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Cordyline reflexa",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Pleomele divaricata",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Draco reflexa",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "song of India",
+      "sources": [
+        "mbg",
+        "rhs",
+        "gbif-vern",
+        "aspca-malaysian-dracaena"
+      ]
+    },
+    {
+      "name": "Malaysian dracaena",
+      "sources": [
+        "aspca-malaysian-dracaena"
+      ]
+    },
+    {
+      "name": "pleomele",
+      "sources": [
+        "aspca-malaysian-dracaena",
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Song of India",
+      "description": {
+        "text": "NC State describes creamy foliage with a green stripe down the centre; the RHS describes tight whorls of dark green, elliptic leaves edged in pale yellowish green.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs-song"
+        ]
+      }
+    },
+    {
+      "name": "Song of Jamaica",
+      "description": {
+        "text": "Green leaves finely streaked lengthways in lime green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Variegata",
+      "description": {
+        "text": "Young foliage is dark green rimmed in yellowish lime, turning lighter with creamy rims as it ages; widely grown indoors in homes, offices and malls.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical evergreen shrub or small tree with narrow, glossy, dark green leaves in whorls, grown indoors as a foliage plant and sold as song of India.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "NC State calls it upright and bushy, with a single trunk or several branches. The RHS describes upright, sparsely branched stems. MBG says container plants usually carry several stems, that lower leaves drop in time to show the stems, and that taller stems may need staking.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Narrow, glossy, dark green leaves arranged in spirals or whorls (all three sources); MBG gives them as narrow lance-shaped to elliptic, about 4 to 6 in (10 to 15 cm) long, with parallel veins.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "NC State describes a slim trunk with smooth grey bark that roughens as the plant ages.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers indoors. When it does, small white flowers appear in clusters (NC State, MBG, RHS), which may be followed by orange-red berries (MBG, RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State and MBG say 3 to 6 ft (0.9 to 1.8 m) tall indoors, and NC State gives 1 to 3 ft (0.3 to 0.9 m) wide. The RHS gives a maximum of 1.5 to 2.5 m (about 5 to 8 ft) tall and 0.1 to 0.5 m wide, not specific to indoor plants, and 1 to 1.5 m for the 'Song of India' cultivar.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "rhs-song"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) lists Aldabra, the Chagos Archipelago, Comoros, Madagascar, Mauritius, Mozambique, Rodrigues, Reunion and the Seychelles without an introduced flag, and Belize, the Central African Republic and the Solomon Islands as introduced. NC State and MBG likewise give Madagascar, Mauritius and neighbouring Indian Ocean islands.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "All three sources want bright light with shade from strong sun: bright indirect light (NC State, MBG), and the RHS says a bright spot, screened from scorching sun. MBG warns that deep shade makes plants spindly and fades the variegation. NC State's attribute list says 2 to 6 hours of direct sun (partial shade), MBG lists part shade, and the RHS lists full sun or partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State recommends room temperatures of 65 to 75 F (18 to 24 C) and says to avoid cold drafts and sudden changes. MBG says not below 65 F (18 C) and that the plant is sensitive to cold and likes steady year-round temperatures. The RHS hardiness band is H1B (10 to 15 C).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "USDA zones 11 to 12 (NC State, MBG); RHS band H1B, which the RHS defines as a plant that can be put outside in summer.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity (NC State, MBG). Both suggest setting the pot on a tray of wet pebbles; NC State also suggests a humidifier and MBG regular misting.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained, moist mix. NC State suggests adding perlite or sand for drainage; MBG recommends a loamy, peaty mix; the RHS recommends a peat-free, loam-based compost.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix evenly moist but not wet (NC State, MBG); the RHS says to water moderately in the growing season. NC State and the RHS both say the plant dislikes tap water: NC State says it does not tolerate the fluoride and chlorine in it and advises room-temperature filtered water, and the RHS prefers rainwater.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State names root rot from overwatering, and MBG says root rot can follow a poorly drained or overwet mix and that leaf tips and margins can brown if the soil is too wet. NC State also says yellow leaves can come from over- or underwatering. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "MBG says leaf tips and margins can brown if the soil is too dry, and NC State says yellow leaves can come from underwatering. UMD's general signs: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "A balanced liquid feed about once a month, in spring and summer (NC State) or the growing season (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed, but weak stems can be cut back to about 15 cm in spring and the cuttings used for new plants.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "The RHS suggests refreshing the top layer of mix or moving to a larger pot in spring. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State and MBG recommend stem cuttings. The RHS says to take half-ripe cuttings from late spring into early summer, adding warmth from below if they are slow to root.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed at 18 to 20 C in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says water sparingly in winter and pot on in spring. MBG says to keep the plant out of drafts and at a steady temperature all year, never below 65 F (18 C).",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs of spider mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name spider mites; the RHS names glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage. UMD lists 'corn plant (Dracaena)', a genus-level entry, among host houseplants of brown soft scale and fern scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS name scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes the signs of thrips.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS name thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for thrips.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links root rot to overwatering and MBG to poor drainage or overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs of fungal leaf spots: many tan, reddish-brown or black roughly round spots that can merge into large patches, sometimes with leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says leaf spot can follow wet leaves at watering time or poor air circulation.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, water early in the day so leaves dry quickly, give plants space for air to move and lower the humidity around them.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spots"
+          ]
+        }
+      },
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "The RHS calls the plant generally disease-free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Browning leaf tips and margins",
+        "signs": {
+          "text": "MBG says tips and margins brown.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Soil that is too wet or too dry (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a fix beyond avoiding extremes of wet and dry.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Yellow leaves",
+        "signs": {
+          "text": "NC State says leaves turn yellow.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering or underwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scorched or faded leaves",
+        "signs": {
+          "text": "NC State says leaves scorch or fade.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "MBG says to protect the plant from direct sun except for a little early morning sun; the RHS says to shade it from hot sun.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Spindly growth and lost variegation",
+        "signs": {
+          "text": "MBG says growth turns spindly and variegated leaves lose their markings.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much shade (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy beyond brighter light.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Malaysian Dracaena (Dracaena reflexa; additional common names Song of India and Pleomele)",
+        "Dracaena (Dracaena spp., genus entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-malaysian-dracaena",
+        "aspca-dracaena"
+      ],
+      "match": "species"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names saponins.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-malaysian-dracaena",
+        "aspca-dracaena"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils (ASPCA).",
+      "basis": "single-source",
+      "sources": [
+        "aspca-malaysian-dracaena",
+        "aspca-dracaena"
+      ]
+    },
+    "people": {
+      "text": "NC State says the plant has low-severity poison characteristics and tags it as poisonous if ingested; it gives no symptoms for people.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cultivars[0].description",
+      "description": "NC State describes 'Song of India' as creamy with a green central stripe; the RHS describes dense whorls of dark elliptic leaves edged in a pale yellowish green.",
+      "sources": [
+        "ncsu",
+        "rhs-song"
+      ],
+      "resolution": "Both descriptions are reported; the sources appear to be describing the same variegated plant in different words, but no source says so, so the record does not choose."
+    },
+    {
+      "field": "identification.growth_habit",
+      "description": "NC State says bushy; the RHS says sparsely branched.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "Both are reported; houseplants are usually grown with several stems (MBG)."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and MBG say 3 to 6 ft indoors; the RHS gives 1.5 to 2.5 m maximum height (not stated as indoor) and 1 to 1.5 m for the cultivar. MBG's 12 to 18 ft figure is for plants outdoors.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "rhs-song"
+      ],
+      "resolution": "The record gives NC State and MBG as the indoor figure and the RHS figures as maxima."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "All want bright light with no hot sun, but the attribute lists differ: NC State partial shade (2 to 6 hours of direct sun), MBG part shade, RHS full sun or partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record recommends bright, indirect light with shade from hot sun, which all three prose passages support."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "MBG and NC State give a floor or low end of 65 F (18 C); the RHS band H1B, a minimum range of 10 to 15 C, is lower.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 18, the highest figure given (MBG's floor and the low end of NC State's recommended 65 to 75 F range, not a survival limit); the lower RHS band is recorded here. The USDA zones 11 to 12 are not a temperature figure."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "MBG recommends a peaty mix; the RHS recommends a peat-free compost.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "All agree on a loam-based, well-drained mix; the peat question is left to the grower, and the app should not insist on either."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists the plant as 'Malaysian Dracaena' (Dracaena reflexa): toxic to dogs, cats and horses; the genus entry 'Dracaena' says toxic to dogs and cats. A third entry, 'Lance Pleomele', is given a misspelt genus ('Draceana spp.') and is non-toxic to dogs, cats and horses. 'Pleomele' is also an additional common name on the Malaysian Dracaena entry, and an old genus name for this plant in NC State and MBG, but no source says the Lance Pleomele entry is this plant.",
+      "sources": [
+        "aspca-malaysian-dracaena",
+        "aspca-dracaena",
+        "aspca-lance-pleomele",
+        "ncsu",
+        "rhs-song"
+      ],
+      "resolution": "An animal counts as toxic if any entry for this plant says so, so all three are toxic. The Lance Pleomele entry is not used, because a non-toxic finding for a different or unclear plant never carries over. NC State and the RHS (the 'Song of India' page) also say it is harmful to pets, which agrees."
+    },
+    {
+      "field": "common_names",
+      "description": "'Song of India' is the common name MBG and the RHS give the species, but NC State and the RHS ('Song of India', name status not established) treat it as a cultivar; 'dracaena' is also the name of a whole genus of many species, and 'pleomele' appears on both the toxic and the non-toxic ASPCA entries.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "rhs-song",
+        "ncsu",
+        "aspca-malaysian-dracaena",
+        "aspca-lance-pleomele"
+      ],
+      "resolution": "Common names are searchable, but the app must look up pet safety by this record id, never by 'dracaena' or 'pleomele'. This record covers the species and the variegated plant sold as song of India; the UF 'dracaena' page redirects to a different plant (D. marginata) and was not used, and Dracaena marginata has its own record."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spots",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dracaena reflexa var. reflexa (North Carolina Extension Gardener Plant Toolbox); the page for the species name returned 404",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-reflexa-var-reflexa/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena reflexa 'Variegata' (Missouri Botanical Garden Plant Finder; the page text covers the species, common name song of India)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=264736&isprofile=1&basic=Dracaena%20reflexa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dracaena reflexa, song of India (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/65427/dracaena-reflexa/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-song",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dracaena reflexa 'Song of India' (RHS Plant Profile; name status not established)",
+      "url": "https://www.rhs.org.uk/plants/256029/dracaena-reflexa-song-of-india-v/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena reflexa: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5304436/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dracaena reflexa Lam. (wfo-0000765906): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20reflexa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dracaena reflexa Lam., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5304436",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Dracaena reflexa, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5304436/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Dracaena reflexa, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5304436/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-malaysian-dracaena",
+      "publisher": "ASPCA",
+      "title": "Malaysian Dracaena (Dracaena reflexa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/malaysian-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dracaena",
+      "publisher": "ASPCA",
+      "title": "Dracaena (Dracaena spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lance-pleomele",
+      "publisher": "ASPCA",
+      "title": "Lance Pleomele (scientific name given as \"Draceana spp.\") (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lance-pleomele",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA lists the plant itself (Malaysian Dracaena: toxic to dogs, cats and horses). Care comes from NC State (whose page is for var. reflexa), MBG (whose page is titled for the cultivar 'Variegata' but describes the species) and the RHS; there is no Penn State page and the UF page is for another plant. Light, temperature, soil, size and habit are recorded conflicts, and the watering approach rests on general UMD plus three short species statements."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "schema_version": "1.0",
+  "id": "hypoestes-phyllostachya",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Hypoestes phyllostachya",
+    "authorship": "Baker",
+    "family": "Acanthaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000728632",
+    "gbif_key": 3173196,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Hypoestes sanguinolenta",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Eranthemum sanguinolentum",
+        "sources": [
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Hypoestes lasiostegia var. sanguinolenta",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "polka dot plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "baby's tears",
+      "sources": [
+        "ncsu",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "flamingo plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "freckle face",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "measles plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "pink splash",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "pink dot",
+      "sources": [
+        "rhs",
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Carmina",
+      "description": {
+        "text": "Leaves with bold red spots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Confetti",
+      "description": {
+        "text": "A more compact plant; colour forms include burgundy, rose, red, pink and white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Pink Brocade",
+      "description": {
+        "text": "Leaves mottled with pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Pink Dot",
+      "description": {
+        "text": "Leaves with pink spots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Purpuriana",
+      "description": {
+        "text": "Foliage with a purplish tone.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Splash",
+      "description": {
+        "text": "Large patches of pink, red and white against the green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Wit",
+      "description": {
+        "text": "Foliage marbled with white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A small, bushy, evergreen perennial or sub-shrub from Madagascar, grown for oval green leaves freckled with pink, rose, red or white spots.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Dense, mounding to spreading growth; the stems are green. NC State and MBG say pinching the tips keeps it bushy, and NC State says it grows leggy if starved of light.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Ovate, opposite, soft leaves roughly 1 to 3 in (2.5 to 7.5 cm) long (MBG: up to 2 in), green and spotted with pink, rose, lavender, red or white.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "NC State describes green stems. No source used describes the roots.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Small tubular flowers on spikes up to about 6 in (15 cm) long, lilac to pale purple (the RHS says magenta); they are not showy and gardeners often remove them. Indoor plants may flower on and off.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 1 to 2 ft (30 to 60 cm) tall and 9 to 12 in (23 to 30 cm) wide (NC State and MBG); the RHS gives a maximum of 30 cm tall.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives a native row only for Madagascar, and NC State and MBG also say Madagascar. The RHS plant range reads South Africa, Madagascar and South-East Asia.",
+      "basis": "conflicting",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, filtered or indirect light gives the best leaf colour. NC State says some direct sun is tolerated, though too much makes the leaves crinkle and curl and too little fades them and makes the plant leggy; MBG says houseplants can have some direct sun; the RHS says bright filtered light but lists the position as full sun or partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "No species page gives a minimum or ideal temperature. NC State and MBG give USDA zones 10 to 11 and the RHS rates it H1B (grown outdoors in summer only in the UK). UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "umd-temp"
+        ]
+      },
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 10 to 11 (NC State, MBG); RHS rating H1B, meaning it can be grown outdoors in summer in the UK and needs protection when the minimum falls below 10 to 15 C.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "The RHS says moderate to high humidity. UMD's general guidance is that most homes are too dry, especially in winter, and that grouping plants, a pebble tray or a humidifier helps all houseplants except succulents; UMD doubts that misting really raises humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "umd-temp"
+      ]
+    },
+    "soil": {
+      "text": "Rich, well-drained mix: MBG says organically rich and medium-moist, the RHS a loam-based mix that drains well, NC State soil high in organic matter with good drainage.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix lightly moist and well drained. The RHS says to water freely while growing, MBG gives it a medium water need, and NC State tags it as intolerant of drought.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "mbg",
+          "ncsu"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves; prolonged drought brings yellowing, scorch, browning, leaf drop and stunted growth. A pot that has dried until the mix shrinks from the sides may need several rounds of watering to take up water again.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a balanced liquid fertiliser every 2 to 3 weeks in summer. UMD's general advice is a diluted liquid feed about monthly in summer, with no feeding in winter (it suggests March to September), because too much fertiliser causes salt build-up and leggy growth.",
+      "basis": "conflicting",
+      "sources": [
+        "rhs",
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "Pinch the growing tips to keep it bushy (NC State, MBG, RHS). NC State and MBG say flower spikes can be cut off, since the plant is grown for its foliage.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State says stem cuttings root easily in water in a bright place; the RHS says softwood cuttings in late spring, or firmer semi-ripe ones once summer arrives.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Seed is listed as a method by NC State and the RHS, which gives no further detail.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says garden-grown plants are brought indoors for the winter, and MBG says pots can be overwintered, and houseplants kept, in bright light indoors.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name mealybugs as a pest of this plant (MBG: especially indoors in poor conditions).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "UMD describes adult whiteflies as tiny white moth-like insects that flutter off when disturbed, with flat disc-like nymphs under the leaves; they leave sticky honeydew and sooty mould, and heavy infestations stunt the plant and distort or discolour leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name whiteflies as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: look for dark parasitised whiteflies, if needed, treat leaf undersides with an insecticidal soap whose label lists the plant, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the signs of aphids.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name aphids as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "NC State says an insecticidal soap or neem oil can be used if treatment is needed.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Powdery mildew",
+        "signs": {
+          "text": "UMD describes a white powdery coating on leaves and stems, starting as small spots that join up.",
+          "basis": "single-source",
+          "sources": [
+            "umd-powdery"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all say it can be affected by powdery mildew.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy affected leaves, improve air circulation and lower humidity, and space plants apart; registered fungicides are an option, but in most homes removing infected parts and drier conditions should be enough.",
+          "basis": "single-source",
+          "sources": [
+            "umd-powdery"
+          ]
+        }
+      },
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says root rot can occur.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Crinkled or scorched leaves",
+        "signs": {
+          "text": "NC State says the leaves crinkle and curl.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much direct sun (NC State, UMD); UMD describes excess sun as bleaching leaf areas pale before they turn brown and brittle.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-excess-light"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of strong direct sun, towards the bright, filtered light that NC State says brings out the best colour.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "NC State names the cause (too much direct sun) and the preferred light, but gives no remedy for crinkled or scorched leaves; moving the plant to filtered light is inferred from them."
+        }
+      },
+      {
+        "name": "Faded colour and leggy growth",
+        "signs": {
+          "text": "Leaves fade and the plant stretches and turns lanky (NC State); UMD describes spindly, lanky growth in low light.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-low-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light (NC State, UMD).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD says to bring the plant nearer a light source or supply artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Baby's Tears (listed as Hypoestes phyllostachya)",
+        "Freckle Face (Hypoestes phyllostachya)",
+        "Pink Splash (Hypoestes phyllostachya)",
+        "Polka Dot Plant (Hypoestes phyllostachya)",
+        "Measles Plant (listed under the scientific name \"Acantha\", with this plant's other common names)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-babys-tears",
+        "aspca-freckle-face",
+        "aspca-pink-splash",
+        "aspca-polka-dot-plant",
+        "aspca-measles-plant"
+      ],
+      "match": "species"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA gives the toxic principle as unknown.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-babys-tears",
+        "aspca-freckle-face",
+        "aspca-pink-splash",
+        "aspca-polka-dot-plant",
+        "aspca-measles-plant"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA entries list mild vomiting and diarrhoea, although they classify the plant as non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-babys-tears",
+        "aspca-freckle-face",
+        "aspca-pink-splash",
+        "aspca-polka-dot-plant",
+        "aspca-measles-plant"
+      ]
+    },
+    "people": {
+      "text": "No source used here describes effects on people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and MBG give about 1 to 2 ft tall; the RHS gives a maximum of 30 cm (about 1 ft) tall.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record gives the taller NC State and MBG range and names the RHS figure."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew has a native row for Madagascar only, and NC State and MBG say Madagascar. The RHS plant range adds South Africa and South-East Asia, which looks like the range of the genus.",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports Madagascar as the native range and names the RHS wording."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and MBG accept some direct sun indoors; NC State warns that too much crinkles the leaves; the RHS cultivation text says bright filtered light while its position field says full sun or partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record recommends bright, filtered light and says strong direct sun should be avoided, naming each view."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "The species pages give no figure; the RHS H1B band implies a minimum of about 10 C, while UMD gives 60 to 68 F (16 to 20 C) at night for foliage plants.",
+      "sources": [
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range for foliage houseplants, which is the highest minimum among the cited sources. It is a recommended range, not a measured tolerance; ideal_c 21 to 27 C is UMD's daytime range."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "The RHS says every 2 to 3 weeks in summer; UMD says about monthly in summer and none in winter.",
+      "sources": [
+        "rhs",
+        "umd-fertilizer"
+      ],
+      "resolution": "Both are reported as the sources' advice; the less frequent UMD rate is the safer start."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excess-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-powdery",
+      "publisher": "University of Maryland Extension",
+      "title": "Powdery Mildew on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/powdery-mildew-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Hypoestes phyllostachya (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/hypoestes-phyllostachya/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Hypoestes phyllostachya (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275332&isprofile=1&basic=Hypoestes%20phyllostachya",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Hypoestes phyllostachya (v), polka dot plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/73160/hypoestes-phyllostachya-v/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Hypoestes phyllostachya: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/3173196/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Hypoestes phyllostachya Baker (wfo-0000728632): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Hypoestes%20phyllostachya",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Hypoestes phyllostachya Baker, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3173196",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Hypoestes phyllostachya, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3173196/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Hypoestes phyllostachya, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3173196/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-babys-tears",
+      "publisher": "ASPCA",
+      "title": "Baby's Tears (Hypoestes phyllostachya) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/babys-tears",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-freckle-face",
+      "publisher": "ASPCA",
+      "title": "Freckle Face (Hypoestes phyllostachya) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/freckle-face",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pink-splash",
+      "publisher": "ASPCA",
+      "title": "Pink Splash (Hypoestes phyllostachya) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pink-splash",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-polka-dot-plant",
+      "publisher": "ASPCA",
+      "title": "Polka Dot Plant (Hypoestes phyllostachya) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/polka-dot-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-measles-plant",
+      "publisher": "ASPCA",
+      "title": "Measles Plant (listed under the scientific name \"Acantha\") (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/measles-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and toxicity comes from five ASPCA entries naming the plant itself (non-toxic for dogs, cats and horses). The species pages are NC State, MBG and the RHS only (no Penn State or UF page exists). Light is a recorded conflict, the temperature figures come from a general UMD page because no species page gives one, and several care claims (watering approach, humidity) rest on one or two sources. The live WFO check succeeded. No source describes effects on people."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

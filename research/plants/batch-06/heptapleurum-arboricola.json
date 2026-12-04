@@ -1,0 +1,886 @@
+{
+  "schema_version": "1.0",
+  "id": "heptapleurum-arboricola",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Heptapleurum arboricola",
+    "authorship": "Hayata",
+    "family": "Araliaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000981504",
+    "gbif_key": 3038724,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Schefflera arboricola",
+        "sources": [
+          "wfo-sch",
+          "gbif-syn",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Heptapleurum sasakii",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "wfo-sch",
+      "gbif",
+      "gbif-sch"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "dwarf schefflera",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "dwarf umbrella tree",
+      "sources": [
+        "ncsu",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "umbrella plant",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "umbrella tree",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Hawaiian umbrella tree",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "octopus tree",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "parasol plant",
+      "sources": [
+        "ncsu",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "miniature umbrella tree",
+      "sources": [
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "miniature schefflera",
+      "sources": [
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Compacta",
+      "description": {
+        "text": "A more compact plant, its glossy green leaves held in tight clusters.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Dazzle",
+      "description": {
+        "text": "Variegated, with some leaves nearly all creamy white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Dwarf",
+      "description": {
+        "text": "Dark green leaves on a plant of about 4 ft (1.2 m).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Gold Capella",
+      "description": {
+        "text": "Leaves variegated in yellow or gold with green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Trinette",
+      "description": {
+        "text": "Leaves variegated in cream and green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Variegata",
+      "description": {
+        "text": "Mid-green leaves with cream to yellow variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen shrub or small tree from Taiwan and Hainan, grown as a houseplant for glossy compound leaves whose 7 to 9 leaflets radiate like the spokes of an umbrella; sold as Schefflera arboricola.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A dense, bushy shrub (NC State describes a dense, rounded form; the RHS says bushy).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, leathery leaves of 7 to 9 leaflets arranged in a circle on a long leafstalk (NC State, MBG, RHS). NC State gives leaflets 2 to 4.5 in (5 to 11 cm) long; MBG says up to 4 to 6 in (10 to 15 cm), on leafstalks up to 6 in (15 cm).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "MBG says it grows on upright stems and that wild plants occasionally perch on other trees as epiphytes.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Tiny red flowers in compound clusters in summer, followed by small round orange fruits that turn black; indoor plants rarely flower (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "MBG says 3 to 6 ft (0.9 to 1.8 m) tall as a houseplant, and NC State says 3 to 6 ft and, elsewhere, 4 to 6 ft high and wide in a container; the RHS gives a maximum of 0.5 to 1 m tall and 0.1 to 0.5 m wide. Outdoors in the tropics it reaches 10 to 25 ft (MBG, NC State).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) lists Hainan and Taiwan without an introduced flag, and Bermuda, Florida, Hawaii, Jamaica and the Nansei Islands as introduced. NC State and MBG say Taiwan and Hainan; the RHS says South-East Asia.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Heptapleurum actinophyllum",
+        "id": "heptapleurum-actinophyllum",
+        "how_to_tell_apart": {
+          "text": "No source used here describes how to tell the two apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, filtered light without direct sun: east, south or west windows with curtain-filtered sun for 3 to 4 hours a day (NC State, MBG), and bright indirect light (RHS). NC State says bright direct light burns the leaves, and MBG that outdoors it tolerates full sun but likes midday shade. The attribute lists differ: NC State dappled sun to deep shade, MBG full sun to part shade, the RHS partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it can go outside in a sheltered place when temperatures will not fall below 60 F (16 C), and MBG says indoor temperatures should not fall below 60 F (16 C) in winter. The RHS rates it H1C.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 9b to 12 (NC State) or 10 to 12 (MBG); RHS rating H1C, a minimum range of 5 to 10 C that can be grown outdoors in summer in the UK.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity: NC State says it likes it and suggests a tray of wet pebbles (water below the pebble tops), and MBG says warm, humidified spots and suggests misting or wet pebbles.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained mix: rich in organic matter (NC State), peaty (MBG) or standard houseplant compost (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general advice for houseplants: water until the excess drains freely, empty the saucer afterwards and never leave the pot sitting in water. NC State adds that on a pebble tray the water level should stay below the pebble tops so the pot does not stand in water.",
+      "basis": "confirmed",
+      "sources": [
+        "umd-watering",
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water deeply, then let the mix dry before watering again: NC State says let the soil dry out and then soak it, and MBG says water deeply and wait until the mix is nearly dry, water regularly but moderately in the growing season and avoid overwatering. The RHS says to water moderately while it grows.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar. MBG says to wait until the mix is nearly dry before the next deep watering.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-watering",
+          "mbg"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "MBG says to reduce watering somewhat from autumn to late winter, and the RHS says to water sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State and MBG say leaf fall follows soil that is kept too wet (or too dry). UMD's general signs of overwatering: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State and MBG say leaf fall follows soil that is kept too dry (or too wet). UMD's general signs of drought: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to give a balanced liquid feed monthly while the plant is growing.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "MBG says to prune to control size and to remove yellow leaves as they appear.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "NC State and the RHS give seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State gives stem cuttings and the RHS semi-ripe cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "air layering",
+        "how": {
+          "text": "The RHS gives air layering.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot (NC State: only when it will not fall below 60 F or 16 C); MBG says to reduce watering a little from autumn to late winter and to keep indoor winter temperatures above 60 F (16 C).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs of spider mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names red spider mites, MBG names spider mites in dry indoor air, and the RHS names glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage. UMD lists 'Schefflera' (the plant's former genus) among the foliage houseplants that host brown soft scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State (soft and armoured scale) and the RHS name scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the signs of aphids.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG names aphids.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes the signs of thrips.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State (banded greenhouse thrips) and MBG name thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for thrips.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "NC State says there are no serious disease problems and the RHS calls it generally disease-free.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf drop",
+        "signs": {
+          "text": "NC State and MBG say leaves drop.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Soil that is too wet or too dry (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG says to remove yellow leaves as they appear.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Burned leaves",
+        "signs": {
+          "text": "NC State says bright, direct light burns the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Bright, direct light (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State and MBG say to give filtered light and avoid direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Schefflera (genus entry; the plant's former genus)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-schefflera",
+        "aspca-australian-ivy-palm"
+      ],
+      "match": "genus"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's Schefflera entry names calcium oxalate crystals.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-schefflera"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists oral irritation with intense burning of the mouth, lips and tongue, heavy drooling, vomiting and difficulty swallowing.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-schefflera"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity as low and says the sap can irritate sensitive skin, advising gloves; it names calcium oxalate crystals in the leaves and sap and marks it as causing contact dermatitis.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves",
+      "description": "NC State gives leaflets 2 to 4.5 in long and MBG up to 4 to 6 in.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both are reported; neither source says whether it measures young or mature leaves."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "MBG and NC State say 3 to 6 ft (NC State also says 4 to 6 ft high and wide); the RHS says a maximum of 0.5 to 1 m tall and 0.1 to 0.5 m wide.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All figures are reported; the RHS figures are much smaller and no source explains the difference."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "All three want bright, indirect light without hot sun, but the attribute lists differ: NC State dappled sun to deep shade, MBG full sun to part shade, the RHS partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record recommends bright, filtered light with no direct sun, which the three prose passages support."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State and MBG both give 60 F (16 C) as the lowest indoor or outdoor-trip temperature; the RHS band H1C implies 5 to 10 C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the highest minimum among the cited sources (NC State and MBG, both from species pages). No species page gives an ideal range, so ideal_c is null."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "NC State gives zones 9b to 12, MBG zones 10 to 12, and the RHS H1C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record reports each; zones describe outdoor winter cold, not a houseplant minimum."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Heptapleurum arboricola or Schefflera arboricola by name. Its genus entry 'Schefflera' lists dogs and cats as toxic (calcium oxalate crystals). Its entries for Brassaia actinophylla (now Heptapleurum actinophyllum, a different species), titled 'Umbrella Tree', 'Octopus Tree' and 'Australian Ivy Palm', list dogs and cats as toxic, and the Australian Ivy Palm entry adds horses. NC State also calls every part of the plant seriously toxic for dogs and cats, and tags it a problem for both.",
+      "sources": [
+        "aspca-schefflera",
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-australian-ivy-palm",
+        "ncsu"
+      ],
+      "resolution": "For safety the genus and related-species toxic findings are applied: dogs, cats and horses toxic (the horse finding comes from the related species Australian Ivy Palm). The app must say the ASPCA has no entry for this plant itself but lists the genus Schefflera and its relative as toxic."
+    },
+    {
+      "field": "common_names",
+      "description": "'Umbrella tree', 'octopus tree' and 'Schefflera' are shared with the plant the ASPCA lists as Brassaia actinophylla (record heptapleurum-actinophyllum); NC State uses 'umbrella tree' and 'octopus tree' for this plant, and the RHS uses 'umbrella tree'. 'Umbrella plant' is the name MBG and NC State give this plant.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-australian-ivy-palm"
+      ],
+      "resolution": "Common names cannot tell the two plants apart, so the app must look pet safety up by this record id or scientific name, never by 'umbrella tree' or 'octopus tree'. This is a collision between two toxic plants, so the pet result is the same either way."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO accepts Heptapleurum arboricola and treats Schefflera arboricola as its synonym. GBIF accepts both Heptapleurum arboricola Hayata (key 3038724) and Schefflera arboricola Hayata (key 8322892). MBG still files the plant under Schefflera arboricola, and NC State and the RHS use Heptapleurum arboricola.",
+      "sources": [
+        "wfo",
+        "wfo-sch",
+        "gbif",
+        "gbif-sch",
+        "mbg",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Provisional ruling (tools/name-decisions.tsv): use Heptapleurum arboricola, as WFO does. gbif_key is 3038724, GBIF's key for that name; the catalogue's key 8322892 (Schefflera arboricola) is cited as an extra source. The MBG page, filed under the old name, is read as the same plant because MBG says it is synonymous with Heptapleurum arboricola."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Heptapleurum arboricola (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/heptapleurum-arboricola/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Schefflera arboricola, umbrella plant (Missouri Botanical Garden Plant Finder; filed under the old name)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276622&isprofile=1&basic=Schefflera%20arboricola",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Heptapleurum arboricola, umbrella tree (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/187874/heptapleurum-arboricola/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Heptapleurum arboricola: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/3038724/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Heptapleurum arboricola Hayata (wfo-0000981504): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Heptapleurum%20arboricola",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-sch",
+      "publisher": "World Flora Online",
+      "title": "Schefflera arboricola (Hayata) Merr.: WFO name matching service, which places it as a synonym of Heptapleurum arboricola",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Schefflera%20arboricola",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Heptapleurum arboricola Hayata, GBIF Backbone Taxonomy (accepted there)",
+      "url": "https://api.gbif.org/v1/species/3038724",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-sch",
+      "publisher": "GBIF",
+      "title": "Schefflera arboricola Hayata, GBIF Backbone Taxonomy (the catalogue key; also accepted there)",
+      "url": "https://api.gbif.org/v1/species/8322892",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Heptapleurum arboricola, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3038724/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Heptapleurum arboricola, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3038724/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-schefflera",
+      "publisher": "ASPCA",
+      "title": "Schefflera (genus entry) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-umbrella-tree",
+      "publisher": "ASPCA",
+      "title": "Umbrella Tree (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-octopus-tree",
+      "publisher": "ASPCA",
+      "title": "Octopus Tree (Schefflera or \"Brassia actinoplylla\") (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/octopus-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is ruled on, not verified: WFO and GBIF disagree (the live WFO check succeeded). The ASPCA has no entry for the plant itself, so safety rests on the genus entry Schefflera (dogs and cats toxic) and a related species (horses toxic), which NC State supports for dogs and cats. The care sources are NC State, MBG and the RHS; there is no UF or Penn State page. Leaf size, plant size, light and hardiness are recorded conflicts. Minimum temperature comes from NC State and MBG, but no source gives an ideal range, and the RHS refers to a pruning page that was not read."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,872 @@
+{
+  "schema_version": "1.0",
+  "id": "yucca-gigantea",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Yucca gigantea",
+    "authorship": "Lem.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000752247",
+    "gbif_key": 2775716,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Yucca elephantipes",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Yucca guatemalensis",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Sarcoyucca elephantipes",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "spineless yucca",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "giant yucca",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "soft-tip yucca",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "blue-stem yucca",
+      "sources": [
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Marginata",
+      "description": {
+        "text": "Pale green leaves with a thin cream band along each edge, small teeth on the edges and soft tips.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Variegata",
+      "description": {
+        "text": "Soft-tipped, flexible, pale green leaves about 30 to 46 cm long with wide cream stripes (NC State); UF says the stripe runs down the leaves and that the cultivar is becoming more popular.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An imposing, succulent, upright shrub or modest tree from Central America, grown for its rosettes of stiff, spineless leaves on a thick trunk; indoors it stays much smaller than outdoors.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "growth_habit": {
+      "text": "Upright, often with several stems: NC State calls it multi-stemmed and open, and the RHS says several trunks grow from near the ground and branch sparsely. UF says training can shape it as either a tree or a shrub. NC State rates growth as rapid.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "uf"
+      ]
+    },
+    "leaves": {
+      "text": "Stiff, leathery, spineless, pale green to blue-green sword-like leaves in spiral rosettes, with soft tips (NC State, MBG, UF). Lengths given: 30 to 46 cm (NC State), about 1.2 m on mature plants (MBG, UF) and up to 1 m (RHS); MBG gives up to about 7.5 cm wide.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "A thick, woody trunk (NC State) that thickens and roughens with age (MBG); NC State's older name for the plant referred to a trunk like an elephant's foot. NC State and UF both mention suckers at the base, which can be used for propagation.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf"
+      ]
+    },
+    "flowers": {
+      "text": "Large, creamy-white, bell-shaped flowers in clusters on stalks about 0.6 to 0.9 m tall, in late spring or summer (NC State, MBG, RHS, UF), and UF adds that they appear once the plant is about 8 to 10 ft tall and attract hummingbirds and moths. Houseplants rarely flower (NC State, MBG). NC State describes oval, fleshy brown fruit.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No source gives a height for an indoor plant; NC State and MBG say a container plant is much smaller than one outdoors, and MBG adds that pot size affects plant size. Outdoors: 15 to 30 ft (4.6 to 9 m) tall and 15 to 25 ft wide (NC State, MBG), usually under 20 ft but up to 30 ft (UF), or 8 to 12 m tall and 4 to 8 m wide (RHS).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Mexico and Central America. Kew's checklist (via GBIF) lists Belize, Costa Rica, Guatemala, Honduras, four Mexican regions (Central, Gulf, Southeast, Southwest), Nicaragua and Panama without an introduced flag, and Ecuador, El Salvador, Italy, the Leewards, Portugal, Puerto Rico and Spain as introduced. NC State, the RHS and UF agree broadly; MBG says Mexico to Guatemala.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Prefers full sun (NC State, MBG, RHS, UF), and will take part shade (NC State, MBG, UF).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State and UF both say it prefers 70 to 90 F (21 to 32 C), that cold or freezing weather damages it, and that potted plants must come indoors in cold weather; NC State sets the point at below 50 F (10 C) and says to avoid cold drafts and sudden changes. The RHS rates it H2. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "uf",
+          "rhs",
+          "umd-temp"
+        ]
+      },
+      "ideal_c": [
+        21,
+        32
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 10 to 12 (NC State), 9 to 10 (MBG) or 9b to 11 (UF); RHS rating H2, a minimum range of 1 to 5 C that tolerates low temperatures but not freezing.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State says normal indoor humidity is adequate.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "Well-drained mix. NC State suggests one part potting mix to three parts perlite or sand for houseplants; MBG says a sandy mix; the RHS says a peat-free, loam-based compost with extra grit; UF says almost any soil as long as drainage is good.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "MBG says the size of the container affects how large the plant grows.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Drought-tolerant, and overwatering is the main problem (NC State, UF). MBG says to water pots regularly but let the mix dry between waterings; the RHS says to water freely during active growth; UF says outdoor plants need no irrigation.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so for this plant rely on the plant-specific advice above. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot. The species sources say to let the mix dry between waterings (MBG), that the plant is drought-tolerant and that overwatering is the problem (NC State), so test that the mix has dried before watering rather than relying on a routine.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-watering",
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "MBG says to cut watering to a bare minimum in indoor winter, keeping the mix dry apart from enough water to stop the foliage deteriorating; the RHS says to water sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State and UF link root rot to overwatering or soil kept too moist. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No source used here describes the signs of underwatering.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to give a balanced liquid feed monthly during active growth.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "Pruning is rarely or not normally needed (RHS, UF); the RHS says that in spring you can take off any damaged foliage and finished flower stems, and UF says training can shape it as a tree or a shrub.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "uf"
+      ]
+    },
+    "repotting": {
+      "text": "MBG says the container size affects the size of the plant. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "NC State and the RHS give seed; the RHS says to sow in spring at 19 to 24 C and that the flowers may have to be pollinated by hand before seed will set.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State and UF give cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        }
+      },
+      {
+        "method": "root cuttings",
+        "how": {
+          "text": "The RHS gives root cuttings in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "NC State and UF give suckers from the base; the RHS says to remove rooted suckers in spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Potted plants can spend summer outdoors (MBG, RHS) but must be brought in before frost or cold spells (MBG, UF); NC State says to bring it indoors below 50 F (10 C), and the RHS says to move it to a frost-free place over winter.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs",
+        "uf",
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and UF name scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the signs of aphids.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names aphids and the RHS names aphids on flower spikes.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Yucca moth borers",
+        "signs": {
+          "text": "No source used here describes the signs of yucca moth borers.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and UF name yucca moth borers.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for them.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Black weevil",
+        "signs": {
+          "text": "No source used here describes the signs of black weevil.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and UF name black weevil.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for it.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Snails",
+        "signs": {
+          "text": "No source used here describes the signs of snails.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to snails.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for snails.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links root rot to overwatering and UF to soil kept too moist.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Yucca leaf spot",
+        "signs": {
+          "text": "No source used here describes the signs of yucca leaf spot.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS lists yucca leaf spot as a possible problem.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for it.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "NC State says generally free of insects and diseases and MBG says no serious insect or disease problems.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Cold damage and dieback",
+        "signs": {
+          "text": "NC State and UF say cold or freezing weather damages tissue and can cause dieback.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "likely_causes": {
+          "text": "Cold or freezing temperatures (NC State, UF).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "NC State says to bring it indoors below 50 F (10 C); UF says to bring potted plants in during cold spells.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Yucca (listed as Yucca spp., genus entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-yucca"
+      ],
+      "match": "genus"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA and NC State both name saponins.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-yucca",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists vomiting in dogs and cats, and liver disease and dermatitis in horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-yucca"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity as low and says people who eat it may have nausea, vomiting, diarrhoea, headache and dizziness, with the most saponin in the roots and leaves, and that the sap can cause minor rashes but not contact dermatitis. UF says eating the foliage or roots is toxic to people, and the RHS calls it a skin allergen and advises gloves.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "uf",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves",
+      "description": "NC State says the leaves are 12 to 18 in long, MBG and UF say up to 4 ft, the RHS up to 1 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "All are reported; the longer figures are for mature outdoor plants."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "No indoor figure is given. Outdoors NC State and MBG say 15 to 30 ft, UF usually under 20 ft, and the RHS 8 to 12 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "The record gives each figure and says plainly that none is for a houseplant."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State says bring indoors below 50 F (10 C); the RHS band H2 implies 1 to 5 C; UF and NC State prefer 70 to 90 F; UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C).",
+      "sources": [
+        "ncsu",
+        "uf",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range, which is the highest minimum among the cited sources; it is a recommended range for foliage houseplants, not a measured tolerance for this drought-adapted plant, which NC State says needs only to stay above 10 C. ideal_c 21 to 32 C is NC State's and UF's preferred 70 to 90 F."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "NC State gives zones 10 to 12, MBG 9 to 10, UF 9b to 11, and the RHS H2.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "The record reports each; zones describe outdoor winter cold, not a houseplant minimum."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "MBG says to water pots regularly but let the mix dry out; the RHS says to water freely in active growth; NC State and UF stress drought tolerance, and UF says outdoor plants need no irrigation.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "The RHS advice is for plants under glass in active growth; the record asks for dry-out between waterings, which MBG and NC State support, and no routine."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Yucca gigantea or Yucca elephantipes by name. Its genus entry 'Yucca' (Yucca spp.) lists dogs, cats and horses as toxic (saponins). UF calls the plant safe for places where pets and children go, although the same page says eating the foliage or roots is toxic to pets and people; the UF 'safe' remark is about the lack of spines.",
+      "sources": [
+        "aspca-yucca",
+        "uf",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The genus finding is applied for safety: dogs, cats and horses toxic. The UF remark about safety is not a pet-safety finding and is not used. NC State and the RHS (dogs and cats harmful if eaten) agree with the ASPCA. The app must say the ASPCA has no entry for this plant itself but lists the genus Yucca as toxic."
+    },
+    {
+      "field": "safety.people",
+      "description": "NC State says the sap can cause minor rashes but also records no contact dermatitis; the RHS calls it a skin allergen and says to wear gloves; UF says only that eating the foliage or roots is toxic.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "The record reports each and advises gloves, as the RHS does. NC State adds pet symptoms in the same passage (vomiting in dogs and cats, liver disease in horses), which match the ASPCA."
+    },
+    {
+      "field": "common_names",
+      "description": "'Elephant's foot' is behind this plant's old species name (elephantipes, per NC State and MBG), but the ASPCA lists 'Elephant-foot Tree' as another name for Beaucarnea recurvata, which is non-toxic. 'Yucca' also covers many species, and UF and NC State both say this one lacks the sharp leaf tips of other yuccas.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-pony-tail",
+        "uf"
+      ],
+      "resolution": "A non-toxic finding for another plant never carries over. Common names are searchable, but the app must look pet safety up by this record id, never by 'elephant foot' or 'yucca'."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "MBG and the RHS file the plant under Yucca elephantipes; the RHS marks that name 'not valid' and lists Yucca gigantea as a synonym, and WFO and GBIF accept Yucca gigantea.",
+      "sources": [
+        "wfo",
+        "gbif",
+        "mbg",
+        "rhs",
+        "gbif-syn"
+      ],
+      "resolution": "The record uses the WFO and GBIF name and treats the MBG and RHS pages as the same plant, since the RHS lists the two names together."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Yucca gigantea (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/yucca-gigantea/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Yucca elephantipes, spineless yucca (Missouri Botanical Garden Plant Finder; filed under the old name)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282249&isprofile=1&basic=Yucca%20elephantipes",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Yucca elephantipes, spineless yucca (RHS Plant Profile; name status not valid)",
+      "url": "https://www.rhs.org.uk/plants/68706/yucca-elephantipes/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf",
+      "publisher": "University of Florida IFAS",
+      "title": "Spineless Yucca, Yucca gigantea (UF/IFAS Gardening Solutions; Florida outdoor focus)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/spineless-yucca/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Yucca gigantea: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2775716/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Yucca gigantea Lem. (wfo-0000752247): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Yucca%20gigantea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Yucca gigantea Lem., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2775716",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Yucca gigantea, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2775716/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Yucca gigantea, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2775716/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-yucca",
+      "publisher": "ASPCA",
+      "title": "Yucca (Yucca spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pony-tail",
+      "publisher": "ASPCA",
+      "title": "Pony Tail (Beaucarnea recurvata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA has no entry for the plant itself, so safety rests on the genus entry Yucca (dogs, cats and horses toxic), which NC State, UF and the RHS support. The care sources are NC State, MBG and the RHS (the last two filed under the old name Yucca elephantipes) and UF's Florida outdoor page; there is no Penn State page. Watering approach, hardiness, temperature, size and leaf length are recorded conflicts, minimum_c comes from UMD's general range rather than a species page, and no source gives a houseplant size or underwatering signs."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

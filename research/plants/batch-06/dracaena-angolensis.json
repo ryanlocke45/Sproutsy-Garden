@@ -1,0 +1,820 @@
+{
+  "schema_version": "1.0",
+  "id": "dracaena-angolensis",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Dracaena angolensis",
+    "authorship": "(Welw.) Byng & Christenh.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001424811",
+    "gbif_key": 10961470,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Sansevieria cylindrica",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Sansevieria cylindrica var. patula",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Sansevieria angolensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Sansevieria livingstoniae",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "African spear",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "cylindrical snake plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "spear sansevieria",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "bowstring hemp",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "cylindrical mother-in-law's tongue",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Brazil Saint Barbara sword",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Boncel",
+      "description": {
+        "text": "Shorter, thicker leaves that fan out from the base; nicknamed 'starfish'.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A succulent, rhizomatous perennial from Africa with stiff, spear-like, rounded leaves in banded grey-green; formerly Sansevieria cylindrica and still listed under that name by the RHS.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Slow-growing and clump-forming from a basal rosette (NC State, RHS); MBG says underground rhizomes slowly make dense colonies.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Round-sectioned, fleshy, pointed leaves in grey-green with darker horizontal stripes, rising from a rosette (NC State, MBG, RHS); about 2.5 cm across (NC State, MBG) or 3 cm thick (RHS). The RHS counts three to four leaves per rosette.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous (MBG, RHS); MBG says the roots are shallow, so tall leaves can make a pot top-heavy.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Fragrant, tubular, white (NC State, MBG) to pinkish (NC State, RHS) flowers on an upright spike, which appear only occasionally or rarely on indoor plants (all three sources); NC State adds that fleshy red berries follow.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives leaves up to 7 ft (2.1 m) tall and a width of 0.5 to 2 ft; MBG gives 4 to 6 ft (1.2 to 1.8 m) tall and 1 to 2 ft wide, with flower spikes up to 3 ft; the RHS gives about 1.2 m, with a maximum of 1 to 1.5 m, and 0.1 to 0.5 m wide. None is specific to indoor plants.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Africa. Kew's checklist (via GBIF) lists Angola, Zambia and Zimbabwe as native (rows without an introduced flag) and many other places as introduced. NC State says Africa, MBG southern Africa (tropical southern Africa in its text) and the RHS southern tropical Africa.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Dracaena trifasciata",
+        "id": "dracaena-trifasciata",
+        "how_to_tell_apart": {
+          "text": "NC State says D. angolensis is often confused with D. trifasciata and that its leaves are rounded in section and spiky, with stripes like those of D. trifasciata; it gives no further way to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light with shade from hot sun: NC State says a bright window and only morning sun if taken outdoors in summer; MBG says bright, indirect light with some full sun, protected from hot afternoon sun, and that leaves grow shorter and thinner in shade; the RHS says bright filtered light under glass, avoiding full summer sun. The attribute lists vary: NC State dappled sun to partial shade, MBG part shade (text) or full sun to part shade (summary), the RHS full sun or partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says to bring it indoors below 55 F (13 C). MBG gives USDA zones 10 to 11 and says it likes warm spots, and the RHS rates it H1B. No species page gives an ideal range. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "umd-temp"
+        ]
+      },
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 10 to 11 (MBG); RHS rating H1B, a minimum range of 10 to 15 C that can be grown outdoors in summer in the UK, and the RHS adds a frost-free, sheltered spot outdoors.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No source gives a humidity target; NC State lists humidity among the challenges the plant tolerates.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "Well-draining mix: NC State suggests one made for cacti and succulents and lists sandy or shallow, rocky soil; MBG says well-draining mix; the RHS says sandy, well-drained and neutral to alkaline.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "MBG recommends shallow clay pots, since the roots are shallow and tall leaves can topple a pot. NC State and MBG both want a well-draining mix.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water sparingly: drought-tolerant (MBG, NC State) and 'tolerant of neglect' (RHS). MBG says evenly moist to dry soil in part shade, NC State lists occasionally to very dry soil, and the RHS says well-drained. NC State gives a fixed watering frequency, which this record does not repeat.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so for this plant rely on the plant-specific advice above. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot. Of the species sources, NC State lists soil that is occasionally to very dry, MBG says the mix may be evenly moist to dry and that the plant tolerates drought, and the RHS says to protect it from wet in winter and that it tolerates neglect, so the mix should be allowed to dry and not left wet.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-watering",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "MBG says to water semi-regularly in the growing season and much less from autumn through winter; NC State also gives a less frequent winter routine; the RHS says to protect the plant from winter wet.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "MBG says overwatering often brings root rot. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No species page describes underwatering. UMD's general drought signs are written for ordinary houseplants rather than succulents, so they are not applied here.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives feeding advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "The RHS says to pot on only when the plant is pot-bound. MBG recommends shallow clay pots. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "mbg",
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "MBG and the RHS both give division.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "The RHS gives leaf cuttings; NC State notes that nurseries commonly sell rooted leaf pieces, from whose bases new plants eventually grow.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots), NC State says to bring it in below 55 F (13 C), and MBG says to cut watering sharply from autumn to winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State (longtailed mealybug) and MBG name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage. UMD lists 'snake plant (Sansevieria/Dracaena)', a different, genus-level entry, among host houseplants of brown soft scale and fern scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names fern scale.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs of spider mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG names spider mites.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Banded greenhouse thrips",
+        "signs": {
+          "text": "No source used here describes the signs of thrips.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips as a common insect problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for thrips.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Vine weevil",
+        "signs": {
+          "text": "No source used here describes the signs of vine weevil.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to vine weevil.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for vine weevil.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "MBG links root rot to overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "The RHS calls it generally disease-free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Sunburn",
+        "signs": {
+          "text": "NC State warns of sunburn.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Strong sun outdoors (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says to give only morning sun when it is put outdoors in summer; MBG says to protect it from hot afternoon sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Short, thin leaves",
+        "signs": {
+          "text": "MBG says the leaves do not grow as tall or thick.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Shady conditions (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy beyond brighter light.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Toppling pot",
+        "signs": {
+          "text": "MBG says tall leaves can make a pot top-heavy and prone to falling over.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Shallow roots with large leaves (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG recommends shallow clay pots.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Dracaena (listed as Dracaena spp., genus entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-snake-plant",
+        "aspca-corn-plant"
+      ],
+      "match": "genus"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names saponins.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-snake-plant",
+        "aspca-corn-plant"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA's Dracaena entry lists vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils; its Snake Plant entry lists nausea, vomiting and diarrhoea.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-snake-plant"
+      ]
+    },
+    "people": {
+      "text": "NC State says the plant has low-severity poison characteristics and tags it as poisonous if ingested and a problem for children; the RHS says harmful if eaten and to wear gloves when handling. Neither gives symptoms for people.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State says leaves to 7 ft; MBG 4 to 6 ft (clumps to 6 ft); the RHS 1.2 m (maximum 1 to 1.5 m).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three are reported; none is for indoor plants specifically."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "All want bright light and shade from hot sun, but attribute lists give dappled sun or partial shade (NC State), part shade (MBG text) against full sun to part shade (MBG summary), and full sun or partial shade (RHS).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record recommends bright light with protection from hot afternoon sun, which the prose supports."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State gives 55 F (13 C) as the point to bring plants indoors; the RHS band H1B implies 10 to 15 C; UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C).",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-temp",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range, which is the highest minimum among the cited sources; it is a recommended range for foliage houseplants, not a measured tolerance for this succulent, which NC State says needs only to stay above 13 C. ideal_c 21 to 27 C is UMD's daytime range."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Dracaena angolensis, Sansevieria cylindrica or 'African spear' by name. Its genus entry 'Dracaena' (Dracaena spp.) lists dogs and cats as toxic and says nothing about horses. Its 'Snake Plant' and \"Mother-in-Law's Tongue\" entries are for Sansevieria trifasciata (a related species, now Dracaena trifasciata) and list dogs and cats as toxic. Its 'Corn Plant' entry (Dracaena fragrans) lists dogs, cats and horses as toxic.",
+      "sources": [
+        "aspca-dracaena",
+        "aspca-snake-plant",
+        "aspca-mother-laws-tongue",
+        "aspca-corn-plant",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "For safety the genus and related-species toxic findings are applied: dogs, cats and horses toxic (the horse finding comes from a related species). The app must say the ASPCA has no entry for this plant itself but lists the genus Dracaena and the snake plant as toxic. NC State and the RHS also call the plant harmful, which agrees."
+    },
+    {
+      "field": "common_names",
+      "description": "'Snake plant' and 'mother-in-law's tongue' normally mean Dracaena trifasciata (the ASPCA's Sansevieria trifasciata), 'good luck plant' is the ASPCA's name for that plant, and 'dracaena' covers many species. This plant's own names are 'African spear' and 'cylindrical snake plant'.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-snake-plant",
+        "aspca-mother-laws-tongue"
+      ],
+      "resolution": "Common names are searchable, but the app must look pet safety up by this record id, never by 'snake plant'."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO and GBIF accept Dracaena angolensis, with Sansevieria cylindrica a synonym; the RHS still files the plant under Sansevieria cylindrica and marks that name correct.",
+      "sources": [
+        "wfo",
+        "gbif",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The record follows WFO and GBIF; the RHS page is read as the same plant because its other names and synonyms match."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dracaena angolensis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-angolensis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena angolensis, bowstring hemp (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=458088&isprofile=1&basic=Dracaena%20angolensis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Sansevieria cylindrica, cylindrical mother-in-law's tongue (RHS Plant Profile, filed under the old name)",
+      "url": "https://www.rhs.org.uk/plants/16411/sansevieria-cylindrica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena angolensis: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/10961470/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dracaena angolensis (Welw.) Byng & Christenh. (wfo-0001424811): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20angolensis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dracaena angolensis (Welw. ex Carrière) Byng & Christenh., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/10961470",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Dracaena angolensis, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/10961470/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dracaena",
+      "publisher": "ASPCA",
+      "title": "Dracaena (Dracaena spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-snake-plant",
+      "publisher": "ASPCA",
+      "title": "Snake Plant (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-mother-laws-tongue",
+      "publisher": "ASPCA",
+      "title": "Mother-in-Law's Tongue (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-laws-tongue",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-corn-plant",
+      "publisher": "ASPCA",
+      "title": "Corn Plant (Dracaena fragrans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA has no entry for the plant itself, so safety rests on the genus entry (dogs and cats toxic) and related species (horses toxic). The species pages are NC State, MBG and the RHS (filed under Sansevieria cylindrica). Size, light and temperature are recorded conflicts, with minimum_c taken from UMD's general range because no species page gives a figure that high. Feeding, underwatering signs and humidity needs are not covered, and NC State's fixed watering frequency is deliberately not repeated."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

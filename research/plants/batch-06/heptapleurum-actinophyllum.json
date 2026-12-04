@@ -1,0 +1,888 @@
+{
+  "schema_version": "1.0",
+  "id": "heptapleurum-actinophyllum",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Heptapleurum actinophyllum",
+    "authorship": "(Endl.) Lowry & G.M.Plunkett",
+    "family": "Araliaceae",
+    "rank": "species",
+    "wfo_id": "wfo-1000022844",
+    "gbif_key": 11008739,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Schefflera actinophylla",
+        "sources": [
+          "wfo-sch",
+          "gbif-sch",
+          "gbif-syn",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Brassaia actinophylla",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn",
+          "aspca-umbrella-tree"
+        ]
+      },
+      {
+        "name": "Brassaia singaporensis",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Aralia longipes",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "wfo-sch",
+      "gbif",
+      "gbif-sch"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "umbrella tree",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif-vern",
+        "aspca-umbrella-tree"
+      ]
+    },
+    {
+      "name": "octopus tree",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "gbif-vern",
+        "aspca-octopus-tree"
+      ]
+    },
+    {
+      "name": "Australian ivy palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-australian-ivy-palm"
+      ]
+    },
+    {
+      "name": "schefflera",
+      "sources": [
+        "ncsu",
+        "aspca-octopus-tree"
+      ]
+    },
+    {
+      "name": "starleaf",
+      "sources": [
+        "ncsu",
+        "aspca-umbrella-tree"
+      ]
+    },
+    {
+      "name": "Queensland umbrella tree",
+      "sources": [
+        "rhs",
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Amate",
+      "description": {
+        "text": "Fast-growing and compact, rounded, reaching about 10 ft (3 m).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Variegata",
+      "description": {
+        "text": "A form with variegated leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen shrub or small tree from Australia and New Guinea, grown indoors for glossy, leathery leaves whose leaflets radiate like umbrella ribs; sold as Schefflera actinophylla.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "NC State and the RHS describe an upright, bushy shrub or small tree. NC State adds that young plants cling to other trees as epiphytes, that it becomes ground-rooted with age, that the thin green trunk turns woody and grey-brown, and that growth is rapid.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Palmately compound leaves of glossy, leathery, oblong to elliptic leaflets that radiate from the leafstalk. The count of leaflets is given as 5 to 18 (NC State), 7 to 16 (MBG) and 5 or more (RHS), and leaflets reach about 30 cm (12 in) long (MBG, RHS); NC State says 6 to 12 in on outdoor plants and 4 to 6 in indoors. The RHS says young plants have fewer, smaller leaflets.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "NC State describes a thin green trunk that later becomes woody and grey-brown; MBG and NC State both say wild plants are tree-sized.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Small red to pinkish-red flowers in umbels or racemes held on long stalks (to about 0.6 m, MBG) that spread like octopus tentacles, followed by small black or purplish drupes; indoor plants seldom flower or fruit (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State says 4 to 6 ft (1.2 to 1.8 m) tall and 3 to 6 ft wide as a houseplant; MBG says indoor plants are usually 6 to 15 ft (1.8 to 4.6 m) tall; the RHS gives a maximum of 2.5 to 4 m tall and 1.5 to 2.5 m wide, taking 10 to 20 years. Outdoors it can reach about 40 ft (NC State) or 40 to 50 ft (MBG).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) lists New Guinea, the Northern Territory and Queensland without an introduced flag, and many islands and countries as introduced, including Florida and Hawaii. NC State, MBG and the RHS agree on northern or north-eastern Australia and New Guinea. NC State adds that Florida has recorded it as an exotic pest plant.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Plerandra elegantissima",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "The NC State list of plants this is confused with includes Plerandra elegantissima, but no source used here describes how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "A bright, sunny spot with protection from hot afternoon sun (NC State, MBG); it tolerates some shade (MBG), and the RHS lists full sun or partial shade. NC State's attribute list gives full sun (6 or more hours) and partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says above 60 F (16 C), with a preferred range of 65 to 90 F (18 to 32 C), and to avoid cold drafts and heating vents. MBG gives USDA zones 10 to 12 and the RHS rates it H1B.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": [
+        18,
+        32
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "USDA zones 10 to 12 (NC State, MBG); RHS rating H1B, a minimum range of 10 to 15 C that can be grown outdoors in summer in the UK.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity: NC State says it likes it, and MBG says it does well in warm, humidified spots.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "Moist yet free-draining: rich, moist, well-drained soil (NC State), or soil that is either moist or simply free-draining (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water regularly but moderately while the plant is growing (MBG; NC State says regularly). NC State says to use rainwater or filtered water.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "MBG says to reduce watering from autumn to late winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State links bacterial leaf spot and soft rot to soil that is too wet. UMD's general signs of overwatering: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says underwatered plants drop their leaves. UMD's general signs of drought: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives feeding advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "NC State and MBG say pruning can keep its size in check, and NC State says it can be cut back in winter; the RHS says no pruning is required, so pruning is optional.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "NC State and the RHS give seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State gives cuttings and the RHS semi-hardwood cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "NC State gives layering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State and MBG say it can stand outdoors in a sheltered place in summer, and NC State says it must come back indoors for winter and be kept from cold drafts and heating vents. MBG says to reduce watering from autumn to late winter, and NC State says it can be cut back in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the signs of aphids.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs of spider mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name spider mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes the signs of thrips.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State (banded greenhouse thrips), MBG and the RHS name thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for thrips.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage. UMD lists 'Schefflera' (the plant's former genus) among the foliage houseplants that host brown soft scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name scale, and the RHS names soft scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Bacterial leaf spot",
+        "signs": {
+          "text": "UMD's general signs of bacterial leaf spots: black to brown, often watery spots or lesions, up to collapse of the tissue into soft, mushy, bad-smelling patches, often angular or V-shaped between the veins, sometimes with yellow margins and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-bacterial-spots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name bacterial leaf spot, and NC State links it to soil that is too wet.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: discard systemically infected plants, pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day and space plants out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-bacterial-spots"
+          ]
+        }
+      },
+      {
+        "name": "Soft rot",
+        "signs": {
+          "text": "No source used here describes the signs of soft rot.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name soft rot, and NC State links it to soil that is too wet.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for soft rot.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "NC State says it has no serious problems and the RHS calls it generally disease-free.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf drop from dry soil",
+        "signs": {
+          "text": "NC State says underwatered plants drop their leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Underwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Plant stress from cold air",
+        "signs": {
+          "text": "NC State warns that plants become stressed in cold drafts or near heating vents.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Cold drafts and heating vents (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says to keep it clear of cold drafts and heating vents.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Umbrella Tree (listed as Brassaia actinophylla, a synonym)",
+        "Octopus Tree (listed as Schefflera or \"Brassia actinoplylla\")",
+        "Australian Ivy Palm (listed as Brassaia actinophylla, a synonym)",
+        "Schefflera (genus entry; the plant's former genus)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-australian-ivy-palm",
+        "aspca-schefflera"
+      ],
+      "match": "species"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's species entries name terpenoids, saponins and insoluble oxalates (its genus entry says calcium oxalate crystals), and NC State names terpenoids, saponins and insoluble calcium oxalates.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-australian-ivy-palm",
+        "aspca-schefflera",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA's Australian Ivy Palm and Schefflera entries list oral irritation, with pain and swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing; its Umbrella Tree and Octopus Tree entries instead call the most common effects mild vomiting and diarrhoea.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-australian-ivy-palm",
+        "aspca-schefflera"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity as medium and says every part is toxic if eaten, causing oral irritation, pain and swelling of the mouth, tongue and lips, heavy drooling, vomiting, difficulty swallowing and diarrhoea; the sap can irritate skin, and it is marked as causing contact dermatitis. It names terpenoids, saponins and insoluble calcium oxalates.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State says 4 to 6 ft indoors; MBG says usually 6 to 15 ft indoors; the RHS says a maximum of 2.5 to 4 m tall and 1.5 to 2.5 m wide.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three are reported; none says why they differ, though the RHS figure is a maximum for a protected-environment plant."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and MBG recommend a bright, sunny place but protection from hot afternoon sun; NC State's attributes list full sun (6 or more hours) and the RHS lists full sun or partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record recommends the brightest spot available with shade from hot afternoon sun, which both prose passages support."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State says above 60 F (16 C) in one place and a preferred range of 65 to 90 F (18 to 32 C) in another; the RHS band H1B implies 10 to 15 C.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 18, the low end of NC State's preferred range, which is the highest minimum among the cited sources; it is a recommended range, not a measured tolerance, and NC State's own floor is a little lower (16 C). ideal_c 18 to 32 C is NC State's preferred range."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists the plant under its synonym Brassaia actinophylla as 'Umbrella Tree' and 'Australian Ivy Palm', and as 'Octopus Tree' (given as Schefflera or 'Brassia actinoplylla'); all list dogs and cats as toxic, and only the Australian Ivy Palm entry names horses (toxic). Its genus entry 'Schefflera' also lists dogs and cats as toxic. The entries describe the effects differently: two call the usual signs mild vomiting and diarrhoea, and two describe intense mouth irritation.",
+      "sources": [
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-australian-ivy-palm",
+        "aspca-schefflera"
+      ],
+      "resolution": "An animal counts as toxic if any entry for this plant says so, so dogs, cats and horses are toxic. The record gives both descriptions of the signs. NC State rates the poison severity as medium and tags the plant a problem for cats, dogs and horses, which agrees."
+    },
+    {
+      "field": "common_names",
+      "description": "'Umbrella tree', 'octopus tree' and 'Schefflera' are also used for Heptapleurum arboricola (NC State lists 'umbrella tree' and 'octopus tree' for the dwarf form, which the ASPCA does not list by name). 'Umbrella tree' and 'Schefflera' cover several plants.",
+      "sources": [
+        "ncsu",
+        "aspca-umbrella-tree",
+        "aspca-octopus-tree",
+        "aspca-schefflera"
+      ],
+      "resolution": "Common names cannot tell the two scheffleras apart, so the app must look pet safety up by this record id or scientific name, never by 'umbrella tree' or 'octopus tree'. Both plants are toxic to dogs and cats, so the pet result does not change."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO accepts Heptapleurum actinophyllum and treats Schefflera actinophylla as a synonym; GBIF now agrees (accepted key 11008739; its key 3038546 for the old name is a synonym). MBG's page uses the new name in its title but the old name in its text.",
+      "sources": [
+        "wfo",
+        "wfo-sch",
+        "gbif",
+        "gbif-sch",
+        "mbg"
+      ],
+      "resolution": "The record uses the accepted WFO and GBIF name and treats MBG, NC State and the RHS as the same plant, since each lists the old name as a synonym."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-bacterial-spots",
+      "publisher": "University of Maryland Extension",
+      "title": "Bacterial Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/bacterial-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Heptapleurum actinophyllum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/heptapleurum-actinophyllum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Heptapleurum actinophyllum, octopus tree (Missouri Botanical Garden Plant Finder; the text still uses the name Schefflera actinophylla)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=470926&isprofile=1&basic=Heptapleurum%20actinophyllum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Heptapleurum actinophyllum, Queensland umbrella tree (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/516845/heptapleurum-actinophyllum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Heptapleurum actinophyllum: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/11008739/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Heptapleurum actinophyllum (Endl.) Lowry & G.M.Plunkett (wfo-1000022844): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Heptapleurum%20actinophyllum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-sch",
+      "publisher": "World Flora Online",
+      "title": "Schefflera actinophylla (Endl.) Harms: WFO name matching service, which places it as a synonym of Heptapleurum actinophyllum",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Schefflera%20actinophylla",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Heptapleurum actinophyllum, GBIF Backbone Taxonomy (accepted name)",
+      "url": "https://api.gbif.org/v1/species/11008739",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-sch",
+      "publisher": "GBIF",
+      "title": "Schefflera actinophylla (Endl.) Harms, GBIF Backbone Taxonomy (a synonym there; the catalogue key)",
+      "url": "https://api.gbif.org/v1/species/3038546",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Heptapleurum actinophyllum, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/11008739/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Heptapleurum actinophyllum, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/11008739/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-umbrella-tree",
+      "publisher": "ASPCA",
+      "title": "Umbrella Tree (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-octopus-tree",
+      "publisher": "ASPCA",
+      "title": "Octopus Tree (Schefflera or \"Brassia actinoplylla\") (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/octopus-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-schefflera",
+      "publisher": "ASPCA",
+      "title": "Schefflera (genus entry) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA lists the plant under its synonym Brassaia actinophylla (toxic to dogs, cats and horses), so the safety finding rests on species-level entries, though the entries describe the effects differently. The care sources are NC State, MBG and the RHS; there is no UF or Penn State page. Plant size, light and temperature are recorded conflicts, and minimum_c is the low end of NC State's preferred range. No source gives feeding advice, and several pest and disease signs are not described."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

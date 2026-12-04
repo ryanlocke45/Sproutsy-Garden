@@ -1,0 +1,807 @@
+{
+  "schema_version": "1.0",
+  "id": "beaucarnea-recurvata",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Beaucarnea recurvata",
+    "authorship": "(K.Koch & Fintelm.) Lem.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000761352",
+    "gbif_key": 2768035,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Nolina recurvata",
+        "sources": [
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Nolina tuberculata",
+        "sources": [
+          "gbif-syn",
+          "aspca-bottle-palm-2"
+        ]
+      },
+      {
+        "name": "Beaucarnea inermis",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Beaucarnea tuberculata",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "ponytail palm",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "pony tail plant",
+      "sources": [
+        "ncsu",
+        "aspca-pony-tail",
+        "aspca-bottle-palm"
+      ]
+    },
+    {
+      "name": "elephant-foot tree",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-pony-tail",
+        "aspca-bottle-palm",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "elephant's foot",
+      "sources": [
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "bottle palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-bottle-palm",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "pony tail",
+      "sources": [
+        "rhs",
+        "aspca-pony-tail"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A slow-growing, evergreen, drought-tolerant plant of Mexico with a swollen, water-storing base and a fountain of long, narrow leaves; it is not a palm.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "growth_habit": {
+      "text": "A trunk-like stem rises from the swollen base; young plants usually have one, and with age MBG and UF both say branching develops, MBG describing several smaller trunks and sparse branches near the top.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "uf"
+      ]
+    },
+    "leaves": {
+      "text": "Narrow, strap-like leaves that arch and droop from a rosette at the top of the stem. NC State and MBG give about 6 ft (1.8 m) long and only about 1 in (2.5 cm) wide, and the RHS about 1 m long. NC State calls them dark green and UF light green. UF adds that the oldest, lowest leaves dry and fall away through the year.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "A large, swollen, flask-like base (caudex) that stores water (NC State, MBG); the RHS calls it a bulbous trunk-like stem. UF gives a caudex of up to about 7 ft (2.1 m) across on tree-sized outdoor plants.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "flowers": {
+      "text": "Creamy white flowers in clusters, rare on houseplants (NC State, MBG, RHS). UF says outdoor plants in Florida flower in spring or summer, some two or three times a year, and that spent seed clusters can be eased off by hand if reachable, to tidy the plant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State and MBG say 6 to 8 ft (1.8 to 2.4 m) tall and 3 to 5 ft (0.9 to 1.5 m) wide as a houseplant; the RHS says a maximum of 1.5 to 2.5 m tall and 1 to 1.5 m wide, taking 20 to 50 years. Outdoors it reaches about 30 ft (NC State, MBG) or up to about 20 ft in Florida (UF).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives three Mexican regions (Gulf, Northeast and Southwest). NC State names the Mexican states of Oaxaca, Puebla, San Luis Potosi, Tamaulipas and Veracruz, the RHS and UF say Mexico, and MBG says southeastern Mexico in its summary and southeastern Mexico, Belize and Guatemala in its text.",
+      "basis": "conflicting",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, direct light: a sunny window (NC State, MBG) and full light or full sun (RHS, NC State and MBG attributes). UF says outdoor plants can take full or part sun.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it is hardy to 50 F (10 C) and does well in heated indoor air; MBG says it likes sunny, warm, dry spots and overwinters well with furnace heat; the RHS rates it H1C. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "umd-temp"
+        ]
+      },
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "USDA zones 10a to 11b (NC State), zone 10 in MBG's text but 10 to 11 in its summary, and zones 10A to 11 (UF); RHS rating H1C, a minimum range of 5 to 10 C that can be grown outdoors in summer in the UK.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf",
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No source gives a humidity target; NC State and MBG both say it copes well with heated indoor air.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained, gritty mix: NC State suggests one made for cacti and succulents, MBG sandy soil with sharp drainage, and the RHS a sharply drained mix, or a peat-free loam-based compost under glass.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "MBG advises a snug pot for a houseplant, one that drains very freely.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Drought-tolerant. In summer, water deeply (NC State) or regularly (MBG), but let the mix dry out between waterings (both). The RHS says to water moderately while the plant is growing. UF says outdoor plants are drought-tolerant all year.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so for this plant rely on the plant-specific advice above. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot. The species sources say to let the mix dry out between waterings in the growing season (NC State, MBG), and NC State's attributes list soil that is occasionally dry, so test that the mix has dried before watering rather than relying on a routine.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-watering",
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State says to cut watering greatly in winter, MBG says to reduce it for plants brought indoors for winter, and the RHS says to keep the mix just moist in winter. NC State adds that it prefers dry winters.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "No species page ties a symptom to overwatering. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop; see also stem rot under diseases.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UF says that outdoors in South Florida, extra water in the dry season gives darker green leaves and less leaf fall, which suggests paler leaves and more leaf fall when dry. UF does not use the word underwatering, and the finding is for outdoor plants.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used here gives feeding advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "The RHS suggests topping up the surface mix or moving to a larger pot in spring, while MBG favours a snug pot. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "mbg",
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed in spring, with the temperature held between 18 and 21 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "The RHS says to root offsets in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly. NC State says it prefers dry winters and MBG that it overwinters well with furnace heat.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs of spider mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name spider mites; the RHS names glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS name scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Stem rot",
+        "signs": {
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG list stem rot, and UF says rot of the caudex and branch tips has been reported.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "UMD's general signs of fungal leaf spots: many tan, reddish-brown or black roughly round spots that can merge into large patches, sometimes with leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG list leaf spots.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, water early in the day so leaves dry quickly, give plants space for air to move and lower the humidity around them.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spots"
+          ]
+        }
+      },
+      {
+        "name": "Bacterial leaf streak",
+        "signs": {
+          "text": "No source used here describes the signs of bacterial leaf streak.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG list bacterial leaf streak.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for it.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Overall disease record",
+        "signs": {
+          "text": "The RHS calls it generally disease-free, and UF calls it mostly pest-free.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for this.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Fading leaves and brown tips",
+        "signs": {
+          "text": "MBG says leaves fade and tips brown.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "No source used here gives a cause.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "MBG says fading leaves may be peeled off and brown tips clipped.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Pony Tail (listed as Beaucarnea recurvata)",
+        "Bottle Palm (listed as Beaucarnea recurvata)",
+        "Bottle Palm 2 (listed as Nolina tuberculata, a synonym)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-pony-tail",
+        "aspca-bottle-palm",
+        "aspca-bottle-palm-2"
+      ],
+      "match": "species"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names no toxic principle, as it lists the plant as non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-pony-tail",
+        "aspca-bottle-palm",
+        "aspca-bottle-palm-2"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists no clinical signs, as it lists the plant as non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-pony-tail",
+        "aspca-bottle-palm",
+        "aspca-bottle-palm-2"
+      ]
+    },
+    "people": {
+      "text": "No source used here describes effects on people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves",
+      "description": "NC State calls the leaves dark green and UF light green; NC State and MBG give them as about 6 ft long, while the RHS gives about 1 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "All are reported; the length difference may be a matter of plant age or what is measured, but no source says so."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's three Mexican regions, NC State's five Mexican states and the RHS and UF (Mexico) agree on Mexico; MBG's text alone adds Belize and Guatemala, and its summary says southeastern Mexico.",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "The record reports each; Belize and Guatemala are MBG-only and are not in Kew's rows."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State, MBG and the RHS say full sun or a sunny window; UF says full or part sun for outdoor plants in Florida.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "The record recommends the sunniest window available; UF is an outdoor, subtropical source."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State says hardy to 50 F (10 C); the RHS band H1C implies 5 to 10 C; UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range, which is the highest minimum among the cited sources; it is a recommended range for foliage houseplants, not a measured tolerance for this drought-adapted plant, which NC State says is hardy to 10 C. ideal_c 21 to 27 C is UMD's daytime range."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "NC State and UF give USDA zones 10 to 11; MBG says zone 10 in its text and 10 to 11 in its summary line.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "The record reports each; zones describe outdoor winter cold, not a houseplant minimum."
+    },
+    {
+      "field": "taxonomy.family",
+      "description": "WFO and GBIF place the plant in Asparagaceae, but UF describes it as belonging to the agave group and the ASPCA files it under Agavaceae.",
+      "sources": [
+        "wfo",
+        "gbif",
+        "uf",
+        "aspca-pony-tail"
+      ],
+      "resolution": "The record uses Asparagaceae; Agavaceae is the older family name used by UF and the ASPCA."
+    },
+    {
+      "field": "common_names",
+      "description": "'Ponytail palm' and 'bottle palm' are not palms: NC State, MBG and UF all say so. The ASPCA lists the plant as 'Pony Tail', 'Bottle Palm' and, under the synonym Nolina tuberculata, 'Bottle Palm 2'. 'Elephant foot tree' and 'pony tail' are other names.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "aspca-pony-tail",
+        "aspca-bottle-palm",
+        "aspca-bottle-palm-2"
+      ],
+      "resolution": "All three ASPCA entries say non-toxic to dogs, cats and horses, and all name this plant or its synonym, so they agree. The app must look pet safety up by this record id, never by 'palm'. NC State also tags the plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spots",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Beaucarnea recurvata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/beaucarnea-recurvata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Beaucarnea recurvata, ponytail palm (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282253&isprofile=1&basic=Beaucarnea%20recurvata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Beaucarnea recurvata, elephant's foot (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/1993/beaucarnea-recurvata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf",
+      "publisher": "University of Florida IFAS",
+      "title": "Ponytail \"Palm\", Beaucarnea recurvata (UF/IFAS Gardening Solutions; South Florida outdoor focus)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/ponytail-palm/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Beaucarnea recurvata: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2768035/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Beaucarnea recurvata (K.Koch & Fintelm.) Lem. (wfo-0000761352): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Beaucarnea%20recurvata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Beaucarnea recurvata (K.Koch & Fintelm.) Lem., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2768035",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Beaucarnea recurvata, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2768035/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Beaucarnea recurvata, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2768035/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pony-tail",
+      "publisher": "ASPCA",
+      "title": "Pony Tail (Beaucarnea recurvata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bottle-palm",
+      "publisher": "ASPCA",
+      "title": "Bottle Palm (Beaucarnea recurvata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottle-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-bottle-palm-2",
+      "publisher": "ASPCA",
+      "title": "Bottle Palm 2 (Nolina tuberculata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottle-palm-2",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA lists the plant itself in three entries (non-toxic for dogs, cats and horses). The care sources are NC State, MBG and the RHS, plus UF's outdoor South Florida page; there is no Penn State page. Light, size, leaf description, native range, hardiness and temperature are recorded conflicts, minimum_c comes from UMD's general recommended range rather than a species page, and feeding, underwatering signs and effects on people are not covered."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

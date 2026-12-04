@@ -1,0 +1,902 @@
+{
+  "schema_version": "1.0",
+  "id": "cordyline-fruticosa",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Cordyline fruticosa",
+    "authorship": "(L.) A.Chev.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000764243",
+    "gbif_key": 2766278,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Cordyline terminalis",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Dracaena terminalis",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Convallaria fruticosa",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Terminalis fruticosa",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "ti plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "good-luck plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif-vern"
+      ]
+    },
+    {
+      "name": "Hawaiian ti plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "baby doll ti plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Hawaiian good luck plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "cabbage tree",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "cabbage palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "ti tree",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "palm lily",
+      "sources": [
+        "gbif-vern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Black Magic",
+      "description": {
+        "text": "Foliage in a deep purple that is almost black.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Candy Cane",
+      "description": {
+        "text": "Green leaves streaked with cream and edged in pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Florida Red",
+      "description": {
+        "text": "Strap-shaped leaves in dark purple or red, marked with reddish pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Hawaiian Boy",
+      "description": {
+        "text": "Leaves from dark purple to red.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Maria",
+      "description": {
+        "text": "Magenta leaves with pink streaks and pink tips.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Morning Sunshine",
+      "description": {
+        "text": "Leaves mixing yellow, pink, orange and green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Pink Passion",
+      "description": {
+        "text": "Sword-shaped leaves in bright pinkish purple with deeper pink edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Ruby",
+      "description": {
+        "text": "A plant of about 3 to 6 ft (0.9 to 1.8 m) with deep red leaves that are burgundy beneath.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Sherbert",
+      "description": {
+        "text": "Green leaves striped pink, cream and magenta.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen shrub or small tree kept indoors for its lance-shaped, richly coloured foliage, which varies by cultivar from pink and green to purple and dark red.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": {
+      "text": "Upright, sparsely branched shrub or small tree that sheds its lower leaves as it ages (MBG); NC State describes an erect, open habit.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Spirally arranged, lance-shaped leaves up to about 30 in (75 cm) long and 6 in (15 cm) wide, often tinged or splashed with red; young leaves emerge pinkish red and mature deep green (MBG), on grooved leaf stalks (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous with white roots (NC State); stem sections sold as \"ti logs\" can be rooted (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Fragrant white to pale lavender flowers in panicles up to about 12 in (30 cm) long, followed by red berries; potted houseplants rarely flower or fruit.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives 9 to 15 ft (2.7 to 4.6 m) tall and 3 to 8 ft wide without separating indoor plants; MBG says houseplants more often reach 3 to 6 ft (0.9 to 1.8 m).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives native rows for New Guinea, the Bismarck Archipelago, the Solomons, Santa Cruz, Vanuatu, Fiji, Wallis and Futuna, the Marianas, the Carolines, the Marshalls and Queensland. NC State says Papua New Guinea, Australia and the western Pacific; MBG's summary line says eastern Asia, while its text names tropical South-East Asia, the east of Australia and a number of Pacific islands.",
+      "basis": "conflicting",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Dracaena fragrans",
+        "id": "dracaena-fragrans",
+        "how_to_tell_apart": {
+          "text": "NC State says Cordyline has grooved leaf stalks (Dracaena has none), leaves usually tinged or splashed with red, and white roots, where Dracaena roots are orange or yellow.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light keeps the colours strong (NC State, MBG); MBG says it tolerates light shade and should avoid hot afternoon sun, which scorches leaves. NC State lists dappled sun, partial shade and deep shade among its attributes, and MBG lists part to full shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it dislikes anything below 50 F (10 C) and does best between 65 and 95 F (18 to 35 C); MBG says winter temperatures should not fall below 65 F (18 C).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "ideal_c": [
+        18,
+        35
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "USDA zones 10 to 12 (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State says medium humidity in one place and high humidity, perhaps with a humidifier, in another; MBG says its high humidity needs must be met and suggests a humidified room. NC State also links browning leaf tips to air that is too dry.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "Moist, well-drained, peaty or loamy potting mix (NC State, MBG).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "NC State says to water regularly but let the plant dry out a little between waterings; MBG says to keep the soil consistently moist from spring to autumn and that it does not tolerate prolonged drought.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State and MBG say to reduce watering from late autumn or autumn through late winter; MBG describes this as a resting period (no dormancy needed).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State links browning leaf tips to overly dry air. UMD's general signs of drought: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "NC State says feeding several times a year helps it keep its colours.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "MBG says stem sections (\"ti logs\") can be rooted by resting them on damp gravel (MBG); NC State also says it can be grown from them.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State recommends division, since the plant has a rhizomatous root system.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State and MBG say to cut back watering from late autumn or autumn to late winter; MBG says the winter minimum is 65 F (18 C).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name scale as a pest, and UMD lists ti plant (Cordyline fruticosa) as a host of both brown soft scale and fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD describes mealybugs as covered in powdery wax, with cottony white wax usually the first sign; they suck sap, which can cause yellowing, stunting and dieback, and their honeydew grows black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name mealybugs as a pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (avoid wetting the leaves), spray heavy ones with insecticidal soap or a registered houseplant spray, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes the signs of spider mites.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name spider mites as a pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for spider mites.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the signs of aphids.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG name aphids as a pest.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for aphids.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips and fungus gnats",
+        "signs": {
+          "text": "No source used here describes the signs of thrips or fungus gnats.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists thrips and fungus gnats as possible pests.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for them.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot and other fungal diseases",
+        "signs": {
+          "text": "UMD's general signs of fungal leaf spots: many tan, reddish-brown or black roughly round spots that can merge into large patches, sometimes with leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says it may be susceptible to leaf spots and other fungal diseases and advises good air circulation and avoiding soggy soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, water early in the day so leaves dry quickly, give plants space for air to move and lower the humidity around them.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spots"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "NC State links browning leaf tips to overly dry air.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Air that is too dry (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State suggests a humidifier if the air indoors is too dry.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "MBG says hot afternoon direct sun can scorch the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Hot afternoon sun (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "MBG says to avoid too much direct afternoon sun.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "UMD's general advice for preventing root and crown rots: avoid excess water, use clean pots and sterile potting mix rather than garden soil, inspect new plants carefully before placing them near others, and take cuttings only from healthy tissue.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rots"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "listed_as": [
+        "Baby Doll Ti Plant (listed as Cordyline terminalis, a synonym)",
+        "Ti-Plant (listed as Cordyline terminalis, a synonym)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-baby-doll-ti-plant",
+        "aspca-ti-plant"
+      ],
+      "match": "species"
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names saponins.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-baby-doll-ti-plant",
+        "aspca-ti-plant"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils (ASPCA).",
+      "basis": "single-source",
+      "sources": [
+        "aspca-baby-doll-ti-plant",
+        "aspca-ti-plant"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity as low and says eating it can cause stomach and bowel discomfort; it advises gloves when handling because the plant can irritate skin, and tags it as causing contact dermatitis.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives 9 to 15 ft tall; MBG says houseplants more often reach 3 to 6 ft.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record reports both and says the larger figure is not specific to indoor plants."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's rows and NC State agree on New Guinea, Queensland and the Pacific islands; MBG's summary line says eastern Asia but its text says tropical South-East Asia, eastern Australia and the Pacific.",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record reports the Kew rows and names the MBG summary line as the odd one out."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and MBG say bright, indirect light, but NC State lists deep shade and dappled sun as attributes and MBG lists part to full shade.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record recommends bright, indirect light, tolerance of light shade and no hot afternoon sun."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State says below 50 F (10 C) is not tolerated, while MBG says at least 65 F (18 C) in winter.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 18, the highest minimum given (MBG's winter minimum); NC State's lower figure is reported here. ideal_c 18 to 35 C is NC State's 65 to 95 F."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State says medium humidity in one paragraph and high humidity in another; MBG says high.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record reports both and recommends high humidity, since both sources raise brown leaf tips in dry air."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "NC State says to let it dry out a little between waterings; MBG says consistently moist soil in the growing season.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record reports both views; check the mix before watering and never let it dry out for long."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this plant as 'Baby Doll Ti Plant' and 'Ti-Plant' under its synonym Cordyline terminalis: toxic for all three animals (the Ti-Plant entry names dogs and cats only). A 'Hawaiian Ti' entry gives its scientific name as 'Giant Dracaena', which is also the ASPCA's name for Cordyline australis (toxic), so it is not counted as this plant. The ASPCA's 'Red Palm Lily' (Cordyline rubra) is non-toxic to all three animals.",
+      "sources": [
+        "aspca-baby-doll-ti-plant",
+        "aspca-ti-plant",
+        "aspca-hawaiian-ti",
+        "aspca-giant-dracaena",
+        "aspca-red-palm-lily"
+      ],
+      "resolution": "An animal counts as toxic if any entry for this plant says so, so horses are toxic too. The Red Palm Lily entry is another species; a non-toxic finding never carries over. The app must say the ASPCA lists this plant (ti plant) as toxic."
+    },
+    {
+      "field": "common_names",
+      "description": "'Good-luck plant' is also the ASPCA's name for the snake plant (Sansevieria trifasciata, toxic), 'palm lily' and 'giant dracaena' name Cordyline australis, and 'cabbage tree' and 'cabbage palm' are used in the sources for other Cordylines. 'Ti plant' also appears as the ASPCA's name for Cordyline terminalis, which is this plant.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "gbif-vern",
+        "aspca-giant-dracaena",
+        "aspca-hawaiian-ti"
+      ],
+      "resolution": "Common names are searchable, but the app must look pet safety up by this record id, never by a common name."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spots",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Cordyline fruticosa (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/cordyline-fruticosa/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Cordyline fruticosa (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282057&isprofile=1&basic=Cordyline%20fruticosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cordyline fruticosa, good-luck plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/4363/cordyline-fruticosa/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Cordyline fruticosa: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2766278/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Cordyline fruticosa (L.) A.Chev. (wfo-0000764243): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cordyline%20fruticosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Cordyline fruticosa (L.) A.Chev., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2766278",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Cordyline fruticosa, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2766278/synonyms?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-vern",
+      "publisher": "GBIF",
+      "title": "Cordyline fruticosa, vernacular names (GBIF)",
+      "url": "https://api.gbif.org/v1/species/2766278/vernacularNames?limit=200",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-baby-doll-ti-plant",
+      "publisher": "ASPCA",
+      "title": "Baby Doll Ti Plant (Cordyline terminalis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/baby-doll-ti-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ti-plant",
+      "publisher": "ASPCA",
+      "title": "Ti-Plant (Cordyline terminalis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ti-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hawaiian-ti",
+      "publisher": "ASPCA",
+      "title": "Hawaiian Ti (scientific name given as \"Giant Dracaena\") (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hawaiian-ti",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-giant-dracaena",
+      "publisher": "ASPCA",
+      "title": "Giant Dracaena (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-red-palm-lily",
+      "publisher": "ASPCA",
+      "title": "Red Palm Lily (Cordyline rubra) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-palm-lily",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA lists the plant under its synonym Cordyline terminalis (toxic to dogs, cats and horses), counted as a species match. The care sources are NC State and MBG; the RHS page gives only names and synonyms, and there is no UF or Penn State page. Light, temperature, humidity and the watering approach are recorded conflicts, and pruning is unknown."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude), from the cited sources; batch 6",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
