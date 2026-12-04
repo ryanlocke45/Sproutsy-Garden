@@ -91,3 +91,6 @@ this form:
 | 2026-12-04 | Unit | 74/74 | Pass | Task 5 fix round 1. 4 new safety tests failed before the fix |
 | 2026-12-04 | Unit | 97/97 | Pass | Task 6 fix round 1: password rules, safeLog, keepStorage, upcoming checks, reset link, sign-out check, phone-copy owner |
 | 2026-12-04 | End-to-end (`auth`) | 81 passed, 4 skipped by design (17 tests on 5 projects: pixel, iphone, small 360 px, tablet, pixel-landscape) | Pass | Task 6. Chromium only; the iphone project is emulation, not Safari (R12). Reset link made with the admin API (the local stack allows 2 emails an hour) |
+| 2026-12-04 | Unit | 106/106 | Pass | Task 7: household code, name and error helpers (8 new) |
+| 2026-12-04 | End-to-end (`household`) | 13 passed, 32 skipped by design (9 tests; 8 two-person or API-driven flows run on `pixel` only, the share and layout test on all 5 projects) | Pass | Task 7. A on an iPhone 14 descriptor and B on Pixel 7 inside one test (Chromium emulation, not Safari). Before the screen existed all 9 failed |
+| 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design | Pass | Regression check after the `auth.tsx` household-switch change |

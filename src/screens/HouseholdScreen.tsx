@@ -1,0 +1,304 @@
+import { useCallback, useEffect, useState } from 'react';
+import { ArrowLeft, CloudOff, Share2, UserMinus } from 'lucide-react';
+import { copy } from '@/copy';
+import { useAuth } from '@/lib/auth';
+import { useGarden } from '@/lib/garden';
+import {
+  DISPLAY_NAME_MAX, HOUSEHOLD_NAME_MAX, HouseholdActionError, createInvite, currentInvite, formatCode, joinWithCode,
+  leaveHousehold, nameProblem, readHouseholdName, removeMember, renameHousehold, setDisplayName, setNotice, peekNotice, clearNotice,
+  type ActionError, type JoinError, type Notice,
+} from '@/lib/household';
+import { pullHousehold } from '@/lib/local/sync';
+import { hrefFor } from '@/lib/route';
+import { unsentBeforeSignOut } from '@/lib/signOutCheck';
+import { realRemote } from '@/lib/supabase';
+import { logKind } from '@/lib/safeLog';
+import { Button } from '@/ui/Button';
+import { Card } from '@/ui/Card';
+import { ConfirmHold } from '@/ui/ConfirmHold';
+import { Sheet } from '@/ui/Sheet';
+
+const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
+const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
+
+function useOnline(): boolean {
+  const [online, setOnline] = useState(() => navigator.onLine);
+  useEffect(() => {
+    const on = () => setOnline(true);
+    const off = () => setOnline(false);
+    window.addEventListener('online', on);
+    window.addEventListener('offline', off);
+    return () => { window.removeEventListener('online', on); window.removeEventListener('offline', off); };
+  }, []);
+  return online;
+}
+
+const errorText = (kind: ActionError | JoinError | 'invite_full'): string => copy.household.errors[kind];
+const kindOf = (err: unknown): ActionError => (err instanceof HouseholdActionError ? err.kind : 'failed');
+
+function Message({ kind, text }: { kind: 'error' | 'ok'; text: string }) {
+  return kind === 'error'
+    ? <p role="alert" className="mt-3 rounded-sm bg-attention/10 p-3 text-small text-attention">{text}</p>
+    : <p role="status" className="mt-3 rounded-sm bg-leaf-50 p-3 text-small text-leaf-800">{text}</p>;
+}
+
+/** One name that can be changed and saved: the household's, or the person's own in it. */
+function NameCard({ heading, label, initial, max, tooLong, disabled, onSave }: {
+  heading: string; label: string; initial: string; max: number; tooLong: string; disabled: boolean;
+  onSave: (name: string) => Promise<void>;
+}) {
+  const [value, setValue] = useState(initial);
+  const [touched, setTouched] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<{ kind: 'error' | 'ok'; text: string } | null>(null);
+  // Follows the saved name until the person starts typing.
+  useEffect(() => { if (!touched) setValue(initial); }, [initial, touched]);
+
+  const save = async () => {
+    const problem = nameProblem(value, max);
+    if (problem) return setMessage({ kind: 'error', text: problem === 'empty' ? copy.household.nameEmpty : tooLong });
+    setBusy(true); setMessage(null);
+    try { await onSave(value); setTouched(false); setMessage({ kind: 'ok', text: copy.household.saved }); }
+    catch (err) { setMessage({ kind: 'error', text: errorText(kindOf(err)) }); }
+    finally { setBusy(false); }
+  };
+
+  const id = `name-${label.replace(/\W+/g, '-').toLowerCase()}`;
+  return (
+    <Card className="p-5">
+      <h2 className="mb-3 font-display text-name font-medium">{heading}</h2>
+      <form onSubmit={(e) => { e.preventDefault(); void save(); }} noValidate className="flex flex-col gap-3 sm:flex-row sm:items-end">
+        <div className="flex-1">
+          <label htmlFor={id} className={LABEL}>{label}</label>
+          <input id={id} className={INPUT} value={value} onChange={(e) => { setTouched(true); setValue(e.target.value); setMessage(null); }} autoComplete="off" />
+        </div>
+        <Button type="submit" variant="soft" disabled={busy || disabled} className="sm:flex-none">{copy.household.save}</Button>
+      </form>
+      {message && <Message {...message} />}
+    </Card>
+  );
+}
+
+function InviteCard({ online }: { online: boolean }) {
+  const [invite, setInvite] = useState<{ code: string; expiresAt: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<{ kind: 'error' | 'ok'; text: string } | null>(null);
+
+  useEffect(() => {
+    if (!online) return;
+    let alive = true;
+    currentInvite().then((i) => { if (alive) setInvite(i); }, () => undefined);
+    return () => { alive = false; };
+  }, [online]);
+
+  const make = async () => {
+    setBusy(true); setMessage(null);
+    try { setInvite(await createInvite()); }
+    catch (err) { const k = kindOf(err); setMessage({ kind: 'error', text: errorText(k === 'household_full' ? 'invite_full' : k) }); }
+    finally { setBusy(false); }
+  };
+
+  const shown = invite ? formatCode(invite.code) : '';
+  const copyIt = async () => {
+    try { await navigator.clipboard.writeText(shown); setMessage({ kind: 'ok', text: copy.household.copied }); }
+    catch { setMessage({ kind: 'error', text: copy.household.errors.copyFailed }); }
+  };
+  const share = async () => {
+    if (!invite) return;
+    if (typeof navigator.share !== 'function') return copyIt();
+    try { await navigator.share({ text: copy.household.shareText(shown) }); }
+    catch (err) { if ((err as { name?: string }).name !== 'AbortError') await copyIt(); }
+  };
+
+  return (
+    <Card className="p-5">
+      <h2 className="mb-1 font-display text-name font-medium">{copy.household.inviteHeading}</h2>
+      <p className="mb-3 text-small text-muted">{copy.household.inviteHint}</p>
+      {invite && (
+        <div className="mb-3 rounded-md bg-leaf-50 p-4 text-center">
+          <p className="text-caption font-semibold text-muted">{copy.household.codeLabel}</p>
+          <p data-testid="invite-code" className="my-1 font-display text-title font-medium tracking-[0.12em] text-leaf-900">{shown}</p>
+          <p className="text-caption text-muted">{copy.household.expires(new Date(invite.expiresAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }))}</p>
+          <div className="mt-3 flex justify-center gap-2">
+            <Button variant="soft" onClick={() => void share()} icon={<Share2 size={18} aria-hidden="true" />}>{copy.household.share}</Button>
+          </div>
+        </div>
+      )}
+      <Button variant={invite ? 'text' : 'primary'} block={!invite} disabled={busy || !online} onClick={() => void make()}>
+        {invite ? copy.household.newCode : copy.household.inviteButton}
+      </Button>
+      {message && <Message {...message} />}
+    </Card>
+  );
+}
+
+function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
+  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; onJoined: () => Promise<void>;
+}) {
+  const [code, setCode] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [asking, setAsking] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const run = async (bring: boolean) => {
+    setAsking(false); setBusy(true); setError(null);
+    try {
+      const result = await joinWithCode(code, bring);
+      if (!result.ok) return setError(errorText(result.error));
+      setNotice('joined');
+      await onJoined();
+    } finally { setBusy(false); }
+  };
+
+  const start = async () => {
+    setError(null);
+    setBusy(true);
+    try {
+      if (!(await ensureAllSent())) return setError(copy.household.unsent);
+    } finally { setBusy(false); }
+    if (plantCount > 0) setAsking(true); else await run(false);
+  };
+
+  return (
+    <Card className="p-5">
+      <h2 className="mb-1 font-display text-name font-medium">{copy.household.joinHeading}</h2>
+      <p className="mb-3 text-small text-muted">{copy.household.joinHint}</p>
+      <form onSubmit={(e) => { e.preventDefault(); void start(); }} noValidate className="flex flex-col gap-3 sm:flex-row sm:items-end">
+        <div className="flex-1">
+          <label htmlFor="join-code" className={LABEL}>{copy.household.codeInput}</label>
+          <input
+            id="join-code" className={`${INPUT} uppercase tracking-[0.12em]`} value={code} placeholder={copy.household.codePlaceholder}
+            onChange={(e) => { setCode(e.target.value); setError(null); }}
+            autoComplete="off" autoCapitalize="characters" autoCorrect="off" spellCheck={false} maxLength={32}
+          />
+        </div>
+        <Button type="submit" disabled={busy || !online || code.trim() === ''} className="sm:flex-none">{copy.household.joinButton}</Button>
+      </form>
+      {error && <Message kind="error" text={error} />}
+      {asking && (
+        <Sheet label={copy.household.bringTitle(plantCount)} onClose={() => setAsking(false)}>
+          <h2 className="font-display text-heading font-medium text-ink">{copy.household.bringTitle(plantCount)}</h2>
+          <p className="mb-5 mt-2 text-small text-muted">{copy.household.bringBody}</p>
+          <div className="flex flex-col gap-2">
+            <Button block onClick={() => void run(true)}>{copy.household.bring}</Button>
+            <Button variant="ghost" block onClick={() => void run(false)}>{copy.household.leaveBehind}</Button>
+            <Button variant="text" block onClick={() => setAsking(false)}>{`${copy.common.cancel}`}</Button>
+          </div>
+        </Sheet>
+      )}
+    </Card>
+  );
+}
+
+export default function HouseholdScreen() {
+  const { user, householdId, pendingChanges, refreshHousehold } = useAuth();
+  const { members, plants } = useGarden();
+  const online = useOnline();
+  const [name, setName] = useState<string | null>(null);
+  const [notice] = useState<Notice | null>(peekNotice);
+  useEffect(() => { clearNotice(); }, []); // shown once
+  const [removing, setRemoving] = useState<{ userId: string; name: string } | null>(null);
+  const [leaving, setLeaving] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const me = members.find((m) => m.userId === user?.id);
+  const isOwner = me?.role === 'owner';
+  const isMember = me?.role === 'member';
+
+  const loadName = useCallback(() => {
+    if (!householdId) return;
+    readHouseholdName(householdId).then((n) => { if (n !== null) setName(n); }, (e: unknown) => logKind('household: read name', e));
+  }, [householdId]);
+  useEffect(() => { if (online) loadName(); }, [online, loadName]);
+
+  const refreshMembers = useCallback(async () => {
+    if (!householdId) return;
+    try { await pullHousehold(realRemote, householdId); } catch (e) { logKind('household: refresh members', e); }
+  }, [householdId]);
+
+  // Joining and leaving wipe this phone's copy of the old garden, so anything still unsent must reach the cloud first.
+  const ensureAllSent = useCallback(async () => (await unsentBeforeSignOut(pendingChanges)) === 0, [pendingChanges]);
+
+  const leave = async () => {
+    setLeaving(false); setError(null);
+    if (!(await ensureAllSent())) return setError(copy.household.unsent);
+    try { await leaveHousehold(); setNotice('left'); await refreshHousehold(); }
+    catch (err) { setError(errorText(kindOf(err))); }
+  };
+
+  const remove = async () => {
+    const target = removing;
+    setRemoving(null); setError(null);
+    if (!target) return;
+    try { await removeMember(target.userId); await refreshMembers(); }
+    catch (err) { setError(errorText(kindOf(err))); }
+  };
+
+  return (
+    <section className="space-y-4 pt-4">
+      <a href={hrefFor('profile')} className="inline-flex min-h-11 items-center gap-1.5 text-small font-semibold text-leaf-700">
+        <ArrowLeft size={18} aria-hidden="true" />{copy.household.back}
+      </a>
+      <h1 className="font-display text-title font-medium text-leaf-900">{copy.household.title}</h1>
+      {!online && (
+        <p role="status" className="flex items-center gap-2 rounded-md bg-leaf-50 p-3 text-small text-leaf-800">
+          <CloudOff size={18} className="flex-none" aria-hidden="true" />{copy.household.offlineNote}
+        </p>
+      )}
+      {notice && <Message kind="ok" text={notice === 'joined' ? copy.household.joinedNote : copy.household.leftNote} />}
+      {error && <Message kind="error" text={error} />}
+
+      <NameCard
+        heading={copy.household.nameHeading} label={copy.household.nameLabel} initial={name ?? ''} max={HOUSEHOLD_NAME_MAX}
+        tooLong={copy.household.householdNameLong} disabled={!online || name === null}
+        onSave={async (n) => { await renameHousehold(n); setName(n.trim()); }}
+      />
+      <NameCard
+        heading={copy.household.yourNameHeading} label={copy.household.yourNameLabel} initial={me?.displayName ?? ''} max={DISPLAY_NAME_MAX}
+        tooLong={copy.household.yourNameLong} disabled={!online || !me}
+        onSave={async (n) => { await setDisplayName(n); await refreshMembers(); }}
+      />
+
+      <Card className="p-5">
+        <h2 className="mb-3 font-display text-name font-medium">{copy.household.membersHeading}</h2>
+        <ul className="divide-y divide-leaf-700/10">
+          {members.map((m) => (
+            <li key={m.userId} className="flex min-h-14 items-center gap-3 py-2">
+              <span className="flex-1">
+                <span className="block text-body font-semibold">{m.displayName}{m.userId === user?.id ? ` ${copy.household.you}` : ''}</span>
+                <span className="block text-caption text-muted">{m.role === 'owner' ? copy.household.roleOwner : copy.household.roleMember}</span>
+              </span>
+              {isOwner && m.role === 'member' && (
+                <Button variant="ghost" disabled={!online} aria-label={copy.household.remove(m.displayName)}
+                  onClick={() => setRemoving({ userId: m.userId, name: m.displayName })} icon={<UserMinus size={18} aria-hidden="true" />}>
+                  {copy.household.removeConfirm}
+                </Button>
+              )}
+            </li>
+          ))}
+        </ul>
+        {isMember && (
+          <Button variant="ghost" block className="mt-3" disabled={!online} onClick={() => setLeaving(true)}>{copy.household.leave}</Button>
+        )}
+      </Card>
+
+      {isOwner && <InviteCard online={online} />}
+      {!isMember && <JoinCard online={online} plantCount={plants.length} ensureAllSent={ensureAllSent} onJoined={refreshHousehold} />}
+
+      {removing && (
+        <ConfirmHold
+          title={copy.household.removeTitle(removing.name)} body={copy.household.removeBody}
+          confirmLabel={copy.household.removeConfirm} cancelLabel={copy.household.keep}
+          onConfirm={() => void remove()} onCancel={() => setRemoving(null)}
+        />
+      )}
+      {leaving && (
+        <ConfirmHold
+          title={copy.household.leaveTitle} body={copy.household.leaveBody}
+          confirmLabel={copy.household.leaveConfirm} cancelLabel={copy.household.stay}
+          onConfirm={() => void leave()} onCancel={() => setLeaving(false)}
+        />
+      )}
+    </section>
+  );
+}
