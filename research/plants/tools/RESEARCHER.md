@@ -178,6 +178,9 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   ("Joseph's coat", "ribbon plant", "umbrella plant", "flamingo plant").
 - **A source's preferred range sets `minimum_c` too.** If a page says the plant prefers 70–90 °F, its minimum is 21 °C
   under the safety-first rule. Say it is the low end of a recommended range.
+- **Day and night ranges.** When a page gives separate day and night temperatures (UMD's general pages: about 70–80 °F
+  by day, 60–68 °F at night), `minimum_c` comes from the night range's low end (16 °C) and `ideal_c` from the day range.
+  The preferred-range rule above is for pages that give one range only.
 - **`clinical_signs` holds clinical signs only.** "Keep away from pets" is a remark, and it goes in the safety.aspca
   conflicts entry.
 - **Quote descriptive words exactly as the page gives them** (longitudinal or horizontal, herbaceous or woody). Two
