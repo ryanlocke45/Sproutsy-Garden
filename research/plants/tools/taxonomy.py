@@ -56,7 +56,9 @@ def wfo_accepted(wfo_id):
             return t.get("role"), n
         except Exception:
             time.sleep(2 * (attempt + 1))
-    return None, {}
+    # Never report a failed lookup as a name conflict: stop, and leave catalogue.json as it was.
+    raise SystemExit(f"WFO's accepted-name service (gql.php) did not answer for {wfo_id}; "
+                     "catalogue.json was not changed. Try again later.")
 
 
 def wfo(name):
