@@ -247,7 +247,7 @@
               "description": "Lowest tolerated, °C, from the summary's sources"
             },
             "hardiness": {
-              "$ref": "#/$defs/claim",
+              "$ref": "#/$defs/claimSlot",
               "description": "Optional: a hardiness rating (RHS H1A–H7, USDA zone) and what it means for a minimum temperature"
             }
           }
