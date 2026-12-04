@@ -18,6 +18,12 @@
         ]
       },
       {
+        "name": "Aralia rotunda",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
         "name": "Crassula scutellaria",
         "sources": [
           "gbif-syn"
@@ -368,16 +374,6 @@
         "umd-temp"
       ],
       "resolution": "minimum_c 16 is UMD's general low end for foliage houseplants, not a figure for this species."
-    },
-    {
-      "field": "common_names",
-      "description": "'Aralia' names are shared with other plants: the ASPCA's Japanese Aralia is Fatsia japonica and its False Aralia is Dizygotheca elegantissima, both non-toxic to dogs, cats and horses, while its Geranium-Leaf Aralia is Polyscias guilfoylei (toxic).",
-      "sources": [
-        "aspca-japanese-aralia",
-        "aspca-false-aralia",
-        "aspca-geranium-leaf-aralia"
-      ],
-      "resolution": "Pet safety must be looked up by scientific name, never by a name containing 'aralia'; the non-toxic entries are not applied here."
     },
     {
       "field": "safety.aspca",

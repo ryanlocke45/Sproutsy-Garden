@@ -243,10 +243,24 @@
         ]
       },
       {
-        "text": "Both NC State and Missouri Botanical Garden describe it as an aggressive, fast-growing vine that has escaped gardens. NC State lists it as invasive in North Carolina and spread through North American cities and disturbed woodland; Missouri Botanical Garden says it has naturalised in many eastern, midwestern and Pacific-coast states and is very invasive in both woodland and open ground in some climates.",
-        "basis": "conflicting",
+        "text": "Both NC State and Missouri Botanical Garden call it an aggressive vine.",
+        "basis": "confirmed",
         "sources": [
           "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State lists it as invasive in North Carolina, where it was introduced from Europe, and says its vining habit lets it climb and eventually kill trees and shrubs.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it is fast-growing, has escaped gardens and naturalised in many eastern, midwestern and Pacific-coast states, and is considered highly invasive in woodland and open ground in some climates.",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       }
@@ -951,17 +965,6 @@
       "resolution": "Both ranges are reported as outdoor sizes only."
     },
     {
-      "field": "identification.growth_habit[1]",
-      "description": "Whether it is invasive depends on place. NC State lists it as invasive in North Carolina; Missouri Botanical Garden says it has naturalised in many US states and is highly invasive in some climates, and calls it weedy and potentially invasive in the Midwest; Kew's checklist (via GBIF) lists it as introduced across much of the US and Canada. The RHS 'Glacier' page does not mention invasiveness.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "kew",
-        "rhs-glacier"
-      ],
-      "resolution": "The record states only what these sources say about its status and gives no advice on planting it outdoors."
-    },
-    {
       "field": "growing_conditions.temperature.minimum_c",
       "description": "UMD's general night temperature for foliage houseplants is 60 to 68 F, giving 16 C, the highest minimum given. NC State, Missouri Botanical Garden and the RHS give outdoor hardiness down to well below freezing.",
       "sources": [
@@ -990,25 +993,28 @@
     },
     {
       "field": "common_names",
-      "description": "'Ivy' names are shared with other plants. The ASPCA's Devils Ivy is Epipremnum aureum (toxic to dogs, cats and horses), its Swedish Ivy is Plectranthus australis (non-toxic) and its Grape Ivy is Cissus rhombifolia (non-toxic). 'Glacier', 'Needlepoint' and 'Sweetheart' are also cultivar names (NC State lists 'Glacier' as a cultivar).",
+      "description": "'Glacier', 'Needlepoint' and 'Sweetheart' are cultivar names as well as ASPCA common names for Hedera helix; NC State lists 'Glacier' as a cultivar.",
       "sources": [
-        "aspca-devils-ivy",
-        "aspca-swedish-ivy",
-        "aspca-grape-ivy",
-        "ncsu"
+        "ncsu",
+        "aspca-glacier-ivy",
+        "aspca-needlepoint-ivy",
+        "aspca-sweetheart-ivy"
       ],
-      "resolution": "Pet safety must be looked up by the scientific name only, never by a name that contains 'ivy'."
+      "resolution": "The ASPCA entries with these names are Hedera helix and are used for pet safety; the names are not treated as separate species."
     },
     {
       "field": "safety.aspca",
-      "description": "'Ivy' names are shared with other ASPCA plants: Poison Ivy (Toxicodendron species), Spider Ivy (Chlorophytum comosum), Kenilworth Ivy (Cymbalaria muralis) and Ivy Peperomia (Peperomia griseoargentea) are listed as non-toxic (Poison Ivy and Kenilworth Ivy for dogs, cats and horses; Spider Ivy and Ivy Peperomia for dogs and cats on some entries and for all three on others), while Australian Ivy Palm (Brassaia actinophylla) is toxic to dogs, cats and horses and Devils Ivy (Epipremnum aureum) is toxic to dogs, cats and horses.",
+      "description": "'Ivy' names are shared with other ASPCA plants: Poison Ivy (Toxicodendron species), Spider Ivy (Chlorophytum comosum), Kenilworth Ivy (Cymbalaria muralis), Ivy Peperomia (Peperomia griseoargentea) Swedish Ivy (Plectranthus australis) and Grape Ivy (Cissus rhombifolia) are listed as non-toxic (Poison Ivy, Kenilworth Ivy, Swedish Ivy and Grape Ivy for dogs, cats and horses; Spider Ivy and Ivy Peperomia for dogs and cats on some entries and for all three on others), while Australian Ivy Palm (Brassaia actinophylla), Devils Ivy (Epipremnum aureum) and Laurel (Kalmia latifolia, whose additional names include Mountain Ivy) are toxic to dogs, cats and horses.",
       "sources": [
         "aspca-poison-ivy",
         "aspca-australian-ivy-palm",
         "aspca-spider-ivy",
         "aspca-kenilworth-ivy",
         "aspca-ivy-peperomia",
-        "aspca-devils-ivy"
+        "aspca-devils-ivy",
+        "aspca-swedish-ivy",
+        "aspca-grape-ivy",
+        "aspca-laurel"
       ],
       "resolution": "None of these entries is Hedera helix, and no non-toxic result is carried over to this record. The record's own values come from the seven Hedera helix entries only; pet safety is looked up by record id, never by an 'ivy' name."
     }
@@ -1251,11 +1257,18 @@
       "title": "Ivy Peperomia (Peperomia griseoargentea) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ivy-peperomia",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-laurel",
+      "publisher": "ASPCA",
+      "title": "Laurel (Kalmia latifolia; also called Mountain Ivy) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/laurel",
+      "accessed": "2026-12-04"
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species under seven names, all toxic. NC State and Missouri Botanical Garden pages are written for outdoor ground cover and say little about houseplant care, so light, watering and soil are not houseplant-specific, and several fields rest on UMD's general houseplant pages or are unknown. The only RHS page read is for the cultivar 'Glacier', so it is used as a second publisher only where it states the same thing, and cultivar-specific RHS facts are single-source. There is no UF or Penn State page. Invasiveness and the NC State leaf-length mismatch are recorded as conflicts."
+    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species under seven names, all toxic. NC State and Missouri Botanical Garden pages are written for outdoor ground cover and say little about houseplant care, so light, watering and soil are not houseplant-specific, and several fields rest on UMD's general houseplant pages or are unknown. The only RHS page read is for the cultivar 'Glacier', so it is used as a second publisher only where it states the same thing, and cultivar-specific RHS facts are single-source. There is no UF or Penn State page. The outdoor size range and the NC State leaf-length mismatch are recorded as conflicts; invasiveness is reported as each page states it, with no conflict because the pages agree."
   },
   "last_verified": "2026-12-04",
   "provenance": {

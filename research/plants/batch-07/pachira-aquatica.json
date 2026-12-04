@@ -210,6 +210,13 @@
         ]
       },
       {
+        "text": "NC State says the trees flower when planted outdoors after 4 to 5 years, but not indoors or when the trunks are braided.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
         "text": "Each flower lasts one day and scents the night air.",
         "basis": "confirmed",
         "sources": [
@@ -942,7 +949,7 @@
       "resolution": "Both descriptions are reported."
     },
     {
-      "field": "identification.flowers[4]",
+      "field": "identification.flowers[5]",
       "description": "NC State's own pages disagree on fruit length: its text gives about 12 inches (as does Missouri Botanical Garden), its fruit attribute gives a length of up to 5.5 inches and a width of 3.5 inches.",
       "sources": [
         "ncsu",
@@ -1178,7 +1185,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species by name (non-toxic). Identification and soil have two or three publishers, but the light and watering claims are only partly confirmed and watering checks rest on UMD's general pages. There is no UF or Penn State page. Which species the trade money tree is remains unresolved: Pachira glabra is a separate name in WFO and GBIF and no cited page describes it. Indoor size and flowering differ between sources, and NC State flags a cat concern the ASPCA does not."
+    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species by name (non-toxic). Identification and soil have two or three publishers, but the light and watering claims are only partly confirmed and watering checks rest on UMD's general pages. There is no UF or Penn State page. Which species the trade money tree is remains unresolved: Pachira glabra is a separate name in WFO and GBIF and no cited page describes it. Indoor size, stamen colour and fruit length differ between sources, and NC State flags a cat concern the ASPCA does not. The flowering statements (NC State and Missouri Botanical Garden) are compatible."
   },
   "last_verified": "2026-12-04",
   "provenance": {

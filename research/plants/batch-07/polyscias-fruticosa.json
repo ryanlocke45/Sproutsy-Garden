@@ -651,16 +651,6 @@
       "resolution": "Match is related-species; the toxic findings carry over for safety. The app must say the ASPCA lists a related species (P. guilfoylei), not this plant by name. The NC State tag agrees and changes nothing. No non-toxic finding is applied."
     },
     {
-      "field": "common_names",
-      "description": "'Aralia' names are shared with other plants: the ASPCA's Japanese Aralia is Fatsia japonica and its False Aralia is Dizygotheca elegantissima (both non-toxic), while its Geranium-Leaf Aralia is Polyscias guilfoylei (toxic).",
-      "sources": [
-        "aspca-japanese-aralia",
-        "aspca-false-aralia",
-        "aspca-geranium-leaf-aralia"
-      ],
-      "resolution": "Pet safety must be looked up by the scientific name only, never by a name containing 'aralia'."
-    },
-    {
       "field": "identification.flowers[0]",
       "description": "NC State describes the flowers as green-white; Missouri Botanical Garden says pale yellow to white.",
       "sources": [

@@ -457,7 +457,7 @@
         ]
       },
       {
-        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer; too much fertiliser builds up salts and causes leggy growth.",
+        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer, and suggests feeding from March through September; too much fertiliser builds up salts and causes leggy growth.",
         "basis": "single-source",
         "sources": [
           "umd-fertilizer"
@@ -838,15 +838,6 @@
         "rhs"
       ],
       "resolution": "The ASPCA values stand. The app can mention the RHS's caution about eating the fruit."
-    },
-    {
-      "field": "common_names",
-      "description": "'Aralia' names are shared with other plants: the ASPCA lists Geranium-Leaf Aralia (Polyscias guilfoylei) as toxic to dogs, cats and horses, while its Japanese Aralia entry is Fatsia japonica and non-toxic.",
-      "sources": [
-        "aspca-geranium-leaf-aralia",
-        "aspca-japanese-aralia"
-      ],
-      "resolution": "Pet safety must be looked up by the scientific name only, never by a name containing 'aralia'."
     },
     {
       "field": "safety.aspca",

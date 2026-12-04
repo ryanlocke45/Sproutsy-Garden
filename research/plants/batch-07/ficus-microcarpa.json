@@ -482,13 +482,36 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and the RHS both list scale insects among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks. NC State's list names fern scale, an armoured scale, so UMD's soft-scale signs are general rather than specific to that insect.",
+          "text": "NC State and the RHS both list scale insects among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
             "rhs",
             "umd-scale"
           ]
+        }
+      },
+      {
+        "name": "Fern scale (Pinnaspis aspidistrae)",
+        "signs": {
+          "text": "UMD says large numbers of males give a snowy white flocking across the plant; moderate infestations cause yellow spotting on the foliage and possibly early leaf drop, and heavy or long infestations cause loss of vigour and distorted growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State's pest list names fern scale, and UMD lists fig (Ficus) among the foliage houseplants this armoured scale infests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy specific to fern scale; UMD's general scale advice is in the scale entry above.",
+          "basis": "unknown",
+          "sources": []
         }
       },
       {

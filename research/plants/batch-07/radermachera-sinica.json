@@ -304,14 +304,30 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Missouri Botanical Garden says to keep the mix consistently moist but not wet and never let it dry out; the RHS agrees on moist but well-drained, and warns of root rot if kept too moist.",
-        "basis": "confirmed",
-        "sources": [
-          "mbg",
-          "rhs"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Keep the mix moist but not wet, with good drainage.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden warns against letting the soil go dry.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS cautions that rot of the roots is possible when the mix stays too wet.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
         "basis": "single-source",
@@ -737,7 +753,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and Missouri Botanical Garden and the RHS agree on most care points. NC State has no page for this plant and the ASPCA has no entry for it or its genus, so pet safety is not-listed, which is not a safety finding. Light, size and native range differ between sources, and humidity, container and fertiliser advice rest on UMD's general pages."
+    "reason": "The name is verified in WFO and GBIF, and Missouri Botanical Garden and the RHS agree on most care points. NC State has no page for this plant and the ASPCA has no entry for it or its genus, so pet safety is not-listed, which is not a safety finding. The two pages agree on light and on moist but well-drained soil. Leaf colour, indoor size, native range, the minimum temperature and misting differ between sources (each has a conflicts entry), and humidity, container and fertiliser advice rest on UMD's general pages."
   },
   "last_verified": "2026-12-04",
   "provenance": {
