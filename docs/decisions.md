@@ -23,6 +23,7 @@ This file records the owner's decisions and the builder's rulings. Read it befor
 | 2026-12-04 | **Dark mode: yes.** Built in stage 1 as Task 13A (System / Light / Dark, default System), after the owner approves dark mockups. |
 | 2026-12-04 | **A hosted Supabase project: yes** (free tier for the household now, plus a separate staging project). Not created yet: see `docs/known-issues.md` Q3. |
 | 2026-12-04 | **Legal documents:** drafted by adapting SpendFolio's, in `docs/legal/`, for professional review. |
+| 2026-12-04 | **The Grove Plant Care plugin is added** as a research tool. It is used only to find and cross-check primary sources for our own care guide, never copied (`docs/api-integrations.md`). |
 | 2026-12-04 | **Permanent development, testing, security and release standards** apply, in `CLAUDE.md`. They are a commercial-quality bar: tablets, landscape, and Chrome, Safari, Firefox and Edge are supported. There are performance targets for gardens of up to 500 plants, a backup and recovery strategy, legal and privacy preparation for Canada and the US, and the milestone reporting format. |
 
 ## Builder's rulings

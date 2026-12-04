@@ -50,3 +50,14 @@ The rules for every service:
 - A hosted project is tested only with dedicated test accounts.
 - Before stage 3 adds Wikipedia: test success, missing pages, a slow response, offline, an unexpected format and a rate
   limit. Cache results on the device, and always show the bundled general-care text as the fallback.
+
+## Research tools used while building (not part of the app)
+
+These help Claude while it builds Sproutsy Garden. The app never calls them, and no person's data goes to them.
+
+| Tool | What it is | How it may be used | Never |
+|---|---|---|---|
+| **Grove Plant Care** (Claude plugin, added by the owner 2026-12-04) | The published plant-care cards of Grove Plant Care, a commercial plant-care app for iPhone. Each fact cites its sources (university extension services, the ASPCA). Grove is a **direct competitor**: a household plant app with shared care lists. | **Stage 3 research aid:** find the primary sources for a species, then read those sources and cross-check our facts (watering, light, temperature, toxicity). Our guide is written in our own words from the **primary sources**, and cites them, not Grove. It is also useful to check whether two sources agree. | Copying Grove's wording, structure or care ratings into the app. Citing Grove as a source. Using `request_plant`, which sends a request to Grove, without the owner's OK. Sending anything but plant names. |
+
+No terms of use for reusing Grove's content were found in its library (checked 2026-12-04). Until they allow it, its text is treated as all rights reserved.
+
