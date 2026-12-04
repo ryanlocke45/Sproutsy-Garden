@@ -1,6 +1,8 @@
 import { Droplets, Plus, Sprout } from 'lucide-react';
 import { copy } from '@/copy';
+import { useEffect, useRef, useState } from 'react';
 import { AuthProvider, useAuth } from '@/lib/auth';
+import { openedFromRefusedLink, openedFromResetLink } from '@/lib/supabase';
 import { GardenProvider, useGarden } from '@/lib/garden';
 import { useRoute } from '@/lib/route';
 import { EmptyState } from '@/ui/EmptyState';
@@ -8,6 +10,7 @@ import { TabBar } from '@/ui/TabBar';
 import Calendar from '@/screens/Calendar';
 import HeldChanges, { HeldNotice } from '@/screens/HeldChanges';
 import Profile from '@/screens/Profile';
+import SetNewPassword from '@/screens/SetNewPassword';
 import SignIn from '@/screens/SignIn';
 
 // Home, My Garden and Add are built in later tasks; until then they say so on screen.
@@ -43,11 +46,20 @@ function Shell() {
 }
 
 function Gate() {
-  const { user, loading } = useAuth();
+  const { user, loading, recovery } = useAuth();
+  // A reset link that gave no session (expired, used, malformed) is told so once, on the sign-in screen.
+  const [linkProblem, setLinkProblem] = useState(false);
+  const checked = useRef(false);
+  useEffect(() => {
+    if (loading || checked.current) return;
+    checked.current = true;
+    if (!user && (openedFromRefusedLink || openedFromResetLink)) setLinkProblem(true);
+  }, [loading, user]);
   if (loading) {
     return <div role="status" className="grid min-h-dvh place-items-center bg-cream text-small text-muted">{copy.app.loading}</div>;
   }
-  if (!user) return <SignIn />;
+  if (!user) return <SignIn linkProblem={linkProblem} />;
+  if (recovery) return <SetNewPassword />;
   return <GardenProvider><Shell /></GardenProvider>;
 }
 

@@ -54,3 +54,18 @@ export async function createConfirmedUser(email: string, password: string): Prom
   const { error } = await admin().auth.admin.createUser({ email, password, email_confirm: true });
   if (error) throw new Error(`createUser failed: ${error.message}`);
 }
+
+/**
+ * A real password-recovery link for `email`, made with the admin API (the local mail catcher is reachable, but the
+ * local stack allows only 2 emails an hour, too few for four projects). Supabase checks the token and answers with a
+ * redirect carrying the session in the address; that address is returned with its origin swapped for `origin`.
+ */
+export async function recoveryHref(email: string, origin: string): Promise<string> {
+  const { data, error } = await admin().auth.admin.generateLink({ type: 'recovery', email });
+  if (error || !data.properties?.action_link) throw new Error(`generateLink failed: ${error?.message}`);
+  const res = await fetch(data.properties.action_link, { redirect: 'manual' });
+  const location = res.headers.get('location');
+  if (!location) throw new Error(`verify gave no redirect (HTTP ${res.status})`);
+  const url = new URL(location);
+  return `${origin}/${url.hash}${url.search}`;
+}

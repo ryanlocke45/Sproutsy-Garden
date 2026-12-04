@@ -8,6 +8,7 @@ import { hrefFor } from '@/lib/route';
 import { logKind } from '@/lib/safeLog';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
+import { ConfirmHold } from '@/ui/ConfirmHold';
 import { PasswordRules } from './SignIn';
 
 const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
@@ -89,12 +90,23 @@ function ChangePassword() {
 }
 
 export default function Profile() {
-  const { user, displayName, signOut } = useAuth();
+  const { user, displayName, signOut, pendingChanges } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
+  const [unsent, setUnsent] = useState<number | null>(null);
 
-  const out = async () => {
+  const finish = async () => {
+    setUnsent(null);
     setSigningOut(true);
     try { await signOut(); window.location.hash = hrefFor('home'); } catch (err) { logKind('sign out', err); setSigningOut(false); }
+  };
+  // One send first; if anything is still unsent or held (offline included), ask before wiping this phone.
+  const out = async () => {
+    setSigningOut(true);
+    try {
+      const n = await pendingChanges();
+      if (n > 0) { setUnsent(n); setSigningOut(false); return; }
+    } catch (err) { logKind('sign out: count unsent', err); }
+    await finish();
   };
 
   return (
@@ -113,6 +125,13 @@ export default function Profile() {
           {copy.profile.signOut}
         </Button>
       </Card>
+      {unsent !== null && (
+        <ConfirmHold
+          title={copy.profile.unsentTitle(unsent)} body={copy.profile.unsentBody(unsent)}
+          confirmLabel={copy.profile.signOutAnyway} cancelLabel={copy.profile.stay}
+          onConfirm={() => void finish()} onCancel={() => setUnsent(null)}
+        />
+      )}
     </section>
   );
 }

@@ -36,7 +36,7 @@ export function PasswordRules({ password, testId = 'pw-rules' }: { password: str
   );
 }
 
-export default function SignIn() {
+export default function SignIn({ linkProblem = false }: { linkProblem?: boolean }) {
   const [mode, setMode] = useState<'in' | 'up'>('in');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -46,6 +46,8 @@ export default function SignIn() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
+  const [linkDismissed, setLinkDismissed] = useState(false);
+  const showLinkProblem = linkProblem && !linkDismissed;
   const signUp = mode === 'up';
 
   const canSubmit = !busy && email.trim() !== '' && password !== '' && (!signUp || (name.trim() !== '' && passwordProblem(password) === null));
@@ -85,7 +87,7 @@ export default function SignIn() {
     try {
       const { error: err } = await supabase.auth.resetPasswordForEmail(email.trim(), { redirectTo: window.location.origin });
       if (err && failureOf(err) === 'offline') setError(copy.auth.needsNetwork);
-      else setNotice(copy.auth.forgotSent); // the same answer whether or not the email has an account
+      else { setNotice(copy.auth.forgotSent); setLinkDismissed(true); } // the same answer whether or not the email has an account
     } catch (err) {
       logKind('password reset', err);
       setError(copy.auth.needsNetwork);
@@ -141,6 +143,12 @@ export default function SignIn() {
             {copy.auth.rememberMe}
           </label>
 
+          {showLinkProblem && !error && (
+            <div role="alert" className="mb-3 rounded-sm bg-attention/10 p-3 text-small text-attention">
+              <p>{copy.auth.linkExpired}</p>
+              <Button variant="text" className="mt-1" onClick={() => void forgot()}>{copy.auth.sendNewLink}</Button>
+            </div>
+          )}
           {error && <p role="alert" className="mb-3 rounded-sm bg-attention/10 p-3 text-small text-attention">{error}</p>}
           {notice && <p role="status" className="mb-3 rounded-sm bg-leaf-50 p-3 text-small text-leaf-800">{notice}</p>}
 

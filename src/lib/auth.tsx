@@ -1,7 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { User } from '@supabase/supabase-js';
-import { supabase, signOutThisDevice } from './supabase';
-import { startSync } from './local/sync';
+import { supabase, signOutThisDevice, openedFromResetLink, realRemote } from './supabase';
+import { drainOutbox, startSync } from './local/sync';
+import { allEntries } from './local/outbox';
 import { forgetAll } from './local/db';
 import { keepOfflineStorage } from './keepStorage';
 import { logKind } from './safeLog';
@@ -11,6 +12,13 @@ export type Auth = {
   householdId: string | null;
   displayName: string;
   loading: boolean;
+  /** True from opening a password-reset link until a new password is set. */
+  recovery: boolean;
+  /** The reset screen is done (new password set). */
+  endRecovery(): void;
+  /** Tries one send (waits at most 3 s) and returns how many changes are still unsent or held on this phone. */
+  pendingChanges(): Promise<number>;
+  /** Signs out and wipes the phone copy. Callers ask about pendingChanges() first. */
   signOut(): Promise<void>;
 };
 
@@ -40,6 +48,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [sessionLoaded, setSessionLoaded] = useState(false);
   const [householdId, setHouseholdId] = useState<string | null>(null);
   const [householdLoaded, setHouseholdLoaded] = useState(false);
+  const [recovery, setRecovery] = useState(openedFromResetLink);
   const stopSync = useRef<(() => Promise<void>) | null>(null);
 
   useEffect(() => {
@@ -52,7 +61,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       logKind('auth: read session', e);
       if (alive) setSessionLoaded(true);
     });
-    const { data: sub } = supabase.auth.onAuthStateChange((_event, session) => {
+    const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
+      if (event === 'PASSWORD_RECOVERY') setRecovery(true);
       setUser(session?.user ?? null);
     });
     return () => { alive = false; sub.subscription.unsubscribe(); };
@@ -92,6 +102,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, [householdId]);
 
+  const pendingChanges = useCallback(async () => {
+    const limit = new Promise<void>((r) => setTimeout(r, SIGN_OUT_WAIT_MS));
+    await Promise.race([drainOutbox(realRemote).then(() => undefined, () => undefined), limit]);
+    return (await allEntries()).length;
+  }, []);
+
   const signOut = useCallback(async () => {
     // Wait for a sync run in progress, but never let a stalled network hang sign-out.
     const stop = stopSync.current;
@@ -102,13 +118,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await forgetAll();
     if (uid) writeCached(uid, null);
     await signOutThisDevice();
+    setRecovery(false);
   }, [uid]);
 
   const value = useMemo<Auth>(() => ({
     user, householdId, displayName: name,
     loading: !sessionLoaded || (user !== null && !householdLoaded),
-    signOut,
-  }), [user, householdId, name, sessionLoaded, householdLoaded, signOut]);
+    recovery, endRecovery: () => setRecovery(false), pendingChanges, signOut,
+  }), [user, householdId, name, sessionLoaded, householdLoaded, recovery, pendingChanges, signOut]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

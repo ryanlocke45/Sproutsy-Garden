@@ -3,6 +3,28 @@ import type { Remote } from './local/sync';
 import type { Snapshot } from './local/db';
 import { classify, classifyStorage } from './local/classify';
 import { fetchAllPages } from './local/paging';
+import { isRecoveryLink, isRefusedLink } from './passwordReset';
+
+/**
+ * Read before the client is created: the client takes the sign-in tokens out of the address as soon as it reads
+ * them, which can happen before the app renders, and its PASSWORD_RECOVERY event can fire before the app listens.
+ * Missing both would sign the person in without asking for a new password.
+ */
+export const openedFromResetLink = typeof window !== 'undefined' && isRecoveryLink(window.location.href);
+/** A refused link (expired, used, not real): read once and the address cleaned so a reload doesn't repeat it. */
+export const openedFromRefusedLink: boolean = (() => {
+  if (typeof window === 'undefined') return false;
+  const refused = isRefusedLink(window.location.href);
+  if (refused) { try { window.history.replaceState(window.history.state, '', window.location.pathname); } catch { /* ignore */ } }
+  return refused;
+})();
+// A link opened in a tab where the app is already open changes only the part after the #, which loads nothing:
+// the page is loaded again so the link is read as above.
+if (typeof window !== 'undefined') {
+  window.addEventListener('hashchange', () => {
+    if (isRecoveryLink(window.location.href) || isRefusedLink(window.location.href)) window.location.reload();
+  });
+}
 
 const REMEMBER_KEY = 'plant_remember_me';
 

@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { copy } from '../../src/copy';
-import { TEST_EMAIL_DOMAIN, createConfirmedUser, deleteTestUsers } from './stack';
+import { TEST_EMAIL_DOMAIN, createConfirmedUser, deleteTestUsers, recoveryHref } from './stack';
 
 const PASSWORD = 'Sproutsy-2026';
 const NEW_PASSWORD = 'Greenhouse-2027';
@@ -123,18 +123,20 @@ test('Calendar shows the next 14 days', async ({ page }) => {
 });
 
 // Writes one held change straight into the phone copy, then tells the app the outbox changed.
-async function seedHeld(page: Page) {
-  await page.evaluate(() => new Promise<void>((resolve, reject) => {
+async function seedHeld(page: Page, held = true, count = 1) {
+  await page.evaluate(([held, count]) => new Promise<void>((resolve, reject) => {
     const open = indexedDB.open('plant-app');
     open.onerror = () => reject(open.error);
     open.onsuccess = () => {
       const db = open.result;
       const tx = db.transaction('outbox', 'readwrite');
-      tx.objectStore('outbox').add({ op: { kind: 'delete', table: 'plants', id: 'p-held' }, attempts: 5, held: true, rowId: 'p-held' });
+      for (let i = 0; i < (count as number); i++) {
+        tx.objectStore('outbox').add({ op: { kind: 'delete', table: 'plants', id: `p-held-${i}` }, attempts: held ? 5 : 0, held, rowId: `p-held-${i}` });
+      }
       tx.oncomplete = () => { db.close(); window.dispatchEvent(new Event('plant:outbox-changed')); resolve(); };
       tx.onerror = () => reject(tx.error);
     };
-  }));
+  }), [held, count] as const);
 }
 
 const outboxCount = (page: Page) => page.evaluate(() => new Promise<number>((resolve, reject) => {
@@ -168,6 +170,85 @@ test('held changes show a notice on every screen, can be discarded after a confi
 
   await seedHeld(page);
   await openProfile(page);
-  await signOut(page);
+  await page.getByRole('button', { name: copy.profile.signOut, exact: true }).click(); // a held change counts as unsent
+  await page.getByRole('dialog').getByRole('button', { name: copy.profile.signOutAnyway }).click();
+  await expect(page.getByRole('button', { name: copy.auth.signIn, exact: true })).toBeVisible();
   expect(await outboxCount(page)).toBe(0);
+});
+
+test('forgot password: asks for the reset email with the app origin as the return address', async ({ page, baseURL }) => {
+  const email = uniqueEmail('forgot');
+  await createConfirmedUser(email, PASSWORD);
+  await page.goto('/');
+  const request = page.waitForRequest((r) => r.url().includes('/auth/v1/recover'));
+  await page.getByLabel(copy.auth.email).fill(email);
+  await page.getByRole('button', { name: copy.auth.forgot }).click();
+  expect(new URL((await request).url()).searchParams.get('redirect_to')).toBe(baseURL);
+  await expect(page.getByText(copy.auth.forgotSent)).toBeVisible();
+});
+
+test('a reset link opens Set a new password; the new password works', async ({ page, baseURL }) => {
+  const email = uniqueEmail('reset');
+  await createConfirmedUser(email, PASSWORD);
+  await page.goto(await recoveryHref(email, baseURL!));
+  await expect(page.getByRole('heading', { name: copy.auth.resetTitle })).toBeVisible();
+  // not signed in to the app proper: no tab bar
+  await expect(page.getByRole('navigation', { name: copy.nav.label })).toHaveCount(0);
+
+  const save = page.getByRole('button', { name: copy.auth.setPassword });
+  await page.getByLabel(copy.auth.newPassword, { exact: true }).fill('Garden2026');
+  await expect(page.getByTestId('pw-rules').getByText(copy.auth.rule.special)).toHaveAttribute('data-ok', 'false');
+  await expect(save).toBeDisabled();
+  await page.getByLabel(copy.auth.newPassword, { exact: true }).fill(NEW_PASSWORD);
+  await page.getByLabel(copy.auth.confirmPassword).fill('Different-2027');
+  await save.click();
+  await expect(page.getByText(copy.auth.mismatch)).toBeVisible();
+  await page.getByLabel(copy.auth.confirmPassword).fill(NEW_PASSWORD);
+  await save.click();
+  await expect(page.getByText(copy.home.empty)).toBeVisible();
+
+  await openProfile(page);
+  await signOut(page);
+  await signIn(page, email, PASSWORD);
+  await expect(page.getByText(copy.auth.wrongPassword)).toBeVisible();
+  await signIn(page, email, NEW_PASSWORD);
+  await expect(page.getByText(copy.home.empty)).toBeVisible();
+  problems = problems.filter((p) => !/status of 400/.test(p));
+});
+
+test('a reset link that is expired, used or not real shows the problem and Send a new link', async ({ page }) => {
+  for (const hash of [
+    '#error=access_denied&error_code=otp_expired&error_description=Email+link+is+invalid+or+has+expired',
+    '#access_token=not-a-real-token&refresh_token=nope&type=recovery',
+  ]) {
+    await page.goto('/'); // the app is already open; the link then changes only the part after #, which reloads it
+    await page.goto(`/${hash}`);
+    await expect(page.getByText(copy.auth.linkExpired)).toBeVisible();
+    await expect(page.getByRole('heading', { name: copy.auth.resetTitle })).toHaveCount(0);
+    await expect(page.getByRole('button', { name: copy.auth.sendNewLink })).toBeVisible();
+  }
+});
+
+test('sign out asks first when changes have not reached the cloud; Stay keeps them, Sign out anyway wipes the phone', async ({ page, context }) => {
+  await signUp(page, uniqueEmail('unsent'));
+  await context.setOffline(true);
+  await seedHeld(page, false, 2);
+  await openProfile(page);
+  await page.getByRole('button', { name: copy.profile.signOut, exact: true }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog.getByText(copy.profile.unsentTitle(2))).toBeVisible();
+  await expect(dialog.getByText(copy.profile.unsentBody(2))).toBeVisible();
+
+  await dialog.getByRole('button', { name: copy.profile.stay }).click();
+  await expect(dialog).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: copy.profile.title })).toBeVisible(); // still signed in
+  expect(await outboxCount(page)).toBe(2); // and nothing was lost
+
+  await page.getByRole('button', { name: copy.profile.signOut, exact: true }).click();
+  await page.getByRole('dialog').getByRole('button', { name: copy.profile.signOutAnyway }).click();
+  await expect(page.getByRole('button', { name: copy.auth.signIn, exact: true })).toBeVisible();
+  expect(await outboxCount(page)).toBe(0);
+  await context.setOffline(false);
+  // While offline the browser itself logs each refused request; only those messages are expected here.
+  problems = problems.filter((p) => !/ERR_INTERNET_DISCONNECTED/.test(p));
 });
