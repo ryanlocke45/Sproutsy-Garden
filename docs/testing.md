@@ -1,0 +1,91 @@
+# Testing
+
+This file covers the test suites, the device list, when to run what, and the failure log. Update it when a suite, a
+profile or a target changes.
+
+**Rules:**
+- A test that fails without the change goes with every change.
+- Never report a test as passed if it wasn't run.
+- An emulated device is never reported as a real one.
+- A failing test is fixed at its cause, never skipped, disabled or changed to expect the wrong result.
+
+## Suites
+
+| Suite | Command | What it covers | Needs |
+|---|---|---|---|
+| Unit | `npm test` | Dates, schedule and age (including daylight-saving changes and midnight in Toronto and Auckland), the outbox and sync rules, paging, error classification, password rules | Nothing (uses `fake-indexeddb`) |
+| Types and lint | `npm run typecheck && npm run lint` | TypeScript strictness, React hooks rules | Nothing |
+| Database | `npm run test:db` | Row-level security for every table, household functions, join races (two real sessions), realtime isolation, storage policies | The local stack, plus `QA_DB_URL` |
+| End-to-end | `npm run test:e2e` | Real user flows in a browser on phone and tablet profiles, offline and back online | The local stack, `VITE_SUPABASE_*` read at runtime |
+| Dependency check | `npm audit --omit=dev` | Known vulnerabilities in shipped packages | Network |
+
+**Starting the local stack:**
+1. Run `npx supabase start` (needs Docker).
+2. Read the keys at runtime with `npx supabase status -o env`, and never write them to a file.
+3. `QA_DB_URL` is the local Postgres URL from the same output.
+
+## When to run what
+
+| Change | Run |
+|---|---|
+| Any code | Unit, typecheck, lint |
+| A migration, row rule, function or storage policy | Database (all of it) |
+| Outbox, sync or local store | Unit (sync and outbox), plus the offline e2e specs |
+| A screen or component | Its e2e spec on every profile, plus the screen-size checks below |
+| Before a merge to `main` or a release | Everything, on every profile, plus `docs/release-checklist.md` |
+
+## Device and browser list
+
+Rows marked "Automated" run here, in the e2e suite. "Not run here" rows must be run somewhere else (CI or a real device)
+before a release. Results are recorded below.
+
+| Platform | Profile / device | How | Status |
+|---|---|---|---|
+| Android phone | `pixel` (Pixel 7, 412 px) | Playwright, Chromium | Automated |
+| Android phone, landscape | `pixel-landscape` (Pixel 7, 863×360) | Playwright, Chromium | Automated |
+| Android tablet | `tablet` (Galaxy Tab S9, 640×1024) | Playwright, Chromium | Automated |
+| iPhone | `iphone` (iPhone 14 size and agent) | Playwright, **Chromium here** (R12) | Automated layout only. Safari engine **not run here** |
+| iPhone / iPad, Safari engine | iPhone 14, iPad Pro 11 | Playwright WebKit (`E2E_WEBKIT=1`) in CI | Not run yet |
+| Small phone | 360 px wide | Playwright viewport | Checked per screen |
+| Desktop browsers | Chrome, Firefox, Edge, Safari | Playwright projects in CI, or by hand | Not run yet |
+| Real Pixel | The owner's Pixel | A debug build installed by hand | Not run yet. Needs the device |
+| Real iPhone | The household's iPhone (TestFlight) | Needs an Apple Developer account | Not run yet. Needs the account |
+| OS versions | Android 7 (API 24) up to current; iOS 15 up to current | Emulators or simulators where available, real devices before release | Not run yet |
+
+## What every screen is checked for
+
+Each screen is checked at 360, 430, 640 and 1024 px wide, in portrait and landscape. Check that:
+
+- buttons work and navigation goes where it should;
+- loading, empty and error states are shown;
+- the offline notice appears;
+- modals and forms work, including validation messages;
+- text stays readable at 200% text size;
+- screen-reader names, focus order and contrast meet WCAG 2.1 AA;
+- photos keep their proportions (`object-fit: cover`, never stretched);
+- the browser console has no errors.
+
+## Performance targets
+
+These are checked with generated gardens. The 300-plant test is in Task 10; the full set is part of the release checks.
+
+| Garden | Target |
+|---|---|
+| 50, 100, 250 and 500 plants, each with 3 photos | My Garden first paint under 1 s on a 2021 mid-range phone profile. Scrolling stays smooth. Only thumbnails load, lazily. |
+| A plant with 300 photos | The timeline opens in under 1 s and loads images lazily |
+| Start-up | Interactive within 2 s from the offline copy, before any network request |
+| Photo processing | A 48 MP photo with EXIF orientation 6 comes out upright and resized without crashing (Task 9) |
+
+## Results and failure log
+
+Record every run that matters (a task's completion, a release check), plus every failure and how it was resolved. Use
+this form:
+
+`date | suite | counts | result | notes`
+
+| Date | Suite | Counts | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-04 | Unit | 51/51 | Pass | Task 3: dates, schedule and age, in the Toronto and Auckland time zones |
+| 2026-12-04 | Database | 73/73 | Pass | After Task 4 fix round 1. Before the fix, 3 join-race tests failed (they proved the race), plus the realtime leak and owner-delete tests |
+| 2026-12-04 | Unit | 65/65 | Pass | Task 5 first version |
+| 2026-12-04 | Unit | 74/74 | Pass | Task 5 fix round 1. 4 new safety tests failed before the fix |

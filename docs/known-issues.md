@@ -1,0 +1,45 @@
+# Known issues and open questions
+
+This is the register of known bugs, gaps, accepted risks and questions for the owner.
+
+- Each row has an id, a severity, a status and an owner.
+- When something is fixed, move its row to "Resolved" with the commit.
+- Severity levels: **Critical** (data loss or a security hole), **High** (blocks a release), **Medium** (fix before the
+  store launch), **Low** (polish).
+
+## Open
+
+| Id | Severity | Area | Issue | Plan |
+|---|---|---|---|---|
+| KI-1 | High | Backup | No off-site backup of the cloud database and photos exists yet. No hosted project exists either. | Before the household relies on the hosted app: a nightly backup of the database and storage, plus a tested restore (like SpendFolio's backup workflow). Needs the owner's go-ahead. |
+| KI-2 | High | Accounts | No account can be deleted yet. A household's owner is protected by `ON DELETE RESTRICT`, and everyone owns a household. | Stage 6: account deletion that hands the household over, and download my data (a store requirement). |
+| KI-3 | Medium | Testing | Safari's engine (WebKit) isn't run in this build environment (R12). Firefox, Edge and desktop Safari aren't run yet. | Run the e2e suite with WebKit and the desktop browsers in CI before the first test build. |
+| KI-4 | Medium | Testing | Nothing has been run on a real phone yet. | A Pixel debug build after Task 14. An iPhone build needs the Apple Developer account. |
+| KI-5 | Medium | Sync | A queued photo row, or a watering of a plant whose own upload was refused, doesn't wait for that plant. It can use up its attempts and be held. A photo row can arrive before its file. | Fix before merging stage 1: block on the parent plant's key as well as the row's own (the Task 5 review). |
+| KI-6 | Medium | Sync | Server errors (5xx) and rate limits (429) count as refusals, with no back-off. A request that hangs has no timeout, which stalls sync until restart. | Add a request timeout. Treat 5xx and 429 as temporary, with back-off. |
+| KI-7 | Low | Sync | Pulls page by offset. If another phone deletes rows mid-pull, a row can be missed until the next pull. | Switch to keyset paging (`id > last`). |
+| KI-8 | Low | Sync | Sync errors are swallowed with no error kind, and there is no "last sync failed" state on screen. | Log the error kind through safeLog, and show a quiet status. |
+| KI-9 | Low | Realtime | Accepted residual (R9): a subscriber without a filter sees the row id and household id of another household's deletions. | Re-check before the store launch. |
+| KI-10 | Low | Local store | IndexedDB `open()` doesn't handle `onblocked` or `onversionchange`, so a future upgrade could hang with two tabs open. | Handle both before the first schema version 2. |
+| KI-11 | Low | Tests | The join-race tests rely on a 3 s lock hold and may be flaky on slow machines. The two-phones sync test uses a hand-built snapshot. "One waters, the other skips" isn't tested. | Strengthen in the final stage 1 review. |
+
+## Questions for the owner
+
+| Id | Question | Why it matters |
+|---|---|---|
+| Q1 | Dark mode: should the app have a dark theme, and from which stage? (R14: not in stage 1) | The standards say "dark mode if supported". The approved mockups are light only. |
+| Q2 | Apple Developer account ($99/year, as an individual): when will it be set up? | It's needed for any iPhone or iPad build (TestFlight) and for real-device testing. |
+| Q3 | A hosted Supabase project: free tier for the household now, and a separate staging project? | Needed before the household can use the app on their phones. The backup plan (KI-1) depends on it. |
+| Q4 | Should the repository stay public? | Anyone can read the code and the documentation. No secrets are in it, but private is usual for a commercial app. |
+| Q5 | Legal documents: who will review the Privacy Policy and Terms (a lawyer, or a reviewed template)? | They need a professional review for Canada (PIPEDA, Quebec Law 25) and the US (CCPA/CPRA, FTC) before the store launch. |
+
+## Resolved
+
+| Id | Issue | Resolution |
+|---|---|---|
+| — | Join race could move a third person's garden into a household they never joined | Locks in id order, plus re-checks (6d738d1) |
+| — | Realtime delete events exposed other households' member ids | Published tables and replica identity changed to SpendFolio's design (6d738d1) |
+| — | Deleting an owner's account wiped the shared garden | `ON DELETE RESTRICT` (6d738d1) |
+| — | A sync in progress could resend or bring back changes removed during it, or write the garden back after sign-out | Re-read before each send, one drain at a time, a wipe generation counter (074edbe) |
+| — | Pulls stopped at 1,000 rows and then deleted the rest locally | Paged pulls, and a failed page keeps the local copy (074edbe) |
+| — | A resent photo upload was refused for ever | "Already exists" counts as sent (074edbe) |

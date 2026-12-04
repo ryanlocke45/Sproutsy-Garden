@@ -15,7 +15,8 @@
 ## Global Constraints
 
 - **The repository is `/home/user/plant-app`.** Work on branch `stage-1`. Nothing is deployed to a hosted Supabase project, and nothing is uploaded to a store, without the owner's explicit go-ahead.
-- **Platforms:** Android (Pixel) and iOS (iPhone) from one codebase. Every screen must work at 360 px and 430 px widths, with safe areas respected.
+- **Platforms:** Android (Pixel) and iOS (iPhone) from one codebase, plus tablets and the web (owner standards, 2026-12-04, ruling R13). Every screen must work at 360 px and 430 px (phones) and 640–1024 px (tablets) widths, in portrait and landscape, with safe areas respected on all sides; wide screens use a centred content column. E2E projects: `pixel`, `iphone`, `tablet` (Galaxy Tab S9), `pixel-landscape`.
+- **Project standards:** `CLAUDE.md` and `docs/` (testing, security, architecture, release checklist, known issues, decisions) bind every task; each task's report uses the ten milestone headings in `CLAUDE.md`.
 - **Offline:** browsing, adding and editing plants, logging waterings, snoozing, skipping and taking photos all work with no connection. Anything that can't work offline says so on screen.
 - **Never lose data:** no change is silently dropped. A change refused 5 times is **held** on the device with a visible notice and Try again / Discard. Deleting anything asks for confirmation first.
 - **Privacy:** no analytics or tracking code. No personal data (names, emails, plant notes) in `console` logs.
@@ -35,7 +36,7 @@
 
 1. **Midnight and daylight-saving changes.** The due/late state, "Day N" and reminder days must not move by a day around DST (America/Toronto, 2027-03-14 and 2027-11-07) or just after midnight. → tests in Task 3.
 2. **Two people acting on the same plant while offline** (both water, or one waters and the other skips). Both entries are kept, the latest date decides the next check, and a retried send never duplicates an entry. → tests in Task 5.
-3. **A big garden** (300 plants, with photos). My Garden and Home must stay smooth: only thumbnails in lists, images loaded lazily, no full-size downloads while scrolling. → test in Task 10.
+3. **A big garden** (50, 100, 250 and 500 plants, with photos; owner standards 2026-12-04). My Garden and Home must stay smooth: only thumbnails in lists, images loaded lazily, no full-size downloads while scrolling. → test in Task 10.
 4. **Deleting while uploads are pending.** Deleting a plant whose photo upload is still queued must drop the queued upload and its row, remove the cached image, and leave no stray file in storage. Deleting a category must move its plants, never delete them. → tests in Task 5 and Task 8.
 5. **iPhone photos:** very large images (48 MP) and photos with a rotation flag (EXIF orientation 6) must come out upright and resized without crashing. → test in Task 9.
 
@@ -378,7 +379,7 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - `PlantImage({ photo, plant, size: 'thumb' | 'full' })` shows `defaultPictureFor(plant)` when `photo` is null (the default picture, never a blank). Otherwise it reads `photo_blobs` first, otherwise downloads through `Remote.download` and caches. It renders `loading="lazy"` and shows a soft leaf placeholder when there's no photo, or when offline and not cached.
 - `PlantCard` (spec §5.5): photo, display name (`nickname ?? common ?? customSpecies`), `ageLabel(...)`, last watered (`Dec 4` or "Not yet"), next check, and an attention dot when the state is `due` or `late`. There are grid and list variants, and the chosen view and sort are remembered in `localStorage`.
 
-- [ ] **Step 1: Write the failing tests.** Unit: the sort, filter and search cases above; archived plants appear only with `archived: true`. **(Review Focus 3)** E2E: seed 300 plants with photos into the local stack, open My Garden on `pixel` → the first screen renders in under 1.5 s, only `_thumb.jpg` paths are requested, and fewer than 40 image requests happen before scrolling.
+- [ ] **Step 1: Write the failing tests.** Unit: the sort, filter and search cases above; archived plants appear only with `archived: true`. **(Review Focus 3)** E2E: seed 500 plants with photos into the local stack (also run at 50, 100 and 250), open My Garden on `pixel` and `tablet` → the first screen renders in under 1.5 s, only `_thumb.jpg` paths are requested, and fewer than 40 image requests happen before scrolling.
 - [ ] **Step 2:** Run the commands. Expected: FAIL.
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** Run the commands. Expected: PASS.

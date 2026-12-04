@@ -1,0 +1,36 @@
+# Changelog
+
+This file records what changed in Sproutsy Garden. The newest entries come first. Released versions get a version number
+and a date.
+
+## Unreleased: stage 1 (foundation and watering), in progress on branch `stage-1`
+
+### Added
+- The design, the stage 1 plan and the approved mockups (`docs/superpowers/`, `design/mockups.html`).
+- The project scaffold:
+  - React 18, TypeScript, Vite, Tailwind and Vitest;
+  - design tokens from the mockups;
+  - the Fraunces and Figtree fonts, bundled.
+- Local-day dates, the watering schedule (next check, snooze and skip) and plant age. Daylight-saving safe, and tested in
+  two time zones.
+- The database:
+  - households with invite codes, joining, leaving and removing members;
+  - garden tables with row-level security;
+  - a private photo bucket;
+  - realtime as in SpendFolio.
+- The offline store: a copy of the garden on the device, an outbox of changes, household sync, and held changes.
+- Permanent project standards and documentation:
+  - `CLAUDE.md`;
+  - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;
+  - `docs/release-checklist.md`, `known-issues.md` and `decisions.md`;
+  - this changelog.
+
+### Fixed (found in review, before any release)
+- Database:
+  - Two joins at the same moment could move someone's garden into the wrong household.
+  - Realtime could expose other households' member ids.
+  - Deleting an owner's account deleted the shared garden.
+- Sync:
+  - Changes removed while a sync was running could be resent or come back.
+  - Large gardens were cut off at 1,000 rows.
+  - A resent photo upload was refused.

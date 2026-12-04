@@ -1,0 +1,42 @@
+# Decisions
+
+This file records the owner's decisions and the builder's rulings. Read it before changing behaviour or design.
+
+- Newest entries go at the bottom of each section.
+- A ruling is the builder's call where the design and the plan were silent. The owner can overrule any of them.
+- When a decision changes, edit it in place and add the date. Don't add a contradicting line.
+
+## Owner decisions
+
+| Date | Decision |
+|---|---|
+| 2026-12-04 | Build a plant app for the owner's household first, then release it on the App Store and Google Play. It will make money later. Basic tracking is never paywalled. |
+| 2026-12-04 | The phones are an **iPhone** and a **Google Pixel**. Both platforms are needed from stage 1. |
+| 2026-12-04 | **Our own on-device recogniser** identifies plants. No outside identification API (Pl@ntNet, Plant.id or AI) is used, and no photo is sent anywhere to be identified. |
+| 2026-12-04 | **Our own care guide**, gathered from web sources and written in our own words with source links kept. No paid plant-data service (Perenual was ruled out). |
+| 2026-12-04 | **A shared household, as in SpendFolio.** Data lives on the phones with a cloud copy in Supabase. The whole garden is shared within a household. |
+| 2026-12-04 | The design was approved, and so was the stage 1 plan, run with subagent-driven development. |
+| 2026-12-04 | The app is named **Sproutsy Garden**, with app id `com.sproutsygarden.app`. The repository is `ryanlocke45/Sproutsy-Garden`, and it is **public**. |
+| 2026-12-04 | The mockups (`design/mockups.html`) were approved. Default plant pictures can be replaced with the person's own photo. |
+| 2026-12-04 | Realtime and the household work the same way as SpendFolio's. |
+| 2026-12-04 | The camera and security settings match SpendFolio's. The biometric lock is not copied, because SpendFolio offers it only on the website. |
+| 2026-12-04 | **Permanent development, testing, security and release standards** apply, in `CLAUDE.md`. They are a commercial-quality bar: tablets, landscape, and Chrome, Safari, Firefox and Edge are supported. There are performance targets for gardens of up to 500 plants, a backup and recovery strategy, legal and privacy preparation for Canada and the US, and the milestone reporting format. |
+
+## Builder's rulings
+
+| # | Ruling | Why | Cost if wrong |
+|---|---|---|---|
+| R1 | Logic tasks went ahead while the mockups awaited approval. Screens waited for the owner's approval. | Logic doesn't depend on the look. | None. Screens waited. |
+| R2 | The owner's approval of the mockups is that task's review. | It's a visual draft. | None. |
+| R3 | The fonts `@fontsource-variable/fraunces` and `/figtree` are bundled. | The approved mockups use them, and the app must work offline. | Remove two packages. |
+| R4 | For a month or year acquisition date, "before" is judged against the start of that period. | Approximate dates are stored as the period start. | One comparison. |
+| R5 | Rename to Sproutsy Garden throughout. | Owner decision. | String edits. |
+| R6 | A plant with no photo shows a default picture for its species group (8 SVGs, plus one for custom names). Every place that shows it offers "Use your own photo". | Owner request. | Artwork. |
+| R7 | `join_household_with_code` returns `{ok, household_id \| error}`. | Failed attempts are recorded for rate limiting. | One call site. |
+| R8 | Upserts never send `created_by`. The database fills it, and a trigger keeps it fixed. | Row security refuses another member's `created_by`. | None found. |
+| R9 | Realtime follows SpendFolio's design. Only the four garden tables are published, with replica identity `(household_id, id)`, and `household_members` is not published. **Accepted residual:** a subscriber without a filter sees the row id and household id of another household's deletions, with no content. | Owner asked for SpendFolio's design. | Re-check before store launch. |
+| R10 | A household's owner can't be deleted while the household exists (`ON DELETE RESTRICT`). Account deletion with a garden hand-over is stage 6 work. | Deleting one account must never wipe a shared garden. | Until stage 6, no account can be deleted. |
+| R11 | Camera and security as in SpendFolio:<br>• in-app camera with a library fallback;<br>• password rules: at least 10 characters, a letter, a digit and a special character;<br>• Remember me, change password, sign out of this device;<br>• the browser is asked to keep the offline copy;<br>• `safeLog`;<br>• CSP and security headers;<br>• Android `allowBackup=false`;<br>• the iPhone's web storage is kept out of backups. | Owner request. | None. |
+| R12 | Only Chromium is installed in the build environment. The "iphone" e2e project uses the iPhone 14 profile on Chromium. WebKit (Safari) runs are recorded as **Unverified** until they run in CI or on a device. | Browser installs aren't allowed in this environment. | Safari-only bugs surface later. |
+| R13 | Following the owner's standards, every screen works at phone widths (360 and 430 px) and tablet widths (640–1024 px), in portrait and landscape. Wide screens use a centred content column. The e2e projects are `pixel`, `iphone`, `tablet` (Galaxy Tab S9) and `pixel-landscape`. Firefox, Edge, desktop Safari and iPad (WebKit) are added to the release checks. | Owner standards (2026-12-04). | Layout rework if the owner wants a different tablet layout. |
+| R14 | Dark mode is **not** in stage 1. The design is light only, and the theme tokens are kept in one file so a dark theme can be added. It is listed in `docs/known-issues.md` as an open question for the owner. | The standards say "dark mode if supported", and the approved mockups are light only. | Add a dark token set later. |
