@@ -21,6 +21,7 @@ app must not present it as verified.
 | `tools/taxonomy.py` | Checks every candidate against WFO and GBIF, then writes `catalogue.json`. |
 | `tools/validate.py` | Checks records against the schema and the research rules below. |
 | `tools/aspca_lookup.py` | Finds every ASPCA list entry for a plant (cat, dog and horse lists). |
+| `tools/find_pages.py` | Finds a plant's Missouri Botanical Garden Plant Finder and RHS pages. |
 | `tools/fetch_text.py` | Fetches a source page as readable text for a researcher. Copies are cached outside the repository and never committed. |
 
 All tools use only the Python standard library (no dependencies). Run them from this folder:
@@ -35,9 +36,9 @@ python3 -I tools/validate.py                # check every record
 | # | Source | Used for | Status from the build environment |
 |---|---|---|---|
 | 1 | Royal Botanic Gardens, Kew: Plants of the World Online | Names, native range | **Blocked** (HTTP 403, bot protection). Kew's World Checklist of Vascular Plants is reached instead through GBIF's distribution data, cited as "Royal Botanic Gardens, Kew (WCVP, via GBIF)". |
-| 2 | Missouri Botanical Garden Plant Finder | Care, identification | **Not reachable.** The site sends an incomplete certificate chain (the GeoTrust intermediate is missing), so the secure connection can't be verified, and the host that supplies the intermediate is blocked. TLS checks are never switched off. |
+| 2 | Missouri Botanical Garden Plant Finder | Care, identification, problems | Working since 4 Dec 2026 at `plantfinder.mobot.org`. The server leaves out its intermediate certificate, so `tools/certs/` carries that one public certificate (GeoTrust TLS RSA CA G1). It was checked with `openssl verify` against the trusted DigiCert root, and verification stays fully on. Found with `tools/find_pages.py`. |
 | 3 | NC State Extension Plant Toolbox | Identification, care, toxicity, cultivars | Working |
-| 4 | Royal Horticultural Society | Care, cultivars | **Partly reachable.** Plant pages load, but the search runs on a separate RHS server this environment blocks, so pages can't be found by name. |
+| 4 | Royal Horticultural Society | Care, cultivars, hardiness, toxicity | Working since 4 Dec 2026. Found with `tools/find_pages.py`, which uses the RHS website's own search service. The RHS writes for UK gardens and glasshouses, so its light advice is compared with the houseplant sources, not merged into them. |
 | 5 | University of Florida IFAS | Care | Gardening Solutions works (22 houseplant pages). EDIS publications redirect to a blocked host. |
 | 6 | Penn State Extension | Care | Working |
 | 7 | University of Maryland Extension | Problems and diagnosis, general care | Working (98 indoor-plant and pest pages) |
@@ -119,7 +120,4 @@ as `epipremnum-aureum`). The import step, not built yet, will:
 ## Not done yet
 
 - Batches 2 to 19.
-- Missouri Botanical Garden and RHS checks, which need network changes the owner can approve:
-  - for Missouri Botanical Garden, `cacerts.digicert.com`, to fetch the missing intermediate certificate;
-  - for the RHS, its search service host.
 - A botanist's review of the name rulings and of each record.

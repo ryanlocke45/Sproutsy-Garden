@@ -10,10 +10,19 @@ the publishers' work and are never committed): set RESEARCH_CACHE, default
 Prints a header line "URL <final url> STATUS <code> ACCESSED <date>" and then
 the text. TLS verification stays on; the proxy CA comes from SSL_CERT_FILE.
 """
-import datetime, hashlib, html.parser, os, pathlib, sys, urllib.request, urllib.error
+import datetime, hashlib, html.parser, os, pathlib, ssl, sys, urllib.request, urllib.error
+
+# Missouri Botanical Garden's server leaves out its intermediate certificate, so the chain can't be
+# built from the root store alone. We add that one public intermediate (GeoTrust TLS RSA CA G1, signed by
+# DigiCert Global Root G2, SHA-256 C0:6E:30:7F:...:8A:23:0E; downloaded from cacerts.digicert.com and checked
+# with `openssl verify` against the trusted roots). Verification stays fully on.
+CONTEXT = ssl.create_default_context()
+CONTEXT.load_verify_locations(cafile=str(pathlib.Path(__file__).resolve().parent / "certs/geotrust-tls-rsa-ca-g1.pem"))
+if os.environ.get("SSL_CERT_FILE"):
+    CONTEXT.load_verify_locations(cafile=os.environ["SSL_CERT_FILE"])
 
 UA = "SproutsyGardenResearch/0.1 (houseplant care guide; contact via repository)"
-SKIP = {"script", "style", "noscript", "svg", "nav", "footer", "header", "form", "iframe", "button"}
+SKIP = {"script", "style", "noscript", "svg", "nav", "footer", "header", "iframe", "button", "select", "option"}
 BLOCK = {"p", "div", "li", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "br", "section", "article", "dd", "dt", "table"}
 
 
@@ -63,7 +72,7 @@ def fetch(url: str, refresh: bool = False):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/json"})
     today = datetime.date.today().isoformat()
     try:
-        with urllib.request.urlopen(req, timeout=40) as r:
+        with urllib.request.urlopen(req, timeout=40, context=CONTEXT) as r:
             body = r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
             final, status, ctype = r.geturl(), r.status, r.headers.get("Content-Type", "")
     except urllib.error.HTTPError as e:

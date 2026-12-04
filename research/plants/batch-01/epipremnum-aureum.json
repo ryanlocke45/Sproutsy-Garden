@@ -14,13 +14,28 @@
       {
         "name": "Scindapsus aureus",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "mbg",
+          "rhs"
         ]
       },
       {
         "name": "Epipremnum pinnatum 'Aureum'",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Pothos aureus",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "name": "Raphidophora aurea",
+        "sources": [
+          "mbg"
         ]
       }
     ],
@@ -42,7 +57,9 @@
       "name": "Golden pothos",
       "sources": [
         "ncsu",
-        "aspca"
+        "aspca",
+        "mbg",
+        "rhs"
       ]
     },
     {
@@ -50,7 +67,9 @@
       "sources": [
         "ncsu",
         "psu",
-        "aspca"
+        "aspca",
+        "mbg",
+        "rhs"
       ]
     },
     {
@@ -71,6 +90,12 @@
       "name": "Devil's vine",
       "sources": [
         "ncsu"
+      ]
+    },
+    {
+      "name": "Hunter's robe",
+      "sources": [
+        "rhs"
       ]
     }
   ],
@@ -115,7 +140,9 @@
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "psu"
+          "psu",
+          "mbg",
+          "rhs"
         ]
       }
     },
@@ -182,11 +209,13 @@
       ]
     },
     "growth_habit": {
-      "text": "A vine that trails from a pot or climbs a support using roots that form at each stem node. Grown in a pot it keeps its small juvenile leaves; given something to climb and enough light, it can start producing much larger mature leaves.",
+      "text": "A vine that trails from a pot or climbs a support using roots that form at each stem node. Young plants and potted plants keep small, unlobed juvenile leaves. On a big vine with something to climb and enough light, the leaves become much larger and deeply lobed, up to about 30 inches (75–90 cm) long.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "psu"
+        "psu",
+        "mbg",
+        "rhs"
       ]
     },
     "leaves": {
@@ -210,14 +239,17 @@
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "psu"
+        "psu",
+        "mbg",
+        "rhs"
       ]
     },
     "mature_size_indoors": {
-      "text": "Trailing stems commonly reach 8–10 feet (2.5–3 m) or more indoors and can be cut back to any length. Outdoors in the tropics the vine can climb as much as 40 feet (12 m).",
+      "text": "As a houseplant it is usually kept at about 6–10 feet (2–3 m) of trailing stem, and it can be cut back to any length. In the wild in the tropics the vine can reach 40 feet (12 m) or more.",
       "basis": "confirmed",
       "sources": [
         "psu",
+        "mbg",
         "ncsu"
       ]
     },
@@ -227,7 +259,9 @@
       "sources": [
         "kew-wcvp",
         "ncsu",
-        "psu"
+        "rhs",
+        "psu",
+        "mbg"
       ]
     },
     "look_alikes": [
@@ -269,11 +303,13 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright, indirect light suits it best. It tolerates low light for a long time, but it slowly loses its variegation or leaf colour there. Direct sun can turn the leaves yellow.",
-      "basis": "confirmed",
+      "text": "Bright, indirect light is what every source agrees on. Pothos tolerates low light for a long time, but loses its variegation or leaf colour there. Sources disagree about direct sun (see conflicts).",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
-        "psu"
+        "psu",
+        "mbg",
+        "rhs"
       ]
     },
     "temperature": {
@@ -288,7 +324,14 @@
         16,
         27
       ],
-      "minimum_c": null
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates pothos H1B: a tender plant that can only go outside in summer, where temperatures stay above about 10–15 °C (50–59 °F).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
     },
     "humidity": {
       "text": "NC State suggests raising humidity with a humidifier or a tray of wet pebbles. The other sources here give no humidity need.",
@@ -298,11 +341,13 @@
       ]
     },
     "soil": {
-      "text": "A good-quality, well-drained, soilless potting mix with plenty of organic matter.",
+      "text": "A well-drained potting mix rich in organic matter. Sources differ on the kind of mix (see conflicts).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "psu"
+        "psu",
+        "mbg",
+        "rhs"
       ]
     },
     "container_and_drainage": {
@@ -317,12 +362,13 @@
   "care": {
     "watering": {
       "approach": {
-        "text": "Water when the potting mix has dried, not on a schedule, and water thoroughly so the excess runs out of the drainage hole. Pothos copes with being kept too dry far better than too wet.",
-        "basis": "confirmed",
+        "text": "Water thoroughly so the excess drains out, then let the top of the mix dry before watering again, judged by checking the mix rather than by the calendar. Pothos copes with being too dry much better than too wet. Missouri Botanical Garden instead advises keeping the mix evenly moist during the growing season (see conflicts).",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "psu",
-          "umd-watering"
+          "umd-watering",
+          "mbg"
         ]
       },
       "check_before_watering": {
@@ -333,13 +379,11 @@
         ]
       },
       "seasonal_adjustment": {
-        "text": "Expect to water less often in winter.",
-        "basis": "estimated",
+        "text": "Water less from autumn to late winter, when growth slows.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "umd-watering"
-        ],
-        "reasoning": "NC State describes pothos as dormant in winter, and UMD says watering needs change with growth stage and temperature. A plant that is growing slowly in cooler rooms dries out more slowly, so the dryness check will call for water less often. No source states this for pothos directly."
+          "mbg"
+        ]
       },
       "signs_of_overwatering": {
         "text": "Lower and inner leaves yellow or wilt even though the mix is wet, and leaf edges may blacken. If it continues, the roots rot.",
@@ -368,11 +412,13 @@
       ]
     },
     "pruning": {
-      "text": "Cut stems back with clean scissors just above a node to keep the plant full and bushy, or remove a whole stem, leaving a short stub. Older stems tend to lose their lower leaves, so trimming encourages new growth nearer the pot.",
+      "text": "Pinch or cut stem tips back, just above a node, to keep the plant full and bushy; spring is a good time. You can also remove a whole stem, leaving a short stub. Older stems tend to lose their lower leaves, so trimming encourages new growth nearer the pot.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "psu"
+        "psu",
+        "mbg",
+        "rhs"
       ]
     },
     "repotting": {
@@ -386,11 +432,24 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "Take stem cuttings with at least one node. They root readily in water or mix, most reliably in spring and summer.",
+          "text": "Take stem-tip or leaf-bud cuttings, each with at least one node. They root readily in water or mix, most reliably in spring and summer.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "psu"
+            "psu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "Pin a stem onto moist mix so a node with aerial roots touches it, in spring or summer. Once it has rooted, cut it from the parent.",
+          "basis": "confirmed",
+          "sources": [
+            "psu",
+            "rhs"
           ]
         }
       },
@@ -398,16 +457,6 @@
         "method": "division",
         "how": {
           "text": "Divide the root ball when repotting.",
-          "basis": "single-source",
-          "sources": [
-            "psu"
-          ]
-        }
-      },
-      {
-        "method": "layering",
-        "how": {
-          "text": "Pin a stem onto moist mix so a node with aerial roots touches it; once it has rooted, cut it from the parent.",
           "basis": "single-source",
           "sources": [
             "psu"
@@ -436,10 +485,11 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State names mealybugs as a pest to watch for on pothos. They often arrive on a newly bought plant.",
-          "basis": "single-source",
+          "text": "NC State and Missouri Botanical Garden both name mealybugs as a pest of pothos. They often arrive on a newly bought plant.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "mbg"
           ]
         },
         "action": {
@@ -464,7 +514,8 @@
           "basis": "confirmed",
           "sources": [
             "umd-scale",
-            "ncsu"
+            "ncsu",
+            "mbg"
           ]
         },
         "action": {
@@ -473,6 +524,26 @@
           "sources": [
             "umd-scale"
           ]
+        }
+      },
+      {
+        "name": "Mites",
+        "signs": {
+          "text": "No source used here describes mite damage on pothos.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says mites may appear on pothos.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for pothos.",
+          "basis": "unknown",
+          "sources": []
         }
       },
       {
@@ -508,11 +579,12 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering or poorly draining mix. Pothos's sources name root rot as one of its few serious problems.",
+          "text": "Overwatering or a poorly draining mix. The sources name root rot as one of pothos's few serious problems.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "psu"
+            "psu",
+            "mbg"
           ]
         },
         "action": {
@@ -520,6 +592,56 @@
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Fungal leaf spot",
+        "signs": {
+          "text": "Many tan, reddish-brown or black roughly round spots that can merge into large dead patches; badly affected leaves drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists fungal leaf spot as a problem of pothos. Wet leaves, high humidity and still air favour it.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "umd-leaf-spot"
+          ]
+        },
+        "action": {
+          "text": "Pick off spotted leaves, water early in the day so leaves dry quickly, keep leaves dry and improve air movement. Removing infected parts and drier conditions are usually enough at home.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Grey mould (Botrytis)",
+        "signs": {
+          "text": "Large grey to tan patches, mostly on older leaves, with dusty grey spores; affected tissue can collapse quickly.",
+          "basis": "single-source",
+          "sources": [
+            "umd-botrytis"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists botrytis as a problem of pothos. Wet leaves, high humidity, cool temperatures and dull weather favour it.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "umd-botrytis"
+          ]
+        },
+        "action": {
+          "text": "Remove infected parts, keep leaves dry, water early in the day and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-botrytis"
           ]
         }
       }
@@ -634,24 +756,61 @@
       ]
     },
     "people": {
-      "text": "Irritating, but not considered deadly, if eaten: it can cause mouth pain and swelling, drooling and stomach upset. The sap can also cause skin irritation (contact dermatitis). Keep it away from small children.",
+      "text": "Harmful if eaten, though not considered deadly: it can cause mouth pain and swelling, drooling and stomach upset. The sap can irritate skin and eyes, so wear gloves when cutting it. Keep it away from small children.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "psu"
+        "psu",
+        "mbg",
+        "rhs"
       ]
     }
   },
   "conflicts": [
     {
       "field": "identification.native_range",
-      "description": "Kew's World Checklist (via GBIF) and NC State give the native range as the Society Islands. Penn State says the Solomon Islands.",
+      "description": "Kew's World Checklist (via GBIF), NC State, the RHS and Missouri Botanical Garden's own summary line all give the Society Islands. Penn State, and Missouri Botanical Garden's description paragraph, say the Solomon Islands.",
       "sources": [
         "kew-wcvp",
         "ncsu",
-        "psu"
+        "rhs",
+        "psu",
+        "mbg"
       ],
-      "resolution": "The record follows Kew's checklist and NC State. Penn State's statement is reported as a disagreement. One common name for the plant is 'Solomon Islands ivy', which may explain the difference, but that is our guess."
+      "resolution": "The record follows Kew's checklist: Society Islands. The Solomon Islands statements are reported as a disagreement. One common name for the plant is 'Solomon Islands ivy', which may explain them, but that is our guess."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Penn State: avoid direct sun, which yellows the leaves. NC State: bright indirect light. Missouri Botanical Garden: bright indirect light or part sun, with shade from afternoon sun. The RHS, writing for glasshouses: full or bright filtered light.",
+      "sources": [
+        "psu",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, indirect light, which all four allow. It says some direct morning sun may be tolerated, and that strong direct sun can yellow the leaves."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State and Penn State: a well-drained, organic or soilless mix. Missouri Botanical Garden: a peaty potting mix. The RHS: a peat-free, loam-based compost.",
+      "sources": [
+        "ncsu",
+        "psu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends a well-drained houseplant mix and mentions that the RHS advises peat-free."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "NC State, Penn State and UMD: let the mix dry before watering again; pothos is better too dry than too wet. Missouri Botanical Garden: keep the mix consistently moist during the growing season.",
+      "sources": [
+        "ncsu",
+        "psu",
+        "umd-watering",
+        "mbg"
+      ],
+      "resolution": "The app follows the majority (water once the top of the mix has dried) and flags the disagreement for review. All four agree on good drainage and no soggy soil."
     },
     {
       "field": "care.fertilising",
@@ -661,6 +820,17 @@
         "psu"
       ],
       "resolution": "The app shows the feeding advice as a range with both sources named, and doesn't present either schedule as settled. Flagged for review."
+    },
+    {
+      "field": "health.pests",
+      "description": "NC State, Missouri Botanical Garden and UMD name mealybugs, scale, mites and thrips on pothos. The RHS calls it generally pest-free and disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "umd-scale",
+        "rhs"
+      ],
+      "resolution": "The app lists the pests the other sources name. The RHS's 'generally pest-free' is read as meaning pests are uncommon, not absent."
     }
   ],
   "sources": [
@@ -669,6 +839,20 @@
       "publisher": "NC State Extension",
       "title": "Epipremnum aureum (North Carolina Extension Gardener Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Epipremnum aureum (Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276360",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Epipremnum aureum, golden pothos (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/91403/epipremnum-aureum/details",
       "accessed": "2026-12-04"
     },
     {
@@ -735,6 +919,20 @@
       "accessed": "2026-12-04"
     },
     {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-botrytis",
+      "publisher": "University of Maryland Extension",
+      "title": "Gray Mold or Botrytis Blight on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/gray-mold-or-botrytis-blight-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Epipremnum aureum (Linden & André) G.S.Bunting, wfo-0000952367 (classification 2026-06)",
@@ -758,7 +956,7 @@
   ],
   "research_confidence": {
     "level": "high",
-    "reason": "The name is verified in WFO and GBIF, and the native range comes from Kew's checklist. Toxicity is from the ASPCA and agrees with two extension services. Light, watering, soil, propagation and the main problems are each confirmed by two or more publishers. Open points: feeding frequency (conflict); temperature and repotting (single source); humidity (single source); thrips with no description. Missouri Botanical Garden and the RHS were not reachable for this record."
+    "reason": "All ten named sources were consulted, except Kew's POWO site; Kew's checklist was used via GBIF instead. The name is verified in WFO and GBIF. Toxicity is from four ASPCA entries and agrees with NC State, Penn State, Missouri Botanical Garden and the RHS. Identification, propagation, pruning and the main problems are confirmed by two or more publishers. Open points: watering (Missouri Botanical Garden disagrees with the other three), feeding frequency, direct sun and pests (RHS) are recorded as conflicts; the temperature range and repotting are single-source; thrips and mite damage are not described."
   },
   "last_verified": "2026-12-04",
   "provenance": {

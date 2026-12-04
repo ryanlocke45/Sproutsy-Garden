@@ -41,7 +41,15 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
    - Native range: `https://api.gbif.org/v1/species/<gbif accepted_usage_key>/distributions?limit=300`. Use only the
      rows whose source is "The World Checklist of Vascular Plants" and whose establishmentMeans is NATIVE or empty.
      Cite them as publisher "Royal Botanic Gardens, Kew (WCVP, via GBIF)".
-   - Missouri Botanical Garden and POWO can't be reached. The RHS can't be searched. Don't cite them.
+   - Missouri Botanical Garden and the RHS: run `python3 -I tools/find_pages.py "<accepted name>" "<old name>"` for
+     candidate pages, then read them with `fetch_text.py`. Cite them as "Missouri Botanical Garden" and "Royal
+     Horticultural Society".
+     - The RHS hardiness rating is the code shown *after* the H1A–H7 legend on the page (pothos: H1B). Don't read
+       the first line of the legend as the plant's rating.
+     - RHS light advice is for glasshouses. Where it differs from the houseplant sources, record a conflict.
+     - Missouri Botanical Garden's summary lines and its description can disagree with each other (pothos's native
+       range does). Report both.
+   - POWO can't be reached. Don't cite it.
 4. **Fetch pages** with `python3 -I tools/fetch_text.py URL --max 20000`, running it from any directory with the
    script's absolute path. Read the text. Never cite what you didn't read.
 5. **Write each claim in your own words.** Copy no sentences. Short factual phrases such as "bright, indirect light"
