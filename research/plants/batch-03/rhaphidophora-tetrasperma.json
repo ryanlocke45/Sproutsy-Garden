@@ -62,11 +62,10 @@
     {
       "name": "'Variegata'",
       "description": {
-        "text": "A tiny plant with variegated, deeply cut leaves (NC State). The RHS lists it as a variegated mini monstera and gives its name status as not established.",
-        "basis": "confirmed",
+        "text": "A tiny plant with variegated, deeply serrated leaves.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "rhs-var"
+          "ncsu"
         ]
       }
     }
@@ -225,7 +224,7 @@
       }
     },
     "fertilising": {
-      "text": "No source used here gives feeding advice for this plant. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
+      "text": "None of the plant-specific sources used here gives feeding advice. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
       "basis": "single-source",
       "sources": [
         "umd-fertilizer"
@@ -237,7 +236,7 @@
       "sources": []
     },
     "repotting": {
-      "text": "No source used here gives repotting advice for this plant. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
+      "text": "None of the plant-specific sources used here gives repotting advice. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
       "basis": "single-source",
       "sources": [
         "umd-repot",
@@ -507,14 +506,12 @@
       ]
     },
     "clinical_signs": {
-      "text": "NC State lists mouth irritation, heavy drooling, difficulty swallowing and breathing and stomach irritation if it is eaten, and skin irritation from handling. NC State does not separate pets from people, and none of this is an ASPCA finding.",
-      "basis": "single-source",
-      "sources": [
-        "ncsu"
-      ]
+      "text": "The ASPCA has no entry for this plant, so no pet clinical signs are stated. NC State's symptoms are for people and are under safety.people.",
+      "basis": "unknown",
+      "sources": []
     },
     "people": {
-      "text": "NC State rates the poison severity low and says it is toxic if eaten, with the signs above, and that the sap can irritate skin; it advises gloves and care around children.",
+      "text": "NC State rates the poison severity low and says that if it is eaten there may be mouth irritation, heavy drooling, difficulty swallowing and breathing, and stomach irritation. Handling can irritate skin, and NC State advises gloves and care around children.",
       "basis": "single-source",
       "sources": [
         "ncsu"

@@ -202,8 +202,8 @@
       ]
     },
     "mature_size_indoors": {
-      "text": "NC State and Missouri Botanical Garden give about 3 to 6 feet (0.9 to 1.8 m) tall or long and 1 to 2 feet (30 to 60 cm) wide. The RHS gives 1.5 to 2.5 m high and 0.5 to 1 m wide.",
-      "basis": "confirmed",
+      "text": "NC State and Missouri Botanical Garden give about 3 to 6 feet (0.9 to 1.8 m) tall or long and 1 to 2 feet (30 to 60 cm) wide. The RHS gives 1.5 to 2.5 m high and 0.5 to 1 m wide (see conflicts).",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "mbg",
@@ -244,8 +244,8 @@
     },
     "temperature": {
       "summary": {
-        "text": "A warm-room plant: NC State asks for a warm setting, Missouri Botanical Garden for a warm room, and the RHS says winter temperatures should not drop below 15 °C.",
-        "basis": "confirmed",
+        "text": "A warm-room plant: NC State asks for a warm setting and Missouri Botanical Garden for a warm room, but they give only USDA zones 10 to 12, whereas the RHS says winter temperatures should not drop below 15 °C (see conflicts).",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
@@ -490,6 +490,26 @@
             "umd-scale"
           ]
         }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State's list of common insect problems includes banded greenhouse thrips.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "diseases": [
@@ -643,11 +663,21 @@
         "aspca-nephthytis"
       ],
       "resolution": "The names are recorded because sources use them for this plant; the app should identify it by its scientific name and not by 'philodendron'."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and Missouri Botanical Garden: about 3 to 6 feet (0.9 to 1.8 m) tall and 1 to 2 feet wide. The RHS: 1.5 to 2.5 m high and 0.5 to 1 m wide.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The NC State and Missouri Botanical Garden figures are given first, with the RHS's larger figures named."
     }
   ],
   "research_confidence": {
-    "level": "high",
-    "reason": "The name is verified in WFO, GBIF and Kew's checklist, and the ASPCA names the species directly in three entries (toxic to dogs and cats, and to horses in two). Light, watering approach, soil, humidity, pests and diseases are confirmed by two or three of NC State, Missouri Botanical Garden and the RHS. Weak points: no source gives an ideal indoor temperature range, so ideal_c is empty and the 15 °C minimum rests on the RHS; the ASPCA's Green Gold Naphthysis entry omits horses; and most pest and disease actions, feeding and repotting detail come from UMD's general houseplant pages, not from sources about this plant. Penn State and UF have no page for it."
+    "level": "medium",
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist, and the ASPCA names the species directly in three entries (toxic to dogs and cats, and to horses in two). Light, watering approach, soil, humidity, pests and diseases are confirmed by two or three of NC State, Missouri Botanical Garden and the RHS, but the temperature summary is disputed (the RHS gives a 15 °C winter minimum, NC State and Missouri Botanical Garden only USDA zones), no source gives an ideal indoor range, and size differs. The ASPCA's Green Gold Naphthysis entry omits horses. Watering signs, most pest and disease actions, feeding and repotting detail come from UMD's general houseplant pages, not from sources about this plant. Penn State and UF have no page for it. Set to medium, not high, because the minimum rests on one source."
   },
   "sources": [
     {

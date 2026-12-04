@@ -67,7 +67,7 @@
     {
       "name": "'Variegata'",
       "description": {
-        "text": "Green leaf centre with a creamy white border.",
+        "text": "Green in the middle of each leaf, edged in cream.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -213,19 +213,17 @@
         ]
       },
       "check_before_watering": {
-        "text": "UF's hoya page (genus-level) says to wait until the top third to half of the mix is completely dry. UMD's general method for houseplants is a finger pushed about 2 inches (5 cm) into the mix, or lifting the pot to judge by weight.",
-        "basis": "confirmed",
+        "text": "UF's hoya page (genus-level, not about this species) says to wait until the top third to half of the mix is completely dry. No source about this species describes a check, and UMD's general finger test is not used for this semi-succulent plant.",
+        "basis": "single-source",
         "sources": [
-          "uf",
-          "umd-watering"
+          "uf"
         ]
       },
       "seasonal_adjustment": {
-        "text": "Water more sparingly in winter: the RHS says to keep the mix just moist, and UF's hoya page (genus-level) says very sparingly.",
-        "basis": "confirmed",
+        "text": "Water more sparingly in winter: the RHS says to keep the mix just moist.",
+        "basis": "single-source",
         "sources": [
-          "rhs",
-          "uf"
+          "rhs"
         ]
       },
       "signs_of_overwatering": {
@@ -261,11 +259,10 @@
       ]
     },
     "repotting": {
-      "text": "Hoyas dislike disturbance at the roots, and the RHS says a plant can remain in one container for a long time; UF's hoya page (genus-level) says to repot only when necessary.",
-      "basis": "confirmed",
+      "text": "Hoyas dislike disturbance at the roots, and the RHS says a plant can remain in one container for a long time.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
-        "uf"
+        "rhs"
       ]
     },
     "propagation": [
@@ -555,6 +552,15 @@
         "aspca-hoya"
       ],
       "resolution": "Toxicity comes only from the 'Sweetheart Hoya' entry. The app should not match this plant to the ASPCA's heartleaf philodendron entry on the name 'sweetheart plant' alone."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State says excess water can lead to root rot. The RHS says the plant is generally disease-free.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Root rot is listed as possible after overwatering; the RHS comment is read as meaning other diseases are uncommon."
     }
   ],
   "research_confidence": {

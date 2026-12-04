@@ -323,3 +323,68 @@ entries, none of which is used. https://www.aspca.org/pet-care/aspca-poison-cont
 - **Human versus pet statements**: RHS "Pets" lines are not used as people statements (scindapsus, syngonium use the
   separate human line; epipremnum's RHS line is "Humans/Pets"); NC State human poison is used as pet signs only in RH2.
 - **validate.py** and **copycheck.py** (10 words and 7 words): clean (above).
+
+
+## Fix round 1
+
+After the fixes: `python3 -I tools/validate.py batch-03/*.json` reports 10/10 records valid; `copycheck.py` reports 0
+copied runs of 10+ words and `copycheck.py --n 7` reports 0 copied runs of 7+ words. Claim counts were recomputed from
+the JSON (587 claims: 172 confirmed, 301 single-source, 34 conflicting, 6 estimated, 74 unknown). Cited URLs were
+unchanged apart from one added ASPCA page (Variegated Philodendron, scindapsus), which was fetched with tools/.
+
+Fixed:
+
+- **R1, CE1, SE1**: ceropegia `check_before_watering` is single-source (NC State: let the mix dry out completely) and
+  says no source describes a test and that UMD's finger test is not offered because UMD names succulents as an
+  exception. Senecio `check_before_watering` is `unknown` with the same explanation.
+- **R2, SC1, SY1**: `temperature.summary` is `conflicting` in scindapsus and syngonium (syngonium's text now separates
+  the agreed "warm" from the RHS 15 C minimum).
+- **R3 (partly, see below)**: UMD's temperature page is cited for humidity (single-source, general) in
+  tradescantia-fluminensis, tradescantia-spathacea and scindapsus-pictus, and minimum_c is 16 for the first two
+  (UMD's 60 F night figure is the highest minimum cited); scindapsus stays at 18. CE3 and EP3: not applied to
+  ceropegia (a succulent; UMD excludes cacti and succulents from its humidity advice) and epipremnum (humidity is
+  already single-source NC State; minimum 15 stays the highest cited figure because UMD's page is not cited there).
+- **R4, RH3, SC6, SE4, TF3, TS3, TZ2**: the generic feeding and repotting claims now begin "None of the
+  plant-specific sources used here gives ... UMD's general ... " so the text matches the single-source UMD basis.
+- **R5, EP2, HK2, SE2**: `health.diseases` conflicts added for hoya, senecio and epipremnum (RHS "generally
+  disease-free" versus root rot elsewhere).
+- **R6, CE4, HK2**: 'Silver Glory', 'Variegata' (hoya) reworded.
+- **CE2**: soil text now says NC State lists acid to neutral.
+- **EP1**: summary, growth habit, leaves, stems and roots, flowers, size, soil, container, watering approach, pruning,
+  first propagation method, pest causes, prevention and people are single-source (NC State); native range cites Kew
+  and NC State; an `identification` conflict records that the RHS page may describe golden pothos; confidence is `low`
+  (was medium) with a new reason. Four claims remain confirmed (names, taxonomy and similar, not RHS care text).
+- **HK1**: hoya `check_before_watering` (UF only, finger test dropped), `seasonal_adjustment` and `repotting`
+  (RHS only) are single-source.
+- **RH1**: rhaphidophora 'Variegata' is single-source NC State. **RH2**: NC State's human symptoms moved to
+  `safety.people` (single-source); `clinical_signs` is `unknown` (no ASPCA entry).
+- **SC2**: the ASPCA "Variegated Philodendron" entry (Scindapsus, Philodendron spp; dogs and cats toxic) is cited in
+  `listed_as` and the ASPCA sources. **SC3**: leaf wording is "pinnately lobed". **SC4**: `seasonal_care` is
+  confirmed from MBG (reduce watering and feeding in winter) and the RHS (water sparingly outside the growing
+  period).
+- **SY2**: size is `conflicting` with a conflict entry (NC State and MBG 3 to 6 ft; RHS 1.5 to 2.5 m).
+  **SY3**: a thrips pest was added (NC State, single-source). **Syngonium confidence**: lowered from `high` to
+  `medium` because the minimum rests on the RHS alone and the watering signs and most pest actions are UMD general
+  wording, not confirmed by two publishers about this plant.
+- **TF1**: fluminensis `clinical_signs` is single-source ASPCA dermatitis only; NC State's mouth, stomach, vomiting and
+  breathing signs, which NC State gives for "pets or humans", are in `safety.people` as NC State's remark about eating
+  the plant. **TF2**: conflict added for MBG's attribute lines ("Flowers freely", "Showy") versus its text.
+- **TS2**: spathacea `pruning` is single-source (MBG); the RHS's remove-faded-stems advice is dropped because one
+  claim cannot be single-source across two publishers.
+- **TZ1**: MBG's sap-irritation statement is added to zebrina `safety.people`.
+
+Not fixed:
+
+- **TS1**: the finding says the T. spathacea page lists T. zebrina and the T. zebrina page lists only T. fluminensis and
+  T. pallida. Re-fetched with tools/fetch_text.py on 2026-12-04, the NC State pages say the opposite: the T. zebrina page
+  ("Tradescantia zebrina is often confused with:") lists T. fluminensis, T. pallida and T. spathacea, and the
+  T. spathacea page lists Aechmea, Guzmania lingulata, Neoregelia and T. pallida, not T. zebrina. The records already
+  attribute the look-alike to the T. zebrina page, so no change was made.
+  https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/ and https://plants.ces.ncsu.edu/plants/tradescantia-spathacea/
+- **SC5**: the RHS 'Argyraeus' page title is "satin potho" while the record writes "Satin pothos"; the record keeps the
+  conventional spelling that NC State, MBG and the ASPCA use, and the RHS spelling is a likely typo. Left as written,
+  with "Satin pothos" cited to all five sources; flagged for the coordinator.
+- **R7**: the other sources' pet remarks (NC State on rhaphidophora, epipremnum, senecio, spathacea, zebrina) stay in
+  conflicts entries. The `safety` object has no field for them, and README rule 5 takes pet values from the ASPCA
+  alone, so a claim elsewhere would carry a pet statement from a non-ASPCA source.
+- **SE3**: name-decisions.tsv is the coordinator's file and outside batch-03/; the record's conflict entry stays.

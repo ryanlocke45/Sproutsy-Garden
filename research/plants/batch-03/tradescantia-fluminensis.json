@@ -302,9 +302,9 @@
         ]
       },
       "ideal_c": null,
-      "minimum_c": 10,
+      "minimum_c": 16,
       "hardiness": {
-        "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above roughly 5 to 10 °C. minimum_c uses the top of that band, 10 °C, as the cautious figure; it is the only numeric indoor guide any source gives (USDA zone 9 is colder than this).",
+        "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above roughly 5 to 10 °C. minimum_c uses 16 °C, the lower end of the 60 to 68 °F night range UMD gives for foliage plants, because it is the warmest minimum any cited page gives.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -312,9 +312,11 @@
       }
     },
     "humidity": {
-      "text": "No source used here gives a humidity need for this plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No source about this plant gives a humidity need. UMD's general page says indoor plants other than cacti and succulents benefit from raised humidity.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
     },
     "soil": {
       "text": "Moist but well-drained. Missouri Botanical Garden says a peaty, soil-based mix and the RHS says a peat-free, loam-based compost (see conflicts); NC State says a moist, well-drained loam or potting mix.",
@@ -377,7 +379,7 @@
       }
     },
     "fertilising": {
-      "text": "No source used here gives feeding advice for this plant. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
+      "text": "None of the plant-specific sources used here gives feeding advice. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
       "basis": "single-source",
       "sources": [
         "umd-fertilizer"
@@ -393,7 +395,7 @@
       ]
     },
     "repotting": {
-      "text": "No source used here gives repotting advice for this plant. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
+      "text": "None of the plant-specific sources used here gives repotting advice. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
       "basis": "single-source",
       "sources": [
         "umd-repot",
@@ -716,17 +718,16 @@
       "sources": []
     },
     "clinical_signs": {
-      "text": "The ASPCA lists dermatitis (skin inflammation) for this plant. NC State also lists irritation of the mouth and stomach, vomiting, a swollen mouth and breathing difficulty after eating it.",
-      "basis": "confirmed",
+      "text": "The ASPCA lists dermatitis (skin inflammation) for this plant.",
+      "basis": "single-source",
       "sources": [
         "aspca-inch",
         "aspca-variegated-inch",
-        "aspca-variegated-laurel",
-        "ncsu"
+        "aspca-variegated-laurel"
       ]
     },
     "people": {
-      "text": "Contact with the plant can redden and irritate skin, and NC State advises gloves and calls it mildly toxic to people if eaten, with low poison severity. The RHS says contact with the foliage may irritate skin.",
+      "text": "Contact with the plant can redden and irritate skin, and NC State advises gloves and calls it mildly toxic to people if eaten, with low poison severity. NC State lists mouth and stomach irritation, vomiting, a swollen mouth and difficulty breathing after eating it. The RHS says contact with the foliage may irritate skin.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -837,6 +838,14 @@
         "gbif"
       ],
       "resolution": "The names are recorded because sources use them for this plant; the app should not identify the species by 'inch plant' or 'wandering Jew' alone."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Missouri Botanical Garden's attribute list says 'Bloom Time: Flowers freely' and 'Flower: Showy', whereas its text says indoor plants rarely flower.",
+      "sources": [
+        "mbg"
+      ],
+      "resolution": "Recorded as rare indoors, following the text of Missouri Botanical Garden, NC State and the RHS's 'off and on' remark; the attribute lines are named here."
     }
   ],
   "research_confidence": {
@@ -947,6 +956,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Excess Light on Indoor Plants",
       "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

@@ -137,7 +137,7 @@
       ]
     },
     "leaves": {
-      "text": "Young leaves are oval with entire edges and a heart-shaped base, roughly 3 to 4 inches (7.5 to 10 cm) long, with a satin sheen, green to deep green above with silver-grey blotches and paler and unmarked beneath. On mature plants leaves may be entire or deeply lobed on each side (pinnate).",
+      "text": "Young leaves are oval with entire edges and a heart-shaped base, roughly 3 to 4 inches (7.5 to 10 cm) long, with a satin sheen, green to deep green above with silver-grey blotches and paler and unmarked beneath. On mature plants leaves may be entire or pinnately lobed.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -207,8 +207,8 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and Missouri Botanical Garden both give 65 to 85 °F (18 to 29 °C) as the best range. NC State says cooler air is not tolerated, and Missouri Botanical Garden says to avoid temperatures below 60 °F (16 °C), which can damage the leaves.",
-        "basis": "confirmed",
+        "text": "NC State and Missouri Botanical Garden both give 65 to 85 °F (18 to 29 °C) as the best range. They differ on the floor: NC State says cooler air is not tolerated, and Missouri Botanical Garden says to avoid temperatures below 60 °F (16 °C), which can damage the leaves (see conflicts).",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg"
@@ -228,9 +228,11 @@
       }
     },
     "humidity": {
-      "text": "No source used here gives a humidity need for this plant.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No source about this plant gives a humidity need. UMD's general page says indoor plants other than cacti and succulents benefit from raised humidity.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
     },
     "soil": {
       "text": "Moist but well drained. NC State gives high organic matter, Missouri Botanical Garden says a peaty potting mix and the RHS says a peat-free, loam-based compost (see conflicts).",
@@ -313,7 +315,7 @@
       ]
     },
     "repotting": {
-      "text": "No source used here gives repotting advice for this plant. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
+      "text": "None of the plant-specific sources used here gives repotting advice. UMD's general method: loosen or trim circling roots, set the plant in a clean pot with fresh mix, firm the mix to remove air pockets, water thoroughly, then wait for the top of the mix to dry before watering again. UMD says plants whose roots circle the pot (pot-bound) should move to a larger pot.",
       "basis": "single-source",
       "sources": [
         "umd-repot",
@@ -335,9 +337,12 @@
       }
     ],
     "seasonal_care": {
-      "text": "No source used here gives seasonal care beyond reduced watering and feeding in winter.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Missouri Botanical Garden says to reduce watering and fertilising over winter, and the RHS says to water sparingly outside the growing period.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
     }
   },
   "health": {
@@ -577,13 +582,15 @@
       "listed": true,
       "match": "species",
       "listed_as": [
-        "Satin Pothos (Scindapsus pictus; additional name Silk Pothos)"
+        "Satin Pothos (Scindapsus pictus; additional name Silk Pothos)",
+        "Variegated Philodendron (listed as 'Scindapsus, Philodendron spp', a genus-level entry that names Scindapsus; toxic to dogs and cats)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
       "horses": "toxic",
       "sources": [
-        "aspca-satin"
+        "aspca-satin",
+        "aspca-variegated-philodendron"
       ]
     },
     "toxic_principles": {
@@ -748,6 +755,13 @@
       "accessed": "2026-12-04"
     },
     {
+      "id": "aspca-variegated-philodendron",
+      "publisher": "ASPCA",
+      "title": "Variegated Philodendron (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Scindapsus pictus Hassk., wfo-0000307278: WFO name-matching service (classification 2026-06)",
@@ -794,6 +808,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Excess Light on Indoor Plants",
       "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

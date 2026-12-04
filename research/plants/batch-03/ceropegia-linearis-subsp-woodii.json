@@ -151,7 +151,7 @@
     {
       "name": "'Silver Glory'",
       "description": {
-        "text": "Silver-variegated, apple-shaped leaves, each with a dark green line.",
+        "text": "Rounded, apple-like leaves marked with silver and carrying one dark green line.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -275,7 +275,7 @@
       "sources": []
     },
     "soil": {
-      "text": "A free-draining, sandy or cactus-type mix. NC State says slightly acidic to neutral; the RHS says acid or neutral and recommends cactus compost.",
+      "text": "A free-draining, sandy or cactus-type mix. NC State lists acid to neutral; the RHS says acid or neutral and recommends cactus compost.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -302,11 +302,10 @@
         ]
       },
       "check_before_watering": {
-        "text": "NC State says the mix should dry out completely first. UMD's general houseplant method is a finger test about 2 inches (5 cm) deep, or lifting the pot to feel how light it is, and UMD notes succulents need far less water than most plants.",
-        "basis": "confirmed",
+        "text": "NC State says the mix should dry out completely before it is watered again. No source for this plant describes a way to test dryness. UMD's finger test is meant for most houseplants and UMD names succulents as an exception, so it is not offered here.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "umd-watering"
+          "ncsu"
         ]
       },
       "seasonal_adjustment": {
@@ -685,13 +684,6 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Ceropegia woodii (GBIF's accepted species) distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/3572767/distributions?limit=300",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-watering",
-      "publisher": "University of Maryland Extension",
-      "title": "Watering Indoor Plants",
-      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

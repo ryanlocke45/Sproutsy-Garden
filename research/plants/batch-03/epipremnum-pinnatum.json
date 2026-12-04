@@ -159,60 +159,53 @@
   ],
   "identification": {
     "summary": {
-      "text": "An evergreen, root-clinging climber of the arum family, native to tropical Asia and the Pacific, grown indoors for glossy dark green leaves that become larger and deeply divided as the plant matures. NC State says plants once sold as E. pinnatum 'Aureum' are now a separate species, E. aureum (golden pothos).",
-      "basis": "confirmed",
+      "text": "An evergreen climbing vine of the arum family, native to tropical Asia and the Pacific, grown indoors for glossy dark green leaves that become larger and deeply divided as the plant matures. NC State says plants once sold as E. pinnatum 'Aureum' are now a separate species, E. aureum (golden pothos).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "growth_habit": {
-      "text": "A climber or trailer. In the wild it climbs rainforest tree trunks, occasionally cutting its link to the soil and living as an epiphyte, and NC State says indoor plants need a stake or moss pole to climb or can trail from a hanging basket. The RHS says to give it a moss pole or let it trail.",
-      "basis": "confirmed",
+      "text": "A climber or trailer. In the wild it climbs rainforest tree trunks, occasionally cutting its link to the soil and living as an epiphyte, and NC State says indoor plants need a stake or moss pole to climb, or can trail from a hanging basket.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "leaves": {
-      "text": "Young leaves are elliptical to arrow- or heart-shaped. On a mature, well-supported plant they become thick, glossy, leathery and deeply divided, with holes (fenestrations) in the blade. NC State gives mature leaves as 12 to 20 inches (30 to 50 cm) long, whereas the RHS says up to 90 cm (see conflicts).",
-      "basis": "conflicting",
+      "text": "Juvenile foliage is oval to arrowhead-shaped. On a mature, well-supported plant they become thick, glossy, leathery and deeply divided, with holes (fenestrations) in the blade, and measure 12 to 20 inches (30 to 50 cm) long (NC State). The RHS page describes different leaves (see conflicts).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "stems_and_roots": {
-      "text": "Shiny green stems marked with prominent leaf scars (NC State). It clings to its support with roots (RHS, NC State).",
-      "basis": "confirmed",
+      "text": "Shiny green stems marked with prominent leaf scars; the plant climbs rainforest trunks (NC State).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "flowers": {
       "text": "Rarely seen in cultivation. When they appear, a canoe-shaped spathe, green outside and cream inside, wraps a spike (spadix) of tiny flowers, and red berries follow (NC State).",
-      "basis": "confirmed",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "mature_size_indoors": {
-      "text": "NC State says indoor plants reach roughly 8 to 10 feet (2.5 to 3 m) of stem, while wild plants can reach 20 to 65 feet. The RHS gives a height of 2.5 to 4 m and a spread of 0.5 to 1 m.",
-      "basis": "confirmed",
+      "text": "NC State says indoor plants reach roughly 8 to 10 feet (2.5 to 3 m) of stem, while wild plants can reach 20 to 65 feet. The RHS page gives 2.5 to 4 m high, but it may describe golden pothos (see conflicts).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "native_range": {
-      "text": "Tropical Asia and the Pacific: from India and southern China through South-East Asia to New Guinea, northern Australia and Pacific islands such as Fiji and Samoa (Kew's checklist, via GBIF; NC State lists the same countries and regions). The RHS says Asia to the Pacific.",
+      "text": "Tropical Asia and the Pacific: from India and southern China through South-East Asia to New Guinea, northern Australia and Pacific islands such as Fiji and Samoa (Kew's checklist, via GBIF; NC State lists the same countries and regions).",
       "basis": "confirmed",
       "sources": [
         "kew-wcvp",
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "look_alikes": [
@@ -249,7 +242,7 @@
       "ideal_c": null,
       "minimum_c": 15,
       "hardiness": {
-        "text": "The RHS rates it H1B: it can go outside in summer where temperatures stay above roughly 10 to 15 °C. minimum_c uses the top of that band, 15 °C, as the cautious figure; it is the only numeric indoor guide any source gives (USDA zone 10 is colder).",
+        "text": "The RHS rates its page H1B: it can go outside in summer where temperatures stay above roughly 10 to 15 °C. That page may describe golden pothos (see conflicts). minimum_c uses the top of that band, 15 °C, as the cautious figure; it is the only numeric indoor guide any source gives (USDA zone 10 is colder).",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -264,30 +257,27 @@
       ]
     },
     "soil": {
-      "text": "Moist but well drained. NC State adds rich in organic matter and slightly acidic, and the RHS says a peat-free houseplant compost.",
-      "basis": "confirmed",
+      "text": "Moist but well drained, rich in organic matter and slightly acidic (NC State).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "container_and_drainage": {
-      "text": "A pot that drains, with a stake or sphagnum moss pole for the stems to climb, or a hanging basket or vertical space where they can trail (NC State, RHS).",
-      "basis": "confirmed",
+      "text": "A pot that drains, with a stake or sphagnum moss pole for the stems to climb, or a hanging basket or vertical space where they can trail (NC State).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     }
   },
   "care": {
     "watering": {
       "approach": {
-        "text": "Keep the mix moist but well drained. NC State says moist, well-drained soil, and the RHS says to water freely in the growing season and moderately in winter.",
-        "basis": "confirmed",
+        "text": "Keep the mix moist but well drained. NC State asks for moist, well-drained soil and warns that overwatering brings fungal and bacterial disease; the RHS page's advice to water freely in the growing season is not used because that page may describe golden pothos (see conflicts).",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "rhs"
+          "ncsu"
         ]
       },
       "check_before_watering": {
@@ -321,18 +311,17 @@
       }
     },
     "fertilising": {
-      "text": "The RHS advises a balanced liquid fertiliser once a month in the growing season. That is the RHS's advice, not a schedule the app sets.",
+      "text": "The RHS page advises a balanced liquid fertiliser once a month in the growing season; that page may describe golden pothos (see conflicts). That is the RHS's advice, not a schedule the app sets.",
       "basis": "single-source",
       "sources": [
         "rhs"
       ]
     },
     "pruning": {
-      "text": "NC State says to prune in spring or early summer to control size and shape, and the RHS says to prune the tips in spring to encourage branching.",
-      "basis": "confirmed",
+      "text": "NC State says to prune in spring or early summer to control size and shape.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "repotting": {
@@ -348,18 +337,17 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "Take stem cuttings; the RHS says stem-tip cuttings in summer.",
-          "basis": "confirmed",
+          "text": "Take stem cuttings (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         }
       },
       {
         "method": "layering",
         "how": {
-          "text": "The RHS lists layering as a propagation method.",
+          "text": "The RHS page lists layering as a propagation method; that page may describe golden pothos (see conflicts).",
           "basis": "single-source",
           "sources": [
             "rhs"
@@ -385,11 +373,10 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and the RHS both name mealybugs.",
-          "basis": "confirmed",
+          "text": "NC State names mealybugs.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         },
         "action": {
@@ -410,11 +397,10 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State names scale, and the RHS names scale insects.",
-          "basis": "confirmed",
+          "text": "NC State names scale.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         },
         "action": {
@@ -433,11 +419,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State names spider mites, and the RHS names glasshouse red spider mite.",
-          "basis": "confirmed",
+          "text": "NC State names spider mites.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         },
         "action": {
@@ -518,11 +503,10 @@
       }
     ],
     "prevention": {
-      "text": "Give bright, filtered light, keep the mix moist but well drained, avoid drafts and cold air, and check new plants for pests.",
-      "basis": "confirmed",
+      "text": "Give bright, indirect light, keep the mix moist but well drained, avoid drafts and cold air, and check new plants for pests (NC State).",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     }
   },
@@ -563,11 +547,10 @@
       ]
     },
     "people": {
-      "text": "NC State rates the poison severity medium: eating it causes irritation of the mouth and throat, drooling, vomiting and difficulty swallowing or breathing. The RHS says it is harmful if eaten and irritates skin and eyes, and advises gloves.",
-      "basis": "confirmed",
+      "text": "NC State rates the poison severity medium: eating it causes irritation of the mouth and throat, drooling, vomiting and difficulty swallowing or breathing.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     }
   },
@@ -587,7 +570,7 @@
     },
     {
       "field": "identification.leaves",
-      "description": "NC State describes juvenile leaves as elliptical to arrow-shaped and mature leaves as 12 to 20 inches (30 to 50 cm) long. The RHS describes glossy, heart-shaped leaves and mature leaves up to 90 cm long. NC State also says golden pothos was long treated as a cultivar of this species, and the RHS page uses the name 'money plant', so it is unclear whether the RHS description is of this species or of golden pothos.",
+      "description": "NC State describes young leaves as oval to arrowhead-shaped and mature leaves as 12 to 20 inches (30 to 50 cm) long. The RHS describes glossy, heart-shaped leaves and mature leaves up to 90 cm long. NC State also says golden pothos was long treated as a cultivar of this species, and the RHS page uses the name 'money plant', so it is unclear whether the RHS description is of this species or of golden pothos.",
       "sources": [
         "ncsu",
         "rhs"
@@ -623,11 +606,29 @@
         "aspca-money-tree"
       ],
       "resolution": "The names are recorded because sources use them for this plant; the app should identify it by its scientific name and never look up pet safety by 'money plant', 'taro vine', 'silver vine' or 'pothos'. 'Cebu Blue' is kept as a cultivar only."
+    },
+    {
+      "field": "identification",
+      "description": "NC State says golden pothos was long treated as a cultivar of this species. The RHS page for Epipremnum pinnatum is titled 'money plant', describes glossy heart-shaped leaves and gives mature leaves up to 90 cm, which fits golden pothos better than NC State's description of this species. It also says 'Generally disease-free', whereas NC State says overwatering can cause root rot.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Because the RHS page may describe a different plant, no claim here is confirmed by it: RHS statements are kept only as flagged single-source remarks, and everything else rests on NC State."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State says overwatering causes fungal and bacterial disease that can lead to root rot, while calling the plant resistant to most serious disease. The RHS page says 'Generally disease-free'.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Root rot is listed as possible after overwatering, and the RHS comment is read as meaning other diseases are uncommon (and, as that page may describe golden pothos, is given little weight)."
     }
   ],
   "research_confidence": {
-    "level": "medium",
-    "reason": "The name is verified in WFO, GBIF and Kew's checklist. The ASPCA has no entry for the species under any name searched, so toxicity comes from four entries for the related Epipremnum aureum (related-species match; toxic findings carried over for safety, no non-toxic claim). Only NC State and the RHS cover the plant; Missouri Botanical Garden, Penn State and UF have no page for it. They agree on propagation, pruning, soil and pests, but the RHS page may describe golden pothos rather than this species (its common name, 'money plant', and its heart-shaped leaves), so RHS-based claims are flagged. Light and the leaf description conflict, there is no indoor temperature range, repotting and many pest and disease actions come from UMD's general houseplant pages, and humidity rests on NC State alone."
+    "level": "low",
+    "reason": "The name is verified in WFO, GBIF and Kew's checklist. The ASPCA has no entry for the species under any name searched, so toxicity comes from four entries for the related Epipremnum aureum (related-species match; toxic findings carried over for safety, no non-toxic claim). Only NC State and the RHS cover the plant; Missouri Botanical Garden, Penn State and UF have no page for it. The RHS page may describe golden pothos rather than this species (its common name, 'money plant', and its heart-shaped leaves), so it confirms nothing and nearly every care claim is single-source on NC State. Light conflicts, there is no indoor temperature range, repotting and many pest and disease actions come from UMD's general houseplant pages, and humidity rests on NC State alone. Not for use in the app until a second plant-specific source is added."
   },
   "sources": [
     {

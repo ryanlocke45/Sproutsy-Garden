@@ -189,7 +189,7 @@
       },
       {
         "name": "String of bananas (Curio radicans)",
-        "id": "curio-radicans",
+        "id": "senecio-radicans",
         "how_to_tell_apart": {
           "text": "NC State lists Curio radicans as a plant filling a similar niche, but none of the sources used here describes how to tell the two apart.",
           "basis": "unknown",
@@ -268,11 +268,9 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix and water if it is dry at that depth, or lift the pot and judge by weight, since a dry pot is much lighter. UMD adds that succulents and cacti need far less water than most plants. This is general houseplant advice, not specific to this plant.",
-        "basis": "single-source",
-        "sources": [
-          "umd-watering"
-        ]
+        "text": "No source used here describes how to check the mix before watering this plant. UMD's finger test is meant for most houseplants and UMD names succulents as an exception, so it is not offered here.",
+        "basis": "unknown",
+        "sources": []
       },
       "seasonal_adjustment": {
         "text": "The RHS says to water sparingly in winter, when the plant is kept cooler.",
@@ -299,7 +297,7 @@
       }
     },
     "fertilising": {
-      "text": "No source used here gives feeding advice for this plant. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
+      "text": "None of the plant-specific sources used here gives feeding advice. UMD's general houseplant guidance is to use a fertiliser labelled for houseplants at label strength, feed through the growing months (March to September in its advice), skip winter when growth slows, and avoid excess, which builds up salts and makes growth leggy.",
       "basis": "single-source",
       "sources": [
         "umd-fertilizer"
@@ -719,6 +717,16 @@
         "aspca-ragwort"
       ],
       "resolution": "For safety the genus listing is applied: toxic to dogs, cats and horses. The app says the ASPCA lists Senecio species as toxic and has no entry for this plant itself, and does not call the plant safe if a person searches for it under Curio."
+    },
+    {
+      "field": "health.diseases",
+      "description": "NC State and Missouri Botanical Garden say soggy, poorly drained mix causes root rot. The RHS says the plant is generally disease-free.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Root rot is listed as possible in wet mix; the RHS comment is read as meaning other diseases are uncommon."
     }
   ],
   "research_confidence": {
@@ -808,13 +816,6 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Senecio rowleyanus (no World Checklist rows returned) distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/7638718/distributions?limit=300",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-watering",
-      "publisher": "University of Maryland Extension",
-      "title": "Watering Indoor Plants",
-      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
       "accessed": "2026-12-04"
     },
     {
