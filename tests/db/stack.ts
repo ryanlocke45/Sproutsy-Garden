@@ -45,7 +45,7 @@ export const anon: SupabaseClient = createClient(stack.url, stack.anonKey, opts)
 const PASSWORD = 'Plant!Test-Passw0rd';
 const created: string[] = [];
 
-export type TestUser = { id: string; email: string; db: SupabaseClient };
+export type TestUser = { id: string; email: string; token: string; db: SupabaseClient };
 
 /** A new confirmed account with a client signed in as it. Deleted after the file's tests. */
 export async function newUser(tag: string): Promise<TestUser> {
@@ -55,8 +55,10 @@ export async function newUser(tag: string): Promise<TestUser> {
   created.push(data.user.id);
   const db = createClient(stack.url, stack.anonKey, opts);
   const signIn = await db.auth.signInWithPassword({ email, password: PASSWORD });
-  if (signIn.error) throw new Error(`signIn failed: ${signIn.error.message}`);
-  return { id: data.user.id, email, db };
+  if (signIn.error || !signIn.data.session) throw new Error(`signIn failed: ${signIn.error?.message}`);
+  const token = signIn.data.session.access_token;
+  db.realtime.setAuth(token);
+  return { id: data.user.id, email, token, db };
 }
 
 /** Calls ensure_household as `u` and returns the household id. */
@@ -66,7 +68,18 @@ export async function ensureHousehold(u: TestUser, displayName = ''): Promise<st
   return data as string;
 }
 
+/** Deletes the households the given users own (and with them their gardens and memberships). */
+export async function deleteOwnedHouseholds(userIds: string[]): Promise<void> {
+  if (userIds.length === 0) return;
+  const { error } = await admin.from('households').delete().in('owner_id', userIds);
+  if (error) throw new Error(`household cleanup failed: ${error.message}`);
+}
+
 afterAll(async () => {
   if (!stackUp) return;
-  for (const id of created.splice(0)) await admin.auth.admin.deleteUser(id).catch(() => undefined);
+  const ids = created.splice(0);
+  // An owner's account can't be deleted while they own a household (ON DELETE RESTRICT), so the
+  // households go first.
+  await deleteOwnedHouseholds(ids);
+  for (const id of ids) await admin.auth.admin.deleteUser(id).catch(() => undefined);
 });

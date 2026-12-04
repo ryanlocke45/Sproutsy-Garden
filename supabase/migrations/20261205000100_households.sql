@@ -10,8 +10,8 @@ get back if they leave or are removed. Adapted from SpendFolio's household shari
 
 ## Tables
 - households: id, name (1-60), owner_id, dormant, created_at.
-- household_members: household_id, user_id (UNIQUE: one active household per person), role (owner/member),
-  display_name (1-40), joined_at. One owner per household.
+- household_members: id (random key), household_id, user_id (UNIQUE: one active
+  household per person), role (owner/member), display_name (1-40), joined_at. One owner per household.
 - household_invites: single-use codes (8 characters, no look-alikes), 7 days.
 - join_attempts: failed join attempts, for the 10-per-hour limit. Rows older than a day are pruned.
 
@@ -28,6 +28,17 @@ get back if they leave or are removed. Adapted from SpendFolio's household shari
 - Row security on every table. households and household_members can be read by people in the same
   household and changed only through the functions. Invites and join attempts have no client access.
 - anon has no privileges on any table or function here.
+- household_members is not published for realtime (see 20261205000200_garden.sql); the app refreshes the
+  member list on pull and resume.
+- households.owner_id is ON DELETE RESTRICT: deleting an owner's account is refused rather than wiping the
+  shared garden.
+
+## Locking (no two membership changes can interleave)
+- Every function that changes a person's membership first takes that person's advisory lock.
+- Then it locks the household rows it reads or changes (FOR UPDATE), several at once in id order (no
+  deadlock when two owners join each other), and re-checks its conditions under those locks.
+- Inserting a garden row takes a key-share lock on its household, so rows can't slip into a household
+  while it is being moved, left dormant or deleted.
 */
 
 -- ---------------------------------------------------------------- tables
@@ -35,20 +46,24 @@ get back if they leave or are removed. Adapted from SpendFolio's household shari
 CREATE TABLE public.households (
   id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
   name text NOT NULL DEFAULT 'Our Garden' CHECK (char_length(name) BETWEEN 1 AND 60),
-  owner_id uuid NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+  -- RESTRICT: deleting an owner's account must never wipe the garden its members share. Account
+  -- deletion with a hand-over is later work.
+  owner_id uuid NOT NULL REFERENCES auth.users(id) ON DELETE RESTRICT,
   dormant boolean NOT NULL DEFAULT false,
   created_at timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX households_owner_idx ON public.households (owner_id);
 
+-- A random id as the key, so no identifier built from household and user ids is ever needed elsewhere.
 CREATE TABLE public.household_members (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
   household_id uuid NOT NULL REFERENCES public.households(id) ON DELETE CASCADE,
   user_id uuid NOT NULL UNIQUE REFERENCES auth.users(id) ON DELETE CASCADE,
   role text NOT NULL CHECK (role IN ('owner', 'member')),
   display_name text NOT NULL CHECK (char_length(display_name) BETWEEN 1 AND 40),
-  joined_at timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY (household_id, user_id)
+  joined_at timestamptz NOT NULL DEFAULT now()
 );
+CREATE INDEX household_members_household_idx ON public.household_members (household_id);
 CREATE UNIQUE INDEX household_members_one_owner_idx ON public.household_members (household_id) WHERE role = 'owner';
 
 CREATE TABLE public.household_invites (
@@ -105,6 +120,21 @@ LANGUAGE sql
 SET search_path = ''
 AS $$
   SELECT pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended('household-person:' || p_uid::text, 0));
+$$;
+
+-- Locks households (FOR UPDATE) in id order. NULLs are ignored.
+CREATE FUNCTION public._lock_households(p_ids uuid[])
+RETURNS void
+LANGUAGE plpgsql
+SET search_path = ''
+AS $$
+DECLARE
+  hid uuid;
+BEGIN
+  FOR hid IN SELECT DISTINCT x FROM unnest(p_ids) AS x WHERE x IS NOT NULL ORDER BY x LOOP
+    PERFORM 1 FROM public.households h WHERE h.id = hid FOR UPDATE;
+  END LOOP;
+END;
 $$;
 
 -- Trimmed, at most 40 characters; otherwise the part of the email before '@'; otherwise 'Gardener'.
@@ -243,11 +273,13 @@ DECLARE
   new_code text;
 BEGIN
   IF uid IS NULL THEN RAISE EXCEPTION 'not_authenticated'; END IF;
+  -- The caller's own membership can't change while we hold this (their joins take it too).
+  PERFORM public._lock_person(uid);
   SELECT m.household_id INTO hid FROM public.household_members m WHERE m.user_id = uid AND m.role = 'owner';
   IF hid IS NULL THEN RAISE EXCEPTION 'not_owner'; END IF;
 
   -- Same lock as a join, so the count can't change underneath us.
-  PERFORM 1 FROM public.households h WHERE h.id = hid FOR UPDATE;
+  PERFORM public._lock_households(ARRAY[hid]);
   IF (SELECT count(*) FROM public.household_members m WHERE m.household_id = hid) >= 4 THEN
     RAISE EXCEPTION 'household_full';
   END IF;
@@ -312,6 +344,7 @@ BEGIN
   SELECT m.household_id, m.role, m.display_name INTO cur_hid, cur_role, dn
   FROM public.household_members m WHERE m.user_id = uid;
   IF cur_role = 'member' THEN RETURN public._join_failed(uid, 'already_member'); END IF;
+  -- Fast answer without locks; checked again under the locks below.
   IF cur_role = 'owner' AND EXISTS (SELECT 1 FROM public.household_members m WHERE m.household_id = cur_hid AND m.user_id <> uid) THEN
     RETURN public._join_failed(uid, 'owner_has_members');
   END IF;
@@ -326,8 +359,18 @@ BEGIN
   IF target IS NULL THEN RETURN public._join_failed(uid, 'invalid_code'); END IF;
   IF target = cur_hid THEN RETURN public._join_failed(uid, 'already_member'); END IF;
 
-  -- Lock the household while counting, so two people joining at once can't make it 5.
-  PERFORM 1 FROM public.households h WHERE h.id = target FOR UPDATE;
+  -- Lock the caller's household and the target, in id order (two owners joining each other can't
+  -- deadlock). While we hold the caller's household nobody can join it, and while we hold the target its
+  -- owner can't move away and nobody else can take the last place. Then re-check under the locks:
+  -- someone may have joined the caller's household, or the target's owner may have left it dormant or
+  -- deleted it (by joining elsewhere) after we read the code.
+  PERFORM public._lock_households(ARRAY[cur_hid, target]);
+  IF cur_hid IS NOT NULL AND EXISTS (SELECT 1 FROM public.household_members m WHERE m.household_id = cur_hid AND m.user_id <> uid) THEN
+    RETURN public._join_failed(uid, 'owner_has_members');
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM public.households h WHERE h.id = target AND NOT h.dormant) THEN
+    RETURN public._join_failed(uid, 'invalid_code');
+  END IF;
   IF (SELECT count(*) FROM public.household_members m WHERE m.household_id = target) >= 4 THEN
     RETURN public._join_failed(uid, 'household_full');
   END IF;
@@ -397,6 +440,9 @@ BEGIN
   PERFORM public._lock_person(uid);
   SELECT m.household_id, m.role INTO hid, r FROM public.household_members m WHERE m.user_id = uid;
   IF hid IS NULL THEN RAISE EXCEPTION 'not_member'; END IF;
+  -- Serialises with joins into this household (their member count) and with the owner's own join (its
+  -- "alone?" check). The caller's membership itself is fixed by the person lock.
+  PERFORM public._lock_households(ARRAY[hid]);
   IF r = 'owner' THEN
     IF EXISTS (SELECT 1 FROM public.household_members m WHERE m.household_id = hid AND m.user_id <> uid) THEN
       RAISE EXCEPTION 'owner_cannot_leave';
@@ -422,6 +468,11 @@ BEGIN
   IF hid IS NULL THEN RAISE EXCEPTION 'not_owner'; END IF;
   IF p_user_id IS NULL THEN RAISE EXCEPTION 'not_member'; END IF;
   PERFORM public._lock_person(p_user_id);
+  PERFORM public._lock_households(ARRAY[hid]);
+  -- Re-check under the locks.
+  IF NOT EXISTS (SELECT 1 FROM public.household_members m WHERE m.user_id = uid AND m.household_id = hid AND m.role = 'owner') THEN
+    RAISE EXCEPTION 'not_owner';
+  END IF;
   IF NOT EXISTS (SELECT 1 FROM public.household_members m WHERE m.user_id = p_user_id AND m.household_id = hid AND m.role = 'member') THEN
     RAISE EXCEPTION 'not_member';
   END IF;
@@ -466,6 +517,7 @@ $$;
 -- ---------------------------------------------------------------- privileges
 
 REVOKE ALL ON FUNCTION public._lock_person(uuid) FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON FUNCTION public._lock_households(uuid[]) FROM PUBLIC, anon, authenticated;
 REVOKE ALL ON FUNCTION public._display_name(uuid, text) FROM PUBLIC, anon, authenticated;
 REVOKE ALL ON FUNCTION public._restore_household(uuid, text) FROM PUBLIC, anon, authenticated;
 REVOKE ALL ON FUNCTION public._detach_member(uuid) FROM PUBLIC, anon, authenticated;

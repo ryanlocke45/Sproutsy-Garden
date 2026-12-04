@@ -222,10 +222,15 @@ describe.skipIf(!stackUp)('garden row security (live local database)', { timeout
       }
     });
 
-    it('the garden and member tables are published for realtime with full row identity', () => {
-      const tables = ['categories', 'plants', 'care_events', 'plant_photos', 'household_members'];
+    it('the garden tables are published for realtime with (household_id, id) as replica identity; members are not', () => {
+      const tables = ['categories', 'plants', 'care_events', 'plant_photos'];
       expect(col(`select tablename from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' order by 1`)).toEqual([...tables].sort());
-      for (const t of tables) expect(col(`select relreplident from pg_class where oid = 'public.${t}'::regclass`), t).toEqual(['f']);
+      for (const t of tables) {
+        expect(col(`select relreplident from pg_class where oid = 'public.${t}'::regclass`), t).toEqual(['i']);
+        const cols = col(`select a.attname from pg_index i join pg_attribute a on a.attrelid = i.indrelid and a.attnum = any(i.indkey)
+          where i.indrelid = 'public.${t}'::regclass and i.indisreplident order by array_position(i.indkey::int2[], a.attnum)`);
+        expect(cols, t).toEqual(['household_id', 'id']);
+      }
     });
   });
 });

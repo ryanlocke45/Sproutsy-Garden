@@ -307,4 +307,22 @@ describe.skipIf(!stackUp)('households (live local database)', { timeout: 60_000 
       expect((await A.db.rpc('create_household_invite')).error).toBeNull();
     });
   });
+
+  describe('accounts', () => {
+    it('deleting the account of someone who owns a household is refused, and the shared garden stays', async () => {
+      const O = await newUser('owner');
+      const M = await newUser('member');
+      const hO = await ensureHousehold(O, 'Olive');
+      await ensureHousehold(M, 'Max');
+      expect((await join(M, (await invite(O)).code, false)).ok).toBe(true);
+      const plant = await addPlant(M, hO, (await categoriesOf(hO))[0].id, 'Shared fern');
+
+      const del = await admin.auth.admin.deleteUser(O.id);
+      expect(del.error).not.toBeNull();
+      expect((await admin.auth.admin.getUserById(O.id)).data.user?.id).toBe(O.id);
+      expect((await admin.from('households').select('id').eq('id', hO)).data).toEqual([{ id: hO }]);
+      expect((await membership(M))[0].household_id).toBe(hO);
+      expect((await M.db.from('plants').select('id').eq('id', plant)).data).toEqual([{ id: plant }]);
+    });
+  });
 });

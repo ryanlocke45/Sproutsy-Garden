@@ -24,7 +24,18 @@ Each entry records who made it, and that can't be forged or changed later.
 - Storage: private bucket plant-photos with paths {plant_id}/{photo_id}.jpg and {plant_id}/{photo_id}_thumb.jpg.
   Read, upload and delete only when that plant is in the caller's household. No household id in the path, so
   photos survive a "bring my plants" move.
-- Realtime: categories, plants, care_events, plant_photos and household_members, with REPLICA IDENTITY FULL.
+- Realtime (as SpendFolio does it, 20261023120722 and 20261023122924): categories, plants, care_events and
+  plant_photos are published. Each has a unique index on (household_id, id) as its REPLICA IDENTITY, so a
+  DELETE notification carries household_id and the client's server-side filter `household_id=eq.<id>`
+  applies to deletes as well as to inserts and updates. Inserts and updates are only delivered to people
+  who can read the row (row security).
+  Accepted residual (same as SpendFolio): Realtime can't apply row security to deletes, so a signed-in client
+  that subscribes WITHOUT the household filter can still learn that another household deleted a row: its
+  row id and, at most, its household_id (never the row content or any user id). The local Realtime tested
+  here sends only the row id for deletes on tables with row security; the filter is applied server-side
+  on the full replica identity before that. tests/db/realtime.test.ts pins this.
+- household_members is NOT published: its rows hold user ids, and a deleted membership would announce who
+  left which household. The app refreshes the member list on pull and resume instead.
 */
 
 -- ---------------------------------------------------------------- tables
@@ -59,7 +70,6 @@ CREATE TABLE public.plants (
   updated_at timestamptz NOT NULL DEFAULT now(),
   CONSTRAINT plants_species_present CHECK (species_id IS NOT NULL OR custom_species IS NOT NULL)
 );
-CREATE INDEX plants_household_idx ON public.plants (household_id);
 CREATE INDEX plants_category_idx ON public.plants (category_id);
 
 CREATE TABLE public.care_events (
@@ -72,7 +82,6 @@ CREATE TABLE public.care_events (
   created_by uuid NOT NULL DEFAULT auth.uid(),
   created_at timestamptz NOT NULL DEFAULT now()
 );
-CREATE INDEX care_events_household_idx ON public.care_events (household_id);
 CREATE INDEX care_events_plant_idx ON public.care_events (plant_id, occurred_on);
 
 CREATE TABLE public.plant_photos (
@@ -86,7 +95,6 @@ CREATE TABLE public.plant_photos (
   created_by uuid NOT NULL DEFAULT auth.uid(),
   created_at timestamptz NOT NULL DEFAULT now()
 );
-CREATE INDEX plant_photos_household_idx ON public.plant_photos (household_id);
 CREATE INDEX plant_photos_plant_idx ON public.plant_photos (plant_id);
 
 -- ---------------------------------------------------------------- triggers
@@ -245,17 +253,16 @@ CREATE POLICY plant_photos_storage_delete ON storage.objects FOR DELETE TO authe
 
 -- ---------------------------------------------------------------- realtime
 
-ALTER TABLE public.categories REPLICA IDENTITY FULL;
-ALTER TABLE public.plants REPLICA IDENTITY FULL;
-ALTER TABLE public.care_events REPLICA IDENTITY FULL;
-ALTER TABLE public.plant_photos REPLICA IDENTITY FULL;
-ALTER TABLE public.household_members REPLICA IDENTITY FULL;
-
 DO $$
+DECLARE
+  t text;
 BEGIN
   IF NOT EXISTS (SELECT 1 FROM pg_publication WHERE pubname = 'supabase_realtime') THEN
     CREATE PUBLICATION supabase_realtime;
   END IF;
+  FOREACH t IN ARRAY ARRAY['categories', 'plants', 'care_events', 'plant_photos'] LOOP
+    EXECUTE format('CREATE UNIQUE INDEX %I ON public.%I (household_id, id)', t || '_household_id_id_key', t);
+    EXECUTE format('ALTER TABLE public.%I REPLICA IDENTITY USING INDEX %I', t, t || '_household_id_id_key');
+    EXECUTE format('ALTER PUBLICATION supabase_realtime ADD TABLE public.%I', t);
+  END LOOP;
 END $$;
-ALTER PUBLICATION supabase_realtime ADD TABLE
-  public.categories, public.plants, public.care_events, public.plant_photos, public.household_members;
