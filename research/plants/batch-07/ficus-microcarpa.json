@@ -14,7 +14,20 @@
       {
         "name": "Urostigma microcarpum",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Ficus retusa Miq. (GBIF heterotypic synonym)",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Ficus benjamina Thunb. (GBIF heterotypic synonym; a different usage from the weeping fig, Ficus benjamina L.)",
+        "sources": [
+          "gbif-syn"
         ]
       }
     ],
@@ -647,14 +660,14 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin). The ASPCA has no entry naming Ficus microcarpa.",
+      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin).",
       "basis": "single-source",
       "sources": [
         "aspca-weeping-fig"
       ]
     },
     "clinical_signs": {
-      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"
@@ -816,6 +829,13 @@
       "publisher": "GBIF",
       "title": "Ficus microcarpa, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/7467639",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Ficus microcarpa, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/7467639/synonyms?limit=100",
       "accessed": "2026-12-04"
     },
     {

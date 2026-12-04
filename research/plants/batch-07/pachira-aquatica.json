@@ -183,8 +183,17 @@
     ],
     "flowers": [
       {
-        "text": "Large flowers with five long cream petals around 200 or more stamens (red-tipped per NC State and Missouri Botanical Garden, gold and crimson per the RHS).",
+        "text": "Large flowers with five long cream petals around 200 or more stamens.",
         "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Stamen colour is described differently: NC State and Missouri Botanical Garden say red-tipped, the RHS says gold and crimson.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg",
@@ -241,7 +250,7 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "Bright, indirect light or partial shade.",
+        "text": "Partial shade: NC State favours indirect light, or sun mixed with shade, and the RHS says partial shade (or full shade) with bright light indoors.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -777,7 +786,7 @@
       }
     ],
     "clinical_signs": {
-      "text": "Although the entry is non-toxic, the ASPCA lists nausea, vomiting and loose stool as clinical signs.",
+      "text": "Nausea, vomiting and loose stool.",
       "basis": "single-source",
       "sources": [
         "aspca-money-tree"
@@ -835,6 +844,16 @@
     },
     {
       "field": "identification.flowers[1]",
+      "description": "NC State and Missouri Botanical Garden describe red-tipped stamens; the RHS describes gold and crimson ones.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both descriptions are reported."
+    },
+    {
+      "field": "identification.flowers[2]",
       "description": "Missouri Botanical Garden says houseplants rarely flower; NC State says they will not flower indoors or when braided.",
       "sources": [
         "ncsu",

@@ -163,7 +163,7 @@
     "temperature": {
       "summary": [
         {
-          "text": "Missouri Botanical Garden says indoor plants do best at 70 to 75 F (21 to 24 C) by day and 60 to 65 F (16 to 18 C) at night; the RHS says a warm environment is needed.",
+          "text": "Missouri Botanical Garden gives separate day and night ranges for indoor plants: 70 to 75 F (21 to 24 C) by day and 60 to 65 F (16 to 18 C) at night. minimum_c (16) is the low end of the night range and ideal_c comes from the day range. The RHS says a warm environment is needed.",
           "basis": "confirmed",
           "sources": [
             "mbg",
@@ -189,7 +189,7 @@
         21,
         24
       ],
-      "minimum_c": 21,
+      "minimum_c": 16,
       "hardiness": [
         {
           "text": "Missouri Botanical Garden gives USDA zones 10 to 12.",
@@ -540,13 +540,13 @@
     },
     {
       "field": "growing_conditions.temperature.minimum_c",
-      "description": "Missouri Botanical Garden says indoor plants do best at 70 to 75 F (21 to 24 C) by day, whose low end is the highest minimum given. Its night range starts at 60 F (16 C), the RHS H1B band gives 10 to 15 C, and UMD's general night temperature for foliage plants also starts at 60 F (16 C).",
+      "description": "Missouri Botanical Garden gives a daytime range of 70 to 75 F (21 to 24 C) and a night range of 60 to 65 F (16 to 18 C). The RHS H1B band gives 10 to 15 C, and UMD's general night temperature for foliage plants also starts at 60 F (16 C).",
       "sources": [
         "mbg",
         "rhs",
         "umd-temp"
       ],
-      "resolution": "minimum_c is 21, the low end of Missouri Botanical Garden's recommended daytime range under the safety-first rule, not a stated survival limit."
+      "resolution": "Because the page gives separate day and night ranges, minimum_c is 16, the low end of the night range, and ideal_c (21 to 24) comes from the day range. It is care guidance, not a survival limit."
     }
   ],
   "sources": [

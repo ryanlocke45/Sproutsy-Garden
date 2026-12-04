@@ -136,14 +136,22 @@
     },
     {
       "name": "'Glacier'",
-      "description": {
-        "text": "Triangular grey-green leaves with a creamy white margin; the RHS says shallowly lobed grey-green leaves with a narrow, uneven cream edge and no flowers.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs-glacier"
-        ]
-      }
+      "description": [
+        {
+          "text": "NC State describes triangular leaves in grey and green with creamy white margins.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS describes shallowly lobed grey-green leaves with a narrow, uneven cream edge, and says the plant does not flower.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-glacier"
+          ]
+        }
+      ]
     },
     {
       "name": "'Gnome'",
@@ -802,7 +810,7 @@
       }
     ],
     "clinical_signs": {
-      "text": "The ASPCA's entries list vomiting, abdominal pain, heavy drooling and diarrhoea, and say the foliage is more toxic than the berries.",
+      "text": "The ASPCA's entries list vomiting, abdominal pain, heavy drooling and diarrhoea.",
       "basis": "single-source",
       "sources": [
         "aspca-english-ivy",

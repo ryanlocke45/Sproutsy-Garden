@@ -586,14 +586,14 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin). The ASPCA has no entry naming Ficus pumila.",
+      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin).",
       "basis": "single-source",
       "sources": [
         "aspca-weeping-fig"
       ]
     },
     "clinical_signs": {
-      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"

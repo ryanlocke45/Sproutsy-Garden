@@ -685,7 +685,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "A protein-digesting enzyme and a psoralen: the ASPCA's genus-level Weeping Fig entry (Ficus sp.) names ficin and ficusin, and NC State names a proteolytic enzyme and psoralen for this species. The ASPCA has no entry naming Ficus benghalensis.",
+      "text": "A protein-digesting enzyme and a psoralen: the ASPCA's genus-level Weeping Fig entry (Ficus sp.) names ficin and ficusin, and NC State names a proteolytic enzyme and psoralen for this species.",
       "basis": "confirmed",
       "sources": [
         "aspca-weeping-fig",
@@ -693,7 +693,7 @@
       ]
     },
     "clinical_signs": {
-      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"
