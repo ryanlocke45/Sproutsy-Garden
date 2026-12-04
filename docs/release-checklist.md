@@ -52,6 +52,7 @@ The release goes ahead only when the owner says so.
 - [ ] App icon, splash screen, screenshots (phone and tablet), store descriptions, age rating and support URL.
 - [ ] Version name and build number raised on both platforms. The changelog entry is written.
 - [ ] Production configuration checked: the right Supabase URL and anon key, debug flags off, CSP in place.
+- [ ] Supabase Auth settings checked: email confirmation on, the redirect URLs listed, and the email templates still use `{{ .ConfirmationURL }}` (KI-15). A sign-up confirmation and a password reset have each been tested end to end with a real inbox.
 
 ## 6. Approval
 - [ ] The owner has read the report, using the ten headings in `CLAUDE.md`, and approved the release in the conversation.
