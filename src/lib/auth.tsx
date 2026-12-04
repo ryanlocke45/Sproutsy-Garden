@@ -1,7 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { User } from '@supabase/supabase-js';
 import { supabase, signOutThisDevice, resetLink, realRemote } from './supabase';
-import { GARDEN_CHANGED, drainOutbox, startSync } from './local/sync';
+import { drainOutbox, startSync } from './local/sync';
+import { createSwitcher, type SwitchResult } from './householdSwitch';
 import { allEntries } from './local/outbox';
 import { claimLocalCopy } from './local/owner';
 import { forgetAll } from './local/db';
@@ -29,12 +30,18 @@ export type Auth = {
   /** Signs out and wipes the phone copy. Callers ask about pendingChanges() first. */
   signOut(): Promise<void>;
   /**
-   * Asks the server which household this person is in now (after joining, leaving or being removed). If it is a
-   * different one: stops syncing the old one, wipes its phone copy, and starts the new one. Callers check
-   * pendingChanges() first, because the wipe drops anything still unsent.
+   * Moves the app to the household the person is in now (after joining or leaving): `knownId` is the one the server
+   * just answered with; without it the server is asked. A different household means the old one's sync stops, its phone
+   * copy is wiped and the new one starts. Callers check pendingChanges() first, because the wipe drops anything unsent.
+   * 'failed' means the app could not move (the person's change itself went through; the next sync catches up).
    */
-  refreshHousehold(): Promise<void>;
+  refreshHousehold(knownId?: string): Promise<'switched' | 'same' | 'failed'>;
+  /** Set when the person was found to be out of their household, or a switch lost changes; stays until dismissed. */
+  householdNotice: HouseholdNotice | null;
+  dismissHouseholdNotice(): void;
 };
+
+export type HouseholdNotice = { kind: 'removed' | 'lost'; lost: number | 'unknown' };
 
 const AuthContext = createContext<Auth | null>(null);
 
@@ -86,10 +93,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [recovery, setRecovery] = useState(recoveryPending);
   const [linkProblem, setLinkProblem] = useState(resetLink.refused);
   const stopSync = useRef<(() => Promise<void>) | null>(null);
-  // Which household the app shows right now (null while switching), and a counter that ends work started before
-  // a switch or a sign-out, so an answer that arrives late can't put the old household back.
-  const currentHousehold = useRef<string | null>(null);
-  const epoch = useRef(0);
+  // Which household the app shows or is moving to, and the rules for moving (one at a time; a late answer can't win).
+  const switcher = useRef(createSwitcher()).current;
+  const [householdNotice, setHouseholdNotice] = useState<HouseholdNotice | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -116,6 +122,33 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const uid = user?.id ?? null;
   const name = displayNameOf(user);
 
+  // Waits for a sync run in progress, but never lets a stalled network hang a sign-out or a household switch.
+  const stopSyncCapped = useCallback(async () => {
+    const stop = stopSync.current;
+    stopSync.current = null;
+    if (stop) await Promise.race([stop().catch(() => undefined), new Promise<void>((r) => setTimeout(r, SIGN_OUT_WAIT_MS))]);
+  }, []);
+
+  // Moves the app to another household (see createSwitcher). `notify`: a removal is always told to the person;
+  // a switch they asked for only if changes were lost on the way.
+  const runSwitch = useCallback(async (next: string, notify: 'removed' | 'self'): Promise<SwitchResult> => {
+    if (!uid) return { status: 'failed', lost: 0 };
+    const result = await switcher.switchTo(next, {
+      stopSync: stopSyncCapped,
+      countUnsent: async () => (await allEntries()).length,
+      remember: (id) => writeCached(uid, id),
+      wipe: forgetAll,
+      claim: async () => { await claimLocalCopy(uid); }, // forgetAll also cleared the owner record: it is still this person's phone
+      show: ({ id, loaded, failed }) => { setHouseholdId(id); setHouseholdLoaded(loaded); setHouseholdFailed(failed); },
+    });
+    if (result.status === 'switched' || result.status === 'failed') {
+      if (notify === 'removed') setHouseholdNotice({ kind: 'removed', lost: result.lost });
+      else if (result.lost !== 0) setHouseholdNotice({ kind: 'lost', lost: result.lost });
+    }
+    if (result.status === 'failed') logKind('auth: switch household', 'failed');
+    return result;
+  }, [uid, switcher, stopSyncCapped]);
+
   // No one is signed in: a reset screen has nothing to act on, and an old link problem is no longer news.
   useEffect(() => {
     if (!sessionLoaded) return;
@@ -125,24 +158,29 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   // After sign-in: claim the phone copy (wiping another person's), find or create the household, keep the offline copy.
   useEffect(() => {
-    if (!uid) { currentHousehold.current = null; setHouseholdId(null); setHouseholdLoaded(false); setHouseholdFailed(false); return; }
+    if (!uid) { switcher.cancel(); setHouseholdId(null); setHouseholdLoaded(false); setHouseholdFailed(false); return; }
+    if (switcher.isSwitching()) return; // the switch sets the household itself; the cached id is the old one's until it finishes
     let alive = true;
-    const started = epoch.current;
-    const stale = () => !alive || started !== epoch.current; // a household switch or sign-out happened meanwhile
+    const started = switcher.epoch();
+    const stale = () => !alive || started !== switcher.epoch(); // a household switch or sign-out happened meanwhile
     setHouseholdFailed(false);
     void (async () => {
       await claimLocalCopy(uid);
       if (stale()) return;
       const cached = readCached(uid);
-      if (cached) { currentHousehold.current = cached; setHouseholdId(cached); setHouseholdLoaded(true); } else { setHouseholdLoaded(false); }
+      if (cached) { switcher.setCurrent(cached); setHouseholdId(cached); setHouseholdLoaded(true); } else { setHouseholdLoaded(false); }
       const { data, error } = await supabase.rpc('ensure_household', { p_display_name: name });
       if (stale()) return;
       if (error || typeof data !== 'string') {
         logKind('auth: ensure household', error);
         if (!cached) setHouseholdFailed(true);
+      } else if (cached && data !== cached) {
+        // Removed (or moved) while the app was closed: the old household's copy is wiped like any other switch.
+        await runSwitch(data, 'removed');
+        return;
       } else {
         writeCached(uid, data);
-        currentHousehold.current = data;
+        switcher.setCurrent(data);
         setHouseholdId(data);
       }
       setHouseholdLoaded(true);
@@ -152,21 +190,21 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     });
     void keepOfflineStorage({ storage: navigator.storage, userAgent: navigator.userAgent });
     return () => { alive = false; };
-  }, [uid, name, attempt]);
+  }, [uid, name, attempt, switcher, runSwitch]);
 
   // While there is no household (a lookup failed or is being retried), it is tried again when the phone is back
   // online or the app is reopened.
   useEffect(() => {
     if (!uid || householdId) return;
-    const again = () => { if (document.visibilityState === 'visible') setAttempt((a) => a + 1); };
+    const again = () => { if (document.visibilityState === 'visible' && !switcher.isSwitching()) setAttempt((a) => a + 1); };
     window.addEventListener('online', again);
     document.addEventListener('visibilitychange', again);
     return () => { window.removeEventListener('online', again); document.removeEventListener('visibilitychange', again); };
-  }, [uid, householdId]);
+  }, [uid, householdId, switcher]);
 
   useEffect(() => {
     if (!householdId) return;
-    const stop = startSync(householdId);
+    const stop = startSync(householdId, { afterRun: () => checkRef.current() });
     stopSync.current = stop;
     return () => {
       if (stopSync.current === stop) stopSync.current = null;
@@ -180,81 +218,39 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return (await allEntries()).length;
   }, []);
 
-  // Moves the app to another household without ever showing the old garden under the new one: the old id is cleared
-  // at once (the screens show "loading"), the old sync is stopped, the phone copy wiped, and only then the new one starts.
-  const switchHousehold = useCallback(async (next: string) => {
-    if (!uid) return;
-    const mine = ++epoch.current;
-    currentHousehold.current = null;
-    setHouseholdLoaded(false);
-    setHouseholdId(null);
-    const stop = stopSync.current;
-    stopSync.current = null;
-    if (stop) await Promise.race([stop().catch(() => undefined), new Promise<void>((r) => setTimeout(r, SIGN_OUT_WAIT_MS))]);
-    await forgetAll();
-    if (mine !== epoch.current) return; // signed out, or switched again, meanwhile
-    await claimLocalCopy(uid); // forgetAll also cleared the owner record: it is still this person's phone copy
-    if (mine !== epoch.current) return;
-    writeCached(uid, next);
-    currentHousehold.current = next;
-    setHouseholdId(next);
-    setHouseholdLoaded(true);
-  }, [uid]);
+  const refreshHousehold = useCallback(async (knownId?: string) => {
+    if (!uid) return 'failed' as const;
+    let id = knownId;
+    if (!id) {
+      const { data, error } = await supabase.rpc('ensure_household', { p_display_name: name });
+      if (error || typeof data !== 'string') { logKind('auth: refresh household', error); return 'failed' as const; }
+      id = data;
+    }
+    const result = await runSwitch(id, 'self');
+    return result.status === 'failed' ? 'failed' as const : result.status === 'same' ? 'same' as const : 'switched' as const;
+  }, [uid, name, runSwitch]);
 
-  const refreshHousehold = useCallback(async () => {
-    if (!uid) return;
-    const { data, error } = await supabase.rpc('ensure_household', { p_display_name: name });
-    if (error || typeof data !== 'string') { logKind('auth: refresh household', error); return; }
-    if (data !== currentHousehold.current) await switchHousehold(data);
-  }, [uid, name, switchHousehold]);
-
-  // Someone who was removed from a household gets no realtime message (membership isn't published), so the app asks
-  // on every pull, when it comes back online and when it is reopened: one small call each, never more than one at a time.
-  useEffect(() => {
-    if (!uid || !householdId) return;
-    let alive = true;
-    let busy = false;
-    const check = async () => {
-      if (busy || navigator.onLine === false || document.visibilityState === 'hidden') return;
-      busy = true;
-      try {
-        const { data, error } = await supabase.rpc('my_household_id');
-        if (!alive) return;
-        if (error) { logKind('auth: household check', error); return; }
-        if (typeof data === 'string' && data !== currentHousehold.current) await switchHousehold(data);
-      } catch (e) {
-        logKind('auth: household check', e);
-      } finally {
-        busy = false;
-      }
-    };
-    const onVisible = () => { if (document.visibilityState === 'visible') void check(); };
-    const onTrigger = () => { void check(); };
-    window.addEventListener(GARDEN_CHANGED, onTrigger);
-    window.addEventListener('online', onTrigger);
-    document.addEventListener('visibilitychange', onVisible);
-    return () => {
-      alive = false;
-      window.removeEventListener(GARDEN_CHANGED, onTrigger);
-      window.removeEventListener('online', onTrigger);
-      document.removeEventListener('visibilitychange', onVisible);
-    };
-  }, [uid, householdId, switchHousehold]);
+  // Someone removed from a household gets no realtime message (membership isn't published), so each sync run asks once,
+  // after its pull: so on the same debounce and resume gap as the sync, never more often.
+  const checkHousehold = useCallback(async () => {
+    if (navigator.onLine === false) return;
+    const { data, error } = await supabase.rpc('my_household_id');
+    if (error) { logKind('auth: household check', error); return; }
+    if (typeof data === 'string' && data !== switcher.target()) void runSwitch(data, 'removed');
+  }, [switcher, runSwitch]);
+  const checkRef = useRef(checkHousehold);
+  useEffect(() => { checkRef.current = checkHousehold; }, [checkHousehold]);
 
   const signOut = useCallback(async () => {
-    epoch.current++;
-    // Wait for a sync run in progress, but never let a stalled network hang sign-out.
-    const stop = stopSync.current;
-    stopSync.current = null;
-    if (stop) {
-      await Promise.race([stop().catch(() => undefined), new Promise<void>((r) => setTimeout(r, SIGN_OUT_WAIT_MS))]);
-    }
+    switcher.cancel();
+    setHouseholdNotice(null);
+    await stopSyncCapped();
     await forgetAll();
     if (uid) writeCached(uid, null);
     await signOutThisDevice();
     setRecoveryPending(false);
     setRecovery(false);
-  }, [uid]);
+  }, [uid, switcher, stopSyncCapped]);
 
   const endRecovery = useCallback(() => { setRecoveryPending(false); setRecovery(false); }, []);
   const cancelRecovery = useCallback(async () => {
@@ -262,13 +258,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setRecovery(false);
     await signOutThisDevice();
   }, []);
+  const dismissHouseholdNotice = useCallback(() => setHouseholdNotice(null), []);
   const retryHousehold = useCallback(() => setAttempt((a) => a + 1), []);
 
   const value = useMemo<Auth>(() => ({
     user, householdId, displayName: name,
     loading: !sessionLoaded || (user !== null && !householdLoaded),
     recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, retryHousehold, pendingChanges, signOut, refreshHousehold,
-  }), [user, householdId, name, sessionLoaded, householdLoaded, recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, retryHousehold, pendingChanges, signOut, refreshHousehold]);
+    householdNotice, dismissHouseholdNotice,
+  }), [user, householdId, name, sessionLoaded, householdLoaded, recovery, endRecovery, cancelRecovery, linkProblem, householdFailed, retryHousehold, pendingChanges, signOut, refreshHousehold, householdNotice, dismissHouseholdNotice]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

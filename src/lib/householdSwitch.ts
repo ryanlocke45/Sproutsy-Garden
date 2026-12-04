@@ -1,0 +1,69 @@
+export type SwitchDeps = {
+  /** Stops syncing the old household (waits for a run in progress, but never for long). */
+  stopSync(): Promise<void>;
+  /** How many changes are still unsent or held on this phone. */
+  countUnsent(): Promise<number>;
+  /** Remembers the new household id for the next time the app opens offline. */
+  remember(id: string): void;
+  /** Wipes the phone copy. */
+  wipe(): Promise<void>;
+  /** Marks the (now empty) phone copy as this person's again. */
+  claim(): Promise<void>;
+  /** What the app shows: no household while switching, the new one when done, or a failure. */
+  show(state: { id: string | null; loaded: boolean; failed: boolean }): void;
+};
+
+export type SwitchResult = {
+  status: 'switched' | 'same' | 'superseded' | 'failed';
+  /** Changes that were still unsent when the old copy was wiped, or 'unknown' when they couldn't be counted. */
+  lost: number | 'unknown';
+};
+
+/**
+ * The rules for moving the app from one household to another, apart from React so they can be tested:
+ * one switch at a time per target, a newer switch or a sign-out ends an older one before it wipes anything,
+ * and a failure never leaves the app loading for ever.
+ */
+export function createSwitcher() {
+  let epoch = 0;
+  let current: string | null = null; // the household on screen (null while switching or signed out)
+  let switchingTo: string | null = null;
+
+  return {
+    epoch: () => epoch,
+    setCurrent(id: string | null) { current = id; },
+    /** Where the app is, or is going. A request for this household needs nothing done. */
+    target: () => switchingTo ?? current,
+    isSwitching: () => switchingTo !== null,
+    /** Sign-out (or sign-in of someone else): ends any switch in progress. */
+    cancel() { epoch++; switchingTo = null; current = null; },
+
+    async switchTo(next: string, deps: SwitchDeps): Promise<SwitchResult> {
+      if (next === (switchingTo ?? current)) return { status: 'same', lost: 0 };
+      const mine = ++epoch;
+      switchingTo = next;
+      current = null;
+      deps.show({ id: null, loaded: false, failed: false }); // the old garden never shows under the new household
+      let lost: number | 'unknown' = 0;
+      try {
+        await deps.stopSync();
+        try { lost = await deps.countUnsent(); } catch { lost = 'unknown'; }
+        if (mine !== epoch) return { status: 'superseded', lost };
+        deps.remember(next); // before the wipe: if the wipe fails, the next start still goes to the right household
+        await deps.wipe();
+        if (mine !== epoch) return { status: 'superseded', lost };
+        await deps.claim();
+        if (mine !== epoch) return { status: 'superseded', lost };
+        current = next;
+        deps.show({ id: next, loaded: true, failed: false });
+        return { status: 'switched', lost };
+      } catch {
+        if (mine !== epoch) return { status: 'superseded', lost };
+        deps.show({ id: null, loaded: true, failed: true });
+        return { status: 'failed', lost };
+      } finally {
+        if (mine === epoch) switchingTo = null;
+      }
+    },
+  };
+}

@@ -94,3 +94,6 @@ this form:
 | 2026-12-04 | Unit | 106/106 | Pass | Task 7: household code, name and error helpers (8 new) |
 | 2026-12-04 | End-to-end (`household`) | 13 passed, 32 skipped by design (9 tests; 8 two-person or API-driven flows run on `pixel` only, the share and layout test on all 5 projects) | Pass | Task 7. A on an iPhone 14 descriptor and B on Pixel 7 inside one test (Chromium emulation, not Safari). Before the screen existed all 9 failed |
 | 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design | Pass | Regression check after the `auth.tsx` household-switch change |
+| 2026-12-04 | Unit | 113/113 | Pass | Task 7 fix round 1: household switch rules (7 new), join answer carries the household id |
+| 2026-12-04 | End-to-end (`household`) | 18 passed, 52 skipped by design (14 tests; 13 on `pixel` only) | Pass | Task 7 fix round 1. Before the fixes 5 of the 6 new tests failed (the sixth, the layout test, failed on a test mistake) |
+| 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design | Pass | Regression after the household-switch rewrite in `auth.tsx` |

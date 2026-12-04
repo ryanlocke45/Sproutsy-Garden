@@ -158,6 +158,12 @@ export const copy = {
     bringBody: 'Plants you leave behind stay in your own garden, and you get that garden back if you ever leave.',
     bring: 'Bring them',
     leaveBehind: 'Leave them in my own garden',
+    removedCalm: "You're no longer in that household. You're back in your own garden.",
+    removedLost: (n: number) => `You're no longer in that household. ${n === 1 ? '1 change' : `${n} changes`} made since couldn't be saved.`,
+    removedLostUnknown: "You're no longer in that household. Some changes made since may not have been saved.",
+    switchLost: (n: number) => `${n === 1 ? '1 change' : `${n} changes`} made just now couldn't be saved.`,
+    switchLostUnknown: "Some changes made just now may not have been saved.",
+    catchUp: 'Your change went through. This phone will catch up the next time it syncs.',
     unsent: "Some of your changes haven't reached the cloud yet. Connect to the internet and try again.",
     errors: {
       invalid_code: "That code isn't right, or it has expired. Check it and try again.",

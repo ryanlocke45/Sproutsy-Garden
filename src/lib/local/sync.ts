@@ -83,10 +83,10 @@ export async function pullHousehold(remote: Remote, householdId: string): Promis
 
 /**
  * Keeps the phone copy fresh: any change to the household's shared tables, coming back online, or
- * reopening the app triggers send-then-pull (debounced). Payloads are never applied directly.
+ * reopening the app triggers send-then-pull (debounced); `afterRun` is called once after each pull. Payloads are never applied directly.
  * Returns a function that stops it and resolves once any run in progress has finished.
  */
-export function startSync(householdId: string): () => Promise<void> {
+export function startSync(householdId: string, hooks: { afterRun?: () => Promise<void> } = {}): () => Promise<void> {
   let timer: ReturnType<typeof setTimeout> | null = null;
   let lastRun = Date.now();
   let running = false;
@@ -104,6 +104,8 @@ export function startSync(householdId: string): () => Promise<void> {
     try {
       await drainOutbox(realRemote);
       if (!stopped) await pullHousehold(realRemote, householdId);
+      // Once per debounced run, after the pull: the caller's own check (is this person still in this household?).
+      if (!stopped) await hooks.afterRun?.();
     } catch {
       console.warn('sync: run failed');
     } finally {

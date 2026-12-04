@@ -112,6 +112,7 @@ const localGarden = (page: Page) => page.evaluate(async () => {
     categories: snap.categories.length,
     plants: snap.plants.map((p: { nickname: string | null }) => p.nickname),
     events: snap.events.length,
+    eventPlants: snap.events.map((e: { plantId: string }) => e.plantId),
     members: snap.members.map((m: { displayName: string; role: string }) => `${m.displayName}:${m.role}`).sort(),
   };
 });
@@ -148,6 +149,39 @@ const seedPlant = (page: Page, nickname: string, water: boolean) => page.evaluat
   return plantId;
 }, [nickname, water] as const);
 
+/** Waters an existing plant through the app's own write path (phone copy, outbox, send). */
+const waterPlant = (page: Page, plantId: string) => page.evaluate(async (id) => {
+  const load = (path: string) => import(/* @vite-ignore */ path);
+  const db = await load('/src/lib/local/db.ts');
+  const outbox = await load('/src/lib/local/outbox.ts');
+  const sync = await load('/src/lib/local/sync.ts');
+  const sb = await load('/src/lib/supabase.ts');
+  const key = Object.keys(localStorage).find((k) => k.startsWith('plant_household_'))!;
+  const householdId = localStorage.getItem(key)!;
+  const { data } = await sb.supabase.auth.getUser();
+  const now = new Date().toISOString();
+  const event = { id: crypto.randomUUID(), householdId, plantId: id, kind: 'watered', occurredOn: '2026-12-04', note: null, createdBy: data.user!.id, createdAt: now };
+  await db.localPut('care_events', event);
+  await outbox.enqueue([{ kind: 'upsert', table: 'care_events', row: { id: event.id, household_id: householdId, plant_id: id, kind: 'watered', occurred_on: '2026-12-04', note: null, created_at: now } }]);
+  await sync.drainOutbox(sb.realRemote);
+}, plantId);
+
+/** How many rows of a household are still anywhere in the phone copy (plants, events, categories), read straight from IndexedDB. */
+const rowsOfHousehold = (page: Page, householdId: string) => page.evaluate((hid) => new Promise<number>((resolve, reject) => {
+  const open = indexedDB.open('plant-app');
+  open.onerror = () => reject(open.error);
+  open.onsuccess = () => {
+    const db = open.result;
+    const stores = ['categories', 'plants', 'care_events', 'plant_photos', 'members'];
+    const tx = db.transaction(stores, 'readonly');
+    let n = 0; let left = stores.length;
+    for (const s of stores) {
+      const r = tx.objectStore(s).getAll();
+      r.onsuccess = () => { n += (r.result as { householdId: string }[]).filter((x) => x.householdId === hid).length; if (--left === 0) { db.close(); resolve(n); } };
+    }
+  };
+}), householdId);
+
 /** A change the cloud keeps refusing, held on the phone (as in the auth tests). */
 const seedHeld = (page: Page) => page.evaluate(() => new Promise<void>((resolve, reject) => {
   const open = indexedDB.open('plant-app');
@@ -181,7 +215,7 @@ test('invite, join with plants, shared watering, then removal gives the person t
   expect(code).toMatch(/^[A-Z2-9]{4}-[A-Z2-9]{4}$/);
 
   // B has one plant, joins and chooses Bring them.
-  await seedPlant(b, 'Ben fern', false);
+  const fernId = await seedPlant(b, 'Ben fern', false);
   const bOwn = await localGarden(b);
   expect(bOwn.plants).toEqual(['Ben fern']);
   expect(bOwn.categories).toBe(7);
@@ -199,9 +233,10 @@ test('invite, join with plants, shared watering, then removal gives the person t
   await expect.poll(async () => (await localGarden(b)).members).toEqual(['Ana:owner', 'Ben:member']);
 
   // B waters; A's phone copy has the watering within 5 s.
-  const before = (await localGarden(a)).events;
-  await seedPlant(b, 'Ben second', true);
-  await expect.poll(async () => (await localGarden(a)).events, { timeout: 5000 }).toBe(before + 1);
+  // B waters the plant B brought into the shared garden, and A's phone copy has that watering on that plant.
+  expect((await localGarden(a)).eventPlants).not.toContain(fernId);
+  await waterPlant(b, fernId);
+  await expect.poll(async () => (await localGarden(a)).eventPlants, { timeout: 5000 }).toContain(fernId);
 
   // A removes B (after confirming).
   await a.reload();
@@ -220,7 +255,8 @@ test('invite, join with plants, shared watering, then removal gives the person t
   expect(back.plants).toEqual([]); // the plants B brought stay in A's garden
   expect(back.events).toBe(0);
   await expect.poll(async () => (await localGarden(b)).members).toEqual(['Ben:owner']);
-  expect((await localGarden(a)).plants.sort()).toEqual(['Ben fern', 'Ben second']);
+  expect((await localGarden(a)).plants).toEqual(['Ben fern']);
+  await expect(b.getByText(copy.household.removedCalm)).toBeVisible(); // a calm, lasting notice: nothing was lost
   allow(b, OFFLINE_NOISE);
   await a.context().close(); await b.context().close();
 });
@@ -400,4 +436,156 @@ test('the invite can be shared (copied when the phone has no share sheet) and th
     const box = await button.boundingBox();
     if (box) expect(box.height).toBeGreaterThanOrEqual(43);
   }
+});
+
+// ---- fix round 1 ----
+
+/** A signed-in member of another person's household, made through the API; returns what the tests need to remove them later. */
+async function joinedMember(page: Page, owner: Awaited<ReturnType<typeof apiPerson>>, name: string) {
+  const email = uniqueEmail('member');
+  await signUp(page, email, name);
+  const code = await inviteCode(owner.client);
+  await openHousehold(page);
+  await joinWith(page, code);
+  await expect.poll(async () => (await localGarden(page)).householdId).toBe(owner.householdId);
+  return { email, id: await userId(email) };
+}
+
+test('removed with a change still waiting: a lasting notice says how many changes could not be saved', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('lost-owner', 'Olive');
+  const member = await joinedMember(b, owner, 'Lou');
+  await seedHeld(b); // one change the cloud keeps refusing, held on the phone
+  await owner.client.rpc('remove_household_member', { p_user_id: member.id });
+  await b.context().setOffline(true);
+  await b.context().setOffline(false);
+  await expect(b.getByText(copy.household.removedLost(1))).toBeVisible({ timeout: 15_000 });
+  await expect.poll(async () => (await localGarden(b)).householdId).not.toBe(owner.householdId);
+  allow(b, OFFLINE_NOISE);
+  await b.context().close();
+});
+
+test('removed while the app was closed: the next start wipes the old household from the phone and shows their own garden', async ({ browser }, info) => {
+  onlyPixel(info);
+  const context = await browser.newContext({ ...(({ defaultBrowserType: _d, ...d }) => d)(devices['Pixel 7']), baseURL: info.project.use.baseURL });
+  const first = await context.newPage();
+  pageNames.set(first, 'B first'); watch(first, 'B first');
+  const owner = await apiPerson('cold-owner', 'Olive');
+  // The owner has a plant in the shared garden.
+  const { data: cats } = await owner.client.from('categories').select('id').eq('household_id', owner.householdId).limit(1);
+  const ins = await owner.client.from('plants').insert({ household_id: owner.householdId, category_id: cats![0].id, custom_species: 'Fig', nickname: 'Olive fig' });
+  expect(ins.error).toBeNull();
+  const member = await joinedMember(first, owner, 'Cora');
+  await expect.poll(async () => (await localGarden(first)).plants).toEqual(['Olive fig']);
+  expect(await rowsOfHousehold(first, owner.householdId)).toBeGreaterThan(0);
+  await first.close(); // the app is closed
+
+  await owner.client.rpc('remove_household_member', { p_user_id: member.id });
+
+  const second = await context.newPage();
+  pageNames.set(second, 'B second'); watch(second, 'B second');
+  await second.goto('/');
+  await expect(second.getByText(copy.home.empty)).toBeVisible({ timeout: 15_000 });
+  await expect.poll(async () => (await localGarden(second)).householdId).not.toBe(owner.householdId);
+  expect(await rowsOfHousehold(second, owner.householdId)).toBe(0); // nothing of the other household stays on the phone
+  expect((await localGarden(second)).plants).toEqual([]);
+  await expect(second.getByText(copy.household.removedCalm)).toBeVisible();
+  await context.close();
+});
+
+test('one online event makes one household check, not two', async ({ page }, info) => {
+  onlyPixel(info);
+  watch(page, 'page'); pageNames.set(page, 'page');
+  let checks = 0;
+  page.on('request', (r) => { if (/\/rpc\/my_household_id/.test(r.url())) checks++; });
+  const first = page.waitForResponse((r) => /\/rpc\/my_household_id/.test(r.url()));
+  await signUp(page, uniqueEmail('checks'), 'Chi');
+  await first; // the check that follows the first pull
+  await page.waitForTimeout(1500);
+  checks = 0;
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await page.waitForTimeout(3000);
+  expect(checks).toBe(1);
+  // Pulling the member list after a rename adds no check.
+  await openHousehold(page);
+  checks = 0;
+  const house = page.getByLabel(copy.household.yourNameLabel);
+  await house.fill('Chi Chi');
+  await page.getByRole('button', { name: copy.household.save }).nth(1).click();
+  await expect(page.getByText(copy.household.saved)).toBeVisible();
+  await page.waitForTimeout(1500);
+  expect(checks).toBe(0);
+});
+
+test('a join that fails shows a message, and a join answered with the household already shown leaves no note behind', async ({ page }, info) => {
+  onlyPixel(info);
+  watch(page, 'page'); pageNames.set(page, 'page');
+  const owner = await apiPerson('route-owner', 'Olive');
+  const code = await inviteCode(owner.client);
+  await signUp(page, uniqueEmail('route'), 'Rae');
+  const own = (await localGarden(page)).householdId;
+  await openHousehold(page);
+
+  // The request never arrives: a plain message, nothing changes.
+  await page.route('**/rpc/join_household_with_code', (route) => route.abort('failed'));
+  await joinWith(page, code);
+  await expect(page.getByText(copy.household.errors.failed)).toBeVisible();
+  allow(page, /Failed to load resource|ERR_FAILED/);
+  await page.unroute('**/rpc/join_household_with_code');
+
+  // The answer says the household is the one already shown: no switch happens, so no "you joined" note may wait for a later visit.
+  await page.route('**/rpc/join_household_with_code', (route) => route.fulfill({ json: { ok: true, household_id: own } }));
+  await joinWith(page, code);
+  await page.getByRole('link', { name: copy.household.back }).click();
+  await openHousehold(page);
+  await expect(page.getByText(copy.household.joinedNote)).toHaveCount(0);
+  expect((await localGarden(page)).householdId).toBe(own);
+});
+
+test('every dialog, the member list and the invite fit phones and tablets, portrait and landscape', async ({ browser }, info) => {
+  onlyPixel(info);
+  const sizes = [{ width: 360, height: 740 }, { width: 430, height: 900 }, { width: 800, height: 1280 }, { width: 1024, height: 640 }];
+  const a = await newPerson(browser, info, 'A', 'Pixel 7');
+  const email = uniqueEmail('layout');
+  await signUp(a, email, 'Lia');
+  await seedPlant(a, 'Lia fern', false);
+  const mate = await apiPerson('layout-mate', 'A very long member name to wrap');
+  // The member joins Lia's household through the API, so Lia is an owner with a member to remove.
+  const lia = await signedInClient(email);
+  const { data: j } = await mate.client.rpc('join_household_with_code', { p_code: await inviteCode(lia), p_bring_plants: false });
+  expect((j as { ok: boolean }).ok).toBe(true);
+  await a.reload();
+  await openHousehold(a);
+  await a.getByRole('button', { name: copy.household.inviteButton, exact: true }).click();
+  await expect(a.getByTestId('invite-code')).toBeVisible();
+
+  // A page element only has to fit across (the page scrolls up and down); a dialog has to fit the whole screen.
+  const fits = async (label: string, what: ReturnType<Page['locator']>, whole = false) => {
+    const vp = a.viewportSize()!;
+    expect(await a.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${label}: no sideways scrolling`).toBe(true);
+    const box = (await what.boundingBox())!;
+    expect(box.x, `${label}: left edge`).toBeGreaterThanOrEqual(-1);
+    expect(box.x + box.width, `${label}: right edge`).toBeLessThanOrEqual(vp.width + 1);
+    if (!whole) return;
+    expect(box.y, `${label}: top edge`).toBeGreaterThanOrEqual(-1);
+    expect(box.y + box.height, `${label}: bottom edge`).toBeLessThanOrEqual(vp.height + 1);
+  };
+
+  for (const size of sizes) {
+    await a.setViewportSize(size);
+    const tag = `${size.width}x${size.height}`;
+    await fits(`${tag} invite`, a.getByTestId('invite-code'));
+    await fits(`${tag} member row`, a.getByRole('listitem').filter({ hasText: 'A very long member name to wrap' }));
+
+    await a.getByRole('button', { name: /^Remove / }).first().click();
+    await fits(`${tag} remove dialog`, a.getByRole('dialog'), true);
+    await a.getByRole('dialog').getByRole('button', { name: copy.household.keep }).click();
+
+    await a.getByLabel(copy.household.codeInput).fill('ABCD-2345');
+    await a.getByRole('button', { name: copy.household.joinButton, exact: true }).click();
+    await fits(`${tag} bring sheet`, a.getByRole('dialog'), true);
+    await a.getByRole('dialog').getByRole('button', { name: copy.common.cancel }).click();
+  }
+  await a.context().close();
 });

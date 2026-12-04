@@ -25,7 +25,7 @@ and a date.
   - the tab bar (Home, My Garden, Add, Calendar, Profile) in a centred column that fits phones and tablets, with safe areas;
   - Calendar (the next 14 days), and a notice for changes held on the device with Try again and Discard;
   - sign-out that asks before it would lose unsent changes, and a phone copy that is wiped when someone else signs in.
-- The Household screen (Profile → Household): invite code with Share, join with a code (bringing your plants or leaving them), leave, remove a member, rename the household and your name. Joining or leaving first sends any unsent changes, and a removed person's app switches back to their own garden.
+- The Household screen (Profile → Household): invite code with Share, join with a code (bringing your plants or leaving them), leave, remove a member, rename the household and your name. Joining or leaving first sends any unsent changes, and a removed person's app switches back to their own garden and says how many changes, if any, could not be saved.
 - Permanent project standards and documentation:
   - `CLAUDE.md`;
   - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;

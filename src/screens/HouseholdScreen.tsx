@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { ArrowLeft, CloudOff, Share2, UserMinus } from 'lucide-react';
+import { ArrowLeft, CloudOff, Share2, UserMinus, X } from 'lucide-react';
 import { copy } from '@/copy';
 import { useAuth } from '@/lib/auth';
 import { useGarden } from '@/lib/garden';
@@ -133,7 +133,7 @@ function InviteCard({ online }: { online: boolean }) {
 }
 
 function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
-  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; onJoined: () => Promise<void>;
+  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; onJoined: (householdId: string) => Promise<'switched' | 'same' | 'failed'>;
 }) {
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
@@ -143,10 +143,14 @@ function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
   const run = async (bring: boolean) => {
     setAsking(false); setBusy(true); setError(null);
     try {
+      // The question above can stay open for minutes: count what is unsent again right before joining.
+      if (!(await ensureAllSent())) return setError(copy.household.unsent);
       const result = await joinWithCode(code, bring);
       if (!result.ok) return setError(errorText(result.error));
       setNotice('joined');
-      await onJoined();
+      const moved = await onJoined(result.householdId);
+      if (moved !== 'switched') clearNotice(); // no switch: nothing will show the note
+      if (moved === 'failed') setError(`${copy.household.errors.failed} ${copy.household.catchUp}`);
     } finally { setBusy(false); }
   };
 
@@ -156,7 +160,7 @@ function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
     try {
       if (!(await ensureAllSent())) return setError(copy.household.unsent);
     } finally { setBusy(false); }
-    if (plantCount > 0) setAsking(true); else await run(false);
+    if (plantCount > 0) setAsking(true); else await run(false); // run() counts again just before joining
   };
 
   return (
@@ -222,8 +226,13 @@ export default function HouseholdScreen() {
   const leave = async () => {
     setLeaving(false); setError(null);
     if (!(await ensureAllSent())) return setError(copy.household.unsent);
-    try { await leaveHousehold(); setNotice('left'); await refreshHousehold(); }
-    catch (err) { setError(errorText(kindOf(err))); }
+    try {
+      const id = await leaveHousehold();
+      setNotice('left');
+      const moved = await refreshHousehold(id);
+      if (moved !== 'switched') clearNotice();
+      if (moved === 'failed') setError(`${copy.household.errors.failed} ${copy.household.catchUp}`);
+    } catch (err) { setError(errorText(kindOf(err))); }
   };
 
   const remove = async () => {
@@ -300,5 +309,24 @@ export default function HouseholdScreen() {
         />
       )}
     </section>
+  );
+}
+
+/** Shown on every screen after the person was found to be out of their household, or a switch lost changes. Stays until closed. */
+export function HouseholdChangeNotice() {
+  const { householdNotice, dismissHouseholdNotice } = useAuth();
+  if (!householdNotice) return null;
+  const { kind, lost } = householdNotice;
+  const text = kind === 'removed'
+    ? (lost === 0 ? copy.household.removedCalm : lost === 'unknown' ? copy.household.removedLostUnknown : copy.household.removedLost(lost))
+    : (lost === 'unknown' ? copy.household.switchLostUnknown : copy.household.switchLost(lost as number));
+  const bad = lost !== 0;
+  return (
+    <div role="status" className={`mt-3 flex items-start gap-3 rounded-md px-4 py-2.5 ${bad ? 'border border-attention/30 bg-attention/10 text-attention' : 'bg-leaf-50 text-leaf-800'}`}>
+      <p className="flex-1 pt-1 text-small">{text}</p>
+      <button type="button" onClick={dismissHouseholdNotice} aria-label={copy.common.close} className="grid h-11 w-11 flex-none place-items-center rounded-full">
+        <X size={18} aria-hidden="true" />
+      </button>
+    </div>
   );
 }

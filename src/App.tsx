@@ -8,7 +8,7 @@ import { EmptyState } from '@/ui/EmptyState';
 import { TabBar } from '@/ui/TabBar';
 import Calendar from '@/screens/Calendar';
 import HeldChanges, { HeldNotice } from '@/screens/HeldChanges';
-import HouseholdScreen from '@/screens/HouseholdScreen';
+import HouseholdScreen, { HouseholdChangeNotice } from '@/screens/HouseholdScreen';
 import Profile from '@/screens/Profile';
 import SetNewPassword from '@/screens/SetNewPassword';
 import SignIn from '@/screens/SignIn';
@@ -31,6 +31,7 @@ function Shell() {
         style={{ paddingTop: 'env(safe-area-inset-top)', paddingBottom: 'calc(120px + env(safe-area-inset-bottom))' }}
       >
         <HeldNotice />
+        <HouseholdChangeNotice />
         <main>
           {route === 'home' && <Home />}
           {route === 'garden' && <EmptyState icon={<Sprout size={28} />} title={copy.garden.soon} />}

@@ -39,10 +39,10 @@ export function nameProblem(raw: string, max: number): 'empty' | 'long' | null {
 }
 
 /** Reads join_household_with_code's answer: { ok: true, household_id } or { ok: false, error }. Anything else is 'failed'. */
-export function joinResult(data: unknown): { ok: true } | { ok: false; error: JoinError } {
+export function joinResult(data: unknown): { ok: true; householdId: string } | { ok: false; error: JoinError } {
   if (data && typeof data === 'object') {
-    const d = data as { ok?: unknown; error?: unknown };
-    if (d.ok === true) return { ok: true };
+    const d = data as { ok?: unknown; error?: unknown; household_id?: unknown };
+    if (d.ok === true && typeof d.household_id === 'string') return { ok: true, householdId: d.household_id };
     if (d.ok === false && typeof d.error === 'string' && (JOIN_ERRORS as readonly string[]).includes(d.error)) {
       return { ok: false, error: d.error as JoinError };
     }
@@ -80,7 +80,7 @@ export async function currentInvite(): Promise<{ code: string; expiresAt: string
   return row && typeof row.code === 'string' ? { code: row.code, expiresAt: String(row.expires_at) } : null;
 }
 
-export async function joinWithCode(code: string, bringPlants: boolean): Promise<{ ok: true } | { ok: false; error: JoinError }> {
+export async function joinWithCode(code: string, bringPlants: boolean): Promise<{ ok: true; householdId: string } | { ok: false; error: JoinError }> {
   const normalized = normalizeCode(code);
   // A code of the wrong length can't be real: say so without using up one of the 10 attempts an hour.
   if (normalized.length !== CODE_LENGTH) return { ok: false, error: 'invalid_code' };

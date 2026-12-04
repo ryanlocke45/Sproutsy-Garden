@@ -30,7 +30,7 @@ describe('names use the database limits, counted in characters after trimming', 
 
 describe('join_household_with_code answers', () => {
   it('reads ok and error from the data', () => {
-    expect(joinResult({ ok: true, household_id: 'h' })).toEqual({ ok: true });
+    expect(joinResult({ ok: true, household_id: 'h' })).toEqual({ ok: true, householdId: 'h' });
     for (const error of ['invalid_code', 'already_member', 'household_full', 'too_many_attempts', 'owner_has_members'] as const) {
       expect(joinResult({ ok: false, error })).toEqual({ ok: false, error });
     }
@@ -38,6 +38,7 @@ describe('join_household_with_code answers', () => {
   it('maps an unknown or malformed answer to failed', () => {
     expect(joinResult({ ok: false, error: 'something_new' })).toEqual({ ok: false, error: 'failed' });
     expect(joinResult({ ok: false })).toEqual({ ok: false, error: 'failed' });
+    expect(joinResult({ ok: true })).toEqual({ ok: false, error: 'failed' }); // no household to move to
     expect(joinResult(null)).toEqual({ ok: false, error: 'failed' });
     expect(joinResult('ok')).toEqual({ ok: false, error: 'failed' });
   });
