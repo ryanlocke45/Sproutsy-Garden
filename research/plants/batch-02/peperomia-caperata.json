@@ -1,0 +1,748 @@
+{
+  "schema_version": "1.0",
+  "id": "peperomia-caperata",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Peperomia caperata",
+    "authorship": "Yunck.",
+    "family": "Piperaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000478012",
+    "gbif_key": 4186167,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Peperomia argentea",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Emerald ripple peperomia",
+      "sources": [
+        "aspca-emerald-ripple-peperomia",
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Emerald ripple pepper",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Green ripple peperomia",
+      "sources": [
+        "aspca-green-ripple-peperomia"
+      ]
+    },
+    {
+      "name": "Little fantasy peperomia",
+      "sources": [
+        "aspca-little-fantasy-peperomia"
+      ]
+    },
+    {
+      "name": "Metallic peperomia",
+      "sources": [
+        "aspca-metallic-peperomia"
+      ]
+    },
+    {
+      "name": "Silver heart",
+      "sources": [
+        "aspca-silver-heart"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Emerald Ripple'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Red Ripple'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Frost'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Pink Lady'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Silver'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tiny, tufted foliage plant with deeply ridged, heart-shaped leaves, popular for its quilted texture.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A low, tufted clump about 20 cm (8 in) tall. Wild plants are epiphytes (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Heart-shaped, strongly furrowed leaves about 4 cm (1.5 in) across, dark green and sometimes silvery, held on red or pink stalks.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Leaf stalks are red or pink (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Creamy flower spikes like slim tails (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Up to about 20 cm (8 in) tall.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Native to south-eastern Brazil according to Kew's checklist (via GBIF), NC State and Missouri Botanical Garden; Kew lists the Marianas, Marquesas and Society Islands as introduced.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Peperomia argyraea",
+        "id": "peperomia-argyraea",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Peperomia obtusifolia",
+        "id": "peperomia-obtusifolia",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ficus pumila",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright indirect light, such as sun filtered through a thin curtain or a north or east window, with no direct afternoon sun. It tolerates low light for months. NC State's light attribute (partial shade, 2-6 hours of direct sun) goes further than that (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Missouri Botanical Garden recommends keeping it at or above 16 C (60 F) in winter. The RHS rating H1B implies about 10 C, and NC State's drafty-site warning applies (see conflicts).",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "rhs",
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "The RHS rates it H1B (heated greenhouse, 10-15 C). NC State lists USDA zones 11-12 and Missouri Botanical Garden zones 11-12.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity suits it; Missouri Botanical Garden suggests misting and the RHS suggests daily misting in spring and summer. NC State says low to medium humidity is enough (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ]
+    },
+    "soil": {
+      "text": "A porous, free-draining mix to guard against rot (NC State); the RHS says houseplant compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general houseplant advice: use a pot with drainage holes and empty the saucer.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water moderately and let the top of the mix dry between drinks; it does not tolerate wet or very dry soil. Reduce watering from autumn through winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "Missouri Botanical Garden says to let the top almost dry. UMD's general method is a finger pushed about 5 cm (2 in) in, or lifting the pot.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Cut back watering from autumn through winter (Missouri Botanical Garden); the RHS says water sparingly in winter with tepid, soft water.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State names root rot; UMD adds wilting lower leaves with wet mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves, then yellowing, scorching and leaf drop. NC State warns against very dry soil.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-drought",
+          "ncsu"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Feed monthly from spring to autumn (Missouri Botanical Garden) with a balanced liquid feed (RHS), and stop in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen circling roots and water well. No species source gives timing.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Root leaf cuttings in spring or summer.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State and Missouri Botanical Garden list stem cuttings; NC State uses stem tips in spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed at 19-24 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Stop feeding and cut back on water from autumn through winter, and avoid cold and wet.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list spider mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list whiteflies.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden link rot to overly wet mix.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list leaf spots.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Grey mould",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may get grey moulds.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": {
+      "text": "Let the surface dry before watering, avoid wet and cold in winter, and use a porous mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Emerald Ripple Peperomia",
+        "Green Ripple Peperomia",
+        "Little Fantasy Peperomia",
+        "Metallic Peperomia",
+        "Silver Heart"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-emerald-ripple-peperomia",
+        "aspca-green-ripple-peperomia",
+        "aspca-little-fantasy-peperomia",
+        "aspca-metallic-peperomia",
+        "aspca-silver-heart"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists every entry for this plant as non-toxic to dogs and cats, and the Emerald Ripple entry as non-toxic to horses, so it names no toxic principle.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-emerald-ripple-peperomia",
+        "aspca-green-ripple-peperomia",
+        "aspca-little-fantasy-peperomia",
+        "aspca-metallic-peperomia",
+        "aspca-silver-heart"
+      ]
+    },
+    "clinical_signs": {
+      "text": "None: the ASPCA classes the plant as non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-emerald-ripple-peperomia",
+        "aspca-silver-heart"
+      ]
+    },
+    "people": {
+      "text": "No source used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.light",
+      "description": "Missouri Botanical Garden and the RHS advise bright indirect light. NC State's light attribute lists partial shade with 2-6 hours of direct sun, while its text says medium light through a thin curtain.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The record advises bright indirect light."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "Missouri Botanical Garden recommends at least 16 C (60 F) in winter; the RHS band H1B means 10-15 C.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record uses 16 C, the highest figure, as the minimum."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "Missouri Botanical Garden and the RHS advise high humidity and misting; NC State says low to medium humidity.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "Not reconciled; ordinary room humidity is probably tolerated."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Peperomia caperata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/peperomia-caperata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Peperomia caperata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285110&isprofile=1&basic=Peperomia%20caperata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Peperomia caperata, emerald ripple pepper (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/12494/peperomia-caperata/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Peperomia caperata: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/4186167/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Peperomia caperata Yunck. (wfo-0000478012): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Peperomia%20caperata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Peperomia caperata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/4186167",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-emerald-ripple-peperomia",
+      "publisher": "ASPCA",
+      "title": "Emerald Ripple Peperomia (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-ripple-peperomia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-green-ripple-peperomia",
+      "publisher": "ASPCA",
+      "title": "Green Ripple Peperomia (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/green-ripple-peperomia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-little-fantasy-peperomia",
+      "publisher": "ASPCA",
+      "title": "Little Fantasy Peperomia (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/little-fantasy-peperomia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-metallic-peperomia",
+      "publisher": "ASPCA",
+      "title": "Metallic Peperomia (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/metallic-peperomia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-silver-heart",
+      "publisher": "ASPCA",
+      "title": "Silver Heart (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/silver-heart",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and all five ASPCA entries (species and cultivar names) say non-toxic to dogs and cats, horses from one entry. Propagation, watering approach, mealybug and rot problems and the native range are confirmed by two or three publishers. Light, minimum temperature and humidity differ between sources. There is no Penn State or UF page. Pruning and human toxicity have no source."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

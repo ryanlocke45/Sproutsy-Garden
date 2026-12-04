@@ -1,0 +1,872 @@
+{
+  "schema_version": "1.0",
+  "id": "dracaena-reflexa-var-angustifolia",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Dracaena reflexa var. angustifolia",
+    "authorship": "Baker",
+    "family": "Asparagaceae",
+    "rank": "variety",
+    "wfo_id": "wfo-0000765907",
+    "gbif_key": 10818704,
+    "name_check": "unmatched",
+    "synonyms": [
+      {
+        "name": "Dracaena marginata",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "wfo-marginata",
+          "gbif",
+          "aspca-madagascar-dragon-tree"
+        ]
+      },
+      {
+        "name": "Cordyline marginata",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Pleomele marginata",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "wfo-marginata",
+      "gbif",
+      "gbif-var"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Madagascar dragon tree",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "uf-dragon-tree",
+        "aspca-madagascar-dragon-tree"
+      ]
+    },
+    {
+      "name": "Dragon tree",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-dragon-tree"
+      ]
+    },
+    {
+      "name": "Red-edge dracaena",
+      "sources": [
+        "uf-dragon-tree"
+      ]
+    },
+    {
+      "name": "Red-marginated dracaena",
+      "sources": [
+        "ncsu",
+        "aspca-red-marginated-dracaena"
+      ]
+    },
+    {
+      "name": "Straight-marginated dracaena",
+      "sources": [
+        "ncsu",
+        "aspca-straight-margined-dracaena"
+      ]
+    },
+    {
+      "name": "Malaysian dracaena",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Spanish dagger",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Red-stemmed dracaena",
+      "sources": [
+        "mbg"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bicolor'",
+      "description": {
+        "text": "Grey-green leaves edged in pink or red.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    },
+    {
+      "name": "'Colorama'",
+      "description": {
+        "text": "Pink-tinted leaves striped in white and green; about 1.5-1.8 m (5-6 ft) tall.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    },
+    {
+      "name": "'Magenta'",
+      "description": {
+        "text": "Green leaves with magenta-red edges, giving a palm-like look.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    },
+    {
+      "name": "'Tarzan'",
+      "description": {
+        "text": "Tough, thick, wide, spiky green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tricolor'",
+      "description": {
+        "text": "Green leaves with white and pink edges (NC State); Missouri Botanical Garden says a thin yellow stripe on each leaf.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-dragon-tree"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A slow-growing evergreen shrub or small tree with slender stems topped by tufts of very narrow, arching, sword-shaped leaves edged in red.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-dragon-tree"
+      ]
+    },
+    "growth_habit": {
+      "text": "Slender, grey to tan upright stems that carry leaf tufts at the top; stems can be trained into braids or spirals, and a pruned stem usually sprouts two or more branches.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, sword-shaped, arching leaves about 60 cm (2 ft) long and only about 1 cm (0.5 in) wide, deep green with a narrow reddish edge. Lower leaves drop with age, leaving diamond-shaped scars on the stem. Cultivars add pink, white or yellow stripes.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Tan to grey stems marked with distinct diamond-shaped leaf scars.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": {
+      "text": "Small fragrant white flowers in spring, followed by yellow-orange berries, but both are rare on houseplants.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Typically about 1.8 m (6 ft) indoors unless pruned shorter; outdoors in the tropics or its homeland it reaches about 6 m (20 ft). UF says up to about 4.5 m (15 ft).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-dragon-tree"
+      ]
+    },
+    "native_range": {
+      "text": "Madagascar and nearby Indian Ocean islands. Kew's checklist (via GBIF) lists the variety as native to Madagascar, Mauritius, Rodrigues, Réunion, the Comoros, Seychelles, Aldabra and the Chagos Archipelago.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Corn plant (Dracaena fragrans)",
+        "id": "dracaena-fragrans",
+        "how_to_tell_apart": {
+          "text": "Missouri Botanical Garden calls this dragon tree's leaves the narrowest of the dracaenas sold, about 1 cm wide, while it gives corn plant leaves as about 7 cm wide.",
+          "basis": "single-source",
+          "sources": [
+            "mbg",
+            "mbg-corn-plant"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light is ideal and direct sun should be avoided. It tolerates low light, but Missouri Botanical Garden says the foliage loses its best colour in heavy shade, and UF calls it one of the better indoor trees for low light. The RHS position is full sun (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-dragon-tree",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Cold-tender. NC State rates it for USDA zones 10a-12b and UF says only zones 10b-11 can grow it outdoors. Missouri Botanical Garden says it tolerates a wide range of indoor temperatures but not drafts. No source gives an ideal indoor range.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-dragon-tree"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can only go outside in summer, where temperatures stay above roughly 10-15 C (50-59 F). The 10 C minimum is the bottom of that band.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Missouri Botanical Garden suggests standing the pot on a bed of wet pebbles to raise humidity. No other source gives a humidity need.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained potting mix; NC State says well-draining, and Missouri Botanical Garden says loamy and peaty. The RHS advises peat-free, loam-based compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general houseplant advice: use a pot with drainage holes and empty the saucer. Missouri Botanical Garden notes that plants of different heights can share one container.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Sources differ on how wet to keep it. NC State and UF say to let the mix dry between waterings, though not severely, and Missouri Botanical Garden says to keep it evenly moist in the growing season. Check the mix rather than following a calendar.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "uf-dragon-tree",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 5 cm (2 in) into the mix, or lift the pot to judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less from autumn to late winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: lower and inner leaves wilt or yellow while the mix is wet. Missouri Botanical Garden says leaves may brown if the mix stays too moist.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-overwatered",
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves, then yellowing, scorching and leaf drop after a long dry spell. Missouri Botanical Garden also says leaves may brown if the mix gets too dry.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-drought",
+          "mbg"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "NC State says it has low fertiliser needs: a controlled-release feed in spring, summer and autumn is enough.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "pruning": {
+      "text": "Little pruning is needed (RHS), though it can be cut down to size, and cut stems usually branch into two or more shoots (NC State). A tall plant can be trimmed by removing the crown and rooting it (Missouri Botanical Garden).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen or trim circling roots and water well. No species source gives repotting timing.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Cut the crown off a tall plant and root it (Missouri Botanical Garden); the RHS names semi-ripe and hardwood cuttings in summer with bottom heat.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed, sown at about 18-21 C (64-70 F).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering from autumn to late winter; keep the mix evenly moist the rest of the year.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden, UF and NC State (longtailed mealybug) name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "uf-dragon-tree",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones; discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD describes fern scale (an armoured scale) as white flecks or snowy patches on the plant with yellow spotting and early leaf drop; soft scale instead shows sticky honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden, UF and the RHS list scale, and NC State links fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "uf-dragon-tree",
+            "rhs",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Scrape scale off with a fingernail or soft brush, then use horticultural oil or insecticidal soap labelled for indoor use; repeat treatments are usually needed.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden, NC State (mites) and the RHS (glasshouse red spider mite) list them.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS list thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: tan, reddish-brown or black round spots that can merge into large dead patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says it is susceptible to leaf spot diseases.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Pick off spotted leaves, water early in the day, keep leaves dry and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Discoloured leaves from fluoride",
+        "signs": {
+          "text": "NC State says fluoride in water discolours the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Fluoride in tap water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Water with distilled or fluoride-free water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Brown leaves from uneven moisture",
+        "signs": {
+          "text": "Leaves may brown if the mix is too wet or too dry.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep moisture steady, and judge it by checking the mix.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "umd-watering"
+          ]
+        }
+      },
+      {
+        "name": "Faded colour in heavy shade",
+        "signs": {
+          "text": "Foliage loses its best colour in too much shade.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it to brighter, indirect light.",
+          "basis": "estimated",
+          "sources": [
+            "umd-low-light"
+          ],
+          "reasoning": "UMD's general remedy for low light is moving plants nearer a light source or adding artificial light; applying it to colour loss is our inference."
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright, indirect light, water with fluoride-free water, let the mix dry a little as advised, use a free-draining pot and check new plants for pests.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "umd-watering"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Madagascar Dragon Tree",
+        "Red-Marginated Dracaena",
+        "Straight-Margined Dracaena",
+        "Dracaena (listed as Dracaena spp.)",
+        "Ribbon Plant (listed as Dracaena spp.)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-madagascar-dragon-tree",
+        "aspca-red-marginated-dracaena",
+        "aspca-straight-margined-dracaena",
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-malaysian-dracaena",
+        "aspca-lance-pleomele"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The Madagascar Dragon Tree entry and NC State name saponins; the ASPCA's Red-Marginated and Straight-Margined entries say the principle is unknown.",
+      "basis": "conflicting",
+      "sources": [
+        "aspca-madagascar-dragon-tree",
+        "aspca-red-marginated-dracaena",
+        "aspca-straight-margined-dracaena",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling, incoordination and weakness; in cats also dilated pupils, abdominal pain and a raised heart rate.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-madagascar-dragon-tree",
+        "aspca-red-marginated-dracaena",
+        "aspca-straight-margined-dracaena"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity for people as low, listing mouth and stomach irritation, nausea, vomiting and diarrhoea, with sap able to irritate skin. The RHS says it is harmful if eaten.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State: bright indirect light. Missouri Botanical Garden: bright indirect light away from direct sun. UF: good for low light. The RHS, for glasshouses: position full sun, with some protection from hot direct sun.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-dragon-tree",
+        "rhs"
+      ],
+      "resolution": "The record recommends bright, indirect light, notes it tolerates lower light, and says direct sun should be avoided."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "NC State and UF: let the mix dry between waterings, though not severely. Missouri Botanical Garden: keep the mix evenly moist in the growing season, cutting back from autumn to late winter.",
+      "sources": [
+        "ncsu",
+        "uf-dragon-tree",
+        "mbg"
+      ],
+      "resolution": "The record says to water thoroughly, let the top of the mix dry a little, never leave it soggy or fully dry, and check by feel."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "Five ASPCA entries cover this plant (three name D. marginata, two the genus). Madagascar Dragon Tree lists dogs, cats and horses; the other four list dogs and cats only. A 'Malaysian Dracaena' entry names the parent species D. reflexa (song of India) and lists all three animals as toxic. A 'Lance Pleomele' entry (given as 'Draceana spp.', a misspelt genus) says non-toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-madagascar-dragon-tree",
+        "aspca-red-marginated-dracaena",
+        "aspca-straight-margined-dracaena",
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-malaysian-dracaena",
+        "aspca-lance-pleomele"
+      ],
+      "resolution": "An animal counts as toxic if any entry that names this plant, its synonym D. marginata, or its genus says so, so horses are toxic. The Lance Pleomele entry is not used: a non-toxic result never overrides a toxic one and its misspelt genus ties it to no particular plant."
+    },
+    {
+      "field": "safety.toxic_principles",
+      "description": "The ASPCA's Madagascar Dragon Tree entry and NC State name saponins; two other ASPCA entries for the same plant give the principle as unknown.",
+      "sources": [
+        "aspca-madagascar-dragon-tree",
+        "aspca-red-marginated-dracaena",
+        "aspca-straight-margined-dracaena",
+        "ncsu"
+      ],
+      "resolution": "The record reports saponins and states that two ASPCA entries say unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dracaena reflexa var. angustifolia (North Carolina Extension Gardener Plant Toolbox; the page also lists the name Dracaena marginata)",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-reflexa-var-angustifolia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena marginata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282199&isprofile=1&basic=Dracaena%20marginata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-corn-plant",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena fragrans (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282260&isprofile=1&basic=Dracaena%20fragrans",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dracaena marginata (v), Madagascar dragon tree (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/31916/dracaena-marginata-v/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-dragon-tree",
+      "publisher": "University of Florida IFAS",
+      "title": "Dracaena Marginata (Gardening Solutions, UF/IFAS)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/dracaena-marginata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena reflexa var. angustifolia: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5304437/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dracaena reflexa var. angustifolia Baker (wfo-0000765907): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20reflexa%20var.%20angustifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-marginata",
+      "publisher": "World Flora Online",
+      "title": "Dracaena marginata: WFO name matching service, classification 2026-06 (candidates 'Dracaena marginata Lam.' placed under D. reflexa var. angustifolia)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20marginata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dracaena marginata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/10818704",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-var",
+      "publisher": "GBIF",
+      "title": "Dracaena reflexa var. angustifolia, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5304437",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-madagascar-dragon-tree",
+      "publisher": "ASPCA",
+      "title": "Madagascar Dragon Tree (Dracaena marginata) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-red-marginated-dracaena",
+      "publisher": "ASPCA",
+      "title": "Red-Marginated Dracaena (Dracaena marginata) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-marginated-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-straight-margined-dracaena",
+      "publisher": "ASPCA",
+      "title": "Straight-Margined Dracaena (Dracaena marginata) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/straight-margined-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dracaena",
+      "publisher": "ASPCA",
+      "title": "Dracaena (Dracaena spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon-plant",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Dracaena spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-malaysian-dracaena",
+      "publisher": "ASPCA",
+      "title": "Malaysian Dracaena (Dracaena reflexa) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/malaysian-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lance-pleomele",
+      "publisher": "ASPCA",
+      "title": "Lance Pleomele (given as Draceana spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lance-pleomele",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name rests on a provisional ruling: WFO treats Dracaena marginata Lam. as a synonym of D. reflexa var. angustifolia, while GBIF accepts D. marginata (key 10818704, which has no distribution rows) and also lists the variety separately (key 5304437, used for the native range). Nearly every source, including the ASPCA, uses D. marginata, and the ASPCA entries naming it are treated as species-level matches. Identification, size, soil and pests are confirmed by two to four publishers. Light and the watering approach carry recorded conflicts. There is no Penn State page. Humidity, propagation and the seasonal care rest on one source. One ASPCA entry (Lance Pleomele) contradicts the rest and is unresolved."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

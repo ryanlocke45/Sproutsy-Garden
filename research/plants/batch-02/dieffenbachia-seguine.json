@@ -1,0 +1,871 @@
+{
+  "schema_version": "1.0",
+  "id": "dieffenbachia-seguine",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Dieffenbachia seguine",
+    "authorship": "(Jacq.) Schott",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000943374",
+    "gbif_key": 2869345,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Dieffenbachia amoena",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "name": "Dieffenbachia maculata",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "name": "Dieffenbachia picta",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Dumb cane",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-dumbcane"
+      ]
+    },
+    {
+      "name": "Dieffenbachia",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-dieffenbachia"
+      ]
+    },
+    {
+      "name": "Giant dumb cane",
+      "sources": [
+        "aspca-giant-dumb-cane"
+      ]
+    },
+    {
+      "name": "Spotted dumb cane",
+      "sources": [
+        "aspca-spotted-dumb-cane"
+      ]
+    },
+    {
+      "name": "Charming dieffenbachia",
+      "sources": [
+        "aspca-charming-dieffenbachia"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Camille'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Exotica' (also 'Arvida')",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Tropic Snow'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Rudolph Roehrs'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A bold tropical foliage plant grown for large, patterned leaves on a thick, upright, cane-like stem. All parts are poisonous.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Upright and scarcely branched, usually 1-2.5 m (3-8 ft) tall in a pot over the years; some compact forms stay near 30 cm (12 in) while others pass 2 m (UF).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-dieffenbachia"
+      ]
+    },
+    "leaves": {
+      "text": "Large oblong leaves, up to about 30 cm (12 in) long, with white, cream or yellow blotches on green. Quick check from NC State: more than 8 lateral veins on each side, usually around 20-30.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Thick, cane-like aerial stem that bears leaves at the top and becomes bare as lower leaves age. It can be cut and re-rooted.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "No source used here describes the flower in detail; it is an arum-type spathe and spadix and rare indoors.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "mature_size_indoors": {
+      "text": "About 1-2.5 m (3-8 ft) tall for NC State, and UF notes compact forms of around 30 cm (12 in) and others of 2-2.5 m (6-8 ft).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-dieffenbachia"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives a wide tropical American range across the Caribbean islands and northern South America, including Brazil, Colombia, Peru, Cuba and Jamaica. Missouri Botanical Garden's summary says the Caribbean and northern South America, while its description says Brazil (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Aglaonema",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State: Aglaonema has only about 5-8 lateral veins per side, whereas Dieffenbachia has more than 8, typically 20-30.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Spathiphyllum and Anthurium",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists both as often confused; for Spathiphyllum it points to the cane-like aerial stem of Dieffenbachia as the contrast.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright indirect or filtered light is the common advice (Missouri Botanical Garden, RHS, UF), and direct sun should be avoided. NC State's own light attribute lists partial shade with 2-6 hours of direct sun, and the RHS position line says full sun or partial shade (see conflicts). Low light slows growth.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-dieffenbachia"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Moderate to warm rooms suit it. UF gives 16-24 C (60-75 F) and says leaves drop if it is kept colder than about 13 C (55 F); the RHS hardiness band H1A implies it wants more than 15 C (see conflicts). Protect from cold drafts.",
+        "basis": "conflicting",
+        "sources": [
+          "uf-dieffenbachia",
+          "rhs",
+          "ncsu"
+        ]
+      },
+      "ideal_c": [
+        16,
+        24
+      ],
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "The RHS rates it H1A (heated greenhouse only; above 15 C). NC State lists USDA zones 10-11 and Missouri Botanical Garden zones 10-12.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It prefers high humidity but tolerates somewhat drier air; Missouri Botanical Garden suggests a pebble tray, and the RHS recommends daily misting.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "A loose, fertile, humus-rich, well-drained mix (NC State); the RHS says peat-free loam-based compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general houseplant advice: use a pot with drainage holes and empty the saucer.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water thoroughly in the growing season and let the top part of the mix dry before the next drink; ease off from autumn to late winter. Uneven watering causes brown leaf tips and too little water causes drooping.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-dieffenbachia"
+        ]
+      },
+      "check_before_watering": {
+        "text": "NC State says to let the top 2.5 cm (1 in) dry. UMD's general method is a finger pushed about 5 cm (2 in) in, or lifting the pot.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Reduce watering from autumn to late winter (Missouri Botanical Garden); the RHS says water sparingly in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: lower and inner leaves yellow or wilt while the mix stays wet. NC State names root rot among its diseases.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-overwatered",
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "Drooping leaves and, with uneven watering, brown tips (UF).",
+        "basis": "single-source",
+        "sources": [
+          "uf-dieffenbachia"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says feed monthly in the growing season. UF warns that too much fertiliser curls and browns leaves, and suggests flushing salts out.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "uf-dieffenbachia"
+      ]
+    },
+    "pruning": {
+      "text": "Wear gloves because the sap irritates (NC State). Stem tips or sections can be cut for propagation (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen or trim circling roots and water well. No species source gives timing.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Root stem-tip cuttings or stem sections; the RHS gives 25 C for rooting.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "air layering",
+        "how": {
+          "text": "The RHS lists air layering as another option.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce water from autumn to late winter and keep it away from cold drafts.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on dieffenbachia.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and UF list spider mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf-dieffenbachia"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for dieffenbachia.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden and UF list mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "uf-dieffenbachia"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD: soft scale shows sticky honeydew; armoured scale shows white flecks and yellow spotting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Scrape scale off with a fingernail or soft brush, then use horticultural oil or insecticidal soap labelled for indoor use.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "UMD: small dark flies around the pot and larvae in wet potting mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists fungus gnats; wet mix is the usual cause.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-gnats"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry between drinks and use sticky traps for the adults.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      },
+      {
+        "name": "Aphids and whiteflies",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists aphids and whiteflies.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list rots.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Fungal leaf spot",
+        "signs": {
+          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list leaf spot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf drop from cold",
+        "signs": {
+          "text": "UF: leaves drop if the plant is kept colder than about 13 C (55 F).",
+          "basis": "single-source",
+          "sources": [
+            "uf-dieffenbachia"
+          ]
+        },
+        "action": {
+          "text": "Keep it warm and away from cold drafts.",
+          "basis": "confirmed",
+          "sources": [
+            "uf-dieffenbachia",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "UF links brown tips to uneven watering and curled brown leaves to too much fertiliser.",
+          "basis": "single-source",
+          "sources": [
+            "uf-dieffenbachia"
+          ]
+        },
+        "action": {
+          "text": "Water evenly and flush the pot with plain water if fertiliser salts have built up.",
+          "basis": "single-source",
+          "sources": [
+            "uf-dieffenbachia"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Water only when the top of the mix has dried, keep it warm and out of drafts, and wear gloves when handling.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-dieffenbachia",
+        "umd-watering"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Dieffenbachia",
+        "Dumbcane",
+        "Charming Dieffenbachia",
+        "Exotica",
+        "Giant Dumb Cane",
+        "Spotted Dumb Cane",
+        "Tropic Snow",
+        "Gold Dieffenbachia",
+        "Variable Dieffenbachia"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-dieffenbachia",
+        "aspca-dumbcane",
+        "aspca-charming-dieffenbachia",
+        "aspca-exotica",
+        "aspca-giant-dumb-cane",
+        "aspca-spotted-dumb-cane",
+        "aspca-tropic-snow",
+        "aspca-gold-dieffenbachia",
+        "aspca-variable-dieffenbachia"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names insoluble calcium oxalates and a proteolytic enzyme.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-dieffenbachia",
+        "aspca-dumbcane",
+        "aspca-charming-dieffenbachia",
+        "aspca-exotica"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Oral irritation and burning, swelling of the mouth, drooling, vomiting and difficulty swallowing (ASPCA). The Charming Dieffenbachia entry says vomiting does not occur in horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-dieffenbachia",
+        "aspca-charming-dieffenbachia"
+      ]
+    },
+    "people": {
+      "text": "Sap is a strong irritant: burning and swelling of lips, tongue and throat, trouble speaking and swallowing, nausea, vomiting, diarrhoea, skin irritation, and eye damage if sap gets in the eyes (NC State). Missouri Botanical Garden and the RHS agree that it is toxic and irritating. NC State also says it may be fatal to pets and livestock, which the ASPCA does not say.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) lists a range across the Caribbean and northern South America. Missouri Botanical Garden's summary says the Caribbean and northern South America but its description says native to Brazil. NC State says Caribbean to tropical South America.",
+      "sources": [
+        "kew-wcvp",
+        "mbg",
+        "ncsu"
+      ],
+      "resolution": "The record follows Kew's checklist and reports Missouri Botanical Garden's narrower Brazil line as a disagreement."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Missouri Botanical Garden, UF and the RHS growing notes ask for bright filtered light away from direct sun. NC State's light attribute allows 2-6 hours of direct sun and the RHS position line says full sun or partial shade.",
+      "sources": [
+        "mbg",
+        "uf-dieffenbachia",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The record advises bright indirect light and mentions the direct-sun entries as a disagreement."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "UF says leaves drop below about 13 C (55 F). The RHS band H1A means above 15 C.",
+      "sources": [
+        "uf-dieffenbachia",
+        "rhs"
+      ],
+      "resolution": "The record uses 15 C, the highest figure, as the minimum."
+    },
+    {
+      "field": "safety.aspca.horses",
+      "description": "Only the Charming Dieffenbachia entry lists horses (toxic); the Dieffenbachia, Dumbcane, Exotica, Giant Dumb Cane, Spotted Dumb Cane, Tropic Snow, Gold and Variable entries cover dogs and cats only. The ASPCA has no entry under the name Dieffenbachia seguine itself, only synonym and common-name entries.",
+      "sources": [
+        "aspca-charming-dieffenbachia",
+        "aspca-dieffenbachia"
+      ],
+      "resolution": "Horses are recorded as toxic because the one entry that covers them says so, and no ASPCA entry says otherwise."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dieffenbachia seguine (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dieffenbachia seguine (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276553&isprofile=1&basic=Dieffenbachia%20seguine",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dieffenbachia seguine (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/31781/dieffenbachia-seguine/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-dieffenbachia",
+      "publisher": "University of Florida IFAS",
+      "title": "Dieffenbachia (UF/IFAS Gardening Solutions, genus-level page)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/dieffenbachia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dieffenbachia seguine: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2869345/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dieffenbachia seguine (Jacq.) Schott (wfo-0000943374): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dieffenbachia%20seguine",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dieffenbachia seguine, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2869345",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dieffenbachia",
+      "publisher": "ASPCA",
+      "title": "Dieffenbachia (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dieffenbachia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dumbcane",
+      "publisher": "ASPCA",
+      "title": "Dumbcane (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dumbcane",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-charming-dieffenbachia",
+      "publisher": "ASPCA",
+      "title": "Charming Dieffenbachia (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/charming-dieffenbachia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-exotica",
+      "publisher": "ASPCA",
+      "title": "Exotica (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/exotica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-giant-dumb-cane",
+      "publisher": "ASPCA",
+      "title": "Giant Dumb Cane (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-dumb-cane",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spotted-dumb-cane",
+      "publisher": "ASPCA",
+      "title": "Spotted Dumb Cane (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spotted-dumb-cane",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-tropic-snow",
+      "publisher": "ASPCA",
+      "title": "Tropic Snow (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tropic-snow",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-gold-dieffenbachia",
+      "publisher": "ASPCA",
+      "title": "Gold Dieffenbachia (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gold-dieffenbachia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-variable-dieffenbachia",
+      "publisher": "ASPCA",
+      "title": "Variable Dieffenbachia (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variable-dieffenbachia",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and every ASPCA entry for the genus and its synonyms agrees on toxicity to dogs and cats. Watering, humidity, soil, propagation and the main pests are confirmed by two or more publishers. Native range, light and minimum temperature differ between sources; the RHS lists the species name status as unresolved, and the ASPCA has no entry under the accepted name. The UF page is genus level. Flowers have no source."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

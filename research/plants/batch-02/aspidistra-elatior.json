@@ -1,0 +1,755 @@
+{
+  "schema_version": "1.0",
+  "id": "aspidistra-elatior",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Aspidistra elatior",
+    "authorship": "Blume",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000637192",
+    "gbif_key": 2769937,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aspidistra insularis",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Cast iron plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-cast-iron-plant"
+      ]
+    },
+    {
+      "name": "Bar room plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-cast-iron-plant"
+      ]
+    },
+    {
+      "name": "Barroom plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Iron plant",
+      "sources": [
+        "ncsu",
+        "aspca-cast-iron-plant"
+      ]
+    },
+    {
+      "name": "Variegated cast iron plant",
+      "sources": [
+        "ncsu",
+        "aspca-cast-iron-plant"
+      ]
+    },
+    {
+      "name": "Common aspidistra",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Haran",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Asahi'",
+      "description": {
+        "text": "Pale green leaves that look frosted with white, especially toward the tips.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'China Star'",
+      "description": {
+        "text": "Heavily speckled leaves. NC State's size figure for them (about 8-10 ft long) looks like an error and is not repeated.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Ginga Giant'",
+      "description": {
+        "text": "Broad dark green leaves with yellow flecks.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Goldfeather'",
+      "description": {
+        "text": "Yellow-gold stripes running the length of the leaf.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Goldspike'",
+      "description": {
+        "text": "One yellow stripe up the middle of each leaf.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Hoshi-zora'",
+      "description": {
+        "text": "Green leaves dotted in yellow or white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Lennon's Song'",
+      "description": {
+        "text": "Tall, wide leaves variegated in yellow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Mangetsu'",
+      "description": {
+        "text": "Green and white striped leaves with white speckles.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Milky Way'",
+      "description": {
+        "text": "Small white spots on the leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Okame' (also sold as 'Variegata')",
+      "description": {
+        "text": "Uneven white streaks along the leaf.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Sekko-kan'",
+      "description": {
+        "text": "White-striped leaves whose tips turn fully white as they mature.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Green leaves with white stripes.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    {
+      "name": "'Well Spotted'",
+      "description": {
+        "text": "Leaves with many spots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tough, stemless evergreen perennial grown for its large, glossy, dark green leaves. It earned its name from surviving heavy neglect.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Grows in upright, slowly spreading clumps from a fleshy rhizome.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, leathery, lance-shaped leaves rise straight from the soil on long stalks, up to about 50-60 cm (20-24 in) long and 10 cm (4 in) wide, dark green and sometimes variegated.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "There is no true stem: what looks like one is the leaf stalks, which grow from a thick rhizome.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers indoors. The small cup-shaped flowers, purplish to cream, open at soil level in spring or early summer.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Usually about 60-90 cm (2-3 ft) tall.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Native to Japan according to Kew's checklist (via GBIF), NC State and the RHS. Missouri Botanical Garden's summary says China and Japan (see conflicts). Kew's checklist lists China as an introduction.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Hosta, canna and caladium",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists Caladium bicolor, Canna and Hosta as often confused with cast iron plant, and calls it an evergreen stand-in for hosta. It gives no side-by-side differences, though its quick-ID hints are erect leathery leaves with parallel veins on long stalks, spreading by rhizomes.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Shade to bright indirect light, never direct sun. NC State says partial to full shade, Missouri Botanical Garden says bright indirect light and full shade are fine, and the RHS says full or partial shade. It copes with low light, but sun bleaches the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "It tolerates a wide range of room temperatures. Missouri Botanical Garden says to keep it at 10 C (50 F) or above in winter, while the RHS rating allows light frost (see conflicts). No source gives an ideal range.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS gives it hardiness code H3, which on its legend means tolerance of roughly -5 to 1 C (23-34 F), enough for mild, sheltered UK gardens. NC State rates it for USDA zones 7-11 and Missouri Botanical Garden for zones 8-10.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It does not need humid air (Missouri Botanical Garden).",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained mix. NC State says rich but well-drained and tolerant of poor or dry soils, Missouri Botanical Garden says a peaty mix, and the RHS says moist but well-drained or simply well-drained.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general houseplant advice: use a pot with drainage holes and empty the saucer. NC State notes it grows well in containers.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water regularly in the growing season, but it tolerates drought and less-than-regular watering, so err on the dry side and water sparingly in winter. Judge by the mix, not the calendar.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 5 cm (2 in) into the mix, or lift the pot to judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter, when the plant rests.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: lower and inner leaves wilt or yellow while the mix is wet. Missouri Botanical Garden warns that overwatering can rot the roots.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-overwatered",
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves, then yellowing, scorching and leaf drop after a long dry spell.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general houseplant advice is a diluted feed monthly in summer and none in winter. No species source gives feeding advice.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No pruning is needed (RHS). Missouri Botanical Garden says the leaves benefit from an occasional wash.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen or trim circling roots and water well. No species source gives repotting timing.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the clump (RHS).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "It rests in winter, so water less then.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD describes fern scale (an armoured scale named for Aspidistra) as white flecks or snowy patches with yellow spotting and early leaf drop. Soft scale instead shows sticky honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden and the RHS list scale, and UMD names cast-iron plant as a host of fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Scrape scale off with a fingernail or soft brush, then use horticultural oil or insecticidal soap labelled for indoor use; repeat treatments are usually needed.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on cast iron plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists mites and the RHS lists glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for cast iron plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to mealybugs. NC State and Missouri Botanical Garden call it largely free of serious pests.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones; discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Thrips and vine weevil",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS lists thrips and vine weevil.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots whose outer layer slips off.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says overwatering may cause root rot; it and the RHS otherwise call the plant largely free of disease.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot. Discard badly rotted plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Bleached leaves in sun",
+        "signs": {
+          "text": "Direct sun bleaches the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun into shade or bright indirect light.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep it out of direct sun, water sparingly and only after the mix has dried, use a free-draining pot, and check new plants for scale.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "umd-watering",
+        "umd-scale"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Cast Iron Plant"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-cast-iron-plant"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists cast iron plant as non-toxic to dogs, cats and horses, so it names no toxic principle.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-cast-iron-plant"
+      ]
+    },
+    "clinical_signs": {
+      "text": "None: the ASPCA lists no signs because it classes the plant as non-toxic to dogs, cats and horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-cast-iron-plant"
+      ]
+    },
+    "people": {
+      "text": "No source used here says whether this plant is harmful to people; the RHS page does not flag it as potentially harmful, but that is not a safety statement.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF), NC State and the RHS give Japan as the native range (Kew lists China as introduced). Missouri Botanical Garden's summary line and description both say China and Japan.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The record follows Kew's checklist (Japan) and reports Missouri Botanical Garden's China as a disagreement."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "Missouri Botanical Garden: keep at 10 C (50 F) or above in winter. The RHS rates it H3, tolerant of roughly -5 to 1 C. NC State's USDA zone 7 rating also implies frost tolerance outdoors.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The record uses 10 C as the minimum, the highest figure, as the safe indoor value, and notes the RHS frost tolerance applies to plants outdoors."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Aspidistra elatior (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/aspidistra-elatior/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Aspidistra elatior (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282290&isprofile=1&basic=Aspidistra%20elatior",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Aspidistra elatior, bar room plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/1715/aspidistra-elatior/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Aspidistra elatior: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2769937/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Aspidistra elatior Blume (wfo-0000637192): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aspidistra%20elatior",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Aspidistra elatior, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2769937",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-cast-iron-plant",
+      "publisher": "ASPCA",
+      "title": "Cast Iron Plant (Aspidistra elatior) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the ASPCA names the species (non-toxic to dogs, cats and horses). Light, watering, soil, size and scale and mite pests are confirmed by two or three publishers. The minimum temperature differs widely between Missouri Botanical Garden and the RHS, and the native range differs on China. There is no UF or Penn State care page, so humidity, feeding, repotting and propagation rest on one source or on UMD's general pages. Human toxicity has no source. NC State's size for the 'China Star' cultivar looks wrong and was not used."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

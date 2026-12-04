@@ -1,0 +1,747 @@
+{
+  "schema_version": "1.0",
+  "id": "pilea-peperomioides",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Pilea peperomioides",
+    "authorship": "Diels",
+    "family": "Urticaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001143599",
+    "gbif_key": 5669632,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Chinese money plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "psu-pilea"
+      ]
+    },
+    {
+      "name": "Missionary plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Coin plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Pancake plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "UFO plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Friendship plant",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A compact, clumping foliage plant with round, coin-like leaves held on slender stalks. It is easy to spot by the leaf stalk joining the middle of the blade.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "psu-pilea"
+      ]
+    },
+    "growth_habit": {
+      "text": "Forms a tidy clump that sends up offsets around the base. The stem turns woody low down with age (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "psu-pilea"
+      ]
+    },
+    "leaves": {
+      "text": "Round, fleshy, peltate leaves (stalk attached near the centre of the blade) up to about 10 cm (4 in) across, bright green and slightly domed.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Upright stem with a woody base on older plants; offsets rise from the roots and base.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "psu-pilea"
+      ]
+    },
+    "flowers": {
+      "text": "Flowers are small and rarely seen on houseplants.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 20-30 cm (8-12 in) tall indoors; the RHS gives up to 30 cm with leaves to 10 cm.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu-pilea",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Native to southern China: Kew's checklist (via GBIF) gives south-central China, and NC State and Penn State place it in Yunnan; the RHS says south-west China.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "psu-pilea",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Peperomia polybotrya",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with Peperomia polybotrya but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright indirect light, away from direct sun. NC State, Penn State and the RHS agree; the RHS says partial shade. Too little light makes it leggy.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "psu-pilea"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Comfortable indoor warmth. Penn State suggests 18-24 C (65-75 F) by day and not below 13 C (55 F) at night. The RHS rating H1C implies 5 C as a floor, which is much lower (see conflicts). NC State advises avoiding cold drafts and heat.",
+        "basis": "conflicting",
+        "sources": [
+          "psu-pilea",
+          "rhs",
+          "ncsu"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 13,
+      "hardiness": {
+        "text": "The RHS rates it H1C (heated greenhouse, 5-10 C). NC State lists USDA zones 9-11.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Moderate to high humidity, but it copes with ordinary home air (NC State). The RHS says it needs high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "A moist but well-drained mix (NC State); the RHS adds well-drained.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Penn State suggests a pot about 5 cm (2 in) wider than the root ball in a free-draining mix.",
+      "basis": "single-source",
+      "sources": [
+        "psu-pilea"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix lightly moist but never soggy: Penn State says to give it 'just right', neither too much nor too little, and NC State says to avoid overwatering to prevent root rot. Avoid wetting the foliage.",
+        "basis": "confirmed",
+        "sources": [
+          "psu-pilea",
+          "ncsu"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 5 cm (2 in) into the mix, or lift the pot to judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No source used here gives species-specific seasonal watering changes.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "NC State names root rot from overwatering. UMD's general signs: lower and inner leaves wilt or yellow while the mix is wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves, then yellowing, scorching and leaf drop after a long dry spell.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general houseplant advice is a diluted feed monthly in summer and none in winter. No species source gives feeding advice.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "Penn State suggests a pot about 5 cm (2 in) larger than the roots; UMD's general steps are to loosen circling roots and water well.",
+      "basis": "confirmed",
+      "sources": [
+        "psu-pilea",
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Separate offsets (pups) from the base once they are rooted; NC State says spring or early summer is best, and the RHS mentions detached rosettes.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State and Penn State both list stem cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        }
+      },
+      {
+        "method": "leaf-petiole cuttings",
+        "how": {
+          "text": "Penn State lists leaf cuttings as an option.",
+          "basis": "single-source",
+          "sources": [
+            "psu-pilea"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS lists division.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used here gives seasonal care beyond avoiding cold drafts.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists spider mites and Penn State lists mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Penn State list mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD: soft scale shows sticky honeydew; armoured scale shows white flecks and yellow spotting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Penn State and the RHS list scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Scrape scale off with a fingernail or soft brush, then use horticultural oil or insecticidal soap labelled for indoor use.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "UMD: small dark flies around the pot and larvae in wet potting mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Penn State list fungus gnats.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry between drinks and use sticky traps for the adults.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Penn State lists aphids.",
+          "basis": "single-source",
+          "sources": [
+            "psu-pilea"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links root rot to overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links leaf spots to wet foliage; Penn State names bacterial leaf spot with very high humidity.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        },
+        "action": {
+          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Powdery mildew",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to powdery mildew.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Legginess",
+        "signs": {
+          "text": "Long stems with sparse leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        },
+        "action": {
+          "text": "Move it to brighter indirect light.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "psu-pilea"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Water without wetting the leaves, give bright indirect light, keep it out of cold drafts, and use a free-draining mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "psu-pilea",
+        "umd-watering"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Aluminum Plant",
+        "Artillery Plant",
+        "Clearweed",
+        "Friendship Plant"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-aluminum-plant",
+        "aspca-artillery-plant",
+        "aspca-clearweed",
+        "aspca-friendship-plant"
+      ]
+    },
+    "toxic_principles": {
+      "text": "No ASPCA entry names Pilea peperomioides, so no toxic principle is stated.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No ASPCA entry names Pilea peperomioides, so no clinical signs are stated.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used here gives human toxicity for this plant. NC State's remark that it is safe for pets and children is the site's own and is not backed by an ASPCA entry.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Pilea peperomioides or its common names (missionary plant, coin plant, pancake plant, UFO plant). It lists other Pilea species as non-toxic: Aluminum Plant (P. cadierei), Artillery Plant (P. microphylla), Clearweed (P. pumila) and Friendship Plant (P. involucrata). NC State says this plant is safe for pets and children.",
+      "sources": [
+        "aspca-aluminum-plant",
+        "aspca-artillery-plant",
+        "aspca-clearweed",
+        "aspca-friendship-plant",
+        "ncsu"
+      ],
+      "resolution": "Not an ASPCA clearance: animals are recorded as not stated, because related-species entries cannot make this plant non-toxic. NC State's statement is a single, unverified claim."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "Penn State advises at least 13 C (55 F) at night. The RHS band H1C means 5-10 C.",
+      "sources": [
+        "psu-pilea",
+        "rhs"
+      ],
+      "resolution": "The record uses 13 C, the higher figure, as the minimum."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Pilea peperomioides (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/pilea-peperomioides/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Pilea peperomioides, missionary plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/13015/pilea-peperomioides/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "psu-pilea",
+      "publisher": "Penn State Extension",
+      "title": "Pilea as a houseplant (Penn State Extension; genus-level page with a P. peperomioides section)",
+      "url": "https://extension.psu.edu/pilea-as-a-houseplant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Pilea peperomioides: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5669632/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Pilea peperomioides Diels (wfo-0001143599): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pilea%20peperomioides",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Pilea peperomioides, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5669632",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-aluminum-plant",
+      "publisher": "ASPCA",
+      "title": "Aluminum Plant (Pilea cadierei) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aluminum-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-artillery-plant",
+      "publisher": "ASPCA",
+      "title": "Artillery Plant (Pilea microphylla) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/artillery-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-clearweed",
+      "publisher": "ASPCA",
+      "title": "Clearweed (Pilea pumila) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clearweed",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-friendship-plant",
+      "publisher": "ASPCA",
+      "title": "Friendship Plant (Pilea involucrata) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/friendship-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. Light, humidity, soil, propagation and the main pests are confirmed by NC State, Penn State and the RHS. Pet safety is unknown: the ASPCA has no entry for the species, only non-toxic entries for other Pilea species, so nothing is claimed. Missouri Botanical Garden has no page for this plant, so some claims rest on one publisher. The Penn State page covers the genus with a species section. Watering is stated only as a principle, with no source giving a species-specific method."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

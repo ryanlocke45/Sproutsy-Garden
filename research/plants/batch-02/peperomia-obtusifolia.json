@@ -1,0 +1,804 @@
+{
+  "schema_version": "1.0",
+  "id": "peperomia-obtusifolia",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Peperomia obtusifolia",
+    "authorship": "(L.) A.Dietr.",
+    "family": "Piperaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000477916",
+    "gbif_key": 3086423,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Piper obtusifolium",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Rhynchophorum obtusifolium",
+        "sources": [
+          "ncsu",
+          "aspca-rhynchophorum"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Baby rubber plant",
+      "sources": [
+        "rhs",
+        "aspca-baby-rubber-plant"
+      ]
+    },
+    {
+      "name": "American rubber plant",
+      "sources": [
+        "ncsu",
+        "aspca-american-rubber-plant"
+      ]
+    },
+    {
+      "name": "Blunt-leaf peperomia",
+      "sources": [
+        "aspca-blunt-leaf-peperomia"
+      ]
+    },
+    {
+      "name": "Pepper face",
+      "sources": [
+        "aspca-pepper-face"
+      ]
+    },
+    {
+      "name": "Florida peperomia",
+      "sources": [
+        "uf-florida-peperomia"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Alba'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Gold Tip'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Minima'",
+      "description": {
+        "text": "A dwarf form.",
+        "basis": "confirmed",
+        "sources": [
+          "uf-florida-peperomia",
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Obtipan Green'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Variegated foliage.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf-florida-peperomia"
+        ]
+      }
+    },
+    {
+      "name": "'Marble'",
+      "description": {
+        "text": "Listed by UF as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "uf-florida-peperomia"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A small, bushy, semi-succulent houseplant with thick, glossy, rubbery leaves. It is easy to grow and tolerates some neglect.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Compact, slightly sprawling mound, roughly 30-60 cm (12-24 in) tall.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, thick, cupped leaves shaped like an inverted egg, about 5-15 cm (2-6 in) long, with pinkish leaf stalks (NC State); Missouri Botanical Garden gives leaves up to 6 in.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Fleshy stems with pink-tinged leaf stalks (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Cream flowers on slim, tail-like spikes (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Up to about 60 cm (2 ft) in NC State's account; Missouri Botanical Garden gives about 30 cm (12 in) and the RHS 25 cm.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) gives a range from Mexico and Central America across the Caribbean, including Florida, to northern South America. NC State gives Florida to tropical America and the RHS gives Mexico, South America and the West Indies; Missouri Botanical Garden's summary matches but its description says southern Florida and the Caribbean (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Peperomia caperata",
+        "id": "peperomia-caperata",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with P. obtusifolia but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Peperomia argyraea",
+        "id": "peperomia-argyraea",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ficus elastica",
+        "id": "ficus-elastica",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright indirect or filtered light; direct afternoon sun burns the leaves (Missouri Botanical Garden, NC State, UF). It tolerates low light for months. NC State's light attribute (dappled or partial shade) and the RHS position (partial shade) allow some direct sun (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-florida-peperomia"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "No source here gives an ideal range. The RHS rating H1B implies a floor of about 10 C (50 F), and NC State warns against drafts.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H1B (heated greenhouse, 10-15 C). NC State lists USDA zones 10-12.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Medium to low humidity suits it (NC State), though Missouri Botanical Garden says it likes high humidity in summer (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "soil": {
+      "text": "A free-draining mix; it dislikes wet soil (NC State) and needs drainage (UF).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-florida-peperomia"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general houseplant advice: use a pot with drainage holes and empty the saucer. UF stresses drainage for this plant.",
+      "basis": "confirmed",
+      "sources": [
+        "umd-watering",
+        "uf-florida-peperomia"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water moderately and let the top of the mix dry first. It is drought tolerant and dislikes wet soil, so err on the dry side.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "ncsu",
+          "uf-florida-peperomia"
+        ]
+      },
+      "check_before_watering": {
+        "text": "Missouri Botanical Garden says to let it almost dry out on top. UMD's general method is a finger pushed about 5 cm (2 in) in, or lifting the pot.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less from autumn to late winter (Missouri Botanical Garden).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State: yellowing leaves and root rot. UMD adds wilting lower leaves with wet mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says very dry soil is not tolerated; UMD's general signs are wilting, curling and then scorching leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general houseplant advice is a diluted feed monthly in summer and none in winter. No species source gives feeding advice.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "Cut back to shape the plant (Missouri Botanical Garden); the RHS says no pruning is needed.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps: move to a slightly larger pot with drainage, loosen circling roots and water well.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Root stem cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Root leaf cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "UF says it can be divided.",
+          "basis": "single-source",
+          "sources": [
+            "uf-florida-peperomia"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering from autumn to late winter and keep out of drafts.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and UF list mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf-florida-peperomia"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "No source used here describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list whiteflies.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden link rot to overly wet mix.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "UMD's general signs: brown or black spots, often with yellow rims.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden and UF list leaf spots.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "uf-florida-peperomia"
+          ]
+        },
+        "action": {
+          "text": "Keep leaves dry when watering, remove badly spotted leaves and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Sun scorch",
+        "signs": {
+          "text": "Strong sun burns the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct afternoon sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Let the mix dry before watering, provide drainage, avoid drafts and strong sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-florida-peperomia"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "American Rubber Plant",
+        "Baby Rubber Plant",
+        "Blunt Leaf Peperomia",
+        "Pepper Face",
+        "Rhynchophorum"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-american-rubber-plant",
+        "aspca-baby-rubber-plant",
+        "aspca-blunt-leaf-peperomia",
+        "aspca-pepper-face",
+        "aspca-rhynchophorum"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists every entry for this plant as non-toxic to dogs and cats, and the American Rubber Plant entry as non-toxic to horses, so it names no toxic principle.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-american-rubber-plant",
+        "aspca-baby-rubber-plant",
+        "aspca-blunt-leaf-peperomia",
+        "aspca-pepper-face",
+        "aspca-rhynchophorum"
+      ]
+    },
+    "clinical_signs": {
+      "text": "None: the ASPCA classes the plant as non-toxic to dogs, cats and horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-american-rubber-plant",
+        "aspca-baby-rubber-plant"
+      ]
+    },
+    "people": {
+      "text": "No source used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives up to about 60 cm (2 ft); Missouri Botanical Garden about 30 cm (12 in); the RHS 25 cm.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Reported as a range, not reconciled."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) lists a range from Mexico and Central America to northern South America including Florida. Missouri Botanical Garden's summary says Mexico to northern South America and the West Indies, but its description says southern Florida and the Caribbean. UF calls it a Florida native.",
+      "sources": [
+        "kew-wcvp",
+        "mbg",
+        "ncsu",
+        "rhs",
+        "uf-florida-peperomia"
+      ],
+      "resolution": "The record follows Kew's checklist and reports the narrower descriptions as disagreements."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Missouri Botanical Garden, UF and NC State advise bright indirect light and warn that sun burns. NC State's light attribute lists dappled sun or partial shade and the RHS position is partial shade.",
+      "sources": [
+        "mbg",
+        "uf-florida-peperomia",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record advises bright indirect light and notes the partial-shade entries."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State prefers medium to low humidity; Missouri Botanical Garden says it likes high humidity in summer.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Not reconciled; ordinary room humidity is likely fine but no source says so."
+    },
+    {
+      "field": "care.pruning",
+      "description": "Missouri Botanical Garden says to cut it back to shape; the RHS says no pruning is required.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Shaping is optional."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Peperomia obtusifolia (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/peperomia-obtusifolia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Peperomia obtusifolia (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285088&isprofile=1&basic=Peperomia%20obtusifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Peperomia obtusifolia, baby rubber plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/106212/peperomia-obtusifolia/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-florida-peperomia",
+      "publisher": "University of Florida IFAS",
+      "title": "Florida peperomia (UF/IFAS Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/florida-peperomia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Peperomia obtusifolia: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/3086423/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Peperomia obtusifolia (L.) A.Dietr. (wfo-0000477916): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Peperomia%20obtusifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Peperomia obtusifolia, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3086423",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-american-rubber-plant",
+      "publisher": "ASPCA",
+      "title": "American Rubber Plant (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-rubber-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-baby-rubber-plant",
+      "publisher": "ASPCA",
+      "title": "Baby Rubber Plant (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/baby-rubber-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-blunt-leaf-peperomia",
+      "publisher": "ASPCA",
+      "title": "Blunt Leaf Peperomia (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/blunt-leaf-peperomia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pepper-face",
+      "publisher": "ASPCA",
+      "title": "Pepper Face (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pepper-face",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-rhynchophorum",
+      "publisher": "ASPCA",
+      "title": "Rhynchophorum (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rhynchophorum",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and all five ASPCA entries for the species and its synonyms say non-toxic to dogs and cats (horses from one entry). Watering, propagation and mealybug, mite and rot problems are confirmed by two or more publishers. Native range, size, light, humidity and pruning differ between sources. There is no Penn State page and the UF page is a Florida garden page, so some claims rest on one publisher. Human toxicity has no source."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

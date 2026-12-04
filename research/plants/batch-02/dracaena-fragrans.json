@@ -1,0 +1,942 @@
+{
+  "schema_version": "1.0",
+  "id": "dracaena-fragrans",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Dracaena fragrans",
+    "authorship": "(L.) Ker Gawl.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000765769",
+    "gbif_key": 5304583,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Dracaena deremensis",
+        "sources": [
+          "ncsu",
+          "aspca-striped-dracaena"
+        ]
+      },
+      {
+        "name": "Dracaena massangeana",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Corn plant",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "uf-corn",
+        "aspca-corn-plant"
+      ]
+    },
+    {
+      "name": "Cornstalk plant",
+      "sources": [
+        "ncsu",
+        "aspca-cornstalk-plant"
+      ]
+    },
+    {
+      "name": "Dragon tree",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Ribbon plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Janet Craig plant",
+      "sources": [
+        "ncsu",
+        "aspca-striped-dracaena"
+      ]
+    },
+    {
+      "name": "Striped dracaena",
+      "sources": [
+        "ncsu",
+        "aspca-striped-dracaena"
+      ]
+    },
+    {
+      "name": "Striped dragon palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Warneckei dracaena",
+      "sources": [
+        "ncsu",
+        "aspca-warneckei-dracaena"
+      ]
+    },
+    {
+      "name": "Fragrant dracaena",
+      "sources": [
+        "mbg"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Bausei'",
+      "description": {
+        "text": "Leaves with a white stripe down the middle.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Compacta' (Janet Craig)",
+      "description": {
+        "text": "A compact, solid green form 1-2 m (3-6 ft) tall, with crowded short, wavy-edged leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Dorado'",
+      "description": {
+        "text": "Thick, dark green leaves edged in lime green that curve downward.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Hawaiian Sunshine'",
+      "description": {
+        "text": "Compact, glossy leaves striped in light and dark green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Lemon Lime'",
+      "description": {
+        "text": "Sword-shaped leaves striped in cream, yellow-green and lime.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Limelight'",
+      "description": {
+        "text": "Glossy yellow-green leaves that pale with age.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Massangeana' ('Mass Cane')",
+      "description": {
+        "text": "Cornstalk-like leaves with a yellow-lime stripe in the centre.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Warneckii'",
+      "description": {
+        "text": "Grey-green leaves marked with white or green stripes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'White Jewel'",
+      "description": {
+        "text": "Glossy dark green leaves with white stripes and some light green striping.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A slow-growing evergreen shrub with a tall, cane-like trunk and a crown of arching, strap-shaped leaves, kept as a tough houseplant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Upright and mostly unbranched, with a woody stem. Older plants lose their lower leaves and show bare stem beneath the leaf crown.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, strap-shaped leaves arranged in a spiral that clasp the stem, arching over as they lengthen. Indoors they run roughly 40-60 cm (16-24 in) long and 7-10 cm (3-4 in) wide, plain green or striped in white, yellow or lime.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "A tan, woody, unbranched stem about 5 cm (2 in) thick.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers indoors. When it does, long clusters of white-to-pink, very fragrant flowers open at night, and may be followed by red-orange berries.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Container plants are often seen at about 1.2-1.8 m (4-6 ft). Sources allow taller specimens, up to about 2.5 m (RHS) or 4.5 m (NC State's range).",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Tropical Africa: Kew's checklist (via GBIF) lists countries from Guinea and Sierra Leone east to Ethiopia and Kenya and south to Angola, Zambia, Zimbabwe and Mozambique.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Madagascar dragon tree (Dracaena reflexa var. angustifolia, sold as D. marginata)",
+        "id": "dracaena-reflexa-var-angustifolia",
+        "how_to_tell_apart": {
+          "text": "Missouri Botanical Garden describes the dragon tree's leaves as the narrowest of any dracaena sold, about 1 cm wide with thin reddish edges. Corn plant leaves are far broader, around 7 cm.",
+          "basis": "single-source",
+          "sources": [
+            "mbg",
+            "mbg-dragon-tree"
+          ]
+        }
+      },
+      {
+        "name": "Lucky bamboo (Dracaena braunii)",
+        "id": "dracaena-braunii",
+        "how_to_tell_apart": {
+          "text": "NC State lists Dracaena sanderiana (now D. braunii) as often confused with corn plant, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Ti plant (Cordyline fruticosa)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists Cordyline fruticosa as often confused with corn plant, but none of the sources used here describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Corn (Zea mays)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State notes the leaves resemble corn leaves, and lists Zea mays as often confused with corn plant, but gives no way to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright to moderate light that is filtered or indirect suits it; it tolerates low light but does better with more. Too much sun burns the leaves, and too little makes them narrower. NC State's light attributes and the RHS position also include some direct sun (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-corn",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it thrives at about 21-27 C (70-80 F) and should stay above about 10 C (50 F). Missouri Botanical Garden gives a best range of 16-24 C (60-75 F) and says to bring it indoors before nights drop below 10 C. The record's ideal range is the overlap of the two.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "ideal_c": [
+        21,
+        24
+      ],
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H1B: it can only go outside in summer, where temperatures stay above roughly 10-15 C (50-59 F).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "Dry indoor air browns the leaf tips. NC State and UF suggest a humidifier, and Missouri Botanical Garden suggests a pebble tray or misting.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-corn"
+      ]
+    },
+    "soil": {
+      "text": "A well-drained potting mix, rich in organic matter. NC State says ordinary commercial potting soil works; Missouri Botanical Garden says loamy and peaty; the RHS says peat-free and loam-based.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-corn"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Use a pot with drainage holes (NC State) and empty the saucer after watering (UMD's general advice).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix lightly moist while it is growing, letting it dry a little between waterings but never go fully dry, and never leave it soggy. Judge by the mix, not the calendar.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-corn",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 5 cm (2 in) into the mix, or lift the pot and notice how light it is.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter (NC State, RHS); Missouri Botanical Garden says to ease off from autumn to late winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: lower and inner leaves wilt or yellow while the mix is wet. UF warns that corn plant is prone to root rot if overwatered.",
+        "basis": "confirmed",
+        "sources": [
+          "umd-overwatered",
+          "uf-corn"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves, then yellowing, scorched or brown leaves and leaf drop after a long dry spell.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a balanced liquid feed monthly while it is growing, and UMD's general advice is the same in spring and summer, with no feeding in winter. NC State warns that salts build up, so flush the pot with clean water monthly.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No source used here gives pruning advice for corn plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "Pot on into a bigger container once the plant is rising out of its pot or roots emerge through the drainage hole (NC State); the RHS suggests topdressing or potting on in spring.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State gives stem cuttings as the way to propagate it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Winter heating dries the air, which browns leaf tips, so run a humidifier then. Missouri Botanical Garden says the pot can summer outdoors but should come back inside before nights fall below 10 C.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems, leaf undersides and leaf joints; sticky honeydew with black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names mealybugs, including longtailed mealybug, as a pest of corn plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab small numbers with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for more; discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No source used here describes thrips damage on corn plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both list thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives thrips control for corn plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD describes fern scale (an armoured scale) as white flecking or snowy patches on the plant, yellow spotting and early leaf drop. Soft scale instead shows sticky honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists scale, NC State links fern scale, and UMD names corn plant (Dracaena) as a host of both brown soft scale and fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Scrape scale off with a fingernail or soft brush, then use horticultural oil or insecticidal soap labelled for indoor use; repeat treatments are usually needed.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on corn plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists spider mites.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control for corn plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots whose outer layer slips off.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "UF says corn plant is prone to root rot when overwatered or in poorly drained soil.",
+          "basis": "single-source",
+          "sources": [
+            "uf-corn"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot. Discard badly rotted plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: tan, reddish-brown or black round spots that merge into larger dead patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says leaf spot diseases can be a problem.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Pick off spotted leaves, water early in the day, keep leaves dry and improve air movement.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "Leaf tips turn brown.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf-corn"
+          ]
+        },
+        "likely_causes": {
+          "text": "Dry air (NC State, Missouri Botanical Garden, UF), fluoride or built-up salts (NC State), chlorine in tap water (Missouri Botanical Garden), and soil that is too dry or too wet (Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf-corn"
+          ]
+        },
+        "action": {
+          "text": "Raise humidity with a humidifier, use filtered, rain or non-fluoridated water, flush the pot with clean water, and keep the mix evenly moist.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf-corn"
+          ]
+        }
+      },
+      {
+        "name": "Sun-scorched or washed-out foliage",
+        "signs": {
+          "text": "Direct sun burns the leaves; Missouri Botanical Garden adds that too much sun stops the best foliage colour developing.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf-corn",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun to bright, filtered light.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf-corn",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Narrow new leaves",
+        "signs": {
+          "text": "NC State says leaves come out narrower when light is too low.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it to brighter, indirect light.",
+          "basis": "estimated",
+          "sources": [
+            "umd-low-light"
+          ],
+          "reasoning": "UMD's general remedy for low light is to move plants closer to a light source or add artificial light; applying it to narrow leaves is our inference."
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Give bright, filtered light, water only when the top of the mix has dried a little, use a free-draining pot, use filtered or rain water if tips brown, and check new plants for pests.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-corn",
+        "umd-watering"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Corn Plant",
+        "Cornstalk Plant",
+        "Striped Dracaena (listed as Dracaena deremensis)",
+        "Warneckei Dracaena (listed as Dracaena deremensis)",
+        "Dracaena (listed as Dracaena spp.)",
+        "Ribbon Plant (listed as Dracaena spp.)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-corn-plant",
+        "aspca-cornstalk-plant",
+        "aspca-striped-dracaena",
+        "aspca-warneckei-dracaena",
+        "aspca-dracaena",
+        "aspca-ribbon-plant"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA names saponins in most entries, though its Striped Dracaena entry says the principle is unknown; NC State also names saponin.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-corn-plant",
+        "aspca-cornstalk-plant",
+        "aspca-warneckei-dracaena",
+        "aspca-dracaena",
+        "aspca-striped-dracaena",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Vomiting (sometimes with blood), depression, loss of appetite, drooling and, in cats, dilated pupils.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-corn-plant",
+        "aspca-cornstalk-plant",
+        "aspca-dracaena"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity for people as low, listing mouth and stomach irritation, vomiting and drooling, with the sap able to irritate skin. The RHS says it is harmful if eaten.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "growing_conditions.light",
+      "description": "UF and Missouri Botanical Garden: filtered or bright indirect light, away from direct sun. NC State: filtered light, but its light attributes include partial shade with 2-6 hours of direct sun. The RHS, for glasshouses: full sun to partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-corn",
+        "rhs"
+      ],
+      "resolution": "The record recommends bright, filtered or indirect light and says direct sun can burn the leaves."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State: thrives at 70-80 F (21-27 C), keep above 50 F (10 C). Missouri Botanical Garden: best at 60-75 F (16-24 C), bring in before it falls below 50 F (10 C). The RHS code H1B implies about 10 C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Ideal range is the overlap, 21-24 C. The minimum is 10 C, the figure all three sources reach."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "Six ASPCA entries cover this plant. Corn Plant and Warneckei Dracaena list dogs, cats and horses; Cornstalk Plant, Striped Dracaena, Dracaena and Ribbon Plant list dogs and cats only. A separate 'Lance Pleomele' entry (given as 'Draceana spp.', a misspelt genus) says non-toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-corn-plant",
+        "aspca-cornstalk-plant",
+        "aspca-striped-dracaena",
+        "aspca-warneckei-dracaena",
+        "aspca-dracaena",
+        "aspca-ribbon-plant",
+        "aspca-lance-pleomele"
+      ],
+      "resolution": "An animal counts as toxic if any entry that names this plant, its synonym D. deremensis or its genus says so, so horses are toxic. The Lance Pleomele entry is not used: its misspelt genus name and lack of any tie to this plant leave it unresolved, and a non-toxic result never overrides a toxic one. The app says dracaenas are listed as toxic to dogs and cats."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Dracaena fragrans (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-fragrans/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena fragrans (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282260&isprofile=1&basic=Dracaena%20fragrans",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Dracaena fragrans, corn plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/6093/dracaena-fragrans/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-corn",
+      "publisher": "University of Florida IFAS",
+      "title": "Keeping Finicky Houseplants Healthy (Gardening Solutions, UF/IFAS): corn plant section",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/keeping-finicky-houseplants-healthy/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Dracaena fragrans: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5304583/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-dragon-tree",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dracaena marginata (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282199&isprofile=1&basic=Dracaena%20marginata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Dracaena fragrans (L.) Ker Gawl. (wfo-0000765769): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dracaena%20fragrans",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Dracaena fragrans, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5304583",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-corn-plant",
+      "publisher": "ASPCA",
+      "title": "Corn Plant (Dracaena fragrans) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-cornstalk-plant",
+      "publisher": "ASPCA",
+      "title": "Cornstalk Plant (Dracaena fragrans) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cornstalk-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-striped-dracaena",
+      "publisher": "ASPCA",
+      "title": "Striped Dracaena (Dracaena deremensis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/striped-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-warneckei-dracaena",
+      "publisher": "ASPCA",
+      "title": "Warneckei Dracaena (Dracaena deremensis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/warneckei-dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-dracaena",
+      "publisher": "ASPCA",
+      "title": "Dracaena (Dracaena spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon-plant",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Dracaena spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lance-pleomele",
+      "publisher": "ASPCA",
+      "title": "Lance Pleomele (given as Draceana spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lance-pleomele",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the ASPCA names the species and its old name D. deremensis. Identification, soil, humidity and watering approach are confirmed by several publishers. Light and temperature carry recorded conflicts, which keeps confidence at medium. There is no Penn State page, and UF's corn plant note is brief, so propagation and pests rest on one or two sources. Pruning has no source. One ASPCA entry (Lance Pleomele) contradicts the rest and is unresolved."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

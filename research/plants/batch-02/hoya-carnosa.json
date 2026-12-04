@@ -1,0 +1,754 @@
+{
+  "schema_version": "1.0",
+  "id": "hoya-carnosa",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Hoya carnosa",
+    "authorship": "(L.f.) R.Br.",
+    "family": "Apocynaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000725176",
+    "gbif_key": 8658195,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Hoya compacta",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Hoya intermedia",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Wax plant",
+      "sources": [
+        "rhs",
+        "aspca-wax-plant",
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Porcelain flower",
+      "sources": [
+        "rhs",
+        "aspca-porcelain-flower"
+      ]
+    },
+    {
+      "name": "Honey plant",
+      "sources": [
+        "aspca-honey-plant"
+      ]
+    },
+    {
+      "name": "Hindu rope plant",
+      "sources": [
+        "aspca-hindu-rope-plant"
+      ]
+    },
+    {
+      "name": "Fleshy-leaved wax flower",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Compacta' (Krinkle Kurl, Hindu rope plant)",
+      "description": {
+        "text": "Twisted, curled leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf-hoya"
+        ]
+      }
+    },
+    {
+      "name": "'Krimson Queen' (Tricolor)",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Krimson Princess'",
+      "description": {
+        "text": "Listed by NC State as a cultivar; it gives no description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Variegated foliage.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-hoya"
+        ]
+      }
+    },
+    {
+      "name": "'Exotica'",
+      "description": {
+        "text": "Foliage in yellow and pink.",
+        "basis": "single-source",
+        "sources": [
+          "uf-hoya"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A woody-stemmed twining vine grown for waxy leaves and clusters of fragrant star-shaped flowers.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf-hoya"
+      ]
+    },
+    "growth_habit": {
+      "text": "A climbing or trailing epiphytic vine that roots along its stems and can reach several metres with support (RHS gives up to 5 m).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "uf-hoya"
+      ]
+    },
+    "leaves": {
+      "text": "Thick, waxy, oval leaves, often with a waxy sheen and sometimes variegated.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Woody, twining stems that root as they climb. Cut stems release a milky sap (UF).",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "uf-hoya"
+      ]
+    },
+    "flowers": {
+      "text": "Clusters of waxy, star-shaped flowers. Do not cut off the flower spurs after blooming, because they flower again; it may take two to three years before it first blooms (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Climbing to about 5 m (RHS); indoors it is kept within bounds with a trellis or hoop.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "ncsu"
+      ]
+    },
+    "native_range": {
+      "text": "Native from south and east China and the Himalaya to Japan and Southeast Asia according to Kew's checklist (via GBIF); NC State says south-east Asia, Japan and Taiwan; Missouri Botanical Garden's summary gives eastern China, Japan, Peninsular Malaysia, Taiwan and Vietnam, while its description says India, China and Australia (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Hoya australis",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused but gives no distinguishing details.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light. NC State and UF say bright indirect light, and UF warns against too much direct sun; Missouri Botanical Garden asks for at least half a day of direct sun, tolerating filtered light; and the RHS position is full sun (see conflicts). No flowers usually points to too little light (UF).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "uf-hoya",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Warm room temperatures. NC State and Missouri Botanical Garden say nights down to about 10 C (50 F) are tolerated, UF says avoid below 7 C (45 F), and the RHS rating H2 implies 1-5 C (see conflicts).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-hoya",
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": {
+        "text": "The RHS rates it H2 (tolerates a minimum of 1-5 C). Missouri Botanical Garden lists USDA zones 10-12.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It likes humid air (NC State suggests a humidifier or pebble tray) and the RHS says moderate humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "soil": {
+      "text": "A loose, fast-draining mix (NC State); the RHS says peat-free, loam-based compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "It tolerates being pot-bound. UMD's general advice: pot with drainage holes.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Water moderately and let the mix dry out partway before the next drink, and give much less in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf-hoya"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UF says to let the top third to half of the mix dry; Missouri Botanical Garden says to let it become nearly dry. UMD's general method is a finger pushed about 5 cm (2 in) in, or lifting the pot.",
+        "basis": "confirmed",
+        "sources": [
+          "uf-hoya",
+          "mbg",
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Give less water in winter (Missouri Botanical Garden), and very little in winter (UF).",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "uf-hoya"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Missouri Botanical Garden warns that overwatering may cause root rot. UMD adds wilting lower leaves with wet mix.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and curling leaves, then yellowing, scorching and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general houseplant advice is a diluted feed monthly in summer and none in winter. No species source gives feeding advice.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "NC State says to prune in early spring and not to cut the flower spurs (peduncles).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "repotting": {
+      "text": "Repot only when needed and not while in bud; it tolerates being pot-bound. NC State says the new pot should be no more than 5 cm (2 in) larger; UF also says repot only when necessary.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "uf-hoya"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Root stem cuttings.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf-hoya",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The RHS lists layering.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Bring it indoors when nights drop below about 10 C (50 F) (NC State); do not move the pot once buds appear (Missouri Botanical Garden).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on stems and leaf joints; sticky honeydew and black sooty mould; yellowing and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden, UF and the RHS list mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf-hoya",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Isolate the plant. Dab light infestations with a cotton swab dipped in rubbing alcohol, keeping it off the leaves; use insecticidal soap or a houseplant-labelled product for heavier ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD: soft scale shows sticky honeydew; armoured scale shows white flecks and yellow spotting. UMD names wax flower (Hoya carnosa) as a host of brown soft scale.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden lists scale and UMD names the plant as a host.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "Scrape scale off with a fingernail or soft brush, then use horticultural oil or insecticidal soap labelled for indoor use.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used here describes mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says spider mites can attack if the air is dry.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives mite control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "UMD: small dark flies around the pot and larvae in wet potting mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists fungus gnats.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-gnats"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry between drinks and use sticky traps for the adults.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs: wilting or yellowing even in moist mix, with brown to black soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden links root rot to overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Let the mix dry, cut away mushy roots and repot in fresh, sterile mix in a clean pot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "No flowers",
+        "signs": {
+          "text": "UF says a plant that never flowers usually has too little light.",
+          "basis": "single-source",
+          "sources": [
+            "uf-hoya"
+          ]
+        },
+        "action": {
+          "text": "Give brighter light and leave the old flower spurs in place.",
+          "basis": "confirmed",
+          "sources": [
+            "uf-hoya",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Cold shock",
+        "signs": {
+          "text": "NC State warns that cold water can shock the plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Use water at room temperature.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Let the mix dry partway between waterings, give bright light and avoid cold nights.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-hoya"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Honey Plant",
+        "Hindu Rope Plant",
+        "Porcelain Flower",
+        "Wax Plant"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-honey-plant",
+        "aspca-hindu-rope-plant",
+        "aspca-porcelain-flower",
+        "aspca-wax-plant"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists every entry for this plant as non-toxic to dogs and cats, and the Honey Plant entry as non-toxic to horses, so it names no toxic principle.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-honey-plant",
+        "aspca-hindu-rope-plant",
+        "aspca-porcelain-flower",
+        "aspca-wax-plant"
+      ]
+    },
+    "clinical_signs": {
+      "text": "None: the ASPCA classes the plant as non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-honey-plant",
+        "aspca-wax-plant"
+      ]
+    },
+    "people": {
+      "text": "UF notes that the stems release milky sap; it gives no toxicity statement.",
+      "basis": "single-source",
+      "sources": [
+        "uf-hoya"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) gives south and east China, the Himalaya, Japan and Southeast Asia. Missouri Botanical Garden's summary lists eastern China, Japan, Peninsular Malaysia, Taiwan and Vietnam, but its description says India, China and Australia. The RHS says central China to Australia.",
+      "sources": [
+        "kew-wcvp",
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "The record follows Kew's checklist."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and UF advise bright indirect light, and UF warns about too much direct sun. Missouri Botanical Garden asks for at least half a day of direct sun and the RHS position says full sun.",
+      "sources": [
+        "ncsu",
+        "uf-hoya",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Not reconciled; the record reports all four."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden: nights down to about 10 C (50 F). UF: avoid below 7 C (45 F). The RHS band H2 means 1-5 C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf-hoya",
+        "rhs"
+      ],
+      "resolution": "The record uses 10 C, the highest figure, as the minimum."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Hoya carnosa (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/hoya-carnosa/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Hoya carnosa (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276833&isprofile=1&basic=Hoya%20carnosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Hoya carnosa, wax plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/8852/hoya-carnosa/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "uf-hoya",
+      "publisher": "University of Florida IFAS",
+      "title": "Hoya (UF/IFAS Gardening Solutions, genus-level page)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/hoya/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Hoya carnosa: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/8658195/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Hoya carnosa (L.f.) R.Br. (wfo-0000725176): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Hoya%20carnosa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Hoya carnosa, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/8658195",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-honey-plant",
+      "publisher": "ASPCA",
+      "title": "Honey Plant (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/honey-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hindu-rope-plant",
+      "publisher": "ASPCA",
+      "title": "Hindu Rope Plant (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hindu-rope-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-porcelain-flower",
+      "publisher": "ASPCA",
+      "title": "Porcelain Flower (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/porcelain-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-wax-plant",
+      "publisher": "ASPCA",
+      "title": "Wax Plant (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wax-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (NC State files the plant under Asclepiadaceae rather than Apocynaceae), and every ASPCA entry says non-toxic to dogs and cats, horses from one entry. Watering, repotting, mealybug and rot problems are confirmed by two or three publishers. Light, minimum temperature and native range differ between sources. There is no Penn State page and the UF page is genus level. Human toxicity is not stated."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
