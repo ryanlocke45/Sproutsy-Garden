@@ -243,12 +243,11 @@
   "care": {
     "watering": {
       "approach": {
-        "text": "Keep the mix moist but not wet or soggy: NC State says so and prefers distilled or rain water because fluoride in tap water can brown the leaves, and Missouri Botanical Garden says to water regularly to keep the soil moist while growing. UMD's general advice also favours mineral-free water such as rainwater.",
+        "text": "Keep the mix moist but not wet or soggy: NC State says so and prefers distilled or rain water because fluoride in tap water can brown the leaves, and Missouri Botanical Garden says to water regularly to keep the soil moist while growing.",
         "basis": "confirmed",
         "sources": [
           "ncsu-mak",
-          "mbg-mak",
-          "umd-watering"
+          "mbg-mak"
         ]
       },
       "check_before_watering": {
@@ -377,11 +376,10 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering and wet soil (NC State). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Overwatering and wet soil (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu-mak",
-            "rhs-mak"
+            "ncsu-mak"
           ]
         },
         "action": {
@@ -390,6 +388,27 @@
           "sources": [
             "umd-root-rot"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "NC State reports no serious disease problems, and the RHS rates the plant as generally free of disease.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "rhs-mak"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -445,15 +464,53 @@
             "rhs-mak"
           ]
         }
+      },
+      {
+        "name": "Mineral build-up in the water (general advice)",
+        "signs": {
+          "text": "UMD's general guidance favours mineral-free water such as rainwater, and lists brown leaf tips among the signs of dissolved-mineral build-up in the mix.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Underwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "prevention": {
-      "text": "Keep the mix moist but not wet, the air humid, the temperature steady and drafts away; use distilled or rain water and keep out of direct sun.",
-      "basis": "confirmed",
+      "text": "Keep the mix moist but not wet, the air humid, the temperature steady and drafts away; use distilled or rain water and keep out of direct sun. Gently wipe dust from the leaves with a damp cloth, since dust slows photosynthesis.",
+      "basis": "single-source",
       "sources": [
-        "ncsu-mak",
-        "mbg-mak",
-        "rhs-mak"
+        "ncsu-mak"
       ]
     }
   },
@@ -529,15 +586,6 @@
         "rhs-mak"
       ],
       "resolution": "minimum_c uses 18 °C, the highest minimum any cited page gives (the lower end of NC State's range); the RHS figure of above 15 °C is the lower one."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-mak",
-        "rhs-mak"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -558,6 +606,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

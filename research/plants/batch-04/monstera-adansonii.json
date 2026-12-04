@@ -88,7 +88,7 @@
       ]
     },
     "growth_habit": {
-      "text": "Climbs by aerial roots when given a pole, trellis or stake, or can trail; the RHS says a trailing stem reaches about 2 m..",
+      "text": "Climbs by aerial roots when given a pole, trellis or stake, or can trail; the RHS says a trailing stem reaches about 2 m.",
       "basis": "confirmed",
       "sources": [
         "ncsu-mons",
@@ -164,7 +164,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "Keep it warm and away from cold drafts. NC State says to avoid drops below 50 °F (10 °C); Penn State's page on the genus (written mainly about M. deliciosa) prefers 60 to 85 °F (16 to 29 °C).",
+        "text": "Keep it warm and away from cold drafts. NC State says to avoid drops below 50 °F (10 °C); Penn State's page on the genus (written mainly about M. deliciosa) prefers 60 to 85 °F (16 to 29 °C). NC State also gives USDA zones 10 to 12.",
         "basis": "conflicting",
         "sources": [
           "ncsu-mons",
@@ -220,10 +220,11 @@
         ]
       },
       "check_before_watering": {
-        "text": "Penn State's Monstera page (mainly about M. deliciosa) says to water thoroughly and wait until the upper inch or two (2.5 to 5 cm) of mix has dried out.",
-        "basis": "single-source",
+        "text": "Penn State's Monstera page (mainly about M. deliciosa) and UMD's general houseplant advice both say to water once the upper inch or two (2.5 to 5 cm) of mix has dried out.",
+        "basis": "confirmed",
         "sources": [
-          "psu-mons"
+          "psu-mons",
+          "umd-watering"
         ]
       },
       "seasonal_adjustment": {
@@ -234,12 +235,11 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "Root rot (NC State and Penn State). UMD's general signs of excess water are wilting or yellowing of the lower and inner leaves.",
+        "text": "Root rot (NC State and Penn State).",
         "basis": "confirmed",
         "sources": [
           "ncsu-mons",
-          "psu-mons",
-          "umd-overwatered"
+          "psu-mons"
         ]
       },
       "signs_of_underwatering": {
@@ -410,12 +410,11 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and Penn State both link overwatering to root rot in this plant or genus. The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "NC State and Penn State both link overwatering to root rot in this plant or genus.",
+          "basis": "confirmed",
           "sources": [
             "ncsu-mons",
-            "psu-mons",
-            "rhs-mons"
+            "psu-mons"
           ]
         },
         "action": {
@@ -448,6 +447,26 @@
           "sources": [
             "umd-leaf-spot"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "The RHS rates the plant as generally free of disease.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-mons"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -492,13 +511,32 @@
             "umd-low-light"
           ]
         }
+      },
+      {
+        "name": "Overwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs of excess water are wilting or yellowing of the lower and inner leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "prevention": {
       "text": "Give it bright indirect light and warmth, keep the mix moist but never waterlogged, avoid cold drafts, and wipe dusty leaves (Penn State's genus page).",
-      "basis": "confirmed",
+      "basis": "single-source",
       "sources": [
-        "ncsu-mons",
         "psu-mons"
       ]
     }
@@ -519,7 +557,8 @@
       "sources": [
         "aspca-ceriman",
         "aspca-cutleaf",
-        "aspca-swiss"
+        "aspca-swiss",
+        "aspca-pertusum"
       ]
     },
     "toxic_principles": {
@@ -555,14 +594,15 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Monstera adansonii. It lists Monstera deliciosa (Ceriman, Cutleaf Philodendron, Swiss Cheese Plant and others) as toxic to dogs and cats, and Ceriman also to horses. Its 'Philodendron Pertusum' entry is filed under the genus name Philodendron spp and is toxic to dogs, cats and horses; the RHS lists Monstera pertusa as a synonym of this plant, but the entry's genus and spelling differ, so it is not counted as a match. NC State's common name 'Swiss cheese plant' is also the ASPCA's name for M. deliciosa.",
+      "description": "The ASPCA has no entry for Monstera adansonii. It lists Monstera deliciosa (Ceriman, Cutleaf Philodendron, Swiss Cheese Plant and others) as toxic to dogs and cats, and Ceriman also to horses. Its 'Philodendron Pertusum' entry is filed under the genus name Philodendron spp and is toxic to dogs, cats and horses; the RHS lists Monstera pertusa as a synonym of this plant, but the entry's genus and spelling differ, so it is not counted as a match. NC State's common name 'Swiss cheese plant' is also the ASPCA's name for M. deliciosa. The RHS's common name 'Mexican breadfruit plant' is also the ASPCA's name for an entry filed under Monstera deliciosa.",
       "sources": [
         "aspca-ceriman",
         "aspca-cutleaf",
         "aspca-swiss",
         "aspca-pertusum",
         "rhs-mons",
-        "ncsu-mons"
+        "ncsu-mons",
+        "aspca-breadfruit"
       ],
       "resolution": "Match is related-species. The toxic findings carry over for safety; the app must say the ASPCA lists the related species Monstera deliciosa as toxic, not this plant by name. Look up pet safety by this record's scientific name only, never by 'Swiss cheese plant'."
     },
@@ -615,16 +655,7 @@
         "psu-mons",
         "umd-fertilizer"
       ],
-      "resolution": "Two of three say no winter feeding, so the app shows growing-season feeding and names Penn State's winter feeding as the outlier; flagged for review."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-mons",
-        "rhs-mons"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
+      "resolution": "Only UMD's general advice says no winter feeding (the RHS is silent on it), so the app shows growing-season feeding and names Penn State's winter feeding as the outlier; flagged for review."
     }
   ],
   "research_confidence": {
@@ -750,6 +781,13 @@
       "publisher": "ASPCA",
       "title": "Philodendron Pertusum (Philodendron spp) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/philodendron-pertusum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-breadfruit",
+      "publisher": "ASPCA",
+      "title": "Mexican Breadfruit (Monstera deliciosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mexican-breadfruit",
       "accessed": "2026-12-04"
     },
     {

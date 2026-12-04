@@ -221,7 +221,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and Missouri Botanical Garden both say 65 to 75 °F (18 to 24 °C). The RHS advises draught-free conditions and a steady temperature no lower than 16 °C and rates it H1A.",
+        "text": "NC State and Missouri Botanical Garden both say 65 to 75 °F (18 to 24 °C). The RHS advises draught-free conditions and a steady temperature no lower than 16 °C and rates it H1A. Missouri Botanical Garden says it is hardy in USDA zones 11 to 12 and survives outdoors only in far southern Florida and Hawaii.",
         "basis": "conflicting",
         "sources": [
           "ncsu-ros",
@@ -235,11 +235,10 @@
       ],
       "minimum_c": 18,
       "hardiness": {
-        "text": "The RHS rates it H1A: under glass all year, above 15 °C. Missouri Botanical Garden says it is hardy in USDA zones 11 to 12 and survives outdoors only in far southern Florida and Hawaii.",
-        "basis": "confirmed",
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C.",
+        "basis": "single-source",
         "sources": [
-          "rhs-ros",
-          "mbg-ros"
+          "rhs-ros"
         ]
       }
     },
@@ -406,11 +405,10 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu-ros",
-            "rhs-ros"
+            "ncsu-ros"
           ]
         },
         "action": {
@@ -443,6 +441,26 @@
           "sources": [
             "umd-leaf-spot"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "The RHS rates the plant as generally free of disease.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-ros"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -499,15 +517,33 @@
             "rhs-ros"
           ]
         }
+      },
+      {
+        "name": "Underwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "prevention": {
-      "text": "Keep the mix evenly moist but not wet, the air humid and warm, and the plant out of direct sun; use rain or distilled water and avoid wetting the leaves.",
-      "basis": "confirmed",
+      "text": "Keep the mix evenly moist but not wet, the air humid and warm, and the plant out of direct sun; use rain or distilled water and avoid wetting the leaves. Gently wipe dust from the leaves with a damp cloth, since dust slows photosynthesis.",
+      "basis": "single-source",
       "sources": [
-        "ncsu-ros",
-        "mbg-ros",
-        "rhs-ros"
+        "ncsu-ros"
       ]
     }
   },
@@ -601,15 +637,6 @@
         "rhs-ros"
       ],
       "resolution": "The app treats it as an evergreen perennial."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-ros",
-        "rhs-ros"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -630,6 +657,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

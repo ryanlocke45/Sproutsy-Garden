@@ -451,11 +451,10 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu-ins",
-            "rhs-ins"
+            "ncsu-ins"
           ]
         },
         "action": {
@@ -489,6 +488,26 @@
           "sources": [
             "umd-leaf-spot"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "The RHS rates the plant as generally free of disease.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-ins"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -545,14 +564,33 @@
             "ncsu-ins"
           ]
         }
+      },
+      {
+        "name": "Underwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "prevention": {
       "text": "Keep the mix moist but not wet, the air humid, the temperature steady, and the plant out of full sun and drafts; wipe dust from the leaves, since dust slows photosynthesis (NC State).",
-      "basis": "confirmed",
+      "basis": "single-source",
       "sources": [
-        "ncsu-ins",
-        "mbg-lan"
+        "ncsu-ins"
       ]
     }
   },
@@ -603,7 +641,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Two ASPCA entries, 'Calathea Lancifolia 2' (Maranta insignis) and 'Calathea Lancifolia 3' (Calathea insignis), are filed under old names of this plant and report dogs, cats and horses as non-toxic. Four other entries, 'Caeroba', 'Maranta', 'Prayer Plant' and 'Red Veined Prayer', are also filed under the bare name Calathea insignis with the same non-toxic result, but carry the common names of other plants (Peacock Plant, Zebra Plant, Prayer Plant, Maranta). WFO shows 'Calathea insignis' is ambiguous: one entry belongs to this plant and two (by Petersen) to Calathea crotalifera. The ASPCA's 'Calathea' genus entry is also non-toxic.",
+      "description": "Two ASPCA entries, 'Calathea Lancifolia 2' (Maranta insignis) and 'Calathea Lancifolia 3' (Calathea insignis), are filed under old names of this plant and report dogs, cats and horses as non-toxic. Four other entries, 'Caeroba', 'Maranta', 'Prayer Plant' and 'Red Veined Prayer', are also filed under the bare name Calathea insignis with the same non-toxic result, but carry common names that other plants share (Peacock Plant, Zebra Plant, Prayer Plant, Maranta); Caeroba and Prayer Plant also list 'Rattle Snake Plant', this plant's own name. WFO shows 'Calathea insignis' is ambiguous: one entry belongs to this plant and two (by Petersen) to Calathea crotalifera. The ASPCA's 'Calathea' genus entry is also non-toxic.",
       "sources": [
         "aspca-lan2",
         "aspca-lan3",
@@ -664,15 +702,6 @@
         "mbg-lan"
       ],
       "resolution": "The name is recorded because NC State gives it; search by common name must not decide pet safety."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-ins",
-        "rhs-ins"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -693,6 +722,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

@@ -243,8 +243,8 @@
   },
   "growing_conditions": {
     "light": {
-      "text": "Bright, indirect light with no strong direct sun, which bleaches the leaf colours (NC State, Missouri Botanical Garden). NC State says it tolerates low to medium light but loses leaf colour when light is poor; the RHS says bright filtered or indirect light.",
-      "basis": "confirmed",
+      "text": "Bright, indirect light with no strong direct sun, which bleaches the leaf colours (NC State, Missouri Botanical Garden). NC State says it tolerates low to medium light, and the RHS position field lists full or partial shade, while the RHS cultivation text asks for bright filtered or indirect light and Missouri Botanical Garden for bright indoor light.",
+      "basis": "conflicting",
       "sources": [
         "ncsu-mar",
         "mbg-mar",
@@ -253,7 +253,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "Missouri Botanical Garden says to avoid temperatures below 60 °F (16 °C) and that the plant is frost-intolerant; NC State says it dislikes low temperatures and cold drafts, with no figure. The RHS rates it H1B, which means it can be grown outside in summer where nights are 10 to 15 °C.",
+        "text": "Missouri Botanical Garden says to avoid temperatures below 60 °F (16 °C) and that the plant is frost-intolerant; NC State says it dislikes low temperatures and cold drafts, with no figure. The RHS rates it H1B, which means it can be grown outside in summer where nights are 10 to 15 °C. Missouri Botanical Garden gives USDA zones 11 to 12 and NC State zone 11.",
         "basis": "conflicting",
         "sources": [
           "mbg-mar",
@@ -264,12 +264,10 @@
       "ideal_c": null,
       "minimum_c": 16,
       "hardiness": {
-        "text": "The RHS rates it H1B (can be grown outside in summer; 10 to 15 °C). Missouri Botanical Garden gives USDA zones 11 to 12 and NC State zone 11.",
-        "basis": "confirmed",
+        "text": "The RHS rates it H1B: can be grown outside in summer (10 to 15 °C).",
+        "basis": "single-source",
         "sources": [
-          "rhs-mar",
-          "mbg-mar",
-          "ncsu-mar"
+          "rhs-mar"
         ]
       }
     },
@@ -326,20 +324,17 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "Missouri Botanical Garden and NC State say root rot can follow poorly drained soil. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "text": "Missouri Botanical Garden and NC State say root rot can follow poorly drained soil.",
         "basis": "confirmed",
         "sources": [
           "mbg-mar",
-          "ncsu-mar",
-          "umd-overwatered"
+          "ncsu-mar"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State says the plant is intolerant of low humidity.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu-mar"
-        ]
+        "text": "No page used here describes underwatering signs for this plant; NC State says only that it is intolerant of low humidity (see the humidity claim).",
+        "basis": "unknown",
+        "sources": []
       }
     },
     "fertilising": {
@@ -401,12 +396,10 @@
       }
     ],
     "seasonal_care": {
-      "text": "Water less from autumn to late winter (NC State, Missouri Botanical Garden and the RHS).",
-      "basis": "confirmed",
+      "text": "Missouri Botanical Garden says to reduce soil moisture and substantially reduce fertiliser applications from autumn to late winter.",
+      "basis": "single-source",
       "sources": [
-        "ncsu-mar",
-        "mbg-mar",
-        "rhs-mar"
+        "mbg-mar"
       ]
     }
   },
@@ -463,12 +456,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Poorly drained soil (NC State, Missouri Botanical Garden). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Poorly drained soil (NC State, Missouri Botanical Garden).",
+          "basis": "confirmed",
           "sources": [
             "ncsu-mar",
-            "mbg-mar",
-            "rhs-mar"
+            "mbg-mar"
           ]
         },
         "action": {
@@ -518,6 +510,27 @@
           "basis": "unknown",
           "sources": []
         }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "NC State reports no serious disease problems, and the RHS rates the plant as generally free of disease.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "rhs-mar"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "disorders": [
@@ -550,30 +563,88 @@
         }
       },
       {
-        "name": "Leaf burn and brown tips",
+        "name": "Leaf burn",
         "signs": {
-          "text": "Leaves burn, or tips brown and leaves roll.",
-          "basis": "confirmed",
+          "text": "Leaves burn.",
+          "basis": "single-source",
           "sources": [
-            "ncsu-mar",
+            "ncsu-mar"
+          ]
+        },
+        "likely_causes": {
+          "text": "High fluoride, or over-fertilising (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-mar"
+          ]
+        },
+        "action": {
+          "text": "Avoid over-fertilising and high-fluoride water.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-mar"
+          ],
+          "reasoning": "Follows directly from the causes NC State gives; it states no remedy itself."
+        }
+      },
+      {
+        "name": "Brown leaf tips",
+        "signs": {
+          "text": "Tip browning may occur (Missouri Botanical Garden).",
+          "basis": "single-source",
+          "sources": [
             "mbg-mar"
           ]
         },
         "likely_causes": {
-          "text": "High fluoride or over-fertilising (NC State); low humidity (Missouri Botanical Garden).",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu-mar",
-            "mbg-mar"
-          ]
+          "text": "Missouri Botanical Garden gives no cause for the tip browning.",
+          "basis": "unknown",
+          "sources": []
         },
         "action": {
-          "text": "Raise the humidity and avoid heavy fertiliser (NC State, Missouri Botanical Garden).",
-          "basis": "confirmed",
+          "text": "No page used here gives an action.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Overwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+          "basis": "single-source",
           "sources": [
-            "ncsu-mar",
-            "mbg-mar"
+            "umd-overwatered"
           ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Underwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -684,13 +755,14 @@
       "resolution": "minimum_c uses 16 °C, the highest figure any source gives (the top of the RHS band is 15 °C); no ideal range is stated by any source."
     },
     {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
+      "field": "growing_conditions.light",
+      "description": "NC State says it tolerates low to medium light and is intolerant of direct sun. The RHS position field says full shade or partial shade, but its cultivation text prefers bright light that is filtered or indirect. Missouri Botanical Garden says bright indoor light with no strong direct sun.",
       "sources": [
         "ncsu-mar",
+        "mbg-mar",
         "rhs-mar"
       ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
+      "resolution": "The app advises bright, indirect light without strong direct sun, and notes that NC State and the RHS position field accept lower light."
     }
   ],
   "research_confidence": {
@@ -718,6 +790,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

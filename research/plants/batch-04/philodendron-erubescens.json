@@ -376,11 +376,10 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu-eru",
-            "rhs-eru"
+            "ncsu-eru"
           ]
         },
         "action": {
@@ -413,6 +412,26 @@
           "sources": [
             "ncsu-eru"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "The RHS rates the plant as generally free of disease.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-eru"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -450,7 +469,9 @@
       "match": "genus",
       "listed_as": [
         "Philodendron Pertusum (listed as Philodendron spp)",
-        "Variegated Philodendron (listed as Scindapsus, Philodendron spp)"
+        "Variegated Philodendron (listed as Scindapsus, Philodendron spp)",
+        "Red Emerald (filed under Philodendron bipennifolium, a different species; cited only in a conflict)",
+        "Red Princess (same)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -534,15 +555,6 @@
         "rhs-eru"
       ],
       "resolution": "The app says a well-drained, organic-rich mix and mentions the RHS's peat-free advice."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-eru",
-        "rhs-eru"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {

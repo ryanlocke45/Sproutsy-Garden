@@ -255,20 +255,17 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State and Missouri Botanical Garden both link overly damp soil to root rot, and NC State says overwatering together with low light gives smaller leaves with fewer or no lobes. UMD's general signs of excess water are lower and inner leaves that wilt or turn yellow.",
+        "text": "NC State and Missouri Botanical Garden both link overly damp soil to root rot.",
         "basis": "confirmed",
         "sources": [
           "ncsu-bip",
-          "mbg-bip",
-          "umd-overwatered"
+          "mbg-bip"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State and Missouri Botanical Garden say the plant does not tolerate drought. UMD's general signs for dry houseplants are wilting, curling leaves, and with prolonged dryness yellowing, browning and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs for dry houseplants are wilting, curling leaves, and with prolonged dryness yellowing, browning and leaf drop. NC State and Missouri Botanical Garden say the plant does not tolerate drought, as the approach claim notes.",
+        "basis": "single-source",
         "sources": [
-          "ncsu-bip",
-          "mbg-bip",
           "umd-drought"
         ]
       }
@@ -406,12 +403,11 @@
           ]
         },
         "likely_causes": {
-          "text": "Overly damp or overly moist soil (NC State and Missouri Botanical Garden). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Overly damp or overly moist soil (NC State and Missouri Botanical Garden).",
+          "basis": "confirmed",
           "sources": [
             "ncsu-bip",
-            "mbg-bip",
-            "rhs-bip"
+            "mbg-bip"
           ]
         },
         "action": {
@@ -437,6 +433,27 @@
           "sources": [
             "umd-leaf-spot"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "Missouri Botanical Garden reports no serious disease problems, and the RHS rates the plant as generally free of disease.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg-bip",
+            "rhs-bip"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -513,15 +530,34 @@
             "ncsu-bip"
           ]
         }
+      },
+      {
+        "name": "Overwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs of excess water are lower and inner leaves that wilt or turn yellow.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "prevention": {
-      "text": "Provide bright filtered light, steady moisture without waterlogging, and warmth; flush the pot to prevent salts.",
+      "text": "Provide bright filtered light, steady moisture without waterlogging, and warmth.",
       "basis": "confirmed",
       "sources": [
         "ncsu-bip",
-        "mbg-bip",
-        "umd-watering"
+        "mbg-bip"
       ]
     }
   },
@@ -659,15 +695,6 @@
         "aspca-treephil"
       ],
       "resolution": "No difference is described by any source; the two are separate records and must not be merged."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-bip",
-        "rhs-bip"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {

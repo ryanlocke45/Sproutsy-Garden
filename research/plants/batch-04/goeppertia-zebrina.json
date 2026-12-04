@@ -181,7 +181,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and Missouri Botanical Garden say 65 to 75 °F (18 to 24 °C), avoiding sudden changes and cold drafts; NC State says to bring outdoor plants in before it drops below 60 °F (16 °C). The RHS advises draught-free conditions and a steady temperature no lower than 16 °C.",
+        "text": "NC State and Missouri Botanical Garden say 65 to 75 °F (18 to 24 °C), avoiding sudden changes and cold drafts; NC State says to bring outdoor plants in before it drops below 60 °F (16 °C). The RHS advises draught-free conditions and a steady temperature no lower than 16 °C. Missouri Botanical Garden gives USDA zones 11 to 12.",
         "basis": "conflicting",
         "sources": [
           "ncsu-zeb",
@@ -195,11 +195,10 @@
       ],
       "minimum_c": 18,
       "hardiness": {
-        "text": "The RHS rates it H1A: under glass all year, above 15 °C. Missouri Botanical Garden gives USDA zones 11 to 12.",
-        "basis": "confirmed",
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C.",
+        "basis": "single-source",
         "sources": [
-          "rhs-zeb",
-          "mbg-zeb"
+          "rhs-zeb"
         ]
       }
     },
@@ -384,11 +383,10 @@
           ]
         },
         "likely_causes": {
-          "text": "Overwatering (NC State). The RHS, however, lists the plant as generally disease-free.",
-          "basis": "conflicting",
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
           "sources": [
-            "ncsu-zeb",
-            "rhs-zeb"
+            "ncsu-zeb"
           ]
         },
         "action": {
@@ -421,6 +419,26 @@
           "sources": [
             "umd-leaf-spot"
           ]
+        }
+      },
+      {
+        "name": "Overall disease outlook",
+        "signs": {
+          "text": "The RHS rates the plant as generally free of disease.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-zeb"
+          ]
+        },
+        "likely_causes": {
+          "text": "Not applicable; the entry records the general outlook only.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No action is given.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -476,6 +494,26 @@
             "mbg-zeb",
             "rhs-zeb"
           ]
+        }
+      },
+      {
+        "name": "Underwatering (general advice)",
+        "signs": {
+          "text": "UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page used here gives a cause beyond what the other entries say.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action for this plant.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -574,15 +612,6 @@
         "rhs-zeb"
       ],
       "resolution": "minimum_c uses 18 °C, the highest minimum any source gives (the lower end of the 65 to 75 °F range); the lowest figure is 16 °C."
-    },
-    {
-      "field": "health.diseases[0].likely_causes",
-      "description": "NC State (and, for some plants, Missouri Botanical Garden) names root rot from wet or poorly drained soil as a problem, and UMD's general pages describe it. The RHS page says 'Generally disease-free'.",
-      "sources": [
-        "ncsu-zeb",
-        "rhs-zeb"
-      ],
-      "resolution": "The app lists root rot as a risk from overwatering, noting that the RHS considers the plant generally disease-free."
     }
   ],
   "research_confidence": {
@@ -603,6 +632,13 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
       "accessed": "2026-12-04"
     },
     {
