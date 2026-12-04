@@ -41,7 +41,7 @@
       ]
     },
     "leaves": {
-      "text": "Velvety dark green leaves marked by pale veins. The RHS describes them as backward-curving and deeply lobed, about 13 cm long on stalks to 15 cm; NC State's genus page, in its short entry for this species, calls them large, glossy and heart-shaped.",
+      "text": "Velvety dark green leaves marked by pale veins. The two pages describe the shape differently: the RHS says backward-curving and deeply lobed, about 13 cm long on stalks to 15 cm, while NC State's genus page, in its short entry for this species, says large, glossy and heart-shaped.",
       "basis": "confirmed",
       "sources": [
         "rhs",
@@ -97,10 +97,11 @@
     },
     "temperature": {
       "summary": {
-        "text": "The RHS says to keep it above 18 °C in winter and rates it H1A (under glass all year, above 15 °C).",
-        "basis": "single-source",
+        "text": "The RHS says to keep it above 18 °C in winter and rates it H1A (under glass all year, above 15 °C). NC State's Anthurium genus page says anthuriums thrive at 65 to 85 °F (about 18 to 29 °C).",
+        "basis": "confirmed",
         "sources": [
-          "rhs"
+          "rhs",
+          "ncsu-g"
         ]
       },
       "ideal_c": null,
@@ -146,7 +147,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix kept evenly moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down first.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -310,11 +311,12 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice is to give shade-loving plants less exposure.",
-          "basis": "single-source",
+          "text": "Move it out of strong direct sun.",
+          "basis": "estimated",
           "sources": [
             "umd-excess-light"
-          ]
+          ],
+          "reasoning": "Follows from the cause UMD gives (full sun on a plant adapted to shade); the UMD page gives no remedy for a plant kept indoors, only gradual exposure when plants go outdoors."
         }
       },
       {
@@ -374,15 +376,14 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming Anthurium clarinervium or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. The RHS also says the plant is harmful to humans and pets if eaten.",
-      "basis": "confirmed",
+      "text": "The ASPCA has no entry naming Anthurium clarinervium or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates.",
+      "basis": "single-source",
       "sources": [
         "aspca-flamingo",
         "aspca-oilcloth",
         "aspca-painters",
         "aspca-pigtail",
-        "aspca-tail",
-        "rhs"
+        "aspca-tail"
       ]
     },
     "clinical_signs": {
@@ -407,16 +408,17 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Anthurium clarinervium or for the genus. It lists the related Anthurium scherzeranum under five entries: 'Flamingo Flower' (dogs, cats and horses), and 'Oilcloth Flower', 'Painter's Pallette', 'Pigtail Plant' and 'Tail Flower' (dogs and cats). The RHS's common name for this plant, 'clear-veined flamingo flower', echoes the ASPCA's 'Flamingo Flower'.",
+      "description": "The ASPCA has no entry for Anthurium clarinervium or for the genus. It lists the related Anthurium scherzeranum under five entries: 'Flamingo Flower' (dogs, cats and horses), and 'Oilcloth Flower', 'Painter's Pallette', 'Pigtail Plant' and 'Tail Flower' (dogs and cats). The RHS's common name for this plant, 'clear-veined flamingo flower', echoes the ASPCA's 'Flamingo Flower'. Other publishers' pet remarks: NC State's Anthurium genus page tags the genus a problem for cats and dogs (genus-level, not a statement about this species) and the RHS says the plant is harmful to humans and pets if eaten; both agree with the ASPCA.",
       "sources": [
         "aspca-flamingo",
         "aspca-oilcloth",
         "aspca-painters",
         "aspca-pigtail",
         "aspca-tail",
-        "rhs"
+        "rhs",
+        "ncsu-g"
       ],
-      "resolution": "Match is related-species; toxic findings carry over for safety, and horses are toxic through the 'Flamingo Flower' entry. The app must say the ASPCA lists the related species A. scherzeranum, not this plant by name, and should look pet safety up by scientific name."
+      "resolution": "Match is related-species; toxic findings carry over for safety, and horses are toxic through the 'Flamingo Flower' entry. The app must say the ASPCA lists the related species A. scherzeranum, not this plant by name, and should look pet safety up by scientific name. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "common_names",

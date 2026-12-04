@@ -235,8 +235,8 @@
       ]
     },
     "soil": {
-      "text": "Rich, moist soil that is still well drained; the RHS suggests a houseplant compost without peat, gritted for drainage, and MBG says organically rich soil and adds that the plant tolerates wet soil and even periodic flooding.",
-      "basis": "confirmed",
+      "text": "Rich, moist soil. The RHS says moist but well drained, with a houseplant compost without peat, gritted for drainage; MBG says organically rich soil, water medium to wet, and adds that the plant tolerates wet soil and grows in periodically flooded areas.",
+      "basis": "conflicting",
       "sources": [
         "mbg",
         "rhs"
@@ -551,13 +551,11 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. MBG also names calcium oxalates for this species. In line with the ASPCA, NC State's genus page tags Alocasia a problem for cats, dogs and horses, and the RHS says this species is toxic to pets.",
+      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. MBG also names calcium oxalates for this species.",
       "basis": "confirmed",
       "sources": [
         "aspca-alocasia",
-        "mbg",
-        "ncsu-g",
-        "rhs"
+        "mbg"
       ]
     },
     "clinical_signs": {
@@ -580,14 +578,16 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry naming Alocasia macrorrhizos. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear', 'taro' and 'ape' are shared with Colocasia, Caladium and Xanthosoma (the ASPCA's 'Elephant Ears (Caladium hortulanum)' entry also lists 'Ape' as a name), and the ASPCA has an 'Elephant-Ear Begonia' entry for a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together.",
+      "description": "The ASPCA has no entry naming Alocasia macrorrhizos. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear', 'taro' and 'ape' are shared with Colocasia, Caladium and Xanthosoma (the ASPCA's 'Elephant Ears (Caladium hortulanum)' entry also lists 'Ape' as a name), and the ASPCA has an 'Elephant-Ear Begonia' entry for a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together. Other publishers' pet remarks: NC State's Alocasia genus page tags the genus a problem for cats, dogs and horses, and the RHS says this species is toxic to pets; both agree with the ASPCA.",
       "sources": [
         "aspca-alocasia",
         "aspca-elephant-ear-begonia",
         "aspca-elephant-ears-cal",
-        "uf-ee"
+        "uf-ee",
+        "ncsu-g",
+        "rhs"
       ],
-      "resolution": "Match is genus; the toxic findings carry over for safety. The app should look pet safety up by the scientific name and never by 'elephant ear', 'taro' or 'ape'."
+      "resolution": "Match is genus; the toxic findings carry over for safety. The app should look pet safety up by the scientific name and never by 'elephant ear', 'taro' or 'ape'. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "common_names",
@@ -621,6 +621,15 @@
         "ncsu-g"
       ],
       "resolution": "The record says bright filtered light and shelter from strong sun, which the species pages support; UF's full-sun remark is about the elephant ears as a group."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "The RHS says the soil should be moist but well drained; MBG says medium to wet, tolerant of wet soil and of periodic flooding.",
+      "sources": [
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "Both are shown. The record gives no drainage rating, and the app should not suggest standing water for a potted plant."
     },
     {
       "field": "identification.mature_size_indoors",

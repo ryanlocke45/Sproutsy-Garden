@@ -203,7 +203,7 @@
       ]
     },
     "mature_size_indoors": {
-      "text": "NC State's figure of up to about 8 in (20 cm) tall and 18 in (45 cm) wide is for the plant in its native habitat. MBG's text repeats up to 8 in tall and a 1.5 ft area, while its summary table, the nearer figure for a cultivated plant, gives 0.25 to 0.5 ft tall and 0.5 to 1 ft wide (about 8 to 15 cm tall and 15 to 30 cm wide).",
+      "text": "NC State's figure of up to about 8 in (20 cm) tall and 18 in (45 cm) wide is for the plant in its native habitat. MBG's text repeats up to 8 in tall and a 1.5 ft area, while its summary table gives 0.25 to 0.5 ft tall and 0.5 to 1 ft wide (about 8 to 15 cm tall and 15 to 30 cm wide). Neither page says which figure applies to a plant grown indoors.",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -361,8 +361,8 @@
       ]
     },
     "pruning": {
-      "text": "Pinch the stem tips to keep the plant bushy and dense (NC State, MBG); MBG says many growers also pinch off the flower buds. Both RHS pages say no pruning is required.",
-      "basis": "conflicting",
+      "text": "Pinching the stem tips is optional shaping to keep the plant bushy and dense (NC State, MBG; MBG says many growers also pinch off the flower buds), and both RHS pages say no pruning is required.",
+      "basis": "confirmed",
       "sources": [
         "ncsu",
         "mbg",
@@ -573,11 +573,12 @@
           ]
         },
         "action": {
-          "text": "Keep it out of draughts and direct sun (NC State).",
-          "basis": "single-source",
+          "text": "Keep it out of draughts and direct sun.",
+          "basis": "estimated",
           "sources": [
             "ncsu"
-          ]
+          ],
+          "reasoning": "Follows from the causes NC State gives (dry air, draughts, direct sun); the page gives no remedy."
         }
       },
       {
@@ -681,11 +682,10 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA lists the nerve plant (as Fittonia verschaffeltii) as non-toxic to dogs, cats and horses, so it names no toxic principle. NC State's tags for this plant also say non-toxic for cats, dogs and horses.",
-      "basis": "confirmed",
+      "text": "The ASPCA lists the nerve plant (as Fittonia verschaffeltii) as non-toxic to dogs, cats and horses, so it names no toxic principle.",
+      "basis": "single-source",
       "sources": [
-        "aspca-nerve",
-        "ncsu"
+        "aspca-nerve"
       ]
     },
     "clinical_signs": {
@@ -704,7 +704,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA's 'Nerve Plant' entry gives the scientific name Fittonia verschaffeltii, which NC State lists as a previous name, the RHS lists as a synonym (Verschaffeltii Group page) and GBIF lists as a synonym of Fittonia albivenis. The ASPCA's 'Mosaic Plant' entry is Bertolonia mosaica, a different plant (also non-toxic), and shares the names 'mosaic plant', 'silver nerve', 'jewel plant', 'nerve plant' and 'silver threads' with this plant.",
+      "description": "The ASPCA's 'Nerve Plant' entry gives the scientific name Fittonia verschaffeltii, which NC State lists as a previous name, the RHS lists as a synonym (Verschaffeltii Group page) and GBIF lists as a synonym of Fittonia albivenis. The ASPCA's 'Mosaic Plant' entry is Bertolonia mosaica, a different plant (also non-toxic), and shares the names 'mosaic plant', 'silver nerve', 'jewel plant', 'nerve plant' and 'silver threads' with this plant. Other publishers' pet remarks: NC State's tags for this plant say non-toxic for cats, dogs and horses; this agrees with the ASPCA's Nerve Plant entry.",
       "sources": [
         "aspca-nerve",
         "aspca-mosaic",
@@ -712,7 +712,7 @@
         "rhs-ver",
         "gbif-syn"
       ],
-      "resolution": "Match is species (through the synonym). The 'Mosaic Plant' entry is not used. The app should look pet safety up by scientific name, never by 'mosaic plant' or 'silver nerve'."
+      "resolution": "Match is species (through the synonym). The 'Mosaic Plant' entry is not used. The app should look pet safety up by scientific name, never by 'mosaic plant' or 'silver nerve'. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "health.disorders[0].likely_causes",
@@ -755,17 +755,6 @@
       "resolution": "The record says bright, indirect light and no strong direct sun, which the cultivation text of NC State and MBG supports; the RHS aspects are not read as permission for strong sun."
     },
     {
-      "field": "care.pruning",
-      "description": "NC State and MBG say to pinch the stem tips for a bushy plant; both RHS pages say no pruning is required.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs-arg",
-        "rhs-ver"
-      ],
-      "resolution": "Both are given. Pinching is optional shaping, not a need."
-    },
-    {
       "field": "identification.mature_size_indoors",
       "description": "NC State's 8 in tall and 18 in wide is for the plant in its native habitat. MBG's text gives up to 8 in tall and a 1.5 ft area, while its summary table gives 0.25 to 0.5 ft tall and 0.5 to 1 ft wide.",
       "sources": [
@@ -797,7 +786,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. NC State and MBG cover the species and the RHS covers its two groups, so light, soil, water approach, pests and propagation are confirmed by at least two publishers. Light, humidity and pruning conflict between sources, and the minimum temperature (15 °C, the RHS's H1A band) is a band and not a measured limit, while MBG says 13 °C. The ASPCA lists the plant as non-toxic through the synonym Fittonia verschaffeltii. People's toxicity has no source. UF and Penn State had no usable page. NC State's fixed watering frequency was not used."
+    "reason": "The name is verified in WFO and GBIF. NC State and MBG cover the species and the RHS covers its two groups, so light, soil, water approach, pests and propagation are confirmed by at least two publishers. Light, humidity and indoor size conflict between sources, and the minimum temperature (15 °C, the RHS's H1A band) is a band and not a measured limit, while MBG says 13 °C. The ASPCA lists the plant as non-toxic through the synonym Fittonia verschaffeltii. People's toxicity has no source. UF and Penn State had no usable page. NC State's fixed watering frequency was not used."
   },
   "last_verified": "2026-12-04",
   "provenance": {

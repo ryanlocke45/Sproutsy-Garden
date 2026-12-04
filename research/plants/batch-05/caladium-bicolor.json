@@ -516,7 +516,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "Calcium oxalate crystals: the ASPCA's three Caladium hortulanum entries name insoluble calcium oxalates or calcium oxalate crystals, and NC State names calcium oxalate crystals and unidentified compounds. NC State also tags the plant a problem for cats, dogs and horses and says livestock or pets that eat it may die.",
+      "text": "Calcium oxalate crystals: the ASPCA's three Caladium hortulanum entries name insoluble calcium oxalates or calcium oxalate crystals, and NC State names calcium oxalate crystals and unidentified compounds.",
       "basis": "confirmed",
       "sources": [
         "aspca-caladium",
@@ -545,7 +545,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA lists the plant under its synonym Caladium hortulanum (NC State: 'previously known as'; MBG: 'synonymous with C. x hortulanum'; the RHS lists C. × hortulanum as a synonym; GBIF lists Caladium ×hortulanum among the synonyms), in three entries: 'Caladium' (dogs, cats and horses), 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' (dogs and cats only). The names 'Elephant Ears', 'Taro' and 'Malanga' are shared with the ASPCA's Colocasia esculenta entries, which are for a different genus.",
+      "description": "The ASPCA lists the plant under its synonym Caladium hortulanum (NC State: 'previously known as'; MBG: 'synonymous with C. x hortulanum'; the RHS lists C. × hortulanum as a synonym; GBIF lists Caladium ×hortulanum among the synonyms), in three entries: 'Caladium' (dogs, cats and horses), 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' (dogs and cats only). The names 'Elephant Ears', 'Taro' and 'Malanga' are shared with the ASPCA's Colocasia esculenta entries, which are for a different genus. Other publishers' pet remarks: NC State tags the plant a problem for cats, dogs and horses and says livestock or pets that eat it may die; the ASPCA entries list mouth and stomach signs only. The app shows the ASPCA values and may show NC State's remark as NC State's.",
       "sources": [
         "aspca-caladium",
         "aspca-elephant-ears-cal",
@@ -556,7 +556,7 @@
         "rhs-hort",
         "gbif-syn"
       ],
-      "resolution": "Match is species (through the synonym). An animal counts as toxic if any entry says so, so horses are toxic. The app should look pet safety up by scientific name only, never by 'elephant ears', 'taro' or 'malanga'."
+      "resolution": "Match is species (through the synonym). An animal counts as toxic if any entry says so, so horses are toxic. The app should look pet safety up by scientific name only, never by 'elephant ears', 'taro' or 'malanga'. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "common_names",

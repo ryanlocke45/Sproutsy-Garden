@@ -519,14 +519,13 @@
       ]
     },
     "toxic_principles": {
-      "text": "Insoluble calcium oxalates (the ASPCA's three entries); NC State also names calcium oxalate crystals. NC State tags the plant a problem for cats, dogs and horses, and the RHS says it is harmful if eaten by humans and pets.",
+      "text": "Insoluble calcium oxalates (the ASPCA's three entries); NC State also names calcium oxalate crystals.",
       "basis": "confirmed",
       "sources": [
         "aspca-elephant-ears-col",
         "aspca-malanga",
         "aspca-taro-col",
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "clinical_signs": {
@@ -539,7 +538,7 @@
       ]
     },
     "people": {
-      "text": "Poisonous to people if eaten raw: NC State rates the severity medium, with pain and swelling of the mouth, tongue and lips, drooling, vomiting and difficulty swallowing, and says all parts are poisonous unless cooked. The RHS says harmful if eaten and a skin and eye irritant, and advises gloves, whereas NC State says it does not cause contact dermatitis. Taro is a food crop: MBG says it is grown commercially for food in Hawaii, with poi made from the tubers. NC State says the poisons are neutralised by thorough drying or cooking, or by steeping in water, but this record is not advice to eat it.",
+      "text": "Poisonous to people if eaten raw: NC State rates the severity medium, with pain and swelling of the mouth, tongue and lips, drooling, vomiting and difficulty swallowing, and says all parts are poisonous unless cooked. The RHS says harmful if eaten and a skin and eye irritant, and advises gloves, whereas NC State says it does not cause contact dermatitis. Taro is a food crop: MBG says it is grown commercially for food in Hawaii, with poi made from the tubers. The sources say it is toxic raw and edible after proper preparation; this record gives no preparation steps and is not advice to eat it.",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -551,16 +550,18 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA lists Colocasia esculenta under three entries: 'Elephant Ears (Colocasia esculenta)' (dogs, cats, horses), 'Malanga' and 'Taro (Colocasia esculenta)' (dogs and cats only). Its 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' entries are for a different genus, and 'Caladium' and 'Malanga' are given as extra names on the Colocasia entries. The ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, and an 'Alocasia' entry.",
+      "description": "The ASPCA lists Colocasia esculenta under three entries: 'Elephant Ears (Colocasia esculenta)' (dogs, cats, horses), 'Malanga' and 'Taro (Colocasia esculenta)' (dogs and cats only). Its 'Elephant Ears (Caladium hortulanum)' and 'Taro (Caladium hortulanum)' entries are for a different genus, and 'Caladium' and 'Malanga' are given as extra names on the Colocasia entries. The ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, and an 'Alocasia' entry. Other publishers' pet remarks: NC State tags the plant a problem for cats, dogs and horses, and the RHS says it is harmful to humans and pets if eaten; both agree with the ASPCA.",
       "sources": [
         "aspca-elephant-ears-col",
         "aspca-malanga",
         "aspca-taro-col",
         "aspca-elephant-ears-cal",
         "aspca-elephant-ear-begonia",
-        "aspca-alocasia"
+        "aspca-alocasia",
+        "ncsu",
+        "rhs"
       ],
-      "resolution": "Match is species. An animal counts as toxic if any entry says so, so horses are toxic. Because 'elephant ears', 'taro', 'malanga' and 'caladium' name several plants, the app should look up pet safety by the scientific name only; the Caladium hortulanum entries are not used for this plant."
+      "resolution": "Match is species. An animal counts as toxic if any entry says so, so horses are toxic. Because 'elephant ears', 'taro', 'malanga' and 'caladium' name several plants, the app should look up pet safety by the scientific name only; the Caladium hortulanum entries are not used for this plant. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "common_names",
@@ -613,7 +614,7 @@
     },
     {
       "field": "safety.people",
-      "description": "NC State says it does not cause contact dermatitis; the RHS says it is a skin and eye irritant. NC State's genus-wide Alocasia page lists contact dermatitis, but Colocasia is a different genus.",
+      "description": "NC State says it does not cause contact dermatitis; the RHS says it is a skin and eye irritant.",
       "sources": [
         "ncsu",
         "rhs"

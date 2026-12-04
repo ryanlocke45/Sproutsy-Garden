@@ -538,11 +538,12 @@
           ]
         },
         "action": {
-          "text": "Improve air movement and keep water off the leaves, which follows from the cause NC State gives.",
-          "basis": "single-source",
+          "text": "Improve air movement and keep water off the leaves.",
+          "basis": "estimated",
           "sources": [
             "ncsu"
-          ]
+          ],
+          "reasoning": "Follows from the cause NC State gives (poor air circulation or wet foliage); the page gives no remedy."
         }
       }
     ],
@@ -557,46 +558,71 @@
           ]
         },
         "likely_causes": {
-          "text": "Too much shade (MBG) or too little light or nutrients (NC State).",
-          "basis": "confirmed",
+          "text": "MBG says that in too much shade the plant may not bloom.",
+          "basis": "single-source",
           "sources": [
-            "mbg",
-            "ncsu"
+            "mbg"
           ]
         },
         "action": {
-          "text": "Give brighter, indirect light (MBG, NC State).",
-          "basis": "confirmed",
+          "text": "Give brighter, indirect light.",
+          "basis": "estimated",
           "sources": [
             "mbg",
             "ncsu"
-          ]
+          ],
+          "reasoning": "Follows from the causes the sources give (too little light, or too much shade); neither page states it as a remedy."
         }
       },
       {
         "name": "Leaf scorch",
         "signs": {
-          "text": "MBG says foliage may scorch in dry or draughty places; NC State says direct sun can scorch the leaves.",
-          "basis": "confirmed",
-          "sources": [
-            "mbg",
-            "ncsu"
-          ]
-        },
-        "likely_causes": {
-          "text": "Direct sun, dry air or draughts (NC State, MBG).",
+          "text": "The leaves can scorch.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
             "mbg"
           ]
         },
-        "action": {
-          "text": "Give indirect light and avoid cold draughts (NC State).",
+        "likely_causes": {
+          "text": "NC State says direct sun can scorch the leaves.",
           "basis": "single-source",
           "sources": [
             "ncsu"
           ]
+        },
+        "action": {
+          "text": "Keep it out of direct sun.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "Follows from the cause NC State gives; the page gives no remedy."
+        }
+      },
+      {
+        "name": "Scorch in dry or draughty places",
+        "signs": {
+          "text": "MBG says foliage may scorch in dry or draughty locations.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Dry or draughty positions (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it away from draughts and dry air.",
+          "basis": "estimated",
+          "sources": [
+            "mbg"
+          ],
+          "reasoning": "Follows from the cause MBG gives; the page gives no remedy."
         }
       },
       {
@@ -616,11 +642,13 @@
           ]
         },
         "action": {
-          "text": "Raise the humidity: NC State gives 60 to 80 per cent as the preferred range.",
-          "basis": "single-source",
+          "text": "Raise the humidity.",
+          "basis": "estimated",
           "sources": [
+            "ncsu-g",
             "ncsu"
-          ]
+          ],
+          "reasoning": "Follows from the cause the genus page gives (humidity too low); NC State's species page gives 60 to 80 per cent as the preferred range."
         }
       },
       {
@@ -682,7 +710,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming Anthurium andraeanum or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. NC State names calcium oxalate crystals for this plant and tags it a problem for cats and dogs, and the RHS says it is harmful to humans and pets if eaten.",
+      "text": "The ASPCA has no entry naming Anthurium andraeanum or the genus; its five entries for the related Anthurium scherzeranum name insoluble calcium oxalates. NC State names calcium oxalate crystals for this plant.",
       "basis": "confirmed",
       "sources": [
         "aspca-flamingo",
@@ -690,8 +718,7 @@
         "aspca-painters",
         "aspca-pigtail",
         "aspca-tail",
-        "ncsu",
-        "rhs"
+        "ncsu"
       ]
     },
     "clinical_signs": {
@@ -717,7 +744,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Anthurium andraeanum or for Anthurium as a genus. It lists the related Anthurium scherzeranum under five entries: 'Flamingo Flower' (dogs, cats and horses), and 'Oilcloth Flower', 'Painter's Pallette', 'Pigtail Plant' and 'Tail Flower' (dogs and cats). The ASPCA name 'Flamingo Flower' and the names 'Tail Flower' and 'Painter's Palette' are also common names of A. andraeanum itself (NC State, RHS, MBG).",
+      "description": "The ASPCA has no entry for Anthurium andraeanum or for Anthurium as a genus. It lists the related Anthurium scherzeranum under five entries: 'Flamingo Flower' (dogs, cats and horses), and 'Oilcloth Flower', 'Painter's Pallette', 'Pigtail Plant' and 'Tail Flower' (dogs and cats). The ASPCA name 'Flamingo Flower' and the names 'Tail Flower' and 'Painter's Palette' are also common names of A. andraeanum itself (NC State, RHS, MBG). Other publishers' pet remarks: NC State tags the plant a problem for cats and dogs and the RHS says it is harmful to humans and pets if eaten; both agree with the ASPCA.",
       "sources": [
         "aspca-flamingo",
         "aspca-oilcloth",
@@ -728,7 +755,7 @@
         "rhs",
         "mbg"
       ],
-      "resolution": "Match is related-species; toxic findings carry over for safety, and horses are toxic through the 'Flamingo Flower' entry. The app must say the ASPCA lists the related species A. scherzeranum, not this plant by name, and should look pet safety up by scientific name."
+      "resolution": "Match is related-species; toxic findings carry over for safety, and horses are toxic through the 'Flamingo Flower' entry. The app must say the ASPCA lists the related species A. scherzeranum, not this plant by name, and should look pet safety up by scientific name. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "growing_conditions.temperature.summary",

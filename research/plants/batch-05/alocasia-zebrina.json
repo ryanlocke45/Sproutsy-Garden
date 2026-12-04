@@ -421,12 +421,10 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates. NC State's genus page tags Alocasia a problem for cats, dogs and horses, and the RHS says this species is toxic to pets, in line with the ASPCA.",
-      "basis": "confirmed",
+      "text": "The ASPCA has no entry naming this species; its genus entry Alocasia spp. names insoluble calcium oxalates.",
+      "basis": "single-source",
       "sources": [
-        "aspca-alocasia",
-        "ncsu-g",
-        "rhs"
+        "aspca-alocasia"
       ]
     },
     "clinical_signs": {
@@ -448,13 +446,15 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry naming Alocasia zebrina. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear' is shared with Colocasia, Caladium and Xanthosoma, and the ASPCA's 'Elephant-Ear Begonia' entry is a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together.",
+      "description": "The ASPCA has no entry naming Alocasia zebrina. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear' is shared with Colocasia, Caladium and Xanthosoma, and the ASPCA's 'Elephant-Ear Begonia' entry is a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together. Other publishers' pet remarks: NC State's Alocasia genus page tags the genus a problem for cats, dogs and horses, and the RHS says this species is toxic to pets; both agree with the ASPCA.",
       "sources": [
         "aspca-alocasia",
         "aspca-elephant-ear-begonia",
-        "uf-ee"
+        "uf-ee",
+        "ncsu-g",
+        "rhs"
       ],
-      "resolution": "Match is genus; toxic findings carry over for safety. The app should look pet safety up by the scientific name, never by 'elephant ear'."
+      "resolution": "Match is genus; toxic findings carry over for safety. The app should look pet safety up by the scientific name, never by 'elephant ear'. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "taxonomy.authorship",

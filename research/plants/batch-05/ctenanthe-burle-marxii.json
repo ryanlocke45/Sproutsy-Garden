@@ -171,7 +171,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule.",
+        "text": "UMD's general method for houseplants: test the mix with a finger to about 2 inches (5 cm) deep, or lift the pot and feel how light it is, rather than watering on a schedule. UMD says the finger test works for most plants but has exceptions. Because this plant wants its mix kept evenly moist (see the watering approach), use the test only as a check that the mix has not dried out, not as a signal to let it dry 2 inches down first.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -314,11 +314,12 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice is to give shade-loving plants less exposure.",
-          "basis": "single-source",
+          "text": "Move it out of strong direct sun.",
+          "basis": "estimated",
           "sources": [
             "umd-excess-light"
-          ]
+          ],
+          "reasoning": "Follows from the cause UMD gives (full sun on a plant adapted to shade); the UMD page gives no remedy for a plant kept indoors, only gradual exposure when plants go outdoors."
         }
       },
       {

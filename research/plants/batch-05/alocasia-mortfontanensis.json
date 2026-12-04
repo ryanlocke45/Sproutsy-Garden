@@ -189,7 +189,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State says the air should not drop below 60 °F (about 16 °C). The RHS says to keep it above 15 °C in winter and rates it H1A (under glass all year, above 15 °C).",
+        "text": "NC State says the air should not drop below 60 °F (about 16 °C). The RHS says to keep it above 15 °C in winter and rates it H1A (under glass all year, above 15 °C). The sibling records alocasia-macrorrhizos and alocasia-zebrina cite NC State's Alocasia genus page, which gives 68 to 77 °F (20 to 25 °C) and so a minimum of 20; this record does not cite that page, so its own pages' 16 °C stands.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -509,12 +509,10 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming this hybrid; its genus entry Alocasia spp. names insoluble calcium oxalates. In line with the ASPCA, NC State tags the plant a problem for cats and dogs and the RHS says it is toxic to pets.",
-      "basis": "confirmed",
+      "text": "The ASPCA has no entry naming this hybrid; its genus entry Alocasia spp. names insoluble calcium oxalates.",
+      "basis": "single-source",
       "sources": [
-        "aspca-alocasia",
-        "ncsu",
-        "rhs"
+        "aspca-alocasia"
       ]
     },
     "clinical_signs": {
@@ -549,16 +547,18 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry naming this hybrid. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. The common name 'elephant's ear' is shared with other genera (Colocasia, Caladium, Xanthosoma) and the ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, which is a different plant.",
+      "description": "The ASPCA has no entry naming this hybrid. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. The common name 'elephant's ear' is shared with other genera (Colocasia, Caladium, Xanthosoma) and the ASPCA also has an 'Elephant-Ear Begonia' entry for a begonia, which is a different plant. Other publishers' pet remarks: NC State tags the plant a problem for cats and dogs and the RHS says it is toxic to pets; both agree with the ASPCA.",
       "sources": [
         "aspca-alocasia",
-        "aspca-elephant-ear-begonia"
+        "aspca-elephant-ear-begonia",
+        "ncsu",
+        "rhs"
       ],
-      "resolution": "Match is genus. The toxic findings carry over for safety. The app should look pet safety up by the scientific name and not by 'elephant ear'."
+      "resolution": "Match is genus. The toxic findings carry over for safety. The app should look pet safety up by the scientific name and not by 'elephant ear'. The other publishers' remarks do not change the ASPCA values, which stand."
     },
     {
       "field": "growing_conditions.temperature.summary",
-      "description": "NC State says not below 60 °F (about 16 °C); the RHS says keep above 15 °C.",
+      "description": "NC State says not below 60 °F (about 16 °C); the RHS says keep above 15 °C. NC State's Alocasia genus page, cited for the sibling records alocasia-macrorrhizos and alocasia-zebrina, gives 20 °C (68 to 77 °F), a figure not applied here because this record does not cite that page.",
       "sources": [
         "ncsu",
         "rhs"
