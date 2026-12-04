@@ -169,6 +169,21 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   write one claim per fact instead of bundling or dropping one: `[{confirmed shared fact}, {single-source fact A},
   {single-source fact B}]`. Use a list only when there really are several facts; one claim stays a plain object.
 
+## Lessons from the batch-6 check (apply every time)
+
+- **Read NC State's poison section before writing "no symptoms for people".** Lines like "the sap can cause skin
+  irritation" are symptoms. They go in `safety.people`.
+- **Check every common name against the whole ASPCA list** (`aspca_lookup.py <common name>`), not only the scientific
+  names. A common name shared with a different ASPCA plant is a conflict, even when that other plant is non-toxic
+  ("Joseph's coat", "ribbon plant", "umbrella plant", "flamingo plant").
+- **A source's preferred range sets `minimum_c` too.** If a page says the plant prefers 70–90 °F, its minimum is 21 °C
+  under the safety-first rule. Say it is the low end of a recommended range.
+- **`clinical_signs` holds clinical signs only.** "Keep away from pets" is a remark, and it goes in the safety.aspca
+  conflicts entry.
+- **Quote descriptive words exactly as the page gives them** (longitudinal or horizontal, herbaceous or woody). Two
+  pages that disagree are a conflict, never a `confirmed` claim.
+- **Keep the research cache outside the repository.** Leave `RESEARCH_CACHE` unset (the default is ~/.cache).
+
 ## What to report back
 
 For each plant, report:
