@@ -10,6 +10,7 @@ import Calendar from '@/screens/Calendar';
 import CategoriesScreen from '@/screens/CategoriesScreen';
 import HeldChanges, { HeldNotice } from '@/screens/HeldChanges';
 import HouseholdScreen, { HouseholdChangeNotice } from '@/screens/HouseholdScreen';
+import { RoomNotices } from '@/screens/categories/RoomNotices';
 import Profile from '@/screens/Profile';
 import SetNewPassword from '@/screens/SetNewPassword';
 import SignIn from '@/screens/SignIn';
@@ -33,6 +34,7 @@ function Shell() {
       >
         <HeldNotice />
         <HouseholdChangeNotice />
+        <RoomNotices />
         <main>
           {route === 'home' && <Home />}
           {route === 'garden' && <EmptyState icon={<Sprout size={28} />} title={copy.garden.soon} />}

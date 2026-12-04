@@ -116,7 +116,7 @@ export const copy = {
   categories: {
     title: 'Rooms & categories',
     back: 'Back to Profile',
-    intro: 'Put your rooms in the order you walk through the house. Home lists the plants to check in this order.',
+    intro: 'Put your rooms in the order you walk through the house.',
     offlineNote: "You're offline. Changes are kept on this phone and sent when you're back online.",
     listLabel: 'Your rooms, in house order',
     indoor: 'Indoor',
@@ -138,7 +138,7 @@ export const copy = {
     deleteButton: 'Delete this room',
     lastOne: "This is your only room, so it can't be deleted. Add another room first.",
     deleteTitle: (name: string) => `Delete ${name}?`,
-    deleteEmptyBody: "It has no plants. This can't be undone.",
+    deleteEmptyBody: "It has no plants on this phone. Any plants in it, including ones added on another phone, move to the room you choose. This can't be undone.",
     deleteConfirm: 'Delete room',
     keep: 'Keep',
     moveTitle: (n: number) => (n === 1 ? 'Move its 1 plant to…' : `Move its ${n} plants to…`),
@@ -147,6 +147,12 @@ export const copy = {
     moveConfirm: 'Move plants and delete room',
     deleted: (name: string) => `${name} deleted.`,
     deletedMoved: (name: string, n: number, to: string) => `${name} deleted. ${n === 1 ? '1 plant' : `${n} plants`} moved to ${to}.`,
+    // A room delete sent from this phone that didn't go as chosen (src/lib/local/notices.ts).
+    notice: (n: { kind: 'moved_elsewhere' | 'kept_last' | 'already_deleted'; room: string; intended: string; actual?: string | null }) =>
+      n.kind === 'moved_elsewhere' ? `${n.intended} was deleted on another phone, so the plants from ${n.room} went to ${n.actual ?? ''}.`
+        : n.kind === 'kept_last' ? `${n.room} wasn't deleted: the other rooms were deleted on another phone, so it's the only room left.`
+          : `${n.room} was already deleted on another phone, so its plants stay in the room they were moved to there.`,
+    dismissNotice: 'Close this message',
     errors: {
       empty: 'Please enter a name.',
       long: 'A room name can have at most 40 characters.',
@@ -254,9 +260,9 @@ export const copy = {
       plant_photos: 'A photo',
       upload: 'A photo upload',
       remove_object: 'A photo removal',
-      move_plants: "A room's plants",
+      delete_category: 'A room and its plants',
     },
-    action: { upsert: 'Save', update: 'Save', delete: 'Delete', upload: 'Upload', remove_object: 'Remove', move_plants: 'Move' },
+    action: { upsert: 'Save', update: 'Save', delete: 'Delete', upload: 'Upload', remove_object: 'Remove', delete_category: 'Delete and move' },
     discardTitle: 'Discard this change?',
     discardBody: "It won't be saved to your account. This can't be undone.",
     discardConfirm: 'Discard change',

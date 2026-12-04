@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { upcomingChecks } from '@/lib/upcoming';
-import { stubActions } from '@/lib/garden';
+import { stubActions } from '@/lib/gardenActions';
 import { ev, plant } from './factories';
 
 const TODAY = '2026-12-04';

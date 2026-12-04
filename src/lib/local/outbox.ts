@@ -1,4 +1,4 @@
-import { blobDelete, done, emit, inTx, wipeGeneration, type RowTable } from './db';
+import { blobDelete, done, emit, inTx, wipeGeneration, writesOpen, type RowTable } from './db';
 
 export type Table = 'categories' | 'plants' | 'care_events' | 'plant_photos';
 export type OutboxOp =
@@ -10,9 +10,12 @@ export type OutboxOp =
   | { kind: 'delete'; table: Table; id: string; householdId?: string }
   | { kind: 'upload'; path: string } // the blob comes from photo_blobs
   | { kind: 'remove_object'; paths: string[] }
-  // Before a category is deleted: every plant of the household still in `from` (including ones this phone has never
-  // seen) goes to `to` on the server. Waits until the queued changes of the plants in `after` have been sent.
-  | { kind: 'move_plants'; householdId: string; from: string; to: string; after: string[] };
+  // Deletes a room with the database function delete_category: on the server, in one step, every plant of the household
+  // still in it (including ones this phone has never seen) moves to `moveTo` (or, if that room is gone too, to the first
+  // remaining room), then the room is deleted; the last room is never deleted. Waits until the queued changes of the rows
+  // in `after` (the plants this phone moved, and `moveTo`) have been sent. `names` are the rooms' names when the person
+  // chose, for telling them if it didn't go as chosen (room notices).
+  | { kind: 'delete_category'; householdId: string; id: string; moveTo: string; after: string[]; names: { room: string; moveTo: string } };
 export type OutboxEntry = { id: number; op: OutboxOp; attempts: number; held: boolean; rowId: string | null };
 
 export const OUTBOX_CHANGED = 'plant:outbox-changed';
@@ -21,15 +24,14 @@ export const MAX_ATTEMPTS = 5;
 /** The row an op is about; later ops for the same row wait behind a held one. Photos are keyed by plant folder. */
 function rowIdOf(op: OutboxOp): string | null {
   if (op.kind === 'upsert') return typeof op.row.id === 'string' ? op.row.id : null;
-  if (op.kind === 'delete' || op.kind === 'update') return op.id;
+  if (op.kind === 'delete' || op.kind === 'update' || op.kind === 'delete_category') return op.id;
   if (op.kind === 'upload') return op.path.split('/')[0] || null;
-  if (op.kind === 'move_plants') return op.from; // the category's own delete waits behind it
   return null;
 }
 
 /** Rows whose queued changes must be sent before this op (it waits, without using attempts, while one is held). */
 export function waitsFor(op: OutboxOp): string[] {
-  return op.kind === 'move_plants' ? op.after : [];
+  return op.kind === 'delete_category' ? op.after : [];
 }
 
 /** Queues ops in one transaction, in order. */
@@ -60,8 +62,9 @@ export async function commitChange(change: LocalChange, ops: OutboxOp[], generat
   const tables = new Set<string>([...(change.put ?? []).map((p) => p.table), ...(change.remove ?? []).map((r) => r.table)]);
   await inTx([...tables, 'outbox'], (tx) => {
     // forgetAll bumps the generation before it opens its transaction, which covers every store: it either ran already
-    // (and the check fails) or runs after this one commits (and wipes it).
-    if (generation !== wipeGeneration()) throw new WipedError();
+    // (and the check fails) or runs after this one commits (and wipes it). A household switch stops writes before it
+    // counts the unsent changes, so nothing is saved between that count and the wipe (stopWrites).
+    if (generation !== wipeGeneration() || !writesOpen()) throw new WipedError();
     for (const p of change.put ?? []) tx.objectStore(p.table).put(p.row);
     for (const r of change.remove ?? []) tx.objectStore(r.table).delete(r.id);
     const outbox = tx.objectStore('outbox');

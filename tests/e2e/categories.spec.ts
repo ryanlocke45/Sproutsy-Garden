@@ -29,15 +29,15 @@ function watch(page: Page, name: string) {
 }
 test.beforeEach(() => { watched.length = 0; });
 test.afterEach(() => { for (const w of watched) expect(w.problems, w.name).toEqual([]); });
-/** The browser logs requests that fail while the phone is offline; nothing else is allowed. */
+/** The browser logs requests that fail because the phone is offline (net::ERR_INTERNET_DISCONNECTED); nothing else is allowed. */
 function allowOfflineNoise(page: Page) {
   const w = watched.find((x) => x.page === page);
-  if (w) w.problems.splice(0, w.problems.length, ...w.problems.filter((p) => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(p)));
+  if (w) w.problems.splice(0, w.problems.length, ...w.problems.filter((p) => !/net::ERR_INTERNET_DISCONNECTED/.test(p)));
 }
 
 const onlyPixel = (info: TestInfo) => test.skip(info.project.name !== 'pixel', 'a flow that only needs one phone size: run once, on the Pixel project');
 
-async function newPhone(browser: Browser, info: TestInfo, who: string, device: 'iPhone 14' | 'Pixel 7'): Promise<Page> {
+async function newPhone(browser: Browser, info: TestInfo, who: string, device: 'iPhone 14' | 'Pixel 7' | 'Galaxy Tab S9' | 'Galaxy Tab S9 landscape'): Promise<Page> {
   const { defaultBrowserType: _ignored, ...descriptor } = devices[device];
   const context: BrowserContext = await browser.newContext({ ...descriptor, baseURL: info.project.use.baseURL });
   const page = await context.newPage();
@@ -133,6 +133,25 @@ async function serverPlantRooms(client: SupabaseClient): Promise<Record<string, 
   return Object.fromEntries((data as unknown as { nickname: string; categories: { name: string } }[]).map((p) => [p.nickname, p.categories.name]));
 }
 
+/** Phone A (iPhone 14, signed up) and phone B (Pixel 7, a member of A's household joined through the API, signed in). */
+async function twoPhones(browser: Browser, info: TestInfo, tag: string) {
+  const a = await newPhone(browser, info, 'A (iphone)', 'iPhone 14');
+  const b = await newPhone(browser, info, 'B (pixel)', 'Pixel 7');
+  const aEmail = uniqueEmail(`${tag}-a`);
+  await signUp(a, aEmail, 'Ana');
+  const bEmail = uniqueEmail(`${tag}-b`);
+  await createConfirmedUser(bEmail, PASSWORD);
+  const bClient = await signedInClient(bEmail);
+  await bClient.rpc('ensure_household', { p_display_name: 'Ben' });
+  const aClient = await signedInClient(aEmail);
+  const { data: invite, error: inviteError } = await aClient.rpc('create_household_invite');
+  expect(inviteError).toBeNull();
+  const { data: joined } = await bClient.rpc('join_household_with_code', { p_code: (invite as { code: string }[])[0].code, p_bring_plants: false });
+  expect((joined as { ok: boolean }).ok).toBe(true);
+  await signIn(b, bEmail);
+  return { a, b, aClient, bClient };
+}
+
 test('rename Kitchen to "Cuisine" and move it to the top: the order holds on screen and after a reload, and the screen fits', async ({ page }) => {
   watch(page, 'page');
   const email = uniqueEmail('order');
@@ -166,20 +185,7 @@ test('rename Kitchen to "Cuisine" and move it to the top: the order holds on scr
 
 test('a second phone of the household gets the new names and order through sync', async ({ browser }, info) => {
   onlyPixel(info);
-  const a = await newPhone(browser, info, 'A (iphone)', 'iPhone 14');
-  const b = await newPhone(browser, info, 'B (pixel)', 'Pixel 7');
-  const aEmail = uniqueEmail('a');
-  await signUp(a, aEmail, 'Ana');
-  // B is a member of A's household (joined through the API), signed in on another phone.
-  const bEmail = uniqueEmail('b');
-  await createConfirmedUser(bEmail, PASSWORD);
-  const bClient = await signedInClient(bEmail);
-  await bClient.rpc('ensure_household', { p_display_name: 'Ben' });
-  const { data: invite, error: inviteError } = await (await signedInClient(aEmail)).rpc('create_household_invite');
-  expect(inviteError).toBeNull();
-  const { data: joined } = await bClient.rpc('join_household_with_code', { p_code: (invite as { code: string }[])[0].code, p_bring_plants: false });
-  expect((joined as { ok: boolean }).ok).toBe(true);
-  await signIn(b, bEmail);
+  const { a, b } = await twoPhones(browser, info, 'sync');
   await openRooms(b);
   await expect.poll(() => roomNames(b)).toEqual(DEFAULT_ROOMS);
 
@@ -199,10 +205,15 @@ test('offline: rename, drag to reorder and add work on the phone, then reach the
   const email = uniqueEmail('offline');
   await signUp(page, email, 'Oli');
   await openRooms(page);
-  await expect(page.getByText(copy.categories.offlineNote)).toHaveCount(0);
+  // The connection note is one live region that is always there (so screen readers hear it change); online it is empty.
+  const note = page.getByTestId('rooms-connection');
+  await expect(note).toHaveAttribute('role', 'status');
+  await expect(note).toHaveText('');
+  const noteElement = await note.elementHandle();
 
   await context.setOffline(true);
-  await expect(page.getByText(copy.categories.offlineNote)).toBeVisible();
+  await expect(note).toHaveText(copy.categories.offlineNote);
+  expect(await noteElement!.evaluate((el) => el.isConnected)).toBe(true); // the same element, not a new one
   await rename(page, 'Office', 'Study');
   // Drag Study's handle above Living Room (pointer events; the up and down buttons do the same without a pointer).
   const handle = room(page, 'Study').getByTestId('drag-handle');
@@ -225,7 +236,8 @@ test('offline: rename, drag to reorder and add work on the phone, then reach the
   const client = await signedInClient(email);
   expect(await serverNames(client)).toEqual(DEFAULT_ROOMS); // nothing has left the phone yet
   await context.setOffline(false);
-  await expect(page.getByText(copy.categories.offlineNote)).toHaveCount(0);
+  await expect(note).toHaveText('');
+  expect(await noteElement!.evaluate((el) => el.isConnected)).toBe(true);
   const final = ['Study', 'Living Room', 'Kitchen', 'Bedroom', 'Bathroom', 'Outdoor Garden', 'Greenhouse', 'Porch'];
   await expect.poll(() => serverNames(client), { timeout: 10_000 }).toEqual(final);
   expect((await serverRooms(client)).find((r) => r.name === 'Porch')?.is_outdoor).toBe(true);
@@ -270,7 +282,7 @@ test('deleting a room with plants moves them (also one only on the server), afte
   allowOfflineNoise(page);
 });
 
-test('deleting an empty room asks first (Keep keeps it), and the last room can never be deleted', async ({ page }, info) => {
+test('deleting a room with no plants on this phone still asks where any plants go (Cancel keeps it); the last room can never be deleted', async ({ page }, info) => {
   onlyPixel(info);
   watch(page, 'page');
   const email = uniqueEmail('delete');
@@ -282,12 +294,22 @@ test('deleting an empty room asks first (Keep keeps it), and the last room can n
     await page.getByRole('dialog', { name: copy.categories.editTitle }).getByRole('button', { name: copy.categories.deleteButton }).click();
     return page.getByRole('dialog', { name: copy.categories.deleteTitle(name) });
   };
-  await (await askDelete('Greenhouse')).getByRole('button', { name: copy.categories.keep }).click();
+  const first = await askDelete('Greenhouse');
+  await expect(first).toContainText(copy.categories.deleteEmptyBody);
+  await first.getByRole('button', { name: copy.common.cancel }).click();
   expect(await roomNames(page)).toEqual(DEFAULT_ROOMS);
-  await (await askDelete('Greenhouse')).getByRole('button', { name: copy.categories.deleteConfirm }).click();
-  await expect(page.getByTestId('rooms-status')).toHaveText(copy.categories.deleted('Greenhouse'));
+
+  // Another member put a plant in Greenhouse that this phone hasn't pulled: it goes where the person chooses.
   const client = await signedInClient(email);
+  const greenhouse = (await serverRooms(client)).find((r) => r.name === 'Greenhouse')!;
+  expect((await client.from('plants').insert({ household_id: greenhouse.household_id, category_id: greenhouse.id, custom_species: 'Cactus', nickname: 'Spike' })).error).toBeNull();
+  const sheet = await askDelete('Greenhouse');
+  await sheet.getByRole('radio', { name: 'Bathroom' }).check();
+  await sheet.getByRole('button', { name: copy.categories.deleteConfirm }).click();
+  await expect(page.getByTestId('rooms-status')).toHaveText(copy.categories.deleted('Greenhouse'));
   await expect.poll(() => serverNames(client)).toEqual(DEFAULT_ROOMS.slice(0, 6));
+  expect(await serverPlantRooms(client)).toEqual({ Spike: 'Bathroom' });
+  await expect(room(page, 'Bathroom')).toContainText(copy.categories.plantCount(1), { timeout: 10_000 }); // pulled
 
   // Only one room left (the others deleted on another phone): it can't be deleted.
   const rooms = await serverRooms(client);
@@ -328,19 +350,36 @@ test('names are checked on the phone: empty, too long, and a second room with th
   await add.getByLabel(copy.categories.newNameLabel).fill('LIVING ROOM');
   await add.getByRole('button', { name: copy.categories.addButton }).click();
   await expect(add.getByRole('alert')).toHaveText(copy.categories.errors.duplicate);
+  await expect(add.getByLabel(copy.categories.newNameLabel)).toBeFocused(); // back where the name is typed
   expect(await roomNames(page)).toEqual(DEFAULT_ROOMS);
   expect(await serverNames(await signedInClient(email))).toEqual(DEFAULT_ROOMS);
+
+  // A save that fails on the phone itself (here: the phone's storage refuses one write): the person is told, the name
+  // they typed stays, and focus goes back to it (not left on the button).
+  const newName = add.getByLabel(copy.categories.newNameLabel);
+  await newName.fill('Porch');
+  await page.evaluate(() => {
+    const add = IDBObjectStore.prototype.add;
+    IDBObjectStore.prototype.add = function () {
+      IDBObjectStore.prototype.add = add;
+      const refusal = new Error('refused for the test');
+      refusal.name = 'TestRefusal';
+      throw refusal;
+    };
+  });
+  await add.getByRole('button', { name: copy.categories.addButton }).click();
+  await expect(add.getByRole('alert')).toHaveText(copy.categories.errors.failed);
+  await expect(newName).toBeFocused();
+  await expect(newName).toHaveValue('Porch');
+  expect(await roomNames(page)).toEqual(DEFAULT_ROOMS);
+  // The one warning this causes: the kind of failure only, never the name.
+  const w = watched.find((x) => x.page === page)!;
+  expect(w.problems.filter((p) => p.startsWith('warning: rooms: save: TestRefusal'))).toHaveLength(1);
+  w.problems.splice(0, w.problems.length, ...w.problems.filter((p) => !p.startsWith('warning: rooms: save: TestRefusal')));
 });
 
-test('the list, the edit sheet and the move sheet fit phones (360, 430) and tablets, portrait and landscape', async ({ browser }, info) => {
-  onlyPixel(info);
-  const page = await newPhone(browser, info, 'layout', 'Pixel 7');
-  const email = uniqueEmail('layout');
-  await signUp(page, email, 'Lia');
-  await seedPlants(page, 'Kitchen', ['Basil']);
-  await openRooms(page);
-  await rename(page, 'Office', 'A room with a very long name for testing');
-  const sizes = [{ width: 360, height: 740 }, { width: 430, height: 900 }, { width: 800, height: 1280 }, { width: 1024, height: 640 }];
+/** The long room name, the add form and both sheets stay inside the screen, with 44 px targets. */
+async function checkFits(page: Page, tag: string) {
   const fits = async (label: string, what: ReturnType<Page['locator']>, whole = false) => {
     const vp = page.viewportSize()!;
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${label}: no sideways scrolling`).toBe(true);
@@ -351,24 +390,90 @@ test('the list, the edit sheet and the move sheet fit phones (360, 430) and tabl
     expect(box.y, `${label}: top edge`).toBeGreaterThanOrEqual(-1);
     expect(box.y + box.height, `${label}: bottom edge`).toBeLessThanOrEqual(vp.height + 1);
   };
-  for (const size of sizes) {
-    await page.setViewportSize(size);
-    const tag = `${size.width}x${size.height}`;
-    await fits(`${tag} long room`, room(page, 'A room with a very long name for testing'));
-    for (const b of await room(page, 'A room with a very long name for testing').getByRole('button').all()) {
-      const box = (await b.boundingBox())!;
-      expect(box.width, `${tag} row button width`).toBeGreaterThanOrEqual(44);
-      expect(box.height, `${tag} row button height`).toBeGreaterThanOrEqual(44);
-    }
-    await fits(`${tag} add form`, page.getByRole('form', { name: copy.categories.addHeading }));
-    await page.getByRole('button', { name: copy.categories.edit('Kitchen') }).click();
-    await fits(`${tag} edit sheet`, page.getByRole('dialog'), true);
-    await page.getByRole('dialog').getByRole('button', { name: copy.categories.deleteButton }).click();
-    await fits(`${tag} move sheet`, page.getByRole('dialog', { name: copy.categories.moveTitle(1) }), true);
-    await page.getByRole('dialog').getByRole('button', { name: copy.common.cancel }).click();
-    await expect(page.getByRole('dialog')).toHaveCount(0);
+  const long = room(page, 'A room with a very long name for testing');
+  await fits(`${tag} long room`, long);
+  for (const b of await long.getByRole('button').all()) {
+    const box = (await b.boundingBox())!;
+    expect(box.width, `${tag} row button width`).toBeGreaterThanOrEqual(44);
+    expect(box.height, `${tag} row button height`).toBeGreaterThanOrEqual(44);
   }
-  await page.context().close();
+  await fits(`${tag} add form`, page.getByRole('form', { name: copy.categories.addHeading }));
+  await page.getByRole('button', { name: copy.categories.edit('Kitchen') }).click();
+  await fits(`${tag} edit sheet`, page.getByRole('dialog'), true);
+  await page.getByRole('dialog').getByRole('button', { name: copy.categories.deleteButton }).click();
+  await fits(`${tag} move sheet`, page.getByRole('dialog', { name: copy.categories.moveTitle(1) }), true);
+  await page.getByRole('dialog').getByRole('button', { name: copy.common.cancel }).click();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+}
+
+test('the list, the edit sheet and the move sheet fit phones (360, 430) and the Galaxy Tab S9 in portrait and landscape', async ({ browser }, info) => {
+  onlyPixel(info);
+  const phone = await newPhone(browser, info, 'phone', 'Pixel 7');
+  const email = uniqueEmail('layout');
+  await signUp(phone, email, 'Lia');
+  await seedPlants(phone, 'Kitchen', ['Basil']);
+  await openRooms(phone);
+  await rename(phone, 'Office', 'A room with a very long name for testing');
+  for (const size of [{ width: 360, height: 740 }, { width: 430, height: 900 }]) {
+    await phone.setViewportSize(size);
+    await checkFits(phone, `${size.width}x${size.height}`);
+  }
+  await phone.context().close();
+  // Tablets: the device descriptors themselves (screen size, scale, touch, user agent), not a resized phone.
+  for (const device of ['Galaxy Tab S9', 'Galaxy Tab S9 landscape'] as const) {
+    const tablet = await newPhone(browser, info, device, device);
+    await signIn(tablet, email);
+    await openRooms(tablet);
+    expect(tablet.viewportSize()).toEqual(devices[device].viewport);
+    await checkFits(tablet, device);
+    await tablet.context().close();
+  }
+});
+
+test('crossed deletes on two phones (A: Kitchen into Bedroom; B offline: Bedroom into Kitchen): no plant is lost or hidden, and B is told where they went', async ({ browser }, info) => {
+  onlyPixel(info);
+  const { a, b, aClient } = await twoPhones(browser, info, 'crossed');
+  await seedPlants(a, 'Kitchen', ['Basil']);
+  await seedPlants(a, 'Bedroom', ['Fern']);
+  await openRooms(b);
+  await expect(room(b, 'Kitchen')).toContainText(copy.categories.plantCount(1), { timeout: 10_000 });
+  await expect(room(b, 'Bedroom')).toContainText(copy.categories.plantCount(1));
+
+  await b.context().setOffline(true);
+  await openRooms(a);
+  await a.getByRole('button', { name: copy.categories.edit('Kitchen') }).click();
+  await a.getByRole('dialog', { name: copy.categories.editTitle }).getByRole('button', { name: copy.categories.deleteButton }).click();
+  const aSheet = a.getByRole('dialog', { name: copy.categories.moveTitle(1) });
+  await aSheet.getByRole('radio', { name: 'Bedroom' }).check();
+  await aSheet.getByRole('button', { name: copy.categories.moveConfirm }).click();
+  await expect.poll(() => serverPlantRooms(aClient)).toEqual({ Basil: 'Bedroom', Fern: 'Bedroom' });
+
+  // B still shows Kitchen (offline, not pulled) and deletes Bedroom into it.
+  await b.getByRole('button', { name: copy.categories.edit('Bedroom') }).click();
+  await b.getByRole('dialog', { name: copy.categories.editTitle }).getByRole('button', { name: copy.categories.deleteButton }).click();
+  const bSheet = b.getByRole('dialog', { name: copy.categories.moveTitle(1) });
+  await bSheet.getByRole('radio', { name: 'Kitchen' }).check();
+  await bSheet.getByRole('button', { name: copy.categories.moveConfirm }).click();
+  await expect(b.getByTestId('rooms-status')).toHaveText(copy.categories.deletedMoved('Bedroom', 1, 'Kitchen'));
+
+  await b.context().setOffline(false);
+  const notice = copy.categories.notice({ kind: 'moved_elsewhere', room: 'Bedroom', intended: 'Kitchen', actual: 'Living Room' });
+  // Shown at the top of the screen, and read out (an always-present live region, text only).
+  await expect(b.getByTestId('room-notice-text')).toHaveText(notice, { timeout: 10_000 });
+  await expect(b.getByTestId('room-notices').getByRole('status')).toHaveText(notice);
+  const left = DEFAULT_ROOMS.filter((n) => n !== 'Kitchen' && n !== 'Bedroom');
+  expect(await serverPlantRooms(aClient)).toEqual({ Basil: 'Living Room', Fern: 'Living Room' });
+  expect(await serverNames(aClient)).toEqual(left);
+  for (const phone of [a, b]) {
+    await expect.poll(() => roomNames(phone), { timeout: 10_000 }).toEqual(left);
+    await expect(room(phone, 'Living Room')).toContainText(copy.categories.plantCount(2), { timeout: 10_000 });
+  }
+  await expect(b.getByText(copy.held.notice(1))).toHaveCount(0); // nothing held
+  await b.getByRole('button', { name: copy.categories.dismissNotice }).click();
+  await expect(b.getByTestId('room-notice-text')).toHaveCount(0);
+  await expect(b.getByTestId('room-notices').getByRole('status')).toHaveText('');
+  allowOfflineNoise(b);
+  await a.context().close(); await b.context().close();
 });
 
 test('a room can be dragged with a finger (touch pointer), without the page scrolling away', async ({ page }, info) => {

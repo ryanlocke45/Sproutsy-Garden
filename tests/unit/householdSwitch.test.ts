@@ -1,5 +1,9 @@
+import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { createSwitcher, type SwitchDeps } from '../../src/lib/householdSwitch';
+import { forgetAll, stopWrites, wipeGeneration } from '../../src/lib/local/db';
+import { WipedError, allEntries, commitChange, type LocalChange, type OutboxOp } from '../../src/lib/local/outbox';
+import type { Category } from '../../src/lib/types';
 
 type Shown = { id: string | null; loaded: boolean; failed: boolean };
 const tick = (ms = 5) => new Promise<void>((r) => setTimeout(r, ms));
@@ -8,6 +12,7 @@ function fakes(over: Partial<SwitchDeps> = {}) {
   const log: string[] = [];
   const shown: Shown[] = [];
   const deps: SwitchDeps = {
+    stopWrites: () => { log.push('stopWrites'); },
     stopSync: async () => { log.push('stop'); await tick(); },
     countUnsent: async () => { log.push('count'); return 0; },
     remember: (id) => { log.push(`remember ${id}`); },
@@ -25,7 +30,7 @@ describe('switching household', () => {
     const f = fakes({ countUnsent: async () => { f.log.push('count'); return 3; } });
     const r = await s.switchTo('new', f.deps);
     expect(r).toEqual({ status: 'switched', lost: 3 });
-    expect(f.log).toEqual(['stop', 'count', 'remember new', 'wipe', 'claim']);
+    expect(f.log).toEqual(['stopWrites', 'stop', 'count', 'remember new', 'wipe', 'claim']);
     expect(f.shown[0]).toEqual({ id: null, loaded: false, failed: false }); // the old garden is gone from the screen at once
     expect(f.shown.at(-1)).toEqual({ id: 'new', loaded: true, failed: false });
     expect(s.target()).toBe('new');
@@ -84,6 +89,36 @@ describe('switching household', () => {
     expect((await p).status).toBe('superseded');
     expect(f.shown.filter((x) => x.id)).toEqual([]);
     expect(s.isSwitching()).toBe(false);
+  });
+});
+
+describe('changes made while a switch is under way (KI-21)', () => {
+  const room: Category = { id: 'c9', householdId: 'old', name: 'Porch', isOutdoor: false, position: 9 };
+  const change: LocalChange = { put: [{ table: 'categories', row: room }] };
+  const op: OutboxOp = { kind: 'upsert', table: 'categories', row: { id: 'c9', household_id: 'old', name: 'Porch', is_outdoor: false, position: 9 } };
+
+  it('from the start of a switch until its wipe, no change can be saved, so none is wiped without being counted', async () => {
+    await forgetAll();
+    const before = wipeGeneration(); // a change the person started before the switch
+    const attempts: Promise<unknown>[] = [];
+    const settle = (p: Promise<void>) => p.then(() => 'saved', (e: unknown) => e);
+    const s = createSwitcher(); s.setCurrent('old');
+    const f = fakes({
+      stopWrites,
+      countUnsent: async () => {
+        // The person saves at the moment the count is taken: refused, whichever generation it read.
+        attempts.push(settle(commitChange(change, [op], before)), settle(commitChange(change, [op], wipeGeneration())));
+        return (await allEntries()).length;
+      },
+      wipe: forgetAll,
+    });
+    expect(await s.switchTo('new', f.deps)).toEqual({ status: 'switched', lost: 0 });
+    for (const a of attempts) expect(await a).toBeInstanceOf(WipedError);
+    expect(await allEntries()).toEqual([]);
+    // After the wipe, the new household's changes are saved again.
+    await commitChange(change, [op], wipeGeneration());
+    expect(await allEntries()).toHaveLength(1);
+    await forgetAll();
   });
 });
 

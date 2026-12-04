@@ -21,9 +21,8 @@ import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { ConfirmHold } from '@/ui/ConfirmHold';
 import { Sheet } from '@/ui/Sheet';
+import { INPUT, LABEL } from '@/ui/form';
 
-const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
-const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
 
 const errorText = (kind: ActionError | JoinError | 'invite_full'): string => copy.household.errors[kind];
 const kindOf = (err: unknown): ActionError => (err instanceof HouseholdActionError ? err.kind : 'failed');

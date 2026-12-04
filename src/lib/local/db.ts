@@ -11,9 +11,23 @@ const VERSION = 1;
 const ROW_TABLES: RowTable[] = ['categories', 'plants', 'care_events', 'plant_photos'];
 
 let opened: Promise<IDBDatabase> | null = null;
-// Bumped by forgetAll. Work that started before a wipe checks it so it can't write back afterwards.
+// Bumped by forgetAll (and by stopWrites). Work that started before a wipe checks it so it can't write back afterwards.
 let generation = 0;
 export const wipeGeneration = () => generation;
+// Set by stopWrites, cleared by the wipe that follows it: no change is saved in between (KI-21).
+let writesStopped = false;
+/** Whether a person's change may be saved now (false from the start of a household switch until its wipe). */
+export const writesOpen = () => !writesStopped;
+
+/**
+ * A household switch is about to count the unsent changes and wipe the phone copy: from now until that wipe, every
+ * change is refused (and a pull or send in progress can't write back), so none can be saved after the count and then
+ * wiped without being counted.
+ */
+export function stopWrites(): void {
+  generation++;
+  writesStopped = true;
+}
 
 function open(): Promise<IDBDatabase> {
   opened ??= new Promise((resolve, reject) => {
@@ -129,10 +143,11 @@ export async function blobDelete(path: string): Promise<void> {
   await inTx(['photo_blobs'], (tx) => { tx.objectStore('photo_blobs').delete(path); });
 }
 
-/** Wipes everything on this phone (sign-out). */
+/** Wipes everything on this phone (sign-out, household switch). Changes are saved again once it is done. */
 export async function forgetAll(): Promise<void> {
   generation++;
   const db = await open();
   const names = Array.from(db.objectStoreNames);
   await inTx(names, (tx) => { for (const n of names) tx.objectStore(n).clear(); });
+  writesStopped = false;
 }

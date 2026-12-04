@@ -1,4 +1,6 @@
 export type SwitchDeps = {
+  /** Refuses every change to the phone copy from now until the wipe, so none is saved after the count and lost uncounted. */
+  stopWrites(): void;
   /** Stops syncing the old household (waits for a run in progress, but never for long). */
   stopSync(): Promise<void>;
   /** How many changes are still unsent or held on this phone. */
@@ -62,6 +64,7 @@ export function createSwitcher() {
       deps.show({ id: null, loaded: false, failed: false }); // the old garden never shows under the new household
       let lost: number | 'unknown' = 0;
       try {
+        deps.stopWrites();
         await deps.stopSync();
         try { lost = await deps.countUnsent(); } catch { lost = 'unknown'; }
         if (mine !== epoch) return { status: 'superseded', lost };

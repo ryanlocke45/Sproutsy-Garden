@@ -5,7 +5,7 @@ import { drainOutbox, startSync } from './local/sync';
 import { createSwitcher, type SwitchResult } from './householdSwitch';
 import { allEntries } from './local/outbox';
 import { claimLocalCopy } from './local/owner';
-import { forgetAll } from './local/db';
+import { forgetAll, stopWrites } from './local/db';
 import { keepOfflineStorage } from './keepStorage';
 import { logKind } from './safeLog';
 import { ownsHousehold } from './household';
@@ -190,6 +190,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const runSwitch = useCallback(async (next: string, notify: 'removed' | 'self'): Promise<SwitchResult> => {
     if (!uid) return { status: 'failed', lost: 0 };
     const result = await switcher.switchTo(next, {
+      stopWrites,
       stopSync: stopSyncCapped,
       countUnsent: async () => (await allEntries()).length,
       remember: (id) => { writeCached(uid, id); writePending(uid, { id, notify }); },

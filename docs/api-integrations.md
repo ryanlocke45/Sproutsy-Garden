@@ -26,6 +26,8 @@ decides what each call may see (`docs/security.md`).
 | `rpc('ensure_household', { p_display_name })` | after sign-in | Creates or restores the person's household |
 | `rpc('create_household_invite')`, `current_household_invite`, `join_household_with_code(p_code, p_bring_plants)`, `leave_household`, `remove_household_member(p_user_id)`, `rename_household(p_name)`, `set_display_name(p_name)` | Household screen (Task 7) | `join_household_with_code` returns `{ok, household_id \| error}` (R7) |
 | `from(table).upsert(row, { onConflict: 'id' })`, `.delete().eq('id', …)` | `src/lib/local/sync.ts` via the `Remote` | Tables: categories, plants, care_events, plant_photos. `created_by` is never sent (R8) |
+| `from(table).update(patch).eq('id', …).eq('household_id', …)` | `src/lib/local/sync.ts` via the `Remote` | Field-only changes of existing rows (R22) |
+| `rpc('delete_category', { p_household_id, p_id, p_move_to })` | `src/lib/local/sync.ts` via the `Remote` | Deleting a room (R23). Returns `{ok, deleted, moved_to, moved_to_name, fallback, moved}` or `{ok: false, error: 'last_category' \| 'not_in_household' \| 'invalid'}` |
 | `from(table).select('*').eq('household_id', …).order('id').range(…)` | the pull (`src/lib/local/paging.ts`) | 1,000 rows per page. Any page error fails the pull |
 | `storage.from('plant-photos').upload(path, blob, { upsert: false })`, `.remove(paths)`, `.download(path)` | `src/lib/supabase.ts` | "Already exists" counts as sent |
 | `channel(...).on('postgres_changes', { filter: 'household_id=eq.<id>' })` | `startSync` | Events are only a trigger to drain and pull |

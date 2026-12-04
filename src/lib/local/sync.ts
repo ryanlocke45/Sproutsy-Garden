@@ -1,9 +1,18 @@
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { realRemote, supabase } from '../supabase';
 import { blobGet, emit, localReplaceHousehold, wipeGeneration, type Snapshot } from './db';
-import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, waitsFor, type OutboxEntry, type Table } from './outbox';
+import { MAX_ATTEMPTS, allEntries, getEntry, patchEntry, removeEntry, waitsFor, type OutboxEntry, type OutboxOp, type Table } from './outbox';
+import { finishWithNotice, type NewRoomNotice } from './notices';
 
 export type RemoteResult = { ok: true } | { ok: false; offline: boolean };
+
+/** The answer of the database function delete_category (supabase/migrations/20261205000300_delete_category.sql). */
+export type DeleteCategoryOutcome =
+  | { kind: 'deleted'; movedTo: string; movedToName: string; fallback: boolean; moved: number }
+  | { kind: 'already_deleted' } // deleted on another phone first: nothing changed
+  | { kind: 'last_category' } // every other room is gone: the last one is kept
+  | { kind: 'not_in_household' }; // the person is no longer in that household: nothing changed
+export type DeleteCategoryResult = { ok: true; outcome: DeleteCategoryOutcome } | { ok: false; offline: boolean };
 
 export interface Remote {
   upsert(table: Table, row: object): Promise<RemoteResult>;
@@ -11,8 +20,8 @@ export interface Remote {
   update(table: Table, id: string, householdId: string, patch: object): Promise<RemoteResult>;
   /** With `householdId`, only a row of that household is deleted. */
   remove(table: Table, id: string, householdId?: string): Promise<RemoteResult>;
-  /** Moves every plant of the household in category `from` to `to` (none there is a success). */
-  movePlants(householdId: string, from: string, to: string): Promise<RemoteResult>;
+  /** Deletes the household's room `id`, moving its plants to `moveTo` first (see DeleteCategoryOutcome). */
+  deleteCategory(householdId: string, id: string, moveTo: string): Promise<DeleteCategoryResult>;
   upload(path: string, blob: Blob): Promise<RemoteResult>;
   removeObjects(paths: string[]): Promise<RemoteResult>;
   download(path: string): Promise<Blob | null>;
@@ -35,6 +44,7 @@ export function drainOutbox(remote: Remote): Promise<{ sent: number; held: numbe
 }
 
 async function drainNow(remote: Remote): Promise<{ sent: number; held: number }> {
+  const generation = wipeGeneration(); // a notice made by this drain is only kept if the phone copy wasn't wiped meanwhile
   let sent = 0;
   const blocked = new Set<string>(); // rows with a held or just-refused entry: their later ops wait
   const ids = (await allEntries()).sort((a, b) => a.id - b.id).map((e) => e.id);
@@ -46,7 +56,12 @@ async function drainNow(remote: Remote): Promise<{ sent: number; held: number }>
     // It needs other rows sent first: while one of them waits, so does this op, and so do later ops on its own row.
     if (waitsFor(e.op).some((k) => blocked.has(k))) { if (e.rowId) blocked.add(e.rowId); continue; }
     const result = await send(remote, e);
-    if (result === 'sent') { await removeEntry(e.id); sent++; continue; }
+    if (result.sent) {
+      if (result.notice !== undefined) await finishWithNotice(e.id, result.notice, generation);
+      else await removeEntry(e.id);
+      sent++;
+      continue;
+    }
     if (result.offline) break;
     await patchEntry(e.id, (cur) => {
       const attempts = cur.attempts + 1;
@@ -58,7 +73,9 @@ async function drainNow(remote: Remote): Promise<{ sent: number; held: number }>
   return { sent, held };
 }
 
-async function send(remote: Remote, e: OutboxEntry): Promise<'sent' | { offline: boolean }> {
+type Sent = { sent: true; notice?: NewRoomNotice | null } | { sent: false; offline: boolean };
+
+async function send(remote: Remote, e: OutboxEntry): Promise<Sent> {
   const op = e.op;
   let r: RemoteResult;
   if (op.kind === 'upsert') {
@@ -71,16 +88,33 @@ async function send(remote: Remote, e: OutboxEntry): Promise<'sent' | { offline:
     r = await remote.update(op.table, op.id, op.householdId, patch);
   } else if (op.kind === 'delete') {
     r = await remote.remove(op.table, op.id, op.householdId);
-  } else if (op.kind === 'move_plants') {
-    r = await remote.movePlants(op.householdId, op.from, op.to);
+  } else if (op.kind === 'delete_category') {
+    const d = await remote.deleteCategory(op.householdId, op.id, op.moveTo);
+    return d.ok ? { sent: true, notice: roomNotice(op, d.outcome) } : { sent: false, offline: d.offline };
   } else if (op.kind === 'upload') {
     const blob = await blobGet(op.path);
-    if (!blob) return 'sent'; // the photo was removed before it could go: nothing to send
+    if (!blob) return { sent: true }; // the photo was removed before it could go: nothing to send
     r = await remote.upload(op.path, blob);
   } else {
     r = await remote.removeObjects(op.paths);
   }
-  return r.ok ? 'sent' : { offline: r.offline };
+  return r.ok ? { sent: true } : { sent: false, offline: r.offline };
+}
+
+/** What to tell the person about a room delete that didn't go as they chose; null when it did (or there is nothing to tell). */
+export function roomNotice(op: Extract<OutboxOp, { kind: 'delete_category' }>, outcome: DeleteCategoryOutcome): NewRoomNotice | null {
+  const base = { householdId: op.householdId, room: op.names.room, intended: op.names.moveTo, actual: null };
+  const movedHere = op.after.some((id) => id !== op.moveTo); // this phone had moved plants out of the room
+  switch (outcome.kind) {
+    case 'deleted':
+      return outcome.fallback && outcome.moved > 0 ? { ...base, kind: 'moved_elsewhere', actual: outcome.movedToName } : null;
+    case 'last_category':
+      return { ...base, kind: 'kept_last' };
+    case 'already_deleted':
+      return movedHere ? { ...base, kind: 'already_deleted' } : null;
+    case 'not_in_household':
+      return null; // this phone has moved to another household; its copy of that garden is gone
+  }
 }
 
 /** Replaces the local household copy with the server's, except rows that still have unsent changes. */
@@ -88,7 +122,12 @@ export async function pullHousehold(remote: Remote, householdId: string): Promis
   const generation = wipeGeneration();
   const snapshot = await remote.snapshot(householdId);
   const keep = new Set<string>();
-  for (const e of await allEntries()) if (e.rowId) keep.add(e.rowId);
+  // Rows with unsent changes, and the rows a room delete changed here (its plants, and the room they went to): this
+  // phone's version stays until that change is sent.
+  for (const e of await allEntries()) {
+    if (e.rowId) keep.add(e.rowId);
+    for (const id of waitsFor(e.op)) keep.add(id);
+  }
   await localReplaceHousehold(householdId, snapshot, keep, generation);
   emit(GARDEN_CHANGED);
 }

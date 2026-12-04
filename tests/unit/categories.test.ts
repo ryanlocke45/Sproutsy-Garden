@@ -2,8 +2,8 @@ import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { forgetAll, localAll, localPut } from '../../src/lib/local/db';
 import { allEntries, discardHeld, enqueue, heldEntries, retryHeld, type OutboxOp } from '../../src/lib/local/outbox';
-import { drainOutbox } from '../../src/lib/local/sync';
-import { CategoryError, categoryNameProblem, createGardenActions } from '../../src/lib/garden';
+import { drainOutbox, pullHousehold } from '../../src/lib/local/sync';
+import { categoryNameProblem, compareCategories, createGardenActions } from '../../src/lib/gardenActions';
 import type { Category } from '../../src/lib/types';
 import { plant } from './factories';
 import { FakeRemote } from './fakeRemote';
@@ -44,7 +44,7 @@ beforeEach(async () => {
 });
 
 describe('deleteCategory (Review Focus 4: plants are moved, never deleted)', () => {
-  it('deleteCategory moves its plants to the chosen category and enqueues plant upserts before the category delete', async () => {
+  it('deleteCategory moves its plants to the chosen room on this phone and queues one server delete that moves every plant there first', async () => {
     await seed();
     await actions().deleteCategory('c2', 'c3');
 
@@ -52,18 +52,15 @@ describe('deleteCategory (Review Focus 4: plants are moved, never deleted)', () 
     expect(local.categories.map((c) => c.id).sort()).toEqual(['c1', 'c3', 'c4']);
     expect(Object.fromEntries(local.plants.map((p) => [p.id, p.categoryId]))).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
 
-    const queued = await ops();
-    const kinds = queued.map((o) => (o.kind === 'update' || o.kind === 'delete' ? `${o.kind}:${o.table}:${o.id}` : o.kind));
-    // The plant saves are `update` ops (only category_id): a full-row upsert would undo another member's unpulled edit
-    // of the same plant and bring back one they deleted, and Postgres refuses a partial-row upsert (NOT NULL / CHECK).
-    expect(kinds).toEqual(['update:plants:p1', 'update:plants:p2', 'move_plants', 'delete:categories:c2']);
-    expect(queued[0]).toEqual({ kind: 'update', table: 'plants', id: 'p1', householdId: H, patch: { category_id: 'c3' } });
-    expect(queued[2]).toEqual({ kind: 'move_plants', householdId: H, from: 'c2', to: 'c3', after: ['p1', 'p2'] });
-    expect(queued[3]).toEqual({ kind: 'delete', table: 'categories', id: 'c2', householdId: H });
+    // One op: the database function delete_category moves every plant still in the room (on the server, so plants
+    // this phone has never seen too, and never undoing another member's move of a plant out of it), then deletes it.
+    // It waits for the queued changes of the plants it moved here and of the room they go to.
+    expect(await ops()).toEqual([{
+      kind: 'delete_category', householdId: H, id: 'c2', moveTo: 'c3', after: ['p1', 'p2', 'c3'], names: { room: 'Kitchen', moveTo: 'Bedroom' },
+    }]);
     expect(drains).toBe(1);
 
-    // The server refuses to delete a category that still has plants (foreign key): in this order it never has to.
-    expect(await drainOutbox(remote)).toEqual({ sent: 4, held: 0 });
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
     expect(remote.rows.categories.has('c2')).toBe(false);
     expect(serverPlants()).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
   });
@@ -72,41 +69,42 @@ describe('deleteCategory (Review Focus 4: plants are moved, never deleted)', () 
     await seed();
     remote.rows.plants.set('theirs', { id: 'theirs', household_id: H, category_id: 'c2', custom_species: 'Pothos' });
     await actions().deleteCategory('c2', 'c1');
-    expect(await drainOutbox(remote)).toEqual({ sent: 4, held: 0 });
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
     expect(remote.rows.categories.has('c2')).toBe(false);
     expect(serverPlants()).toEqual({ p1: 'c1', p2: 'c1', p3: 'c3', theirs: 'c1' });
   });
 
-  it('a held plant move stops the category delete from running ahead (never refused for ever); discard lets it finish, nothing lost', async () => {
+  it('a held earlier change of a plant in the room makes the delete wait (never refused for ever); discard lets it finish, nothing lost', async () => {
     await seed();
-    await actions().deleteCategory('c2', 'c3');
+    await enqueue([{ kind: 'update', table: 'plants', id: 'p1', householdId: H, patch: { nickname: 'Fernie' } }]);
     remote.refuseIds.add('p1');
     await drainTimes(5);
+    await actions().deleteCategory('c2', 'c3');
+    await drainTimes(3);
     expect((await heldEntries()).map((e) => e.rowId)).toEqual(['p1']);
-    // p2 was sent; the move and the delete were never tried, so they have no attempts and are not held.
-    expect(remote.calls.filter((c) => c.kind === 'move_plants' || c.kind === 'delete')).toEqual([]);
-    const waiting = (await allEntries()).filter((e) => e.op.kind === 'move_plants' || e.op.kind === 'delete');
-    expect(waiting.map((e) => [e.op.kind, e.attempts, e.held])).toEqual([['move_plants', 0, false], ['delete', 0, false]]);
+    // The delete was never tried, so it has no attempts and is not held.
+    expect(remote.calls.filter((c) => c.kind === 'delete_category')).toEqual([]);
+    expect((await allEntries()).filter((e) => e.op.kind === 'delete_category').map((e) => [e.attempts, e.held])).toEqual([[0, false]]);
     expect(remote.rows.categories.has('c2')).toBe(true);
-    expect(serverPlants()).toEqual({ p1: 'c2', p2: 'c3', p3: 'c3' });
 
-    // The person discards the held change: the move on the server still takes p1 along.
+    // The person discards the held change: the server still moves p1 along with the room.
     await discardHeld((await heldEntries())[0].id);
-    expect(await drainOutbox(remote)).toEqual({ sent: 2, held: 0 });
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
     expect(remote.rows.categories.has('c2')).toBe(false);
     expect(serverPlants()).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
   });
 
-  it('a held plant move, tried again once the server accepts it, goes first and the delete follows', async () => {
+  it('a held earlier change of a plant, tried again once the server accepts it, goes first and the delete follows', async () => {
     await seed();
-    await actions().deleteCategory('c2', 'c3');
+    await enqueue([{ kind: 'update', table: 'plants', id: 'p1', householdId: H, patch: { nickname: 'Fernie' } }]);
     remote.refuseIds.add('p1');
     await drainTimes(5);
+    await actions().deleteCategory('c2', 'c3');
     remote.refuseIds.clear();
     await retryHeld();
     remote.calls = [];
-    expect(await drainOutbox(remote)).toEqual({ sent: 3, held: 0 });
-    expect(remote.calls.map((c) => c.kind)).toEqual(['update', 'move_plants', 'delete']);
+    expect(await drainOutbox(remote)).toEqual({ sent: 2, held: 0 });
+    expect(remote.calls.map((c) => c.kind)).toEqual(['update', 'delete_category']);
     expect(serverPlants()).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
   });
 
@@ -129,30 +127,97 @@ describe('deleteCategory (Review Focus 4: plants are moved, never deleted)', () 
     expect(await allEntries()).toEqual([]);
   });
 
-  it('two phones of one household delete the same room offline, into different rooms: every plant survives', async () => {
+  it('deleting into a room this phone added whose own save is held waits for it (no attempts used, nothing held but the room)', async () => {
+    await seed();
+    const a = actions();
+    remote.mode = 'offline';
+    const porch = await a.addCategory('Porch', false);
+    remote.mode = 'ok';
+    remote.refuseIds.add(porch);
+    await drainTimes(5);
+    await a.deleteCategory('c2', porch);
+    await drainTimes(3);
+    expect((await heldEntries()).map((e) => e.rowId)).toEqual([porch]);
+    expect(remote.calls.filter((c) => c.kind !== 'upsert')).toEqual([]); // nothing went ahead of the room
+    expect(serverPlants()).toEqual({ p1: 'c2', p2: 'c2', p3: 'c3' });
+    remote.refuseIds.clear();
+    await retryHeld();
+    expect(await drainOutbox(remote)).toEqual({ sent: 2, held: 0 });
+    expect(serverPlants()).toEqual({ p1: porch, p2: porch, p3: 'c3' });
+    expect(remote.rows.categories.has('c2')).toBe(false);
+  });
+
+  it('two phones of one household delete the same room offline, into different rooms: the first one wins, every plant survives', async () => {
     await seed();
     await actions().deleteCategory('c2', 'c3'); // phone A
     await drainOutbox(remote);
     // Phone B had the same garden (not pulled since) and deleted Kitchen into Living Room while offline.
     await forgetAll();
-    await seed(DEFAULTS, [plant({ id: 'p1', categoryId: 'c2' }), plant({ id: 'p2', categoryId: 'c2' }), plant({ id: 'p3', categoryId: 'c3' })], { server: false });
+    await seed(DEFAULTS, undefined, { server: false });
     await actions().deleteCategory('c2', 'c1');
-    expect(await drainOutbox(remote)).toEqual({ sent: 4, held: 0 });
-    expect(serverPlants()).toEqual({ p1: 'c1', p2: 'c1', p3: 'c3' });
-    expect(remote.rows.categories.has('c2')).toBe(false);
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
+    // Kitchen was already gone: B's delete changes nothing, and the plants stay where A put them.
+    expect(serverPlants()).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
+    await pullHousehold(remote, H);
+    expect(Object.fromEntries((await localAll(H)).plants.map((p) => [p.id, p.categoryId]))).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
   });
 
-  it('two phones delete each other\'s target room offline: the second phone\'s changes are held, never applied wrongly, nothing lost', async () => {
-    await seed();
-    await actions().deleteCategory('c2', 'c3'); // phone A: Kitchen into Bedroom
+  it('crossed deletes to the end (A: Kitchen into Bedroom, B offline: Bedroom into Kitchen): both phones end with every plant in a room that exists', async () => {
+    const garden = [plant({ id: 'p1', categoryId: 'c2' }), plant({ id: 'p2', categoryId: 'c2' }), plant({ id: 'p3', categoryId: 'c3' })];
+    await seed(DEFAULTS, garden);
+    // Phone A, online.
+    await actions().deleteCategory('c2', 'c3');
     await drainOutbox(remote);
+    const phoneA = await localAll(H);
+
+    // Phone B: the same garden, not pulled since; deletes Bedroom into Kitchen offline, then comes back online.
     await forgetAll();
-    await seed(undefined, undefined, { server: false }); // phone B, not pulled since: Bedroom into Kitchen
+    await seed(DEFAULTS, garden, { server: false });
     await actions().deleteCategory('c3', 'c2');
-    await drainTimes(5);
-    expect((await heldEntries()).map((e) => e.op.kind)).toEqual(['update']); // the plant move into a room that is gone
-    expect(remote.rows.categories.has('c3')).toBe(true); // Bedroom is not deleted under its plants
-    expect(serverPlants()).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
+    await drainTimes(6); // as many sends as it takes (a refused change is held after 5)
+    await pullHousehold(remote, H);
+    const phoneB = await localAll(H);
+    const rooms = (s: typeof phoneB) => s.categories.map((c) => c.id).sort();
+    const where = (s: typeof phoneB) => Object.fromEntries(s.plants.map((p) => [p.id, p.categoryId]));
+    // Kitchen was gone, so the server put Bedroom's plants in the first remaining room (Living Room).
+    expect(await allEntries()).toEqual([]); // nothing held, nothing waiting
+    expect(rooms(phoneB)).toEqual(['c1', 'c4']);
+    expect(where(phoneB)).toEqual({ p1: 'c1', p2: 'c1', p3: 'c1' });
+    expect(serverPlants()).toEqual({ p1: 'c1', p2: 'c1', p3: 'c1' });
+
+    // Phone A pulls (its copy as it was after its own delete).
+    await forgetAll();
+    for (const c of phoneA.categories) await localPut('categories', c);
+    for (const p of phoneA.plants) await localPut('plants', p);
+    await pullHousehold(remote, H);
+    const after = await localAll(H);
+    expect(rooms(after)).toEqual(['c1', 'c4']);
+    expect(where(after)).toEqual({ p1: 'c1', p2: 'c1', p3: 'c1' });
+    for (const s of [phoneB, after]) for (const p of s.plants) expect(s.categories.some((c) => c.id === p.categoryId)).toBe(true);
+  });
+
+  it('the last room is never deleted on the server either: the phone gets it back, with its plants', async () => {
+    // This phone still shows Kitchen and Living Room; another phone already deleted every room but Kitchen.
+    await seed([cat('c1', 'Living Room', 0), cat('c2', 'Kitchen', 1)], [plant({ id: 'p1', categoryId: 'c2' })]);
+    remote.rows.categories.delete('c1');
+    await actions().deleteCategory('c2', 'c1');
+    expect(await drainOutbox(remote)).toEqual({ sent: 1, held: 0 });
+    expect(remote.rows.categories.has('c2')).toBe(true);
+    await pullHousehold(remote, H);
+    const local = await localAll(H);
+    expect(local.categories.map((c) => c.id)).toEqual(['c2']);
+    expect(local.plants.map((p) => p.categoryId)).toEqual(['c2']);
+  });
+
+  it('until it is sent, a pull keeps the room\'s plants where this phone moved them', async () => {
+    await seed();
+    remote.mode = 'offline';
+    await actions().deleteCategory('c2', 'c3');
+    await drainOutbox(remote);
+    remote.mode = 'ok';
+    await pullHousehold(remote, H); // the server still has Kitchen with p1 and p2
+    expect(Object.fromEntries((await localAll(H)).plants.map((p) => [p.id, p.categoryId]))).toEqual({ p1: 'c3', p2: 'c3', p3: 'c3' });
+    expect((await localAll(H)).categories.map((c) => c.id).sort()).toEqual(['c1', 'c3', 'c4']);
   });
 
   it('can\'t delete the last room, delete a room into itself, or move plants into a room that is not there', async () => {
@@ -167,12 +232,14 @@ describe('deleteCategory (Review Focus 4: plants are moved, never deleted)', () 
     expect((await localAll(H)).categories).toHaveLength(4);
   });
 
-  it('a room with no plants is deleted with nothing to move', async () => {
+  it('a room with no plants on this phone is deleted the same way: any plants only the server has go to the chosen room', async () => {
     await seed();
-    await actions().deleteCategory('c4', 'c1');
-    expect((await ops()).map((o) => o.kind)).toEqual(['move_plants', 'delete']);
+    remote.rows.plants.set('theirs', { id: 'theirs', household_id: H, category_id: 'c4', custom_species: 'Pothos' });
+    await actions().deleteCategory('c4', 'c3');
+    expect((await ops()).map((o) => o.kind)).toEqual(['delete_category']);
     await drainOutbox(remote);
     expect(remote.rows.categories.has('c4')).toBe(false);
+    expect(serverPlants()).toMatchObject({ theirs: 'c3' });
   });
 });
 
@@ -265,6 +332,17 @@ describe('addCategory and updateCategory', () => {
   });
 });
 
+describe('house order', () => {
+  it('ties are broken by name in a fixed (code point) order, then id, the same on every phone whatever its language', () => {
+    const list = [cat('b', 'kitchen', 1), cat('a', 'Kitchen', 1), cat('z', 'Zen', 1), cat('y', 'Éden', 1), cat('x', 'Attic', 0)];
+    // Code points: 'K' (75) < 'Z' (90) < 'k' (107) < 'É' (201). localeCompare would put Éden after Attic and kitchen before Kitchen.
+    expect([...list].sort(compareCategories).map((c) => c.name)).toEqual(['Attic', 'Kitchen', 'Zen', 'kitchen', 'Éden']);
+    expect(compareCategories(cat('a', 'Same', 2), cat('b', 'Same', 2))).toBeLessThan(0);
+    // Code points, not UTF-16 units: U+FF01 comes before U+1F33F (an emoji, stored as two units starting 0xD83C).
+    expect(compareCategories(cat('a', '\uFF01', 2), cat('b', '🌿', 2))).toBeLessThan(0);
+  });
+});
+
 describe('household switch and sign-out (the phone copy is wiped)', () => {
   it('a change that was being made when the phone copy was wiped is neither written nor queued', async () => {
     await seed(DEFAULTS, [plant({ id: 'p1', categoryId: 'c2' })]);
@@ -272,7 +350,7 @@ describe('household switch and sign-out (the phone copy is wiped)', () => {
     for (const run of [() => a.updateCategory('c2', { name: 'Cuisine' }), () => a.deleteCategory('c2', 'c1'), () => a.addCategory('Porch', false), () => a.reorderCategories(['c2', 'c1'])]) {
       const pending = run();
       const wiped = forgetAll(); // the switch's wipe starts while the change is being made
-      await expect(pending).rejects.toBeInstanceOf(CategoryError);
+      await expect(pending).rejects.toMatchObject({ name: 'CategoryError', kind: 'wiped' });
       await wiped;
       expect(await allEntries()).toEqual([]);
       expect(await localAll(H)).toMatchObject({ categories: [], plants: [] });
@@ -289,7 +367,8 @@ describe('household switch and sign-out (the phone copy is wiped)', () => {
     remote.rows.categories.get('c1')!.household_id = 'h2';
     remote.rows.categories.get('c4')!.household_id = 'h2';
     remote.rows.plants.set('theirs', { id: 'theirs', household_id: 'h2', category_id: 'c4', custom_species: 'Fern' });
-    expect(await drainOutbox(remote)).toEqual({ sent: 3, held: 0 });
+    remote.myHousehold = 'h2';
+    expect(await drainOutbox(remote)).toEqual({ sent: 2, held: 0 });
     expect(remote.rows.categories.get('c1')).toMatchObject({ household_id: 'h2', name: 'Living Room' });
     expect(remote.rows.categories.get('c4')).toMatchObject({ household_id: 'h2' });
     expect(remote.rows.plants.get('theirs')).toMatchObject({ category_id: 'c4' });

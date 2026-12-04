@@ -97,11 +97,18 @@ export const realRemote: Remote = {
     const { error } = await query;
     return classify(error);
   },
-  async movePlants(householdId, from, to) {
-    // Row security limits this to the person's own household as well; a move into a category that is gone is refused
-    // by the database (the plant category trigger), and nothing moves.
-    const { error } = await supabase.from('plants').update({ category_id: to }).eq('household_id', householdId).eq('category_id', from);
-    return classify(error);
+  async deleteCategory(householdId, id, moveTo) {
+    // The database function checks the household is the caller's own and runs as the caller (row security applies).
+    const { data, error } = await supabase.rpc('delete_category', { p_household_id: householdId, p_id: id, p_move_to: moveTo });
+    if (error) return classify(error) as { ok: false; offline: boolean };
+    const d = (data ?? {}) as { ok?: boolean; deleted?: boolean; moved_to?: string; moved_to_name?: string; fallback?: boolean; moved?: number; error?: string };
+    if (d.ok === true && d.deleted === true && typeof d.moved_to === 'string') {
+      return { ok: true, outcome: { kind: 'deleted', movedTo: d.moved_to, movedToName: d.moved_to_name ?? '', fallback: d.fallback === true, moved: d.moved ?? 0 } };
+    }
+    if (d.ok === true && d.deleted === false) return { ok: true, outcome: { kind: 'already_deleted' } };
+    if (d.error === 'last_category') return { ok: true, outcome: { kind: 'last_category' } };
+    if (d.error === 'not_in_household') return { ok: true, outcome: { kind: 'not_in_household' } };
+    return { ok: false, offline: false }; // anything else is a refusal: tried again, then held
   },
   async upload(path, blob) {
     const { error } = await supabase.storage.from(PHOTO_BUCKET).upload(path, blob, { upsert: false, contentType: 'image/jpeg' });

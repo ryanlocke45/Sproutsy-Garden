@@ -28,11 +28,14 @@ and a date.
 - The Household screen (Profile → Household): invite code with Share, join with a code (bringing your plants or leaving them), leave, remove a member, rename the household and your name. Joining or leaving first sends any unsent changes, and a removed person's app switches back to their own garden and says how many changes, if any, could not be saved (or, if they joined another household from another device, says that this phone now shows that one).
 - Rooms & categories (Profile → Rooms & categories): rooms in house order, reordered by dragging the handle or with
   Move up / Move down buttons; rename and Indoor/Outdoor in an Edit sheet; add a room; delete a room after confirming,
-  where a room with plants first asks "Move its N plants to…" with a room picker. The last room can't be deleted, and a
-  second room with the same name (any case) is refused. Everything works offline and is sent when back online.
+  always choosing where its plants go ("Move its N plants to…", or "Delete Kitchen?" with the same picker for a room
+  with no plants on this phone, since another phone may have added some). The last room can't be deleted, and a second
+  room with the same name (any case) is refused. Everything works offline and is sent when back online.
 - Sync: changes to existing rows can be queued as field-only updates (never bringing back a row another member deleted,
-  never undoing their edit of other fields), and a room's delete first moves its plants on the server, including ones
-  this phone hasn't seen, and waits while any of those plant changes is held.
+  never undoing their edit of other fields). A room is deleted on the server by the database function `delete_category`,
+  which moves every plant still in it (including ones this phone hasn't seen) and deletes it in one step; if the chosen
+  room was deleted on another phone meanwhile, the plants go to the first remaining room and the person is told where
+  (a notice at the top of the screen). The last room is never deleted on the server either.
 - Permanent project standards and documentation:
   - `CLAUDE.md`;
   - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;
@@ -48,3 +51,10 @@ and a date.
   - Changes removed while a sync was running could be resent or come back.
   - Large gardens were cut off at 1,000 rows.
   - A resent photo upload was refused.
+- Rooms (Task 8 review, fix round 1):
+  - Crossed room deletes on two offline phones left changes held and plants shown in a room that no longer existed.
+  - A change saved while a household switch was counting unsent changes could be wiped without being counted.
+  - Deleting a room that looked empty could move another phone's plants to a room the person never chose.
+  - Ties in house order depended on the phone's language; now a fixed order, as in the database.
+  - The offline note is announced by screen readers (an always-present status), and focus returns to the room name after
+    a failed add.

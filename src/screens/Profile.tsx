@@ -11,9 +11,8 @@ import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { ConfirmHold } from '@/ui/ConfirmHold';
 import { PasswordRules } from './SignIn';
+import { INPUT, LABEL } from '@/ui/form';
 
-const INPUT = 'h-12 w-full rounded-sm border border-leaf-700/25 bg-paper px-3.5 text-body text-ink';
-const LABEL = 'mb-1.5 block text-small font-semibold text-leaf-900';
 
 function ChangePassword() {
   const { user } = useAuth();

@@ -1,4 +1,4 @@
-import type { Remote, RemoteResult } from '../../src/lib/local/sync';
+import type { DeleteCategoryResult, Remote, RemoteResult } from '../../src/lib/local/sync';
 import type { Snapshot } from '../../src/lib/local/db';
 
 export type SentCall = { kind: string; table?: string; row?: Record<string, unknown>; id?: string; path?: string; from?: string; to?: string };
@@ -20,6 +20,8 @@ export class FakeRemote implements Remote {
    * can't be put in a category that doesn't exist. Off by default (most tests don't seed categories).
    */
   foreignKeys = false;
+  /** The caller's household, as my_household_id() answers it (delete_category checks it). */
+  myHousehold = 'h1';
 
   private result(): RemoteResult {
     if (this.mode === 'offline') return { ok: false, offline: true };
@@ -61,14 +63,24 @@ export class FakeRemote implements Remote {
     this.rows[table].delete(id);
     return r;
   }
-  async movePlants(householdId: string, from: string, to: string) {
-    this.calls.push({ kind: 'move_plants', from, to });
-    const r = this.result();
-    if (!r.ok) return r;
-    const moving = [...this.rows.plants.values()].filter((p) => p.household_id === householdId && p.category_id === from);
-    if (moving.length > 0 && this.foreignKeys && !this.rows.categories.has(to)) return this.refused;
-    for (const p of moving) p.category_id = to;
-    return r;
+  /** Mirrors the database function delete_category (supabase/migrations/20261205000300_delete_category.sql). */
+  async deleteCategory(householdId: string, id: string, moveTo: string): Promise<DeleteCategoryResult> {
+    this.calls.push({ kind: 'delete_category', id, to: moveTo });
+    if (this.mode !== 'ok' || this.refuseIds.has(id)) return { ok: false, offline: this.mode === 'offline' };
+    if (householdId !== this.myHousehold) return { ok: true, outcome: { kind: 'not_in_household' } };
+    const rooms = [...this.rows.categories.values()].filter((c) => c.household_id === householdId);
+    if (!rooms.some((c) => c.id === id)) return { ok: true, outcome: { kind: 'already_deleted' } };
+    const others = rooms.filter((c) => c.id !== id);
+    const byCodePoint = (a: unknown, b: unknown) => (String(a) < String(b) ? -1 : String(a) > String(b) ? 1 : 0);
+    const target = others.find((c) => c.id === moveTo)
+      ?? [...others].sort((a, b) => (a.position as number) - (b.position as number) || byCodePoint(a.name, b.name) || byCodePoint(a.id, b.id))[0];
+    if (!target) return { ok: true, outcome: { kind: 'last_category' } };
+    let moved = 0;
+    for (const p of this.rows.plants.values()) {
+      if (p.household_id === householdId && p.category_id === id) { p.category_id = target.id; moved++; }
+    }
+    this.rows.categories.delete(id);
+    return { ok: true, outcome: { kind: 'deleted', movedTo: target.id as string, movedToName: target.name as string, fallback: target.id !== moveTo, moved } };
   }
   async upload(path: string, blob: Blob) {
     this.calls.push({ kind: 'upload', path });
@@ -83,8 +95,11 @@ export class FakeRemote implements Remote {
     return r;
   }
   async download(path: string) { return this.objects.get(path) ?? null; }
-  async snapshot(): Promise<Snapshot> {
+  /** The rows set in `snapshotData`, else the household's rows as stored here (as the real snapshot reads them). */
+  async snapshot(householdId: string): Promise<Snapshot> {
     if (this.snapshotData) return this.snapshotData;
-    throw new Error('no snapshot set');
+    const camel = (row: Record<string, unknown>) => Object.fromEntries(Object.entries(row).map(([k, v]) => [k.replace(/_([a-z])/g, (_, c: string) => c.toUpperCase()), v]));
+    const of = <T,>(table: string) => [...this.rows[table].values()].filter((r) => r.household_id === householdId).map((r) => camel(r) as T);
+    return { categories: of('categories'), plants: of('plants'), events: of('care_events'), photos: of('plant_photos'), members: this.members };
   }
 }
