@@ -113,7 +113,10 @@
           "umd-temp"
         ]
       },
-      "ideal_c": null,
+      "ideal_c": [
+        21,
+        27
+      ],
       "minimum_c": 16
     },
     "humidity": {
@@ -384,7 +387,7 @@
       ]
     },
     "clinical_signs": {
-      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation, as listed in the ASPCA's Fig entry for Ficus benjamina, the nearest entry to this record's genus-level match; the genus-level Weeping Fig entry gives no signs.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"

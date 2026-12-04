@@ -92,10 +92,16 @@
         ]
       },
       {
-        "text": "NC State says it reaches about 25 feet (7.5 m) in its native southwest Pacific habitat; the RHS genus description says evergreen shrubs and small trees.",
-        "basis": "confirmed",
+        "text": "NC State says it reaches about 25 feet (7.5 m) in its native southwest Pacific habitat.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS genus description covers evergreen shrubs and small trees.",
+        "basis": "single-source",
+        "sources": [
           "rhs"
         ]
       }
@@ -171,15 +177,33 @@
       ]
     },
     "temperature": {
-      "summary": {
-        "text": "Missouri Botanical Garden gives 60 F (16 C) as the minimum indoor temperature, and NC State says it needs warm air temperatures.",
-        "basis": "confirmed",
-        "sources": [
-          "mbg",
-          "ncsu"
-        ]
-      },
-      "ideal_c": null,
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden gives 60 F (16 C) as the minimum indoor temperature.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it needs warm air temperatures.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
       "minimum_c": 16,
       "hardiness": [
         {
@@ -267,7 +291,7 @@
     "watering": {
       "approach": [
         {
-          "text": "Let the mix dry partway between waterings and avoid both soggy and bone-dry soil.",
+          "text": "Avoid soil that is either soggy or bone dry.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -443,6 +467,27 @@
         }
       },
       {
+        "name": "Aphids, nematodes and mites",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden name aphids and nematodes, and say mites can appear in dry conditions.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
         "name": "Whiteflies (UMD general advice)",
         "signs": {
           "text": "UMD's general signs: tiny white moth-like adults that flutter up when disturbed, flat scale-like nymphs under the leaves, sticky honeydew with black sooty mould, and in heavy cases stunting and distorted or discoloured leaves.",
@@ -505,11 +550,10 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD says shade-adapted plants exposed to full sun scorch; Missouri Botanical Garden says to avoid direct full sun indoors.",
-          "basis": "confirmed",
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
           "sources": [
-            "umd-excesslight",
-            "mbg"
+            "umd-excesslight"
           ]
         },
         "action": {
@@ -547,12 +591,9 @@
       }
     ],
     "prevention": {
-      "text": "NC State and Missouri Botanical Garden also name aphids and nematodes, and say mites can appear in dry conditions.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
+      "text": "No cited page gives prevention advice beyond the cultural points above.",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "safety": {
@@ -574,7 +615,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming Polyscias fruticosa or the genus; its three entries for the related Polyscias guilfoylei name saponin.",
+      "text": "Saponin, named in the ASPCA's three entries for the related Polyscias guilfoylei.",
       "basis": "single-source",
       "sources": [
         "aspca-coffee-tree",
@@ -673,6 +714,17 @@
         "umd-temp"
       ],
       "resolution": "minimum_c is 16, Missouri Botanical Garden's stated minimum."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The name 'aralia' (also the synonyms Aralia fruticosa and Aralia deleauana) matches other ASPCA plants: Angelica Tree and Hercules' Club (Aralia spinosa) are toxic to dogs, cats and horses, Japanese Aralia (Fatsia japonica) and False Aralia (Dizygotheca elegantissima) are non-toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-angelica-tree",
+        "aspca-hercules-club",
+        "aspca-japanese-aralia",
+        "aspca-false-aralia"
+      ],
+      "resolution": "None of these entries is this plant. The non-toxic results are not carried over, and pet safety is looked up by record id, never by an 'aralia' name."
     }
   ],
   "sources": [
@@ -835,6 +887,20 @@
       "publisher": "ASPCA",
       "title": "Wild Coffee (Polyscias guilfoylei) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wild-coffee",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-angelica-tree",
+      "publisher": "ASPCA",
+      "title": "Angelica Tree (Aralia spinosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/angelica-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hercules-club",
+      "publisher": "ASPCA",
+      "title": "Hercules' Club (Aralia spinosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hercules-club",
       "accessed": "2026-12-04"
     },
     {

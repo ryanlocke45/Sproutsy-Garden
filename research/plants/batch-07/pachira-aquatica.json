@@ -24,12 +24,6 @@
           "ncsu",
           "gbif-syn"
         ]
-      },
-      {
-        "name": "Bombax glabrum",
-        "sources": [
-          "ncsu"
-        ]
       }
     ],
     "sources": [
@@ -159,11 +153,18 @@
     ],
     "stems_and_roots": [
       {
-        "text": "The trunk is flexible, and several are often braided together in houseplants.",
+        "text": "Several trunks are often braided together in houseplants.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the trunk is flexible.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -201,16 +202,24 @@
         ]
       },
       {
-        "text": "Houseplants seldom flower: Missouri Botanical Garden says rarely, while NC State says it will not flower indoors or when braided.",
-        "basis": "conflicting",
+        "text": "Houseplants are unlikely to flower.",
+        "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg"
         ]
       },
       {
-        "text": "Each flower lasts one day and scents the night air; the fruit is a large woody brown capsule up to about 12 inches (30 cm) long that opens to release seeds.",
+        "text": "Each flower lasts one day and scents the night air.",
         "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Fruit size: NC State's text gives a woody brown capsule up to about 12 inches (30 cm) long, Missouri Botanical Garden says up to 12 inches, but NC State's fruit attribute says a length of up to 5.5 inches (14 cm) and a width of 3.5 inches. The capsule opens to release seeds.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg"
@@ -558,6 +567,47 @@
         }
       },
       {
+        "name": "Aphids",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name aphids.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Glasshouse red spider mite",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS names glasshouse red spider mite.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
         "name": "Fungus gnats",
         "signs": {
           "text": "UMD says they are tiny dark flies seen around lamps and windows whose larvae live in damp potting mix; UMD calls them annoying but harmless and not a significant source of plant damage.",
@@ -606,6 +656,46 @@
           "sources": [
             "umd-fungal"
           ]
+        }
+      },
+      {
+        "name": "Anthracnose",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names anthracnose.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Powdery mildew",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names powdery mildew.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -737,23 +827,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State also names aphids, anthracnose and powdery mildew; the RHS names aphids and glasshouse red spider mite.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      },
-      {
-        "text": "Missouri Botanical Garden says it has no serious insect or disease problems.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "Missouri Botanical Garden says it has no serious insect or disease problems.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -801,10 +881,16 @@
         ]
       },
       {
-        "text": "The seeds are described as edible nuts by Missouri Botanical Garden, while NC State says information on their toxicity conflicts and advises research before eating them.",
-        "basis": "conflicting",
+        "text": "NC State's text also describes the seeds or nuts as food, eaten raw, fried or roasted, and in the same text says some sources state they are potentially toxic and advises more research before eating them.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden describes the seeds as edible nuts.",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       }
@@ -818,20 +904,23 @@
         "ncsu-crassula",
         "ncsu-lunaria",
         "ncsu",
-        "aspca-money-tree"
+        "aspca-money-tree",
+        "aspca-jade-plant"
       ],
-      "resolution": "Pet safety must be looked up by the scientific name only, never by 'money plant' or 'money tree'. No cited page names a pothos as a money plant."
+      "resolution": "Pet safety must be looked up by the scientific name only, never by 'money plant' or 'money tree'. No cited page names a pothos as a money plant. The ASPCA's Jade Plant entry (Crassula argentea; also called Dwarf rubber plant, Chinese rubber plant) is toxic to dogs, cats and horses, so a search for the jade plant sold as a money plant must not land on this non-toxic record."
     },
     {
       "field": "taxonomy.synonyms",
-      "description": "NC State lists Bombax glabrum among this plant's former names, but WFO's matching service returns Pachira glabra Pasq. as its own name and GBIF accepts it. No fetched page states which species the money trees sold as houseplants actually are, and no cited page describes Pachira glabra.",
+      "description": "NC State's 'Previously known as' list includes Bombax glabrum. WFO's matching service places Bombax glabrum (wfo-0000568413 and wfo-0001215002) under Pachira glabra, and GBIF's name match gives it as a synonym of Pachira glabra (accepted key 4073899). Both list Pachira glabra as a separate species from Pachira aquatica. No fetched page states which species the money trees sold as houseplants actually are.",
       "sources": [
         "ncsu",
         "wfo",
         "wfo-glabra",
-        "gbif-glabra"
+        "gbif-glabra",
+        "wfo-bombax",
+        "gbif-bombax"
       ],
-      "resolution": "Every fact in this record comes from pages about Pachira aquatica. No fact is taken from a Pachira glabra page, and the trade-plant identity is left unresolved for review."
+      "resolution": "Bombax glabrum is not recorded as a synonym of P. aquatica. Every fact in this record comes from pages about Pachira aquatica, none from a Pachira glabra page, and the trade-plant identity is left unresolved for review."
     },
     {
       "field": "safety.aspca",
@@ -853,13 +942,13 @@
       "resolution": "Both descriptions are reported."
     },
     {
-      "field": "identification.flowers[2]",
-      "description": "Missouri Botanical Garden says houseplants rarely flower; NC State says they will not flower indoors or when braided.",
+      "field": "identification.flowers[4]",
+      "description": "NC State's own pages disagree on fruit length: its text gives about 12 inches (as does Missouri Botanical Garden), its fruit attribute gives a length of up to 5.5 inches and a width of 3.5 inches.",
       "sources": [
         "ncsu",
         "mbg"
       ],
-      "resolution": "Both are reported."
+      "resolution": "Both figures are reported; the 12-inch figure is the one two pages give."
     },
     {
       "field": "identification.mature_size_indoors",
@@ -880,15 +969,6 @@
         "umd-temp"
       ],
       "resolution": "minimum_c is 18, the low end of NC State's recommended range, not a survival limit."
-    },
-    {
-      "field": "safety.people[1]",
-      "description": "Missouri Botanical Garden describes the seeds as edible nuts; NC State says reports on their toxicity conflict and advises research before eating them.",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ],
-      "resolution": "The record gives no advice on eating the seeds."
     }
   ],
   "sources": [
@@ -1058,6 +1138,27 @@
       "publisher": "ASPCA",
       "title": "Money Tree (Pachira aquatica; also called Money Plant) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-bombax",
+      "publisher": "World Flora Online",
+      "title": "Bombax glabrum: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Bombax%20glabrum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-bombax",
+      "publisher": "GBIF",
+      "title": "Bombax glabrum, GBIF name match",
+      "url": "https://api.gbif.org/v1/species/match?name=Bombax%20glabrum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-jade-plant",
+      "publisher": "ASPCA",
+      "title": "Jade Plant (Crassula argentea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant",
       "accessed": "2026-12-04"
     },
     {

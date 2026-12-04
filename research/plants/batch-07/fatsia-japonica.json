@@ -143,14 +143,23 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "An evergreen shrub or small tree from Japan and Korea whose big, glossy, lobed leaves give a tropical look; NC State and Missouri Botanical Garden say it can be grown as a houseplant.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "summary": [
+      {
+        "text": "An evergreen shrub or small tree from Japan and Korea with big, glossy, lobed leaves; NC State and Missouri Botanical Garden say it can be grown as a houseplant.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the large leaves look like tropical foliage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "growth_habit": [
       {
         "text": "A woody evergreen shrub or small tree.",
@@ -327,11 +336,18 @@
     },
     "soil": [
       {
-        "text": "A humus-rich, well-drained growing medium.",
+        "text": "A humus-rich growing medium (NC State says humus-rich soil, Missouri Botanical Garden a humusy potting mix).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it grows best in well-drained soil.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -425,7 +441,7 @@
     },
     "fertilising": [
       {
-        "text": "Feed during the growing season.",
+        "text": "Feed regularly during the growing season.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -433,7 +449,7 @@
         ]
       },
       {
-        "text": "No feeding in winter, when it is not growing (NC State), which matches UMD's general advice for houseplants of no winter feeding.",
+        "text": "Do not feed in winter, when the plant is not growing.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -441,7 +457,7 @@
         ]
       },
       {
-        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer; too much fertiliser builds up salts and causes leggy growth.",
         "basis": "single-source",
         "sources": [
           "umd-fertilizer"
@@ -554,6 +570,27 @@
             "rhs"
           ]
         }
+      },
+      {
+        "name": "Aphids, spider mites and thrips",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden name these as occasional pests of indoor plants.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "diseases": [
@@ -566,12 +603,39 @@
             "umd-fungal"
           ]
         },
+        "likely_causes": {
+          "text": "The RHS lists a leaf spot among its possible diseases.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
         "action": {
           "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
           "basis": "single-source",
           "sources": [
             "umd-fungal"
           ]
+        }
+      },
+      {
+        "name": "Honey fungus",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to honey fungus.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -618,11 +682,12 @@
           ]
         },
         "action": {
-          "text": "Missouri Botanical Garden says to site it in part to full shade, without prolonged summer sun.",
-          "basis": "single-source",
+          "text": "Site it in part to full shade, without prolonged summer sun.",
+          "basis": "estimated",
           "sources": [
             "mbg"
-          ]
+          ],
+          "reasoning": "Missouri Botanical Garden gives this as general siting advice and does not link it to browned leaves, so it is applied here as the remedy for the cause NC State names."
         }
       },
       {
@@ -675,24 +740,14 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "Keep the soil from staying wet, and keep the plant out of strong sun.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
-      {
-        "text": "NC State and Missouri Botanical Garden also name aphids, spider mites and thrips as occasional pests of indoor plants.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "Keep the soil from staying wet, and keep the plant out of strong sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -792,6 +847,26 @@
         "aspca-japanese-aralia"
       ],
       "resolution": "Pet safety must be looked up by the scientific name only, never by a name containing 'aralia'."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The record lists 'Castor oil plant' (an RHS common name). The ASPCA's Castor Bean Plant entry (Ricinus communis) carries 'Castor Oil Plant' as an alternative name and is toxic to dogs, cats and horses.",
+      "sources": [
+        "rhs",
+        "aspca-castor-bean"
+      ],
+      "resolution": "The ASPCA values for this record (Fatsia japonica, non-toxic) stand. A search or lookup by 'castor oil plant' must not land on this record's non-toxic result: pet safety is looked up by record id or scientific name, never by that name. The toxic Ricinus entry is not applied here."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "'Aralia' names are shared with other ASPCA plants: Angelica Tree and Hercules' Club (Aralia spinosa) are toxic to dogs, cats and horses; Geranium-Leaf Aralia (Polyscias guilfoylei) is toxic to dogs, cats and horses; False Aralia (Dizygotheca elegantissima) is non-toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-angelica-tree",
+        "aspca-hercules-club",
+        "aspca-geranium-leaf-aralia",
+        "aspca-false-aralia"
+      ],
+      "resolution": "Only the ASPCA's Japanese Aralia and Figleaf Palm entries (Fatsia japonica) apply to this record. The non-toxic False Aralia result is not carried over; look pet safety up by scientific name only."
     }
   ],
   "sources": [
@@ -947,6 +1022,34 @@
       "publisher": "ASPCA",
       "title": "Figleaf Palm (Fatsia japonica) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/figleaf-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-castor-bean",
+      "publisher": "ASPCA",
+      "title": "Castor Bean Plant (Ricinus communis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/castor-bean-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-angelica-tree",
+      "publisher": "ASPCA",
+      "title": "Angelica Tree (Aralia spinosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/angelica-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hercules-club",
+      "publisher": "ASPCA",
+      "title": "Hercules' Club (Aralia spinosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hercules-club",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-false-aralia",
+      "publisher": "ASPCA",
+      "title": "False Aralia (Dizygotheca elegantissima) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/false-aralia",
       "accessed": "2026-12-04"
     },
     {

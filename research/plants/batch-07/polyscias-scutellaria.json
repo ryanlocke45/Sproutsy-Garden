@@ -132,7 +132,10 @@
           "umd-temp"
         ]
       },
-      "ideal_c": null,
+      "ideal_c": [
+        21,
+        27
+      ],
       "minimum_c": 16,
       "hardiness": {
         "text": "No cited page gives a hardiness band or USDA zone for this species.",
@@ -312,7 +315,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA has no entry naming Polyscias scutellaria or the genus; its three entries for the related Polyscias guilfoylei name saponin.",
+      "text": "Saponin, named in the ASPCA's three entries for the related Polyscias guilfoylei.",
       "basis": "single-source",
       "sources": [
         "aspca-coffee-tree",
@@ -375,6 +378,17 @@
         "aspca-geranium-leaf-aralia"
       ],
       "resolution": "Pet safety must be looked up by scientific name, never by a name containing 'aralia'; the non-toxic entries are not applied here."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The name 'shield aralia' and the synonyms Aralia cochleata and Aralia rotunda touch other ASPCA 'aralia' plants: Angelica Tree and Hercules' Club (Aralia spinosa) are toxic to dogs, cats and horses; Japanese Aralia (Fatsia japonica) and False Aralia (Dizygotheca elegantissima) are non-toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-angelica-tree",
+        "aspca-hercules-club",
+        "aspca-japanese-aralia",
+        "aspca-false-aralia"
+      ],
+      "resolution": "None of these entries is this plant. The non-toxic results are not carried over; pet safety is looked up by record id, never by an 'aralia' name."
     }
   ],
   "sources": [
@@ -537,6 +551,20 @@
       "publisher": "ASPCA",
       "title": "False Aralia (Dizygotheca elegantissima) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/false-aralia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-angelica-tree",
+      "publisher": "ASPCA",
+      "title": "Angelica Tree (Aralia spinosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/angelica-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hercules-club",
+      "publisher": "ASPCA",
+      "title": "Hercules' Club (Aralia spinosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hercules-club",
       "accessed": "2026-12-04"
     }
   ],

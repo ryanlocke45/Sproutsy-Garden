@@ -17,6 +17,13 @@
           "mbg",
           "gbif-syn"
         ]
+      },
+      {
+        "name": "Ficus stipulata",
+        "sources": [
+          "rhs",
+          "gbif-syn"
+        ]
       }
     ],
     "sources": [
@@ -36,7 +43,14 @@
       "name": "Climbing fig",
       "sources": [
         "ncsu",
-        "mbg"
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Creeping rubber plant",
+      "sources": [
+        "rhs"
       ]
     }
   ],
@@ -83,18 +97,27 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "An evergreen climbing vine that grows quickly and, seen from afar, hardly resembles a fig.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "summary": [
+      {
+        "text": "An evergreen climbing vine that grows quickly.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says that seen from far off it has little resemblance to a fig.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "growth_habit": [
       {
-        "text": "A vigorous climber that clings to walls and other supports with short roots; indoors it can be grown on a trellis, in a hanging basket or draped over a shelf.",
+        "text": "A vigorous climber that clings to walls and other supports with short roots.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -102,11 +125,31 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says outdoor plants may spread rapidly, and NC State says it cements itself to porous surfaces and covers moist ones quickly.",
-        "basis": "confirmed",
+        "text": "Missouri Botanical Garden says that indoors it can be grown on a room-dividing trellis, in a hanging basket or sprawling over a shelf.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says outdoor plants may spread rapidly.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it cements itself to porous surfaces and covers moist ones quickly.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes an evergreen climber or trailer that clings by itself, to 3 m, with a maximum height of 2.5 to 4 m and a spread of 1.5 to 2.5 m.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
         ]
       },
       {
@@ -117,14 +160,23 @@
         ]
       }
     ],
-    "leaves": {
-      "text": "Young, climbing stems have small heart-shaped leaves about 1 inch (2.5 cm) long; the leaves on fruiting stems are larger, oval to oblong and reach about 4 inches (10 cm).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "leaves": [
+      {
+        "text": "Young, climbing stems have small heart-shaped leaves about 1 inch (2.5 cm) long; the leaves on fruiting stems are larger, oval to oblong and reach about 4 inches (10 cm).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes ovate leaves 2 to 5 cm long on climbing shoots, and larger, narrower ones on non-climbing shoots.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "stems_and_roots": [
       {
         "text": "The stems have milky sap, and juvenile stems are slender and climb by small roots along the stem.",
@@ -234,7 +286,10 @@
           ]
         }
       ],
-      "ideal_c": null,
+      "ideal_c": [
+        21,
+        27
+      ],
       "minimum_c": 16,
       "hardiness": [
         {
@@ -287,10 +342,16 @@
     },
     "container_and_drainage": [
       {
-        "text": "The RHS suggests it for patio and container growing, and Missouri Botanical Garden says it suits hanging baskets.",
-        "basis": "confirmed",
+        "text": "The RHS suggests it for patio and container growing.",
+        "basis": "single-source",
         "sources": [
-          "rhs",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it suits hanging baskets.",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       },
@@ -409,12 +470,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "NC State and Missouri Botanical Garden both advise watering less between autumn and late winter.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
+      "text": "No cited page gives seasonal care beyond the watering change above.",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -471,9 +529,73 @@
             "rhs"
           ]
         }
+      },
+      {
+        "name": "Thrips and spider mites",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS list thrips and spider mites (the RHS says glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list aphids among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
-    "diseases": [],
+    "diseases": [
+      {
+        "name": "Honey fungus",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to honey fungus.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
     "disorders": [
       {
         "name": "Root rot from excess water",
@@ -485,11 +607,10 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD says poor drainage or overwatering starves roots of oxygen and can cause symptoms like root rot; Missouri Botanical Garden advises avoiding overwatering.",
-          "basis": "confirmed",
+          "text": "UMD says poor drainage or overwatering starves roots of oxygen and can cause symptoms like root rot.",
+          "basis": "single-source",
           "sources": [
-            "umd-overwatered",
-            "mbg"
+            "umd-overwatered"
           ]
         },
         "action": {
@@ -550,24 +671,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State, Missouri Botanical Garden and the RHS list thrips and spider mites (the RHS says glasshouse red spider mite) among its pests, and the first two add aphids.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      },
-      {
-        "text": "The RHS says it may be susceptible to honey fungus.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No cited page gives prevention advice beyond the cultural points above.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -593,7 +701,7 @@
       ]
     },
     "clinical_signs": {
-      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation, as listed in the ASPCA's Fig entry for Ficus benjamina, the nearest entry to this record's genus-level match; the genus-level Weeping Fig entry gives no signs.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"
@@ -648,6 +756,16 @@
         "rhs"
       ],
       "resolution": "minimum_c is 16, the low end of UMD's general range, not a survival limit; no species source gives an indoor minimum."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The RHS lists 'creeping rubber plant' as a common name. 'Rubber plant' names are shared with other ASPCA plants: Jade Plant (Crassula argentea; also Dwarf rubber plant, Chinese rubber plant) is toxic to dogs, cats and horses, and American Rubber Plant (Peperomia obtusifolia) is non-toxic to dogs, cats and horses.",
+      "sources": [
+        "rhs",
+        "aspca-jade-plant",
+        "aspca-american-rubber-plant"
+      ],
+      "resolution": "Neither entry is this plant, and the non-toxic Peperomia result is not carried over. Pet safety is looked up by record id, never by a 'rubber plant' name."
     }
   ],
   "sources": [
@@ -803,6 +921,20 @@
       "publisher": "ASPCA",
       "title": "Indian Rubber Plant (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-jade-plant",
+      "publisher": "ASPCA",
+      "title": "Jade Plant (Crassula argentea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-american-rubber-plant",
+      "publisher": "ASPCA",
+      "title": "American Rubber Plant (Peperomia obtusifolia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-rubber-plant",
       "accessed": "2026-12-04"
     }
   ],

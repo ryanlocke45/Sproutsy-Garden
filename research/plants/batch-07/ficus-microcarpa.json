@@ -19,13 +19,7 @@
         ]
       },
       {
-        "name": "Ficus retusa Miq. (GBIF heterotypic synonym)",
-        "sources": [
-          "gbif-syn"
-        ]
-      },
-      {
-        "name": "Ficus benjamina Thunb. (GBIF heterotypic synonym; a different usage from the weeping fig, Ficus benjamina L.)",
+        "name": "Ficus retusa Miq.",
         "sources": [
           "gbif-syn"
         ]
@@ -153,14 +147,22 @@
         "rhs"
       ]
     },
-    "growth_habit": {
-      "text": "A tree with a rounded, dense crown. NC State says it reaches about 40 feet (12 m) tall with an equal crown outdoors in Mediterranean-type climates, and the RHS says over 12 m with a spread beyond 8 m.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    },
+    "growth_habit": [
+      {
+        "text": "NC State says it has a rounded, dense crown and reaches about 40 feet (12 m) tall with a crown of equal width outdoors in Mediterranean-type climates.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes a bushy habit, a bushy evergreen shrub to 4 m in a container, and a tree over 12 m tall with a spread beyond 8 m in warm climates.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "leaves": [
       {
         "text": "Glossy, dark green, leathery leaves.",
@@ -171,10 +173,17 @@
         ]
       },
       {
-        "text": "NC State describes leaves about 2 to 2.5 inches (5 to 6 cm) long with short, pointed, ridged tips; the RHS describes them as oval.",
+        "text": "NC State describes leaves about 2 to 2.5 inches (5 to 6 cm) long with short, pointed, ridged tips.",
         "basis": "single-source",
         "sources": [
           "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes the leaves as ovate.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
         ]
       }
     ],
@@ -188,7 +197,7 @@
         ]
       },
       {
-        "text": "NC State describes smooth grey bark and milky sap, and young stems that turn mustard-yellow where cut.",
+        "text": "NC State describes smooth grey bark and milky sap, and khaki-coloured stems that turn mustard-coloured when cut.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -284,7 +293,10 @@
           ]
         }
       ],
-      "ideal_c": null,
+      "ideal_c": [
+        21,
+        27
+      ],
       "minimum_c": 20,
       "hardiness": [
         {
@@ -357,23 +369,13 @@
   },
   "care": {
     "watering": {
-      "approach": [
-        {
-          "text": "Moist but well-drained soil.",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "rhs"
-          ]
-        },
-        {
-          "text": "NC State says the ginseng form wants consistent moisture.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu-ginseng"
-          ]
-        }
-      ],
+      "approach": {
+        "text": "NC State says the ginseng form wants consistent moisture.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ginseng"
+        ]
+      },
       "check_before_watering": {
         "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
         "basis": "single-source",
@@ -386,22 +388,13 @@
         "basis": "unknown",
         "sources": []
       },
-      "signs_of_overwatering": [
-        {
-          "text": "NC State says root rot can follow overwatering.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
-          "basis": "single-source",
-          "sources": [
-            "umd-overwatered"
-          ]
-        }
-      ],
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
       "signs_of_underwatering": {
         "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
         "basis": "single-source",
@@ -489,7 +482,7 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and the RHS both list scale insects among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks.",
+          "text": "NC State and the RHS both list scale insects among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks. NC State's list names fern scale, an armoured scale, so UMD's soft-scale signs are general rather than specific to that insect.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -522,6 +515,47 @@
             "rhs"
           ]
         }
+      },
+      {
+        "name": "Spider mites and thrips",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS list spider mites and thrips (NC State names banded greenhouse and Cuban laurel thrips).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids and dry-wood termites",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names aphids and attack by dry-wood termites.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "diseases": [
@@ -547,6 +581,46 @@
           "sources": [
             "umd-fungal"
           ]
+        }
+      },
+      {
+        "name": "Gray mould",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says gray mould can occur.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Honey fungus",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to honey fungus.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -625,23 +699,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State and the RHS list spider mites and thrips (NC State names banded greenhouse and Cuban laurel thrips).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      },
-      {
-        "text": "NC State also names aphids, gray mould, fern scale and attack by dry-wood termites; the RHS names honey fungus.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No cited page gives prevention advice beyond the cultural points above.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -667,7 +729,7 @@
       ]
     },
     "clinical_signs": {
-      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation, as listed in the ASPCA's Fig entry for Ficus benjamina, the nearest entry to this record's genus-level match; the genus-level Weeping Fig entry gives no signs.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"
@@ -705,14 +767,26 @@
     },
     {
       "field": "cultivars[0].description",
-      "description": "NC State treats 'Ginseng' as a cultivar and says it is commonly mislabelled Ficus retusa, which it calls another plant. The RHS lists 'Ginseng' as a synonym of Ficus microcarpa and 'ginseng' among its common names. WFO's matching service returns Ficus retusa L. as its own name.",
+      "description": "NC State's 'Ginseng' page says the cultivar is commonly mislabeled as Ficus retusa, which it describes as a different plant that is not a bonsai subject, and its 'Previously known as' line for the same page lists Ficus retusa. The RHS lists 'Ginseng' as a synonym of Ficus microcarpa and 'ginseng' among its common names. WFO's matching service returns Ficus retusa L. as its own name.",
       "sources": [
         "ncsu",
         "ncsu-ginseng",
         "rhs",
         "wfo-retusa"
       ],
-      "resolution": "The record follows NC State and treats 'Ginseng' as a cultivar and F. retusa as a different plant, and notes the RHS's different treatment."
+      "resolution": "The record follows NC State's text and treats 'Ginseng' as a cultivar and F. retusa as a different plant, and notes the RHS's different treatment and NC State's own 'previously known as' line."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "GBIF lists Ficus retusa Miq. (key 12268961) and Ficus benjamina Thunb. (key 12269825) as heterotypic synonyms of Ficus microcarpa. WFO's matching service has neither name: it returns Ficus retusa L. and Ficus benjamina L. (the weeping fig) as separate accepted species. Ficus benjamina Thunb. is not the weeping fig.",
+      "sources": [
+        "gbif-syn",
+        "gbif-retusa-miq",
+        "gbif-benjamina-thunb",
+        "wfo-retusa",
+        "wfo-benjamina-thunb"
+      ],
+      "resolution": "Ficus retusa Miq. is kept in taxonomy.synonyms with GBIF as its only source (WFO does not list it). Ficus benjamina Thunb. is not recorded as a synonym, so that a search for the weeping fig does not land on this record; it does not change the ASPCA match."
     },
     {
       "field": "growing_conditions.temperature.minimum_c",
@@ -906,6 +980,27 @@
       "publisher": "ASPCA",
       "title": "Indian Rubber Plant (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-benjamina-thunb",
+      "publisher": "World Flora Online",
+      "title": "Ficus benjamina Thunb.: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20benjamina%20Thunb.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-benjamina-thunb",
+      "publisher": "GBIF",
+      "title": "Ficus benjamina Thunb. (GBIF record 12269825, heterotypic synonym of Ficus microcarpa)",
+      "url": "https://api.gbif.org/v1/species/12269825",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-retusa-miq",
+      "publisher": "GBIF",
+      "title": "Ficus retusa Miq. (GBIF record 12268961, heterotypic synonym of Ficus microcarpa)",
+      "url": "https://api.gbif.org/v1/species/12268961",
       "accessed": "2026-12-04"
     }
   ],

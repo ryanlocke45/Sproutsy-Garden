@@ -94,22 +94,45 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says it can reach about 90 feet (27 m) in the wild and 25 to 30 feet (7.5 to 9 m) in frost-free gardens; the RHS genus text says up to 30 m in nature.",
+        "text": "Missouri Botanical Garden says it can reach about 90 feet (27 m) in the wild and 25 to 30 feet (7.5 to 9 m) in frost-free gardens.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says it reaches 30 m in its natural environment.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Bipinnate leaves made up of many glossy leaflets.",
         "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the leaves reach about 30 inches (75 cm) long in the wild, with leaflets up to about 2 inches (5 cm) long.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "Leaf colour is described differently: Missouri Botanical Garden says glossy dark green leaflets, while the RHS says glossy, mid-green foliage.",
+        "basis": "conflicting",
         "sources": [
           "mbg",
           "rhs"
         ]
       }
     ],
-    "leaves": {
-      "text": "Bipinnate leaves, up to about 30 inches (75 cm) long in the wild, with glossy dark green leaflets up to about 2 inches (5 cm) long.",
-      "basis": "confirmed",
-      "sources": [
-        "mbg",
-        "rhs"
-      ]
-    },
     "stems_and_roots": {
       "text": "No cited page describes the stems or roots of this plant.",
       "basis": "unknown",
@@ -152,21 +175,44 @@
     "look_alikes": []
   },
   "growing_conditions": {
-    "light": {
-      "text": "Missouri Botanical Garden says indoor plants like bright indirect light, avoiding direct full sun, with several hours of curtain-filtered sun from an east, west or south window; the RHS says bright indirect light in its cultivation text but lists full sun to partial shade as the position.",
-      "basis": "conflicting",
-      "sources": [
-        "mbg",
-        "rhs"
-      ]
-    },
+    "light": [
+      {
+        "text": "Bright indirect light for indoor plants.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to avoid direct full sun indoors, with several hours of curtain-filtered sun a day from an east, west or south window.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "Outdoors, full sun to partial shade: Missouri Botanical Garden gives full sun to part shade and the RHS lists full sun and partial shade as positions.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
     "temperature": {
       "summary": [
         {
-          "text": "Missouri Botanical Garden gives separate day and night ranges for indoor plants: 70 to 75 F (21 to 24 C) by day and 60 to 65 F (16 to 18 C) at night. minimum_c (16) is the low end of the night range and ideal_c comes from the day range. The RHS says a warm environment is needed.",
-          "basis": "confirmed",
+          "text": "Missouri Botanical Garden gives separate day and night ranges for indoor plants: 70 to 75 F (21 to 24 C) by day and 60 to 65 F (16 to 18 C) at night. minimum_c (16) is the low end of the night range and ideal_c comes from the day range.",
+          "basis": "single-source",
           "sources": [
-            "mbg",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says it needs a warm environment.",
+          "basis": "single-source",
+          "sources": [
             "rhs"
           ]
         },
@@ -209,10 +255,18 @@
     },
     "humidity": [
       {
-        "text": "Missouri Botanical Garden says it tolerates the dry air of many homes but appreciates regular misting.",
+        "text": "Missouri Botanical Garden says it tolerates the dry air found in many homes.",
         "basis": "single-source",
         "sources": [
           "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it appreciates regular misting of the foliage, while UMD says it is questionable whether misting really raises humidity.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "umd-temp"
         ]
       },
       {
@@ -225,7 +279,7 @@
     ],
     "soil": [
       {
-        "text": "Missouri Botanical Garden says a soil-based potting mix suits it, kept consistently moist but not wet.",
+        "text": "Missouri Botanical Garden says a soil-based potting mix suits it.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -270,22 +324,13 @@
         "basis": "unknown",
         "sources": []
       },
-      "signs_of_overwatering": [
-        {
-          "text": "The RHS warns that root rot is a risk when the mix stays too wet.",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
-        },
-        {
-          "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
-          "basis": "single-source",
-          "sources": [
-            "umd-overwatered"
-          ]
-        }
-      ],
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
       "signs_of_underwatering": {
         "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
         "basis": "single-source",
@@ -347,22 +392,13 @@
         ]
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "Missouri Botanical Garden says container plants may stand in semi-shade on a protected patio in summer but must come in before the first fall frost.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "The RHS says to avoid moving the plant or making other changes to its environment, which can lead to leaf drop.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "Missouri Botanical Garden says container plants may stand in semi-shade on a protected patio in summer but must come in before the first fall frost.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
   },
   "health": {
     "pests": [
@@ -412,6 +448,27 @@
           "sources": [
             "rhs"
           ]
+        }
+      },
+      {
+        "name": "Aphids and spider mites",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Both Missouri Botanical Garden and the RHS name aphids and spider mites as pests of indoor plants.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -468,15 +525,14 @@
     ],
     "prevention": [
       {
-        "text": "Both Missouri Botanical Garden and the RHS name aphids and spider mites as pests of indoor plants; Missouri Botanical Garden otherwise reports no serious insect or disease problems.",
-        "basis": "confirmed",
+        "text": "Missouri Botanical Garden reports no serious insect or disease problems.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       },
       {
-        "text": "The RHS says leaf drop can follow moving the plant or other environmental changes.",
+        "text": "The RHS says to avoid moving the plant or making other changes to its environment, which can lead to leaf drop.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -530,13 +586,22 @@
       "resolution": "Kew's longer list is reported alongside the garden pages."
     },
     {
-      "field": "growing_conditions.light",
-      "description": "Missouri Botanical Garden advises bright indirect light and avoiding direct full sun indoors. The RHS gives full sun to partial shade as the position, though its cultivation text also says bright indirect light.",
+      "field": "identification.leaves[2]",
+      "description": "Missouri Botanical Garden describes glossy dark green leaflets; the RHS describes glossy, mid-green foliage.",
       "sources": [
         "mbg",
         "rhs"
       ],
-      "resolution": "Both are reported; the app should lead with bright indirect light, which both texts state."
+      "resolution": "Both descriptions are reported."
+    },
+    {
+      "field": "growing_conditions.humidity[1]",
+      "description": "Missouri Botanical Garden says the plant appreciates regular misting; UMD's general guidance says it is questionable whether misting really increases humidity.",
+      "sources": [
+        "mbg",
+        "umd-temp"
+      ],
+      "resolution": "Both are reported; the record does not make misting a requirement."
     },
     {
       "field": "growing_conditions.temperature.minimum_c",

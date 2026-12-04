@@ -157,8 +157,8 @@
       ]
     },
     "native_range": {
-      "text": "The Indian subcontinent: Kew's checklist (via GBIF) lists India, Pakistan, Nepal, Bangladesh, Sri Lanka, the Maldives, Assam, the East Himalaya, the Laccadive Islands and the Andaman Islands as native, and NC State gives the same area.",
-      "basis": "confirmed",
+      "text": "The Indian subcontinent. Kew's checklist (via GBIF) lists India, Pakistan, Nepal, Bangladesh, Sri Lanka, the Maldives, Assam, the East Himalaya and the Laccadive Islands as native, and marks the Andaman Islands introduced. NC State lists the same places and also the Andaman Islands as native.",
+      "basis": "conflicting",
       "sources": [
         "kew",
         "ncsu"
@@ -281,14 +281,22 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "NC State says to water thoroughly with good drainage; the RHS says to water moderately while it is growing.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      },
+      "approach": [
+        {
+          "text": "NC State says to water thoroughly and make sure the pot drains well.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while it is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "check_before_watering": [
         {
           "text": "Water when the top 2 or so inches (5 cm or more) of mix feel dry: NC State says 2 to 3 inches, and UMD's general finger test goes about 2 inches.",
@@ -522,6 +530,47 @@
             "umd-gnats"
           ]
         }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS list spider mites (the RHS says glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS lists thrips.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "diseases": [
@@ -547,6 +596,26 @@
           "sources": [
             "umd-fungal"
           ]
+        }
+      },
+      {
+        "name": "Honey fungus",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS lists honey fungus.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -650,23 +719,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State says to protect it from cold drafts and sudden temperature changes.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "NC State and the RHS list spider mites (the RHS says glasshouse red spider mite), and the RHS adds thrips and honey fungus.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "NC State says to protect it from cold drafts and sudden temperature changes.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -693,7 +752,7 @@
       ]
     },
     "clinical_signs": {
-      "text": "Gastrointestinal irritation and skin (dermal) irritation.",
+      "text": "Gastrointestinal irritation and skin (dermal) irritation, as listed in the ASPCA's Fig entry for Ficus benjamina, the nearest entry to this record's genus-level match; the genus-level Weeping Fig entry gives no signs.",
       "basis": "single-source",
       "sources": [
         "aspca-fig"
@@ -749,13 +808,13 @@
       "resolution": "minimum_c is 18, the low end of NC State's recommended range, not a survival limit."
     },
     {
-      "field": "care.watering.seasonal_adjustment",
-      "description": "The RHS says to keep it moist over winter. No other cited page gives a seasonal watering change for this plant, while UMD's general guidance ties watering to the plant's needs rather than the calendar.",
+      "field": "identification.native_range",
+      "description": "NC State lists the Andaman Islands among the native range; Kew's checklist (via GBIF) marks Andaman Is. as introduced.",
       "sources": [
-        "rhs",
-        "umd-watering"
+        "ncsu",
+        "kew"
       ],
-      "resolution": "Reported as the RHS's single-source advice; the app does not turn it into a schedule."
+      "resolution": "Both are reported; Kew's native rows are given as Kew's, and the Andaman Islands only as NC State's."
     },
     {
       "field": "common_names",

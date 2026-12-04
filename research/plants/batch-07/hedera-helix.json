@@ -107,7 +107,7 @@
     {
       "name": "'Baltica'",
       "description": {
-        "text": "Smaller leaves and good hardiness (NC State); Missouri Botanical Garden also lists it, as var. baltica.",
+        "text": "NC State describes smaller leaves and good hardiness.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -244,7 +244,7 @@
       },
       {
         "text": "Both NC State and Missouri Botanical Garden describe it as an aggressive, fast-growing vine that has escaped gardens. NC State lists it as invasive in North Carolina and spread through North American cities and disturbed woodland; Missouri Botanical Garden says it has naturalised in many eastern, midwestern and Pacific-coast states and is very invasive in both woodland and open ground in some climates.",
-        "basis": "confirmed",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "mbg"
@@ -357,7 +357,10 @@
           "umd-temp"
         ]
       },
-      "ideal_c": null,
+      "ideal_c": [
+        21,
+        27
+      ],
       "minimum_c": 16,
       "hardiness": [
         {
@@ -634,6 +637,67 @@
             "mbg"
           ]
         }
+      },
+      {
+        "name": "Aphids, caterpillars, loopers and mites",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both list aphids, caterpillars, loopers and mites among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mites (significant problem)",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says mites can be a significant problem.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Glasshouse red spider mite, aphids and vine weevil",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS lists glasshouse red spider mite, aphids and vine weevil as pests of the 'Glacier' cultivar.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-glacier"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
       }
     ],
     "diseases": [
@@ -661,6 +725,47 @@
           "sources": [
             "umd-fungal"
           ]
+        }
+      },
+      {
+        "name": "Bacterial leaf spot, canker, powdery mildew and stem rot",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden also list bacterial leaf spot, canker, powdery mildew and stem rot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Honey fungus (rarely)",
+        "signs": {
+          "text": "No cited page describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says the 'Glacier' cultivar is rarely susceptible to honey fungus.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-glacier"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -739,32 +844,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State and Missouri Botanical Garden list aphids, caterpillars and loopers, and both say mites can be a significant problem; the RHS lists glasshouse red spider mite, aphids and vine weevil.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs-glacier"
-        ]
-      },
-      {
-        "text": "NC State and Missouri Botanical Garden also list bacterial leaf spot, canker, powdery mildew and stem rot.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
-      {
-        "text": "The RHS says it is rarely susceptible to honey fungus.",
-        "basis": "single-source",
-        "sources": [
-          "rhs-glacier"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No cited page gives prevention advice beyond the cultural points above.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -824,10 +908,17 @@
     },
     "people": [
       {
-        "text": "Both NC State and the RHS say it is harmful if eaten and that contact with the sap or plant can irritate the skin or cause an allergic reaction; both advise protective gloves (NC State's poison-severity rating is medium).",
+        "text": "Both NC State and the RHS say it is harmful if eaten and that contact with the sap or plant can irritate the skin or cause an allergic reaction (NC State's poison-severity rating is medium).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
+          "rhs-glacier"
+        ]
+      },
+      {
+        "text": "The RHS advises wearing gloves when handling it.",
+        "basis": "single-source",
+        "sources": [
           "rhs-glacier"
         ]
       },
@@ -852,7 +943,7 @@
     },
     {
       "field": "identification.mature_size_indoors",
-      "description": "No page gives an indoor size. The outdoor ranges differ: NC State 20 to 80 feet tall, Missouri Botanical Garden 50 to 100 feet when climbing.",
+      "description": "No page gives an indoor size. The outdoor ranges differ: NC State 20 to 80 feet tall; Missouri Botanical Garden gives 20 to 80 feet in its summary line (matching NC State) but 50 to 100 feet when climbing in its text.",
       "sources": [
         "ncsu",
         "mbg"
@@ -907,6 +998,19 @@
         "ncsu"
       ],
       "resolution": "Pet safety must be looked up by the scientific name only, never by a name that contains 'ivy'."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "'Ivy' names are shared with other ASPCA plants: Poison Ivy (Toxicodendron species), Spider Ivy (Chlorophytum comosum), Kenilworth Ivy (Cymbalaria muralis) and Ivy Peperomia (Peperomia griseoargentea) are listed as non-toxic (Poison Ivy and Kenilworth Ivy for dogs, cats and horses; Spider Ivy and Ivy Peperomia for dogs and cats on some entries and for all three on others), while Australian Ivy Palm (Brassaia actinophylla) is toxic to dogs, cats and horses and Devils Ivy (Epipremnum aureum) is toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-poison-ivy",
+        "aspca-australian-ivy-palm",
+        "aspca-spider-ivy",
+        "aspca-kenilworth-ivy",
+        "aspca-ivy-peperomia",
+        "aspca-devils-ivy"
+      ],
+      "resolution": "None of these entries is Hedera helix, and no non-toxic result is carried over to this record. The record's own values come from the seven Hedera helix entries only; pet safety is looked up by record id, never by an 'ivy' name."
     }
   ],
   "sources": [
@@ -1112,11 +1216,46 @@
       "title": "Grape Ivy (Cissus rhombifolia) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grape-ivy",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-poison-ivy",
+      "publisher": "ASPCA",
+      "title": "Poison Ivy (Toxicodendron species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poison-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spider-ivy",
+      "publisher": "ASPCA",
+      "title": "Spider Ivy (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-kenilworth-ivy",
+      "publisher": "ASPCA",
+      "title": "Kenilworth Ivy (Cymbalaria muralis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kenilworth-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ivy-peperomia",
+      "publisher": "ASPCA",
+      "title": "Ivy Peperomia (Peperomia griseoargentea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ivy-peperomia",
+      "accessed": "2026-12-04"
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species under seven names, all toxic. NC State and Missouri Botanical Garden pages are written for outdoor ground cover and say little about houseplant care, so light, watering and soil are not houseplant-specific, and several fields rest on UMD's general houseplant pages or are unknown. The only RHS page read is for the cultivar 'Glacier', so its claims are single-source at most. There is no UF or Penn State page. Invasiveness and the NC State leaf-length mismatch are recorded as conflicts."
+    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species under seven names, all toxic. NC State and Missouri Botanical Garden pages are written for outdoor ground cover and say little about houseplant care, so light, watering and soil are not houseplant-specific, and several fields rest on UMD's general houseplant pages or are unknown. The only RHS page read is for the cultivar 'Glacier', so it is used as a second publisher only where it states the same thing, and cultivar-specific RHS facts are single-source. There is no UF or Penn State page. Invasiveness and the NC State leaf-length mismatch are recorded as conflicts."
   },
   "last_verified": "2026-12-04",
   "provenance": {
