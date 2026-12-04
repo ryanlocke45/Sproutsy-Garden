@@ -207,25 +207,9 @@
         "mbg"
       ]
     },
-    "growth_habit": {
-      "text": "Upright, sparsely branched shrub or small tree that sheds its lower leaves as it ages (MBG); NC State describes an erect, open habit.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
-    "leaves": {
-      "text": "Spirally arranged, lance-shaped leaves up to about 30 in (75 cm) long and 6 in (15 cm) wide, often tinged or splashed with red; young leaves emerge pinkish red and mature deep green (MBG), on grooved leaf stalks (NC State).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
-    "stems_and_roots": [
+    "growth_habit": [
       {
-        "text": "Stem sections sold as \"ti logs\" can be rooted (NC State, MBG).",
+        "text": "An evergreen shrub or small tree (NC State, MBG).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -233,13 +217,51 @@
         ]
       },
       {
-        "text": "NC State says it is rhizomatous with white roots.",
+        "text": "NC State describes an erect, open habit.",
         "basis": "single-source",
         "sources": [
           "ncsu"
         ]
+      },
+      {
+        "text": "MBG says it sheds its lower leaves as it ages and describes an upright plant.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
       }
     ],
+    "leaves": [
+      {
+        "text": "Lance-shaped leaves up to about 30 in (75 cm) long (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the leaves are spirally arranged, up to 6 in (15 cm) wide, on grooved leaf stalks, and usually tinged or splashed with red.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says young leaves emerge pinkish red and mature to deep green.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says it is rhizomatous with white roots.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
     "flowers": {
       "text": "Fragrant white to pale lavender flowers in panicles up to about 12 in (30 cm) long, followed by red berries; potted houseplants rarely flower or fruit.",
       "basis": "confirmed",
@@ -417,23 +439,11 @@
         }
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "NC State and MBG say to cut back watering from late autumn or autumn to late winter.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
-      {
-        "text": "MBG says the winter minimum is 65 F (18 C).",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "No source used here gives further seasonal advice beyond the winter watering reduction (see watering) and the winter minimum (see temperature).",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "health": {
     "pests": [
@@ -720,7 +730,7 @@
         "ncsu",
         "mbg"
       ],
-      "resolution": "The record reports both and recommends high humidity, since both sources raise brown leaf tips in dry air."
+      "resolution": "The record reports both and recommends high humidity; only NC State links brown leaf tips to dry air."
     },
     {
       "field": "care.watering.approach",
@@ -733,13 +743,14 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA lists this plant as 'Baby Doll Ti Plant' and 'Ti-Plant' under its synonym Cordyline terminalis: toxic for all three animals (the Ti-Plant entry names dogs and cats only). A 'Hawaiian Ti' entry gives its scientific name as 'Giant Dracaena', which is also the ASPCA's name for Cordyline australis (toxic), so it is not counted as this plant. The ASPCA's 'Red Palm Lily' (Cordyline rubra) is non-toxic to all three animals.",
+      "description": "The ASPCA lists this plant as 'Baby Doll Ti Plant' and 'Ti-Plant' under its synonym Cordyline terminalis: toxic for all three animals (the Ti-Plant entry names dogs and cats only). A 'Hawaiian Ti' entry gives its scientific name as 'Giant Dracaena', which is also the ASPCA's name for Cordyline australis (toxic), so it is not counted as this plant. The ASPCA's 'Red Palm Lily' (Cordyline rubra) is non-toxic to all three animals. NC State tags the plant toxic to dogs, cats and horses and says to supervise children and pets around it, which agrees with the ASPCA but is not an ASPCA finding.",
       "sources": [
         "aspca-baby-doll-ti-plant",
         "aspca-ti-plant",
         "aspca-hawaiian-ti",
         "aspca-giant-dracaena",
-        "aspca-red-palm-lily"
+        "aspca-red-palm-lily",
+        "ncsu"
       ],
       "resolution": "An animal counts as toxic if any entry for this plant says so, so horses are toxic too. The Red Palm Lily entry is another species; a non-toxic finding never carries over. The app must say the ASPCA lists this plant (ti plant) as toxic."
     },

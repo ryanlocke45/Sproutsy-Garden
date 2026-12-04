@@ -248,7 +248,7 @@
         21,
         32
       ],
-      "minimum_c": 16,
+      "minimum_c": 21,
       "hardiness": [
         {
           "text": "USDA zones 10 to 12 (NC State), 9 to 10 (MBG) or 9b to 11 (UF).",
@@ -437,13 +437,6 @@
           "mbg",
           "rhs",
           "uf"
-        ]
-      },
-      {
-        "text": "NC State says to bring it indoors below 50 F (10 C).",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
         ]
       },
       {
@@ -673,7 +666,7 @@
           ]
         },
         "action": {
-          "text": "NC State says to bring it indoors below 50 F (10 C); UF says to bring potted plants in during cold spells.",
+          "text": "Bring potted plants indoors in cold weather (NC State, UF).",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -754,14 +747,14 @@
     },
     {
       "field": "growing_conditions.temperature.summary",
-      "description": "NC State says bring indoors below 50 F (10 C); the RHS band H2 implies 1 to 5 C; UF and NC State prefer 70 to 90 F; UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C).",
+      "description": "NC State says bring indoors below 50 F (10 C); the RHS band H2 implies 1 to 5 C; UF and NC State both prefer 70 to 90 F (21 to 32 C); UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C), lower than that preferred range.",
       "sources": [
         "ncsu",
         "uf",
         "rhs",
         "umd-temp"
       ],
-      "resolution": "minimum_c is 16, the low end of UMD's general night range, which is the highest minimum among the cited sources; it is a recommended range for foliage houseplants, not a measured tolerance for this drought-adapted plant, which NC State says needs only to stay above 10 C. ideal_c 21 to 32 C is NC State's and UF's preferred 70 to 90 F."
+      "resolution": "minimum_c is 21, the low end of the 70 to 90 F range that UF and NC State both prefer, because it is the highest minimum any cited page gives. It is the low end of a recommended range, not a hardiness limit: NC State says the plant needs only to stay above 10 C, and the RHS H2 band implies 1 to 5 C. UMD's lower general range (16 C) is recorded here as a conflict. ideal_c 21 to 32 C is the same preferred range."
     },
     {
       "field": "growing_conditions.temperature.hardiness",
@@ -787,7 +780,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Yucca gigantea or Yucca elephantipes by name. Its genus entry 'Yucca' (Yucca spp.) lists dogs, cats and horses as toxic (saponins). UF calls the plant safe for places where pets and children go, although the same page says eating the foliage or roots is toxic to pets and people; the UF 'safe' remark is about the lack of spines.",
+      "description": "The ASPCA has no entry for Yucca gigantea or Yucca elephantipes by name. Its genus entry 'Yucca' (Yucca spp.) lists dogs, cats and horses as toxic (saponins). UF calls the plant safe for places where pets and children go, although the same page says eating the foliage or roots is toxic to pets and people; the UF 'safe' remark is about the lack of spines. NC State's poison section also gives pet symptoms: vomiting in dogs and cats and liver disease in horses, which match the ASPCA entry.",
       "sources": [
         "aspca-yucca",
         "uf",
@@ -804,7 +797,7 @@
         "rhs",
         "uf"
       ],
-      "resolution": "The record reports each and advises gloves, as the RHS does. NC State adds pet symptoms in the same passage (vomiting in dogs and cats, liver disease in horses), which match the ASPCA."
+      "resolution": "The record reports each and advises gloves, as the RHS does."
     },
     {
       "field": "common_names",
@@ -960,7 +953,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA has no entry for the plant itself, so safety rests on the genus entry Yucca (dogs, cats and horses toxic), which NC State, UF and the RHS support. The care sources are NC State, MBG and the RHS (the last two filed under the old name Yucca elephantipes) and UF's Florida outdoor page; there is no Penn State page. Watering approach, hardiness, temperature, size and leaf length are recorded conflicts, minimum_c comes from UMD's general range rather than a species page, and no source gives a houseplant size or underwatering signs."
+    "reason": "The name is verified (WFO and GBIF agree) and the live WFO check succeeded. The ASPCA has no entry for the plant itself, so safety rests on the genus entry Yucca (dogs, cats and horses toxic), which NC State, UF and the RHS support. The care sources are NC State, MBG and the RHS (the last two filed under the old name Yucca elephantipes) and UF's Florida outdoor page; there is no Penn State page. Watering approach, hardiness, temperature, size and leaf length are recorded conflicts, minimum_c 21 is the low end of the 70 to 90 F range that UF and NC State both prefer (a recommended range, not a hardiness limit), with UMD's lower general range, NC State's 10 C and the RHS H2 band recorded as a temperature conflict, and no source gives a houseplant size or underwatering signs."
   },
   "last_verified": "2026-12-04",
   "provenance": {

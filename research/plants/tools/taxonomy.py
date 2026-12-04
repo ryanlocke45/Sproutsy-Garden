@@ -153,8 +153,14 @@ def main():
         ruling = decisions.get(r["input_name"])
         if state != "verified" and not ruling:
             raise SystemExit(f"{r['input_name']}: {state}, and no ruling in name-decisions.tsv")
+        input_lookup = None
         if ruling and ruling["action"] in ("use", "merge"):
             name, pid = ruling["name"], ruling["id"]
+            if norm(name) != norm(r["input_name"]):
+                # The record is about the ruled name, so its WFO and GBIF results must be that name's,
+                # not the sale name's (e.g. "Alocasia amazonica" -> Alocasia × mortfontanensis).
+                input_lookup = {"wfo": w, "gbif": g}
+                w, g = wfo(name), gbif(name)
         dup_of = seen.get(pid)
         seen.setdefault(pid, r["input_name"])
         entries.append({
@@ -171,6 +177,7 @@ def main():
             "note": r["note"] or None,
             "wfo": w,
             "gbif": g,
+            "input_lookup": input_lookup,
             "checked": today,
         })
         print(f"{state:9} {r['input_name']:35} -> WFO {wa!s:35} GBIF {ga!s}", file=sys.stderr)

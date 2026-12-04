@@ -127,7 +127,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "An evergreen shrub or small tree from Australia and New Guinea, grown indoors for glossy, leathery leaves whose leaflets radiate like umbrella ribs; sold as Schefflera actinophylla.",
+      "text": "An evergreen shrub or small tree from Australia and New Guinea, grown indoors for glossy, leathery leaves whose leaflets radiate like umbrella ribs; formerly named Schefflera actinophylla.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -219,22 +219,44 @@
     ]
   },
   "growing_conditions": {
-    "light": {
-      "text": "A bright, sunny spot with protection from hot afternoon sun (NC State, MBG); it tolerates some shade (MBG), and the RHS lists full sun or partial shade. NC State's attribute list gives full sun (6 or more hours) and partial shade.",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "light": [
+      {
+        "text": "A bright, sunny spot with protection from hot afternoon sun (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG says it tolerates some shade.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS lists full sun or partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's attribute list gives full sun (6 or more hours) and partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "temperature": {
       "summary": {
         "text": "NC State says above 60 F (16 C), with a preferred range of 65 to 90 F (18 to 32 C), and to avoid cold drafts and heating vents.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
-          "mbg"
+          "rhs"
         ]
       },
       "ideal_c": [
@@ -421,17 +443,10 @@
         ]
       },
       {
-        "text": "NC State says it must come back indoors for winter and be kept from cold drafts and heating vents.",
+        "text": "NC State says it must come back indoors for winter.",
         "basis": "single-source",
         "sources": [
           "ncsu"
-        ]
-      },
-      {
-        "text": "MBG says to reduce watering from autumn to late winter.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
         ]
       }
     ]
@@ -605,10 +620,9 @@
       {
         "name": "Overall disease record",
         "signs": {
-          "text": "NC State says it has no serious problems and the RHS calls it generally disease-free.",
-          "basis": "confirmed",
+          "text": "The RHS calls it generally disease-free.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
             "rhs"
           ]
         },
@@ -682,7 +696,8 @@
         "Umbrella Tree (listed as Brassaia actinophylla, a synonym)",
         "Octopus Tree (listed as Schefflera or \"Brassia actinoplylla\")",
         "Australian Ivy Palm (listed as Brassaia actinophylla, a synonym)",
-        "Schefflera (genus entry; the plant's former genus)"
+        "Schefflera (genus entry; the plant's former genus)",
+        "Starleaf (listed as Brassaia actinophylla, a synonym)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -691,7 +706,8 @@
         "aspca-umbrella-tree",
         "aspca-octopus-tree",
         "aspca-australian-ivy-palm",
-        "aspca-schefflera"
+        "aspca-schefflera",
+        "aspca-starleaf"
       ],
       "match": "species"
     },
@@ -736,33 +752,23 @@
       "resolution": "All three are reported; none says why they differ, though the RHS figure is a maximum for a protected-environment plant."
     },
     {
-      "field": "growing_conditions.light",
-      "description": "NC State and MBG recommend a bright, sunny place but protection from hot afternoon sun; NC State's attributes list full sun (6 or more hours) and the RHS lists full sun or partial shade.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ],
-      "resolution": "The record recommends the brightest spot available with shade from hot afternoon sun, which both prose passages support."
-    },
-    {
       "field": "growing_conditions.temperature.summary",
       "description": "NC State says above 60 F (16 C) in one place and a preferred range of 65 to 90 F (18 to 32 C) in another; the RHS band H1B implies 10 to 15 C.",
       "sources": [
         "ncsu",
-        "rhs",
-        "mbg"
+        "rhs"
       ],
       "resolution": "minimum_c is 18, the low end of NC State's preferred range, which is the highest minimum among the cited sources; it is a recommended range, not a measured tolerance, and NC State's own floor is a little lower (16 C). ideal_c 18 to 32 C is NC State's preferred range."
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA lists the plant under its synonym Brassaia actinophylla as 'Umbrella Tree' and 'Australian Ivy Palm', and as 'Octopus Tree' (given as Schefflera or 'Brassia actinoplylla'); all list dogs and cats as toxic, and only the Australian Ivy Palm entry names horses (toxic). Its genus entry 'Schefflera' also lists dogs and cats as toxic. The entries describe the effects differently: two call the usual signs mild vomiting and diarrhoea, and two describe intense mouth irritation.",
+      "description": "The ASPCA lists the plant under its synonym Brassaia actinophylla as 'Umbrella Tree', 'Starleaf' and 'Australian Ivy Palm', and as 'Octopus Tree' (given as Schefflera or 'Brassia actinoplylla'); all list dogs and cats as toxic, and only the Australian Ivy Palm entry names horses (toxic). Its genus entry 'Schefflera' also lists dogs and cats as toxic. The entries describe the effects differently: two call the usual signs mild vomiting and diarrhoea, and two describe intense mouth irritation.",
       "sources": [
         "aspca-umbrella-tree",
         "aspca-octopus-tree",
         "aspca-australian-ivy-palm",
-        "aspca-schefflera"
+        "aspca-schefflera",
+        "aspca-starleaf"
       ],
       "resolution": "An animal counts as toxic if any entry for this plant says so, so dogs, cats and horses are toxic. The record gives both descriptions of the signs. NC State rates the poison severity as medium and tags the plant a problem for cats, dogs and horses, which agrees."
     },
@@ -943,6 +949,13 @@
       "publisher": "ASPCA",
       "title": "Schefflera (genus entry) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-starleaf",
+      "publisher": "ASPCA",
+      "title": "Starleaf (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/starleaf",
       "accessed": "2026-12-04"
     }
   ],

@@ -100,7 +100,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "A succulent, rhizomatous perennial from Africa with stiff, spear-like, rounded leaves in banded grey-green; formerly Sansevieria cylindrica and still listed under that name by the RHS.",
+      "text": "A succulent, rhizomatous perennial from Africa with stiff, spear-like, cylindrical leaves; formerly Sansevieria cylindrica and still listed under that name by the RHS.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -117,32 +117,46 @@
         "rhs"
       ]
     },
-    "leaves": {
-      "text": "Round-sectioned, fleshy, pointed leaves in grey-green with darker horizontal stripes, rising from a rosette (NC State, MBG, RHS); about 2.5 cm across (NC State, MBG) or 3 cm thick (RHS). The RHS counts three to four leaves per rosette.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
-    "stems_and_roots": [
+    "leaves": [
       {
-        "text": "Rhizomatous (MBG, RHS).",
+        "text": "Round-sectioned, fleshy leaves that rise from a basal rosette and narrow to a point (NC State, MBG, RHS).",
         "basis": "confirmed",
         "sources": [
+          "ncsu",
           "mbg",
           "rhs"
         ]
       },
       {
-        "text": "MBG says the roots are shallow, so tall leaves can make a pot top-heavy.",
-        "basis": "single-source",
+        "text": "NC State says the grey-green leaves have lengthwise stripes, are about 1 in (2.5 cm) wide and can reach about 7 ft (2.1 m).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says the grey-green leaves carry variable, dark green, horizontal banding, are about 1 in (2.5 cm) wide and can reach about 6 ft (1.8 m).",
+        "basis": "conflicting",
         "sources": [
           "mbg"
         ]
+      },
+      {
+        "text": "The RHS describes dark green leaves cross-banded with paler green, 3 cm thick, with three to four per rosette.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs"
+        ]
       }
     ],
+    "stems_and_roots": {
+      "text": "Rhizomatous (MBG, RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
     "flowers": {
       "text": "Fragrant, tubular, white (NC State, MBG) to pinkish (NC State, RHS) flowers on an upright spike, which appear only occasionally or rarely on indoor plants (all three sources); NC State adds that fleshy red berries follow.",
       "basis": "confirmed",
@@ -253,31 +267,62 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Water sparingly: drought-tolerant (MBG, NC State) and 'tolerant of neglect' (RHS). MBG says evenly moist to dry soil in part shade, NC State lists occasionally to very dry soil, and the RHS says well-drained. NC State gives a fixed watering frequency, which this record does not repeat.",
-        "basis": "confirmed",
-        "sources": [
-          "mbg",
-          "ncsu",
-          "rhs"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Tolerant of drought (MBG, NC State) and of neglect (RHS).",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu",
+            "rhs"
+          ]
+        },
+        {
+          "text": "MBG says to water semi-regularly through the growing season; it grows in soil from evenly moist to dry, as long as it drains well.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State lists occasionally to very dry soil; it also gives a fixed watering frequency, which this record does not repeat.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says the soil should be well drained.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check is lifting the pot to judge how much lighter it has become.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
         ]
       },
-      "seasonal_adjustment": {
-        "text": "MBG says to water semi-regularly in the growing season and much less from autumn through winter; NC State also gives a less frequent winter routine; the RHS says to protect the plant from winter wet.",
-        "basis": "confirmed",
-        "sources": [
-          "mbg",
-          "ncsu",
-          "rhs"
-        ]
-      },
+      "seasonal_adjustment": [
+        {
+          "text": "Water less often in winter (MBG: significantly less from autumn through winter; NC State: a less frequent winter routine).",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to protect the plant from winter wet.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "signs_of_overwatering": {
         "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
         "basis": "single-source",
@@ -303,13 +348,22 @@
         "rhs"
       ]
     },
-    "repotting": {
-      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "single-source",
-      "sources": [
-        "umd-repot"
-      ]
-    },
+    "repotting": [
+      {
+        "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot"
+        ]
+      },
+      {
+        "text": "The RHS says to pot on only when the plant is pot-bound.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "propagation": [
       {
         "method": "division",
@@ -343,30 +397,14 @@
         }
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
-      {
-        "text": "NC State says to bring it indoors below 55 F (13 C).",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "MBG says to cut watering sharply from autumn to winter.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
   },
   "health": {
     "pests": [
@@ -568,45 +606,6 @@
           "basis": "unknown",
           "sources": []
         }
-      },
-      {
-        "name": "Toppling pot",
-        "signs": {
-          "text": "MBG says tall leaves can make a pot top-heavy and prone to falling over.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        },
-        "likely_causes": {
-          "text": "Shallow roots with large leaves (MBG).",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        },
-        "action": {
-          "text": "MBG recommends shallow clay pots.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        }
-      },
-      {
-        "name": "Pot-bound roots",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "action": {
-          "text": "The RHS says to pot on only when the plant is pot-bound.",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
-        }
       }
     ],
     "prevention": {
@@ -650,14 +649,30 @@
         "aspca-snake-plant"
       ]
     },
-    "people": {
-      "text": "NC State says the plant has low-severity poison characteristics and tags it as poisonous if ingested and a problem for children; the RHS says harmful if eaten and to wear gloves when handling. Neither gives symptoms for people.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    }
+    "people": [
+      {
+        "text": "Harmful if eaten (NC State, RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State rates the poison severity as low, tags it a problem for children, says people should not eat it, and says skin irritation can follow contact with the sap.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to wear gloves when handling it.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
   },
   "conflicts": [
     {
@@ -725,6 +740,16 @@
         "ncsu"
       ],
       "resolution": "The record follows WFO and GBIF; the RHS page is read as the same plant because its other names and synonyms match."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State says the leaves have longitudinal stripes on grey-green, MBG says horizontal dark green stripes on grey-green, and the RHS says dark green cross-banded with a paler green.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three descriptions are reported; the direction and colour of the banding differ and no source reconciles them (possibly different forms or wording)."
     }
   ],
   "sources": [

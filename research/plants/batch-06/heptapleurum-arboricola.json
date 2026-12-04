@@ -160,7 +160,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "An evergreen shrub or small tree from Taiwan and Hainan, grown as a houseplant for glossy compound leaves whose 7 to 9 leaflets radiate like the spokes of an umbrella; sold as Schefflera arboricola.",
+      "text": "An evergreen shrub or small tree from Taiwan and Hainan, grown as a houseplant for glossy compound leaves whose 7 to 9 leaflets radiate like the spokes of an umbrella; formerly named Schefflera arboricola.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -176,15 +176,38 @@
         "rhs"
       ]
     },
-    "leaves": {
-      "text": "Glossy, leathery leaves of 7 to 9 leaflets arranged in a circle on a long leafstalk (NC State, MBG, RHS). NC State gives leaflets 2 to 4.5 in (5 to 11 cm) long; MBG says up to 4 to 6 in (10 to 15 cm), on leafstalks up to 6 in (15 cm).",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "leaves": [
+      {
+        "text": "Compound leaves of 7 to 9 leaflets arranged in a circle on a long leafstalk (NC State, MBG, RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives the leaflets as 2 to 4.5 in (5 to 11 cm) long.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says the leaflets reach up to 4 to 6 in (10 to 15 cm) long on leafstalks up to 6 in (15 cm).",
+        "basis": "conflicting",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes the leaves as long-stalked and leathery, with glossy leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "stems_and_roots": {
       "text": "MBG says it grows on upright stems and that wild plants occasionally perch on other trees as epiphytes.",
       "basis": "single-source",
@@ -232,15 +255,38 @@
     ]
   },
   "growing_conditions": {
-    "light": {
-      "text": "Bright, filtered light without direct sun: east, south or west windows with curtain-filtered sun for 3 to 4 hours a day (NC State, MBG), and bright indirect light (RHS). NC State says bright direct light burns the leaves, and MBG that outdoors it tolerates full sun but likes midday shade. The attribute lists differ: NC State dappled sun to deep shade, MBG full sun to part shade, the RHS partial shade.",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "light": [
+      {
+        "text": "Bright, filtered light without direct sun: east, south or west windows with curtain-filtered sun for 3 to 4 hours a day (NC State, MBG), and bright indirect light (RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says bright direct light burns the leaves; its attribute list runs from dappled sun to deep shade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says outdoors it tolerates full sun but likes midday shade; its attribute list runs from full sun to part shade.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS position attribute is partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "temperature": {
       "summary": {
         "text": "NC State says it can go outside in a sheltered place when temperatures will not fall below 60 F (16 C), and MBG says indoor temperatures should not fall below 60 F (16 C) in winter.",
@@ -303,22 +349,13 @@
         "rhs"
       ]
     },
-    "container_and_drainage": [
-      {
-        "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-watering"
-        ]
-      },
-      {
-        "text": "NC State adds that on a pebble tray the water level should stay below the pebble tops so the pot does not stand in water.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      }
-    ]
+    "container_and_drainage": {
+      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
   },
   "care": {
     "watering": {
@@ -425,30 +462,14 @@
         }
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
-      {
-        "text": "NC State says to put it outdoors in summer only when temperatures will not fall below 60 F (16 C).",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "MBG says to reduce watering a little from autumn to late winter and to keep indoor winter temperatures above 60 F (16 C).",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
   },
   "health": {
     "pests": [
@@ -705,16 +726,6 @@
       "resolution": "All figures are reported; the RHS figures are much smaller and no source explains the difference."
     },
     {
-      "field": "growing_conditions.light",
-      "description": "All three want bright, indirect light without hot sun, but the attribute lists differ: NC State dappled sun to deep shade, MBG full sun to part shade, the RHS partial shade.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ],
-      "resolution": "The record recommends bright, filtered light with no direct sun, which the three prose passages support."
-    },
-    {
       "field": "growing_conditions.temperature.summary",
       "description": "NC State and MBG both give 60 F (16 C) as the lowest indoor or outdoor-trip temperature; the RHS band H1C implies 5 to 10 C.",
       "sources": [
@@ -736,28 +747,30 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Heptapleurum arboricola or Schefflera arboricola by name. Its genus entry 'Schefflera' lists dogs and cats as toxic (calcium oxalate crystals). Its entries for Brassaia actinophylla (now Heptapleurum actinophyllum, a different species), titled 'Umbrella Tree', 'Octopus Tree' and 'Australian Ivy Palm', list dogs and cats as toxic, and the Australian Ivy Palm entry adds horses. NC State also calls every part of the plant seriously toxic for dogs and cats, and tags it a problem for both.",
+      "description": "The ASPCA has no entry for Heptapleurum arboricola or Schefflera arboricola by name. Its genus entry 'Schefflera' lists dogs and cats as toxic (calcium oxalate crystals). Its entries for Brassaia actinophylla (now Heptapleurum actinophyllum, a different species), titled 'Umbrella Tree', 'Octopus Tree' and 'Australian Ivy Palm', list dogs and cats as toxic, and the Australian Ivy Palm entry adds horses. NC State also calls every part of the plant seriously toxic for dogs and cats, and tags it a problem for both. Names such as 'umbrella plant' point to a non-toxic ASPCA entry for a different plant (Eriogonium umbellatum), so common-name lookups can give a wrong answer.",
       "sources": [
         "aspca-schefflera",
         "aspca-umbrella-tree",
         "aspca-octopus-tree",
         "aspca-australian-ivy-palm",
-        "ncsu"
+        "ncsu",
+        "aspca-umbrella-plant"
       ],
-      "resolution": "For safety the genus and related-species toxic findings are applied: dogs, cats and horses toxic (the horse finding comes from the related species Australian Ivy Palm). The app must say the ASPCA has no entry for this plant itself but lists the genus Schefflera and its relative as toxic."
+      "resolution": "For safety the genus and related-species toxic findings are applied: dogs, cats and horses toxic (the horse finding comes from the related species Australian Ivy Palm). The app must say the ASPCA has no entry for this plant itself but lists the genus Schefflera and its relative as toxic. The app must look pet safety up by this record id, never by 'umbrella plant', 'umbrella tree' or 'octopus tree'."
     },
     {
       "field": "common_names",
-      "description": "'Umbrella tree', 'octopus tree' and 'Schefflera' are shared with the plant the ASPCA lists as Brassaia actinophylla (record heptapleurum-actinophyllum); NC State uses 'umbrella tree' and 'octopus tree' for this plant, and the RHS uses 'umbrella tree'. 'Umbrella plant' is the name MBG and NC State give this plant.",
+      "description": "'Umbrella tree', 'octopus tree' and 'Schefflera' are shared with the plant the ASPCA lists as Brassaia actinophylla (record heptapleurum-actinophyllum); NC State uses 'umbrella tree' and 'octopus tree' for this plant, and the RHS uses 'umbrella tree'. 'Umbrella plant' is the name MBG and NC State give this plant. 'Umbrella plant' is also the ASPCA's name for Eriogonium umbellatum (entries Umbrella Plant, Sulfur Flower and Wild Buckwheat), which is non-toxic to dogs, cats and horses, a different plant.",
       "sources": [
         "ncsu",
         "mbg",
         "rhs",
         "aspca-umbrella-tree",
         "aspca-octopus-tree",
-        "aspca-australian-ivy-palm"
+        "aspca-australian-ivy-palm",
+        "aspca-umbrella-plant"
       ],
-      "resolution": "Common names cannot tell the two plants apart, so the app must look pet safety up by this record id or scientific name, never by 'umbrella tree' or 'octopus tree'. This is a collision between two toxic plants, so the pet result is the same either way."
+      "resolution": "Common names cannot tell the two plants apart, so the app must look pet safety up by this record id or scientific name, never by 'umbrella tree' or 'octopus tree'. This is a collision between two toxic plants, so the pet result is the same either way. That non-toxic result never carries over to this plant."
     },
     {
       "field": "taxonomy.scientific_name",
@@ -920,6 +933,13 @@
       "publisher": "ASPCA",
       "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-umbrella-plant",
+      "publisher": "ASPCA",
+      "title": "Umbrella Plant (Eriogonium umbellatum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-plant",
       "accessed": "2026-12-04"
     }
   ],

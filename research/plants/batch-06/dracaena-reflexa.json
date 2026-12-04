@@ -113,14 +113,23 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "A tropical evergreen shrub or small tree with narrow, glossy, dark green leaves in whorls, grown indoors as a foliage plant and sold as song of India.",
-      "basis": "confirmed",
-      "sources": [
-        "mbg",
-        "rhs"
-      ]
-    },
+    "summary": [
+      {
+        "text": "A tropical evergreen shrub or small tree with narrow, dark green leaves, grown indoors as a foliage plant and sold as song of India.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS calls the leaves glossy and arranged in whorls.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "growth_habit": {
       "text": "NC State calls it upright and bushy, with a single trunk or several branches. The RHS describes upright, sparsely branched stems. MBG says container plants usually carry several stems, that lower leaves drop in time to show the stems, and that taller stems may need staking.",
       "basis": "conflicting",
@@ -251,15 +260,37 @@
         ]
       }
     ],
-    "soil": {
-      "text": "A well-drained, moist mix. NC State suggests adding perlite or sand for drainage; MBG recommends a loamy, peaty mix; the RHS recommends a peat-free, loam-based compost.",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "soil": [
+      {
+        "text": "A well-drained mix (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the mix should be moist, with perlite or sand added for drainage.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG recommends a loamy, peaty potting soil.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS recommends a loam-based compost, and peat-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "container_and_drainage": {
       "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
       "basis": "single-source",
@@ -270,15 +301,38 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Keep the mix evenly moist but not wet (NC State, MBG); the RHS says to water moderately in the growing season. NC State and the RHS both say the plant dislikes tap water: NC State says it does not tolerate the fluoride and chlorine in it and advises room-temperature filtered water, and the RHS prefers rainwater.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Keep the mix evenly moist but not wet (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The plant dislikes tap water (NC State, RHS).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says it does not tolerate the fluoride and chlorine in tap water and advises room-temperature filtered water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while it grows, preferably with rainwater.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
         "basis": "single-source",
@@ -323,13 +377,22 @@
         "rhs"
       ]
     },
-    "repotting": {
-      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "single-source",
-      "sources": [
-        "umd-repot"
-      ]
-    },
+    "repotting": [
+      {
+        "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot"
+        ]
+      },
+      {
+        "text": "The RHS suggests refreshing the top layer of mix or moving to a larger pot in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "propagation": [
       {
         "method": "stem cuttings",
@@ -363,22 +426,11 @@
         }
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "The RHS says water sparingly in winter and pot on in spring.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "MBG says to keep the plant out of drafts and at a steady temperature all year, never below 65 F (18 C).",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "No source used here gives further seasonal advice beyond the winter watering reduction (see watering) and the temperature advice (see temperature).",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "health": {
     "pests": [
@@ -635,21 +687,6 @@
           "basis": "unknown",
           "sources": []
         }
-      },
-      {
-        "name": "Pot or mix needing refresh",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "action": {
-          "text": "The RHS suggests refreshing the top layer of mix or moving to a larger pot in spring.",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
-        }
       }
     ],
     "prevention": {
@@ -693,7 +730,7 @@
       ]
     },
     "people": {
-      "text": "NC State says the plant has low-severity poison characteristics and tags it as poisonous if ingested; it gives no symptoms for people.",
+      "text": "NC State rates the poison severity as low and says some dracaenas can be toxic to people: eating them brings irritation of the mouth and throat with nausea, vomiting and diarrhoea, and handling some species can irritate the skin. It tags the plant as poisonous if ingested.",
       "basis": "single-source",
       "sources": [
         "ncsu"
@@ -750,16 +787,6 @@
         "rhs"
       ],
       "resolution": "minimum_c is 18, the highest figure given (MBG's floor and the low end of NC State's recommended 65 to 75 F range, not a survival limit); the lower RHS band is recorded here. The USDA zones 11 to 12 are not a temperature figure."
-    },
-    {
-      "field": "growing_conditions.soil",
-      "description": "MBG recommends a peaty mix; the RHS recommends a peat-free compost.",
-      "sources": [
-        "mbg",
-        "rhs",
-        "ncsu"
-      ],
-      "resolution": "All agree on a loam-based, well-drained mix; the peat question is left to the grower, and the app should not insist on either."
     },
     {
       "field": "safety.aspca",

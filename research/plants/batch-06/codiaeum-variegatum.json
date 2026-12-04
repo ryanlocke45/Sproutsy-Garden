@@ -196,22 +196,47 @@
         "uf"
       ]
     },
-    "growth_habit": {
-      "text": "Upright, woody-based shrub; old stems turn brown and fissured. It exudes sap when a leaf or stem is broken.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
-    "leaves": {
-      "text": "Alternate, glossy, leathery leaves, oval to narrow and sometimes lobed, twisted or crinkled, up to about 18 in (45 cm) long; the wild type is plain green and cultivars are blotched or striped.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "growth_habit": [
+      {
+        "text": "A woody-based evergreen shrub (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it is an upright interior shrub, old woody growth is vertically fissured, and a milky sap runs from cut or broken stems and leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Glossy, leathery leaves up to about 18 in (45 cm) long (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes alternate, simple leaves, linear to ovate, entire or lobed, often crinkled or twisted; the wild type is green and cultivated forms are more colourful.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG describes oval to lanceolate leaves coloured from yellow through pink, orange, red, bronze and purple to green, in blotched and striped patterns.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "stems_and_roots": {
       "text": "Green young growth turning brown, woody and vertically fissured with oval leaf scars (NC State). No source used describes the roots.",
       "basis": "single-source",
@@ -219,22 +244,39 @@
         "ncsu"
       ]
     },
-    "flowers": {
-      "text": "Small flowers on slender racemes, white for males and yellowish for females on separate spikes; they are insignificant.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
-    "mature_size_indoors": {
-      "text": "About 2 to 4 ft (60 to 120 cm) tall as a houseplant (MBG; NC State says up to about 3 ft).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "flowers": [
+      {
+        "text": "White, insignificant flowers (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the flowers are on slender racemes, with white male flowers and yellowish female flowers on separate spikes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "MBG says a houseplant is about 2 to 4 ft (60 to 120 cm) tall, and that the plant can reach about 6 ft.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it can reach about 3 ft (90 cm) indoors, and 8 ft in its native habitat.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "native_range": {
       "text": "Kew's checklist (via GBIF) gives native rows for Borneo, Java, the Lesser Sundas, the Moluccas, Sulawesi, the Philippines, New Guinea and the Bismarck Archipelago, the Solomons, Santa Cruz, Vanuatu, Fiji and Queensland. NC State says Malaysia, Pacific islands and northern Australia; MBG's two pages say Bolivia and Ecuador (species page summary), Malaysia and the Pacific (text), and southern India, Sri Lanka and Malaysia (var. pictum summary); UF says India and Malaysia; the RHS says India, Sri Lanka and Malaya.",
       "basis": "conflicting",
@@ -339,13 +381,22 @@
           "uf"
         ]
       },
-      "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
-        "basis": "single-source",
-        "sources": [
-          "umd-watering"
-        ]
-      },
+      "check_before_watering": [
+        {
+          "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        },
+        {
+          "text": "UF says new foliage wilts when the plant is thirsty, which can serve as a guide to when to water.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      ],
       "seasonal_adjustment": {
         "text": "NC State and MBG say it does not need a dormant spell but is happy to be rested, with lighter watering, from autumn through late winter.",
         "basis": "confirmed",
@@ -423,7 +474,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "Plants moved outdoors for summer come back indoors before night temperatures reach about 50 F (10 C); NC State and MBG say a rest with lighter watering from autumn through late winter suits it.",
+      "text": "Bring plants that spent the summer outdoors indoors before night temperatures reach about 50 F (10 C) (NC State, MBG).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -441,12 +492,13 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State says spider mites limit its use in commercial interiors to the short term; MBG and UF also name them as a pest.",
+          "text": "NC State says spider mites limit its use in commercial interiors to the short term; MBG and UF also name them as a pest, and the RHS names glasshouse red spider mite.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
             "mbg",
-            "uf"
+            "uf",
+            "rhs-pictum"
           ]
         },
         "action": {
@@ -467,11 +519,12 @@
           ]
         },
         "likely_causes": {
-          "text": "MBG and UF name scale as a pest, and UMD lists croton as a host of brown soft scale and of fern scale.",
+          "text": "MBG and UF name scale as a pest, the RHS names scale insects, and UMD lists croton as a host of brown soft scale and of fern scale.",
           "basis": "confirmed",
           "sources": [
             "mbg",
             "uf",
+            "rhs-pictum",
             "umd-scale"
           ]
         },
@@ -649,28 +702,49 @@
       "match": "none"
     },
     "toxic_principles": {
-      "text": "NC State names diterpene esters in its section on poisoning of people. The ASPCA has no entry for this plant.",
+      "text": "NC State names diterpene esters, in its section on poisoning of people.",
       "basis": "single-source",
       "sources": [
         "ncsu"
       ]
     },
     "clinical_signs": {
-      "text": "UF warns keepers to stop pets and children nibbling the leaves, which it calls irritating and poisonous, but describes no signs. The ASPCA has no entry for this plant, so no ASPCA signs are available.",
-      "basis": "single-source",
-      "sources": [
-        "uf"
-      ]
+      "text": "The ASPCA has no entry for this plant, so no ASPCA clinical signs are available.",
+      "basis": "unknown",
+      "sources": []
     },
-    "people": {
-      "text": "The sap irritates the skin (NC State, the RHS and UF; NC State says itching and swelling of soft tissue, with a rash after repeated contact in some people). NC State rates the poison severity low and says nausea, vomiting and diarrhoea can follow eating large amounts. NC State says to wash hands well and keep them away from the eyes, and the RHS says to wear gloves; the sap stains fabric (NC State, UF).",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "rhs-pictum",
-        "uf"
-      ]
-    }
+    "people": [
+      {
+        "text": "The sap can irritate the skin (NC State, RHS, UF).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs-pictum",
+          "uf"
+        ]
+      },
+      {
+        "text": "NC State rates the poison severity low and says the sap causes itching and swelling of soft tissue, with a rash after repeated contact in some people, and that nausea, vomiting and diarrhoea can follow eating large amounts; it says to wash hands well, keep them from the eyes, and warns that the sap stains fabric.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to wear gloves.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-pictum"
+        ]
+      },
+      {
+        "text": "UF calls the plant irritating and poisonous and says the sap stains fabric.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ]
   },
   "conflicts": [
     {
@@ -720,24 +794,16 @@
       "resolution": "The record reports both views and recommends not letting the air become very dry."
     },
     {
-      "field": "safety.people",
-      "description": "NC State rates skin irritation as minor and brief with a low poison severity; it also says itching and swelling, and a rash after repeated contact. UF calls the plant irritating and poisonous; the RHS says the sap may cause skin irritation.",
-      "sources": [
-        "ncsu",
-        "rhs-pictum",
-        "uf"
-      ],
-      "resolution": "The record gives the cautious reading: the sap is an irritant, so wear gloves and wash hands."
-    },
-    {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry under Codiaeum, 'croton' or any other name of this plant. 'Croton' is also the name of a separate genus (Croton), and many old Croton names are synonyms of this species (GBIF).",
+      "description": "The ASPCA has no entry under Codiaeum, 'croton' or any other name of this plant. 'Croton' is also the name of a separate genus (Croton), and many old Croton names are synonyms of this species (GBIF). 'Joseph's coat', an MBG name for this plant, is the ASPCA's non-toxic Iresine herbstii entry (dogs and cats), a different plant. UF warns that pets and children should be kept from nibbling the leaves, which it calls irritating and poisonous, but describes no signs; this is not an ASPCA finding.",
       "sources": [
         "gbif-croton",
         "gbif-syn",
-        "ncsu"
+        "ncsu",
+        "uf",
+        "aspca-josephs-coat"
       ],
-      "resolution": "Every animal is recorded as not-listed, which is not the same as safe. The app must say that the ASPCA does not list this plant, and must look up pet safety by this record's id, never by the word 'croton'."
+      "resolution": "Every animal is recorded as not-listed, which is not the same as safe. The Joseph's Coat result is another plant and never carries over. The app must say that the ASPCA does not list this plant, and must look up pet safety by this record's id, never by 'croton' or \"Joseph's coat\"."
     }
   ],
   "sources": [
@@ -879,6 +945,13 @@
       "publisher": "GBIF",
       "title": "Croton L. (genus), GBIF name match",
       "url": "https://api.gbif.org/v1/species/match?name=Croton&kingdom=Plantae",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-josephs-coat",
+      "publisher": "ASPCA",
+      "title": "Joseph's Coat (Iresine herbstii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/josephs-coat",
       "accessed": "2026-12-04"
     }
   ],

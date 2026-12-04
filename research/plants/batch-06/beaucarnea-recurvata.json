@@ -185,19 +185,27 @@
     "look_alikes": []
   },
   "growing_conditions": {
-    "light": {
-      "text": "Bright, direct light: a sunny window (NC State, MBG) and full light or full sun (RHS, NC State and MBG attributes). UF says outdoor plants can take full or part sun.",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs",
-        "uf"
-      ]
-    },
+    "light": [
+      {
+        "text": "Bright, direct light: a sunny window or full sun (NC State, MBG, RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UF says outdoor plants in South Florida can take full or part sun.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
     "temperature": {
       "summary": {
-        "text": "NC State says it is hardy to 50 F (10 C) and does well in heated indoor air; MBG says it likes sunny, warm, dry spots and overwinters well with furnace heat. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "NC State says it is hardy to 50 F (10 C) and does well in heated indoor air; MBG says it likes sunny, warm, dry spots. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -212,8 +220,8 @@
       "minimum_c": 16,
       "hardiness": [
         {
-          "text": "USDA zones 10a to 11b (NC State), zone 10 in MBG's text but 10 to 11 in its summary, and zones 10A to 11 (UF).",
-          "basis": "conflicting",
+          "text": "USDA zones 10 to 11: NC State gives 10a to 11b, MBG zone 10 in its text and 10 to 11 in its summary, and UF 10A to 11.",
+          "basis": "confirmed",
           "sources": [
             "ncsu",
             "mbg",
@@ -258,12 +266,26 @@
     "watering": {
       "approach": [
         {
-          "text": "Drought-tolerant (NC State, MBG, UF). In summer water deeply (NC State) or regularly (MBG), but let the mix dry out between waterings (both).",
+          "text": "Drought-tolerant (NC State, MBG, UF); let the mix dry out between waterings (NC State, MBG).",
           "basis": "confirmed",
           "sources": [
             "ncsu",
             "mbg",
             "uf"
+          ]
+        },
+        {
+          "text": "NC State says to water deeply in summer.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "MBG says outdoor plants should get regular water in summer, but be allowed to dry out between applications.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
           ]
         },
         {
@@ -281,15 +303,38 @@
           "umd-watering"
         ]
       },
-      "seasonal_adjustment": {
-        "text": "NC State says to cut watering greatly in winter, MBG says to reduce it for plants brought indoors for winter, and the RHS says to keep the mix just moist in winter. NC State adds that it prefers dry winters.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      },
+      "seasonal_adjustment": [
+        {
+          "text": "Water less in winter (NC State, MBG, RHS).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says to cut watering greatly in winter and that the plant prefers dry winters.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "MBG says plants kept indoors over winter should get less water.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to keep the mix just moist in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "signs_of_overwatering": {
         "text": "No species page ties a symptom to overwatering. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop; see also stem rot under diseases.",
         "basis": "single-source",
@@ -298,11 +343,12 @@
         ]
       },
       "signs_of_underwatering": {
-        "text": "UF says that outdoors in South Florida, extra water in the dry season gives darker green leaves and less leaf fall, which suggests paler leaves and more leaf fall when dry. UF does not use the word underwatering, and the finding is for outdoor plants.",
-        "basis": "single-source",
+        "text": "Paler leaves and more leaf fall when the plant is dry.",
+        "basis": "estimated",
         "sources": [
           "uf"
-        ]
+        ],
+        "reasoning": "UF says that outdoors in South Florida extra water in the dry season gives darker green leaves and less leaf fall. The reverse for a dry plant is inferred; UF does not use the word underwatering, and its finding is for outdoor plants."
       }
     },
     "fertilising": {
@@ -317,13 +363,22 @@
         "rhs"
       ]
     },
-    "repotting": {
-      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "single-source",
-      "sources": [
-        "umd-repot"
-      ]
-    },
+    "repotting": [
+      {
+        "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot"
+        ]
+      },
+      {
+        "text": "The RHS suggests topping up the surface mix or moving to a larger pot in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "propagation": [
       {
         "method": "seed",
@@ -346,31 +401,15 @@
         }
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "uf"
-        ]
-      },
-      {
-        "text": "MBG says it overwinters well with furnace heat.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "NC State says it prefers dry winters.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf"
+      ]
+    }
   },
   "health": {
     "pests": [
@@ -559,21 +598,6 @@
             "mbg"
           ]
         }
-      },
-      {
-        "name": "Pot or mix needing refresh",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "action": {
-          "text": "The RHS suggests topping up the surface mix or moving to a larger pot in spring.",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
-        }
       }
     ],
     "prevention": {
@@ -651,17 +675,6 @@
       "resolution": "The record reports each; Belize and Guatemala are MBG-only and are not in Kew's rows."
     },
     {
-      "field": "growing_conditions.light",
-      "description": "NC State, MBG and the RHS say full sun or a sunny window; UF says full or part sun for outdoor plants in Florida.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs",
-        "uf"
-      ],
-      "resolution": "The record recommends the sunniest window available; UF is an outdoor, subtropical source."
-    },
-    {
       "field": "growing_conditions.temperature.summary",
       "description": "NC State says hardy to 50 F (10 C); the RHS band H1C implies 5 to 10 C; UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C).",
       "sources": [
@@ -671,17 +684,6 @@
         "umd-temp"
       ],
       "resolution": "minimum_c is 16, the low end of UMD's general night range, which is the highest minimum among the cited sources; it is a recommended range for foliage houseplants, not a measured tolerance for this drought-adapted plant, which NC State says is hardy to 10 C. ideal_c 21 to 27 C is UMD's daytime range."
-    },
-    {
-      "field": "growing_conditions.temperature.hardiness",
-      "description": "NC State and UF give USDA zones 10 to 11; MBG says zone 10 in its text and 10 to 11 in its summary line.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "uf",
-        "rhs"
-      ],
-      "resolution": "The record reports each; zones describe outdoor winter cold, not a houseplant minimum."
     },
     {
       "field": "taxonomy.family",
@@ -696,16 +698,17 @@
     },
     {
       "field": "common_names",
-      "description": "'Ponytail palm' and 'bottle palm' are not palms: NC State, MBG and UF all say so. The ASPCA lists the plant as 'Pony Tail', 'Bottle Palm' and, under the synonym Nolina tuberculata, 'Bottle Palm 2'. 'Elephant foot tree' and 'pony tail' are other names.",
+      "description": "'Ponytail palm' and 'bottle palm' are not palms: NC State, MBG and UF all say so. The ASPCA lists the plant as 'Pony Tail', 'Bottle Palm' and, under the synonym Nolina tuberculata, 'Bottle Palm 2'. 'Elephant foot tree' and 'pony tail' are other names. 'Elephant foot tree' is also a name the yucca-gigantea record uses for Yucca gigantea (elephantipes), and the ASPCA lists the Yucca genus (Yucca spp.) as toxic to dogs, cats and horses.",
       "sources": [
         "ncsu",
         "mbg",
         "uf",
         "aspca-pony-tail",
         "aspca-bottle-palm",
-        "aspca-bottle-palm-2"
+        "aspca-bottle-palm-2",
+        "aspca-yucca"
       ],
-      "resolution": "All three ASPCA entries say non-toxic to dogs, cats and horses, and all name this plant or its synonym, so they agree. The app must look pet safety up by this record id, never by 'palm'. NC State also tags the plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding."
+      "resolution": "All three ASPCA entries say non-toxic to dogs, cats and horses, and all name this plant or its synonym, so they agree. The app must look pet safety up by this record id, never by 'palm'. NC State also tags the plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding. This plant's non-toxic result never carries over to a yucca, and the yucca result never carries over to this plant."
     },
     {
       "field": "identification.mature_size_indoors",
@@ -717,6 +720,18 @@
         "uf"
       ],
       "resolution": "All figures are reported; they differ in what is measured (houseplant, glasshouse maximum, outdoor tree) and no source reconciles them."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this plant as 'Pony Tail' and 'Bottle Palm' (Beaucarnea recurvata) and 'Bottle Palm 2' (its synonym Nolina tuberculata): non-toxic to dogs, cats and horses. 'Elephant foot tree' is also a name this batch's yucca-gigantea record uses for Yucca gigantea (elephantipes), and the ASPCA lists the genus Yucca (Yucca spp.) as toxic to dogs, cats and horses. NC State also tags this plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding.",
+      "sources": [
+        "aspca-pony-tail",
+        "aspca-bottle-palm",
+        "aspca-bottle-palm-2",
+        "aspca-yucca",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic values rest on the three entries that name this plant or its synonym. The app must look pet safety up by this record id, never by 'elephant foot tree' or 'palm'; the yucca result never carries over to this plant, and this plant's non-toxic result never carries over to a yucca."
     }
   ],
   "sources": [
@@ -858,6 +873,13 @@
       "publisher": "ASPCA",
       "title": "Bottle Palm 2 (Nolina tuberculata) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottle-palm-2",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-yucca",
+      "publisher": "ASPCA",
+      "title": "Yucca (Yucca spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca",
       "accessed": "2026-12-04"
     }
   ],

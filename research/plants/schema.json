@@ -672,13 +672,13 @@
           "type": "string"
         },
         "signs": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "likely_causes": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "action": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         }
       }
     },

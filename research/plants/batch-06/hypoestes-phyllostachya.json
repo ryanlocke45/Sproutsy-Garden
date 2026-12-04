@@ -174,32 +174,38 @@
         "rhs"
       ]
     },
-    "growth_habit": [
+    "growth_habit": {
+      "text": "NC State describes dense, mounding to spreading growth on green stems, and says it grows leggy if starved of light.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "leaves": [
       {
-        "text": "Dense, mounding to spreading growth; the stems are green. NC State and MBG say pinching the tips keeps it bushy.",
+        "text": "Ovate green leaves spotted with pink (NC State, MBG, RHS).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg"
+          "mbg",
+          "rhs"
         ]
       },
       {
-        "text": "NC State says it grows leggy if starved of light.",
+        "text": "NC State says the leaves are opposite and soft, roughly 1 to 3 in (2.5 to 7.5 cm) long, with spots of rose, pink, red or white.",
         "basis": "single-source",
         "sources": [
           "ncsu"
         ]
+      },
+      {
+        "text": "MBG says the leaves reach up to 2 in (5 cm) long and are spotted rose, pink or lavender.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
       }
     ],
-    "leaves": {
-      "text": "Ovate, opposite, soft leaves roughly 1 to 3 in (2.5 to 7.5 cm) long (MBG: up to 2 in), green and spotted with pink, rose, lavender, red or white.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
     "stems_and_roots": {
       "text": "NC State describes green stems. No source used describes the roots.",
       "basis": "single-source",
@@ -207,17 +213,39 @@
         "ncsu"
       ]
     },
-    "flowers": {
-      "text": "Small tubular flowers on spikes up to about 6 in (15 cm) long, lilac to pale purple (the RHS says magenta); they are not showy and gardeners often remove them. Indoor plants may flower on and off.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "flowers": [
+      {
+        "text": "Small, tubular flowers borne in spikes (NC State, RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the flower spikes are about 6 in (15 cm) long, lilac to pale purple, not showy, and that indoor plants may bloom sporadically through the year.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG gives the flower colour as lilac.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes the flowers as two-lipped and magenta.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "mature_size_indoors": {
-      "text": "About 1 to 2 ft (30 to 60 cm) tall and 9 to 12 in (23 to 30 cm) wide (NC State and MBG); the RHS gives a maximum of 30 cm tall.",
+      "text": "NC State and MBG give about 1 to 2 ft (30 to 60 cm) tall and 9 to 12 in (23 to 30 cm) wide; the RHS describes a bushy sub-shrub to 30 cm tall and gives a maximum height band of 0.1 to 0.5 m.",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -315,15 +343,29 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Keep the mix lightly moist and well drained. The RHS says to water freely while growing, MBG gives it a medium water need, and NC State tags it as intolerant of drought.",
-        "basis": "confirmed",
-        "sources": [
-          "rhs",
-          "mbg",
-          "ncsu"
-        ]
-      },
+      "approach": [
+        {
+          "text": "The RHS says to water freely while the plant is growing and sparingly in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "MBG gives it a medium water need.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State tags it as intolerant of drought.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
         "basis": "single-source",
@@ -532,11 +574,9 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State says root rot can occur.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
+          "text": "No source used here names a cause of root rot for this plant.",
+          "basis": "unknown",
+          "sources": []
         },
         "action": {
           "text": "UMD's general advice: avoid excess water, use clean pots and sterile mix, keep infected plants away from healthy ones, and discard badly infected plants.",
@@ -617,11 +657,9 @@
           ]
         },
         "action": {
-          "text": "NC State says pinching back leggy plants keeps them more compact.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
+          "text": "No source used here gives a remedy for faded leaves beyond the light advice for leggy growth.",
+          "basis": "unknown",
+          "sources": []
         }
       },
       {
@@ -754,6 +792,21 @@
         "umd-fertilizer"
       ],
       "resolution": "Both are reported as the sources' advice; the less frequent UMD rate is the safer start."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this plant as Baby's Tears, Freckle Face, Pink Splash and Polka Dot Plant (all Hypoestes phyllostachya, non-toxic to dogs, cats and horses). Its fifth entry, 'Measles Plant', gives the scientific name as 'Acantha' and shares this plant's other common names, so it is counted only through those names. 'Flamingo plant' is also a name on the ASPCA's toxic Anthurium scherzeranum entries (for example Oilcloth Flower: toxic to dogs and cats), and 'baby's tears' is also the name of the non-toxic Soleirolia soleirolii entry Paddys Wig. NC State tags this plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding.",
+      "sources": [
+        "aspca-babys-tears",
+        "aspca-freckle-face",
+        "aspca-pink-splash",
+        "aspca-polka-dot-plant",
+        "aspca-measles-plant",
+        "aspca-oilcloth-flower",
+        "aspca-paddys-wig",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic values rest on the four entries that name Hypoestes phyllostachya. The Paddys Wig result is another plant and never carries over, and 'flamingo plant' points to a toxic plant, so the app must look pet safety up by this record id, never by 'flamingo plant' or \"baby's tears\"."
     }
   ],
   "sources": [
@@ -930,6 +983,20 @@
       "publisher": "ASPCA",
       "title": "Measles Plant (listed under the scientific name \"Acantha\") (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/measles-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-oilcloth-flower",
+      "publisher": "ASPCA",
+      "title": "Oilcloth Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oilcloth-flower",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-paddys-wig",
+      "publisher": "ASPCA",
+      "title": "Paddys Wig (Soleirolia soleirolii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/paddys-wig",
       "accessed": "2026-12-04"
     }
   ],

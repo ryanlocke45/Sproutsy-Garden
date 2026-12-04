@@ -107,14 +107,30 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "A tropical, evergreen, woody-stemmed plant from west-central Africa that is sold as lucky bamboo and grown as a houseplant either in a pot of mix or in water over pebbles; it is not a bamboo.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "summary": [
+      {
+        "text": "A tropical, evergreen plant from west-central Africa that is sold as lucky bamboo and grown as a houseplant either in a pot of mix or in water over pebbles; it is not a bamboo.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State's attribute list calls it a woody plant.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG calls it a herbaceous perennial.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "growth_habit": {
       "text": "Slow-growing and upright with open, airy foliage (NC State, MBG); the RHS calls it a thin, upright shrub on stems like canes.",
       "basis": "confirmed",
@@ -239,15 +255,30 @@
         "mbg"
       ]
     },
-    "soil": {
-      "text": "For a plant in a pot, a moist mix (NC State), evenly moist soil (MBG) or a moist but well-drained, peat-free loam-based compost (RHS). NC State's attributes call the drainage 'occasionally wet' and give a loam texture.",
-      "basis": "conflicting",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs-sanderiana"
-      ]
-    },
+    "soil": [
+      {
+        "text": "For a plant in a pot, a moist mix (NC State, MBG).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS recommends a moist but well-drained, peat-free, loam-based compost.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-sanderiana"
+        ]
+      },
+      {
+        "text": "NC State's attributes call the drainage 'occasionally wet' and the texture loam.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "container_and_drainage": {
       "text": "For a plant in a pot, UMD's general advice for houseplants is to let the excess drain freely, empty the saucer afterwards and never leave the pot sitting in water.",
       "basis": "single-source",
@@ -578,7 +609,7 @@
         }
       },
       {
-        "name": "Brown tips from other causes",
+        "name": "Other causes of brown leaf tips",
         "signs": {
           "text": "No source used here describes the signs.",
           "basis": "unknown",
@@ -642,7 +673,7 @@
       ]
     },
     "people": {
-      "text": "NC State says the plant has low-severity poison characteristics and tags it as poisonous if ingested and a problem for children; it gives no symptoms for people.",
+      "text": "NC State rates the poison severity as low, tags it as poisonous if ingested and a problem for children, and says people should not eat it and that the sap can cause skin irritation.",
       "basis": "single-source",
       "sources": [
         "ncsu"
@@ -703,18 +734,8 @@
       "resolution": "The record reports each; zones describe outdoor winter cold, not a houseplant minimum."
     },
     {
-      "field": "growing_conditions.soil",
-      "description": "NC State's attributes give 'occasionally wet' drainage and a loam texture; the RHS says moist but well-drained, peat-free loam-based compost.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs-sanderiana"
-      ],
-      "resolution": "The record asks for a moist mix that still drains; it does not mean standing water, which NC State and UMD link to rotting."
-    },
-    {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for this plant by name (Dracaena braunii, D. sanderiana, lucky bamboo). Its genus entries 'Dracaena' and 'Ribbon Plant' (both Dracaena spp.) list dogs and cats as toxic (saponins) and say nothing about horses. The ASPCA's Corn Plant entry (Dracaena fragrans, a different species) lists dogs, cats and horses as toxic. The 'Lance Pleomele' entry (scientific name misspelt 'Draceana spp.') lists all three as non-toxic. The ASPCA 'Bamboo' entry (Phyllostachys aurea) is non-toxic, but lucky bamboo is not a bamboo.",
+      "description": "The ASPCA has no entry for this plant by name (Dracaena braunii, D. sanderiana, lucky bamboo). Its genus entries 'Dracaena' and 'Ribbon Plant' (both Dracaena spp.) list dogs and cats as toxic (saponins) and say nothing about horses. The ASPCA's Corn Plant entry (Dracaena fragrans, a different species) lists dogs, cats and horses as toxic. The 'Lance Pleomele' entry (scientific name misspelt 'Draceana spp.') lists all three as non-toxic. The ASPCA 'Bamboo' entry (Phyllostachys aurea) is non-toxic, but lucky bamboo is not a bamboo. 'Ribbon plant' is also the name of the ASPCA's non-toxic Chlorophytum comosum entries ('Ribbon Plant (Chlorophytum Comosum)', Spider Plant and others: non-toxic to dogs and cats), a different plant.",
       "sources": [
         "aspca-dracaena",
         "aspca-ribbon-plant",
@@ -722,9 +743,11 @@
         "aspca-lance-pleomele",
         "aspca-bamboo",
         "ncsu",
-        "rhs-sanderiana"
+        "rhs-sanderiana",
+        "aspca-ribbon-plant-chlorophytum",
+        "aspca-spider-plant"
       ],
-      "resolution": "For safety the toxic genus and related-species findings are applied: dogs, cats and horses toxic (the horse finding comes from a related species, not from the genus entries). A non-toxic finding never carries over, so the Lance Pleomele and Bamboo entries are not used. The app must say the ASPCA has no entry for lucky bamboo itself but lists the genus Dracaena as toxic. NC State and the RHS also say it is harmful to pets, which agrees."
+      "resolution": "For safety the toxic genus and related-species findings are applied: dogs, cats and horses toxic (the horse finding comes from a related species, not from the genus entries). A non-toxic finding never carries over, so the Lance Pleomele and Bamboo entries are not used. The app must say the ASPCA has no entry for lucky bamboo itself but lists the genus Dracaena as toxic. NC State and the RHS also say it is harmful to pets, which agrees. The Chlorophytum ribbon plant result never carries over."
     },
     {
       "field": "common_names",
@@ -752,6 +775,15 @@
         "mbg"
       ],
       "resolution": "Provisional ruling (tools/name-decisions.tsv): use D. braunii, as WFO does. gbif_key is 5304712, GBIF's key for D. braunii Engl., which lists D. sanderiana Sander as a synonym; the catalogue's key 7431653 (D. sanderiana Mast.) is cited as an extra source. The care pages are for D. sanderiana, which WFO treats as the same plant as D. braunii; GBIF's split means that is not certain."
+    },
+    {
+      "field": "identification.summary",
+      "description": "NC State's attributes list the plant as woody, while MBG's summary and description call it a herbaceous perennial.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are reported and neither is chosen; no source says how the two terms apply to the cane-like stems."
     }
   ],
   "sources": [
@@ -935,6 +967,20 @@
       "publisher": "ASPCA",
       "title": "Bamboo (Phyllostachys aurea) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ribbon-plant-chlorophytum",
+      "publisher": "ASPCA",
+      "title": "Ribbon Plant (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant-chlorophytum-comosum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spider-plant",
+      "publisher": "ASPCA",
+      "title": "Spider Plant (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant",
       "accessed": "2026-12-04"
     }
   ],
