@@ -1,0 +1,825 @@
+{
+  "id": "maranta-leuconeura",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Maranta leuconeura",
+    "authorship": "É.Morren",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000467179",
+    "gbif_key": 2761337,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Maranta kerchoveana",
+        "sources": [
+          "ncsu-mar"
+        ]
+      },
+      {
+        "name": "Maranta leuconeura var. erythroneura",
+        "sources": [
+          "ncsu-mar"
+        ]
+      },
+      {
+        "name": "Maranta leuconeura var. kerchoveana",
+        "sources": [
+          "ncsu-mar"
+        ]
+      },
+      {
+        "name": "Maranta leuconeura var. massangeana",
+        "sources": [
+          "ncsu-mar"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-mar",
+      "gbif-mar"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Prayer plant",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    {
+      "name": "Herringbone plant",
+      "sources": [
+        "ncsu-mar"
+      ]
+    },
+    {
+      "name": "Cathedral windows",
+      "sources": [
+        "ncsu-mar"
+      ]
+    },
+    {
+      "name": "Rabbit tracks",
+      "sources": [
+        "ncsu-mar"
+      ]
+    },
+    {
+      "name": "Red-veined prayer plant",
+      "sources": [
+        "ncsu-mar"
+      ]
+    },
+    {
+      "name": "Ten commandments",
+      "sources": [
+        "rhs-mar"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Fascinator Tricolor",
+      "description": {
+        "text": "Dark green leaves with light green margins, red veins and a yellow centre.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-mar"
+        ]
+      }
+    },
+    {
+      "name": "Lemon (Lemon Lime prayer plant)",
+      "description": {
+        "text": "Dark green leaves with a yellowish-green centre and striping.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-mar"
+        ]
+      }
+    },
+    {
+      "name": "Silver Band",
+      "description": {
+        "text": "Dark green leaves with a broad silver-green patch down the centre.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-mar"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A low, evergreen, spreading, rhizomatous perennial of the prayer-plant family, grown indoors for patterned oval leaves that stand flat by day and fold upright at night.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "growth_habit": {
+      "text": "Low and clump-forming, spreading sideways; it suits hanging baskets and, in warm climates, ground cover (NC State, Missouri Botanical Garden).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar"
+      ]
+    },
+    "leaves": {
+      "text": "Oval to elliptic, mostly green leaves with a patterned surface: NC State describes red fishbone-like veins, rabbit-track dark spots beside the midrib and a pale centre, while Missouri Botanical Garden describes white veins, and the RHS describes silver lines from midrib to margin. Undersides are grey-green to purplish; new leaves emerge rolled like a tube (NC State). Missouri Botanical Garden gives a length up to about 5 inches (12 cm).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous: all three publishers use the word or say to divide the plant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "flowers": {
+      "text": "Small white to purple, two-lipped flowers on slender spikes; they seldom appear on houseplants and are not ornamental.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives 6 to 12 inches (15 to 30 cm) tall and 6 to 24 inches wide; Missouri Botanical Garden's description says 12 to 15 inches tall and wide but its summary says 6 to 12 inches; the RHS gives up to 0.5 m in both directions.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "native_range": {
+      "text": "Brazil: Kew's checklist (via GBIF) lists north-east, south-east and west-central Brazil as native and Colombia and Mexico's Gulf coast as introduced. Missouri Botanical Garden says Brazil, while NC State's attribute list says Colombia and parts of Mexico.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-mar",
+        "mbg-mar",
+        "ncsu-mar"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Goeppertia insignis",
+        "id": "goeppertia-insignis",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia makoyana",
+        "id": "goeppertia-makoyana",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia zebrina",
+        "id": "goeppertia-zebrina",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia majestica",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe amabilis",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe lubbersiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe oppenheimiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light with no strong direct sun, which bleaches the leaf colours (NC State, Missouri Botanical Garden). NC State says it tolerates low to medium light but loses leaf colour when light is poor; the RHS says bright filtered or indirect light.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Missouri Botanical Garden says to avoid temperatures below 60 °F (16 °C) and that the plant is frost-intolerant; NC State says it dislikes low temperatures and cold drafts, with no figure. The RHS rates it H1B, which means it can be grown outside in summer where nights are 10 to 15 °C.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg-mar",
+          "ncsu-mar",
+          "rhs-mar"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "The RHS rates it H1B (can be grown outside in summer; 10 to 15 °C). Missouri Botanical Garden gives USDA zones 11 to 12 and NC State zone 11.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs-mar",
+          "mbg-mar",
+          "ncsu-mar"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High: NC State and Missouri Botanical Garden suggest a humidified room or a pot on wet pebbles, and the RHS says to keep humidity high at all times by misting or a gravel tray.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "soil": {
+      "text": "Moist, well-drained and humusy: Missouri Botanical Garden suggests a soil-based potting mix and the RHS a peat-free compost.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix evenly moist through the growing season (NC State, Missouri Botanical Garden); the RHS says to water moderately. NC State warns that high fluoride burns the leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mar",
+          "mbg-mar",
+          "rhs-mar"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less from autumn to late winter: NC State says to let the soil dry out more in winter, Missouri Botanical Garden to reduce soil moisture, and the RHS that watering can be reduced.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mar",
+          "mbg-mar",
+          "rhs-mar"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Missouri Botanical Garden and NC State say root rot can follow poorly drained soil. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg-mar",
+          "ncsu-mar",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State and Missouri Botanical Garden both say low humidity harms it. Browning leaf tips are noted by Missouri Botanical Garden. UMD's general signs for dry houseplants include wilting, curling, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mar",
+          "mbg-mar",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Missouri Botanical Garden says to fertilise monthly during the growing season and to cut it back strongly from autumn to late winter; the RHS says to feed monthly. NC State says too much fertiliser burns the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg-mar",
+        "rhs-mar",
+        "ncsu-mar"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-mar"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps for houseplants: use a pot with a drainage hole, loosen the outer roots, trim away dead brown roots, set the plant at the right depth in fresh mix and water well afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the rhizomatous plant; NC State, Missouri Botanical Garden and the RHS all give division.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar",
+            "rhs-mar"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Missouri Botanical Garden says to propagate by cuttings, and the RHS by basal cuttings, while NC State's attribute list names root cuttings.",
+          "basis": "conflicting",
+          "sources": [
+            "mbg-mar",
+            "rhs-mar",
+            "ncsu-mar"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed as a method.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-mar"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Water less and cut fertiliser back from autumn to late winter (Missouri Botanical Garden; NC State and the RHS on watering).",
+      "basis": "confirmed",
+      "sources": [
+        "mbg-mar",
+        "ncsu-mar",
+        "rhs-mar"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites, mealybugs and thrips",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists occasional spider mites and mealybugs, Missouri Botanical Garden adds thrips, and the RHS names a greenhouse red spider mite and mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar",
+            "rhs-mar"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Poorly drained soil (NC State, Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black round spots that can merge into larger patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says leaf spot may occur but gives no cause.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Cucumber mosaic virus",
+        "signs": {
+          "text": "Missouri Botanical Garden says only that the virus has been reported on marantas, with no description of signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "No cause is given.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "No page used here gives an action.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Faded or bleached leaf colour",
+        "signs": {
+          "text": "Leaf colours bleach or lose intensity.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much direct sun bleaches the leaves (NC State, Missouri Botanical Garden); low light and low fertility also fade them (NC State).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar"
+          ]
+        },
+        "action": {
+          "text": "Give bright indirect light, out of strong sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar",
+            "rhs-mar"
+          ]
+        }
+      },
+      {
+        "name": "Leaf burn and brown tips",
+        "signs": {
+          "text": "Leaves burn, or tips brown and leaves roll.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar"
+          ]
+        },
+        "likely_causes": {
+          "text": "High fluoride or over-fertilising (NC State); low humidity (Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity and avoid heavy fertiliser (NC State, Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mar",
+            "mbg-mar"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Use a humidified spot in bright indirect light, keep the mix evenly moist in a well-drained pot and avoid cold drafts and heavy feeding.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Prayer Plant (listed as Calathea insignis, a different species)",
+        "Maranta (same)",
+        "Red Veined Prayer (same)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-prayer",
+        "aspca-maranta",
+        "aspca-redveined"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming Maranta leuconeura; the entries that use its common names are filed under Calathea insignis, a different species, and give no toxic principle. No principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No page used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Maranta leuconeura or its synonyms. Its entries 'Prayer Plant', 'Maranta' and 'Red Veined Prayer' are all filed under the scientific name Calathea insignis (now Goeppertia insignis), a different species, and list dogs, cats and horses as non-toxic. NC State tags no pet safety for this plant. Those same common names, 'prayer plant' and 'red-veined prayer plant', are the ones NC State uses for Maranta leuconeura, and 'rattlesnake plant' belongs to Calathea insignis in the ASPCA entries.",
+      "sources": [
+        "aspca-prayer",
+        "aspca-maranta",
+        "aspca-redveined",
+        "ncsu-mar"
+      ],
+      "resolution": "Non-toxic never carries over from a different species' entry, so dogs, cats and horses are 'not-stated'. The app must say the ASPCA's 'prayer plant' entries are filed under another species, Calathea insignis, and not claim Maranta leuconeura is safe. Look up pet safety by scientific name only, never by 'prayer plant'."
+    },
+    {
+      "field": "common_names",
+      "description": "'Prayer plant' is also the name Missouri Botanical Garden says is sometimes used for Goeppertia roseopicta and Goeppertia zebrina, and the ASPCA files its 'Prayer Plant' entry under Calathea insignis. 'Cathedral windows' is also NC State's and the RHS's name for Goeppertia makoyana (see that record).",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "aspca-prayer"
+      ],
+      "resolution": "Names are recorded as the sources give them; search must not decide pet safety or care from a shared common name."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State describes red fishbone-pattern veins; Missouri Botanical Garden describes white veins radiating from the midrib; the RHS describes silver lines. Varieties named in NC State differ in vein colour.",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ],
+      "resolution": "The app describes patterned leaves with contrasting veins, noting that vein colour varies by variety (red in NC State's description, white or silver in the others)."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State says 6 to 12 inches tall and 6 to 24 inches wide. Missouri Botanical Garden's description says 12 to 15 inches tall and as wide, while its summary says 6 to 12 inches. The RHS says up to 0.5 m.",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ],
+      "resolution": "The app says roughly 15 to 30 cm tall and up to 45 cm wide, noting the disagreement between and within sources."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State's attribute list gives 'Columbia and parts of Mexico' for distribution; Missouri Botanical Garden says Brazil; Kew's checklist (via GBIF) lists Brazil as native and Colombia and Mexico (Gulf) as introduced.",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "kew-mar"
+      ],
+      "resolution": "Brazil is recorded as the native range; Colombia and Mexico as introduced, per Kew."
+    },
+    {
+      "field": "care.propagation[1].how",
+      "description": "NC State's attribute list names root cuttings as the recommended propagation strategy, while its own description says to propagate by rhizomatous division. Missouri Botanical Garden says cuttings or division and the RHS says basal cuttings, division or seed.",
+      "sources": [
+        "ncsu-mar",
+        "mbg-mar",
+        "rhs-mar"
+      ],
+      "resolution": "The app lists division as the main method, with cuttings noted; the root-cutting entry is treated as a source inconsistency."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "Missouri Botanical Garden says to avoid temperatures below 60 °F (about 16 °C). The RHS H1B rating means summer outdoors where nights are 10 to 15 °C, which is a hardiness band, not a care minimum. NC State gives no number.",
+      "sources": [
+        "mbg-mar",
+        "rhs-mar",
+        "ncsu-mar"
+      ],
+      "resolution": "minimum_c uses 16 °C, the highest figure any source gives (the top of the RHS band is 15 °C); no ideal range is stated by any source."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. NC State, Missouri Botanical Garden and the RHS all cover the plant and agree on light, humidity, moisture and division. They disagree on leaf-vein colour and size, and NC State's attribute list contradicts its own text on distribution and propagation. The ASPCA has no entry for this species: the prayer-plant entries are filed under Calathea insignis, so pet findings are 'not-stated' with a related-species match. No page gives an ideal temperature range, clinical signs, toxic principles or human toxicity. minimum_c (16 °C) comes from Missouri Botanical Garden's 60 °F guidance."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-mar",
+      "publisher": "NC State Extension",
+      "title": "Maranta leuconeura (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/maranta-leuconeura/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-mar",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Maranta leuconeura (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=292048&isprofile=1&basic=Maranta%20leuconeura",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-mar",
+      "publisher": "Royal Horticultural Society",
+      "title": "Maranta leuconeura, prayer plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/119598/maranta-leuconeura/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-maranta",
+      "publisher": "ASPCA",
+      "title": "Maranta (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/maranta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-redveined",
+      "publisher": "ASPCA",
+      "title": "Red Veined Prayer (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-veined-prayer",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-mar",
+      "publisher": "World Flora Online",
+      "title": "Maranta leuconeura É.Morren (wfo-0000467179): accepted name (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Maranta%20leuconeura",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-mar",
+      "publisher": "GBIF",
+      "title": "Maranta leuconeura, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2761337",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-mar",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Maranta leuconeura distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2761337/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

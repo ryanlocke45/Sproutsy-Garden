@@ -1,0 +1,723 @@
+{
+  "id": "goeppertia-roseopicta",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Goeppertia roseopicta",
+    "authorship": "(Linden ex Lem.) Borchs. & S.Suárez",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001329654",
+    "gbif_key": 8023661,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Calathea roseopicta",
+        "sources": [
+          "wfo-ros-old",
+          "ncsu-ros",
+          "rhs-ros"
+        ]
+      },
+      {
+        "name": "Calathea 'Roseo Picta'",
+        "sources": [
+          "rhs-ros"
+        ]
+      },
+      {
+        "name": "Maranta roseopicta",
+        "sources": [
+          "ncsu-ros"
+        ]
+      },
+      {
+        "name": "Calathea rosea-picta",
+        "sources": [
+          "mbg-ros"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-ros",
+      "wfo-ros-old",
+      "gbif-ros"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Rose-painted calathea",
+      "sources": [
+        "ncsu-ros",
+        "rhs-ros"
+      ]
+    },
+    {
+      "name": "Jungle rose",
+      "sources": [
+        "ncsu-ros",
+        "rhs-ros"
+      ]
+    },
+    {
+      "name": "Jungle velvet",
+      "sources": [
+        "mbg-ros"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Cynthia",
+      "description": {
+        "text": "Dark green leaves with a pale silvery-grey-green midrib and edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ros"
+        ]
+      }
+    },
+    {
+      "name": "Dottie",
+      "description": {
+        "text": "Dark green leaves with a pink central vein and pink feathering.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ros"
+        ]
+      }
+    },
+    {
+      "name": "Medallion",
+      "description": {
+        "text": "Dark green leaves striped silver above and purple beneath.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ros"
+        ]
+      }
+    },
+    {
+      "name": "Rosy",
+      "description": {
+        "text": "Bright pink leaves with green margins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ros"
+        ]
+      }
+    },
+    {
+      "name": "Surprise Star",
+      "description": {
+        "text": "Dark green to maroon leaves whose midrib and edges are pink; it bears small flowers in pink and white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ros"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A compact, evergreen, clump-forming perennial of the prayer-plant family, grown indoors for glossy dark green leaves painted with rose-pink or cream marks along the midrib and veins.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clumping, compact and bushy, with leaves that fold up in the evening and open again in the morning (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-ros"
+      ]
+    },
+    "leaves": {
+      "text": "Elliptic, glossy, deep green leaves with pink or creamy-white brush-stroke markings along the midrib and veins and a feathery edge, reddish-purple on the underside. Missouri Botanical Garden gives a length of about 6 to 10 inches (15 to 25 cm); the RHS describes short-stalked, oblong leaves with stripes running parallel to the margin.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous: NC State recommends dividing the rhizomatous roots, and Missouri Botanical Garden and the RHS both call the plant or genus rhizomatous.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "flowers": {
+      "text": "Small white to purple flowers, rarely produced indoors; Missouri Botanical Garden says they appear in spring and the RHS says possibly in summer.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 1 to 2 feet (30 to 60 cm) tall and wide in NC State; Missouri Botanical Garden gives 12 to 16 inches in a pot, and the RHS up to about 25 cm.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "native_range": {
+      "text": "Western Amazonia: Kew's checklist (via GBIF) lists north and west-central Brazil, Colombia, Ecuador and Peru as native. NC State says western South America and western Brazil; Missouri Botanical Garden says western South America to western Brazil.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-ros",
+        "ncsu-ros",
+        "mbg-ros"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Goeppertia makoyana",
+        "id": "goeppertia-makoyana",
+        "how_to_tell_apart": {
+          "text": "NC State lists this plant as filling a similar niche but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia coccinea",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists this plant as filling a similar niche but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia louisae",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists this plant as filling a similar niche but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light with no direct sun. NC State says bright indirect light, Missouri Botanical Garden says bright shade and a plant that avoids afternoon sun but may take early morning or diffused sun, and the RHS says bright indirect or filtered light. Colour fades in too little light and leaves scorch in direct sun (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State and Missouri Botanical Garden both say 65 to 75 °F (18 to 24 °C). The RHS advises draught-free conditions and a steady temperature no lower than 16 °C and rates it H1A.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu-ros",
+          "mbg-ros",
+          "rhs-ros"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C. Missouri Botanical Garden says it is hardy in USDA zones 11 to 12 and survives outdoors only in far southern Florida and Hawaii.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs-ros",
+          "mbg-ros"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High: NC State says above 60 percent and suggests a humidifier or a wet pebble tray; Missouri Botanical Garden says high humidity is hard to supply in winter, and suggests pebbles, misting or a humidified room; the RHS says high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "soil": {
+      "text": "Moist, well-drained, peaty and slightly acidic: NC State suggests adding perlite or vermiculite for drainage, Missouri Botanical Garden a peaty mix, and the RHS a peat-free compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but not soggy: NC State says to use rain or distilled water because fluoride in tap water browns the leaves; the RHS says to water moderately while growing and keep just moist in winter; Missouri Botanical Garden says to water regularly to keep the soil moist in the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ros",
+          "mbg-ros",
+          "rhs-ros"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter, when growth slows: Missouri Botanical Garden says to reduce watering, and the RHS says to keep the mix just moist.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg-ros",
+          "rhs-ros"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause root rot and that the plant dislikes wet soil. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ros",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says leaves curl from low humidity or too little water, and Missouri Botanical Garden says they roll or brown in low humidity. UMD's general signs for dry houseplants include wilting, curling, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ros",
+          "mbg-ros",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Give fertiliser monthly: NC State says during spring and summer, and the RHS says a balanced liquid fertiliser monthly while in growth.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "rhs-ros"
+      ]
+    },
+    "pruning": {
+      "text": "No pruning is described; NC State recommends gently wiping dust from the leaves with a damp cloth, since dust slows photosynthesis.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-ros"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps for houseplants: use a pot with a drainage hole, loosen the outer roots, trim away dead brown roots, set the plant at the right depth in fresh mix and water well afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the rhizomatous roots; NC State calls this the best method and the RHS says to do it in late spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ros",
+            "rhs-ros"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering in winter (Missouri Botanical Garden, RHS) and fertilise only from spring through summer (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, scale, mealybugs and spider mites",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both list all four pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ros",
+            "mbg-ros"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ros"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black round spots that can merge into larger patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Wetting the leaves while watering, or poor air circulation (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ros"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown or curled leaves",
+        "signs": {
+          "text": "Leaves brown at the tips or edges, roll or curl.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ros",
+            "mbg-ros"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity (NC State and Missouri Botanical Garden), fluoride in tap water or too little water (NC State).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ros",
+            "mbg-ros"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity and use rain or distilled water (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ros"
+          ]
+        }
+      },
+      {
+        "name": "Faded colour or leaf scorch",
+        "signs": {
+          "text": "Fading leaf colour, or scorched leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ros"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light fades the colour and direct sun scorches the leaves; Missouri Botanical Garden also names direct sun for scorch.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ros",
+            "mbg-ros"
+          ]
+        },
+        "action": {
+          "text": "Give bright indirect light, out of direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ros",
+            "mbg-ros",
+            "rhs-ros"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the mix evenly moist but not wet, the air humid and warm, and the plant out of direct sun; use rain or distilled water and avoid wetting the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Calathea (listed as Calathea spp.)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-calathea"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No page used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Goeppertia roseopicta or Calathea roseopicta. Its genus entry 'Calathea' (Calathea spp.) lists dogs, cats and horses as non-toxic. NC State tags this species non-toxic for cats and dogs, but that is not an ASPCA species entry.",
+      "sources": [
+        "aspca-calathea",
+        "ncsu-ros"
+      ],
+      "resolution": "Non-toxic never carries over from a genus entry, so dogs, cats and horses are 'not-stated'. The app must say the ASPCA lists Calathea (the genus) as non-toxic but has no entry for this species, and may add that NC State tags it non-toxic. Look up pet safety by scientific name."
+    },
+    {
+      "field": "common_names",
+      "description": "Missouri Botanical Garden's page lists the common name as 'goeppertia' in its summary and 'jungle velvet or calathea' in its text, and says the name 'prayer plant' is sometimes used for it. 'Prayer plant' is also the ASPCA's name for an entry filed under Calathea insignis, and is the usual name of Maranta leuconeura.",
+      "sources": [
+        "mbg-ros",
+        "aspca-prayer"
+      ],
+      "resolution": "Only 'rose-painted calathea', 'jungle rose' and 'jungle velvet' are recorded as common names; 'prayer plant' is not, because it collides with another plant. Search must not decide pet safety or care from a shared common name."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives about a foot or two in both height and width. Missouri Botanical Garden says 12 to 16 inches tall in containers (summary: 1.0 to 1.5 feet tall, 0.75 to 1 foot wide). The RHS says up to 0.1 to 0.5 m, about 25 cm.",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ],
+      "resolution": "The app says roughly 30 to 60 cm, noting that sources range from about 25 cm to 60 cm."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden say 65 to 75 °F (about 18 to 24 °C); the RHS says no lower than 16 °C.",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ],
+      "resolution": "minimum_c uses 18 °C, the highest minimum any source gives (65 °F, the lower end of the range); the lowest figure is the RHS 16 °C."
+    },
+    {
+      "field": "taxonomy.attributes",
+      "description": "NC State's attribute list calls the plant a biennial but its text and tags call it a perennial; the RHS and Missouri Botanical Garden both call it a perennial.",
+      "sources": [
+        "ncsu-ros",
+        "mbg-ros",
+        "rhs-ros"
+      ],
+      "resolution": "The app treats it as an evergreen perennial."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (Calathea roseopicta is a WFO synonym). NC State, Missouri Botanical Garden and the RHS each cover the plant well and mostly agree on light, humidity, soil and water. The ASPCA has only the genus entry 'Calathea spp.' (non-toxic), so pet findings are 'not-stated' with a genus match. Toxic principles, clinical signs and human toxicity have no source. Mature size differs across sources, and minimum_c (18 °C) is the lower end of a recommended range."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-ros",
+      "publisher": "NC State Extension",
+      "title": "Goeppertia roseopicta (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/goeppertia-roseopicta/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-ros",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Goeppertia roseopicta (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=364366&isprofile=1&basic=Goeppertia%20roseopicta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-ros",
+      "publisher": "Royal Horticultural Society",
+      "title": "Goeppertia roseopicta, rose-painted calathea (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/357231/goeppertia-roseopicta/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-calathea",
+      "publisher": "ASPCA",
+      "title": "Calathea (Calathea spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-ros",
+      "publisher": "World Flora Online",
+      "title": "Goeppertia roseopicta (Linden ex Lem.) Borchs. & S.Suárez (wfo-0001329654): accepted name (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Goeppertia%20roseopicta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-ros-old",
+      "publisher": "World Flora Online",
+      "title": "Calathea roseopicta (Linden) Regel (wfo-0000343078): synonym of Goeppertia roseopicta (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Calathea%20roseopicta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-ros",
+      "publisher": "GBIF",
+      "title": "Goeppertia roseopicta, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/8023661",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-ros",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Goeppertia roseopicta distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/8023661/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

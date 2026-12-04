@@ -1,0 +1,691 @@
+{
+  "id": "philodendron-erubescens",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Philodendron erubescens",
+    "authorship": "K.Koch & Augustin",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000268620",
+    "gbif_key": 2871297,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo-eru",
+      "gbif-eru"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Blushing philodendron",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    {
+      "name": "Red-leaf philodendron",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Green Emerald'",
+      "description": {
+        "text": "A vining form with glossy, deep green, heart-shaped leaves that are reddish-purple beneath.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-eru"
+        ]
+      }
+    },
+    {
+      "name": "'Pink Princess'",
+      "description": {
+        "text": "Upright to vining, with dark purplish-green heart-shaped leaves marked with pink variegation, and a purple-red spathe around a white spadix.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-eru"
+        ]
+      }
+    },
+    {
+      "name": "'Prince of Orange'",
+      "description": {
+        "text": "A compact, bushy, non-vining plant whose new leaves open orange, turn coppery and finish deep green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-eru"
+        ]
+      }
+    },
+    {
+      "name": "'Red Emerald'",
+      "description": {
+        "text": "A climber with deep red leaf stalks and heart-shaped leaves that start lime green and mature to deep green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-eru"
+        ]
+      }
+    },
+    {
+      "name": "'Tangerine'",
+      "description": {
+        "text": "A hybrid between P. 'Moonlight' and P. erubescens 'Prince of Orange': upright, compact and narrow, with leaves in greenish orange to pale orange and bronze.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-eru"
+        ]
+      }
+    },
+    {
+      "name": "'White Princess'",
+      "description": {
+        "text": "Green leaves splashed with white.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-eru"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A climbing tropical evergreen perennial of the arum family, popular as a houseplant for its glossy, heart-shaped leaves that blush red or copper, especially beneath.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "growth_habit": {
+      "text": "A climber that clings to a moss pole or trellis, or spreads outward if left unsupported (NC State). The RHS calls it a stout evergreen climber. NC State's genus page groups it with the climbing, vining philodendrons.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, deep green and heart-shaped, red-purple or coppery on the underside. NC State gives 9 to 18 inches (23 to 46 cm) long, the RHS up to 40 cm; NC State adds that the purplish-red leaf stalks are about as long as the blade.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "No page used here describes the stems or roots of this species, beyond the RHS calling it a stout climber.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": {
+      "text": "A white spadix inside a red-purple to burgundy spathe (about 15 cm per the RHS); NC State says indoor plants rarely flower.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Sources differ. NC State says about 3 feet (0.9 m) tall and 16 inches (40 cm) wide when grown indoors, while its attribute list allows 2 to 60 feet tall in the wild. The RHS gives a maximum of 2.5 to 4 m tall and 0.5 to 1 m wide under glass.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "native_range": {
+      "text": "Colombia: NC State, the RHS and Kew's checklist (via GBIF) all agree. In the wild NC State says it can climb to about 60 feet in rainforest.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru",
+        "kew-eru"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Partial shade or bright, filtered light without strong direct sun. NC State's text says to avoid direct sunlight, but its site attributes list dappled sun to partial shade with 2 to 6 hours of direct sun. The RHS advises bright, filtered light kept out of hot sun, with a partial-shade position.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it prefers 65 to 85 °F (18 to 29 °C) and should be shielded from cold drafts. The RHS rates it H1A, meaning it needs to stay above 15 °C under glass all year.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu-eru",
+          "rhs-eru"
+        ]
+      },
+      "ideal_c": [
+        18,
+        29
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-eru"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "It likes warm, humid air: NC State says high humidity, and the RHS advises misting daily under glass.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "soil": {
+      "text": "A moist, well-drained mix rich in organic matter (NC State); the RHS specifies a peat-free, loam-based compost.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: water until it drains freely from the bottom, empty the saucer afterwards and never leave the pot standing in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but well drained: NC State says it prefers moist, well-drained soil and warns that overwatering can rot the roots, and the RHS says to water moderately while it grows.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-eru",
+          "rhs-eru"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot to judge its weight, instead of watering on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water moderately when the plant is in growth and sparingly at other times.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-eru"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause root rot. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-eru",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs for houseplants: wilting and curling leaves, and with long dryness yellowing, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says a balanced liquid fertiliser once a month during growth. UMD's general advice is to feed only from March to September, and not in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-eru",
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "NC State's genus page says pruning may be needed to keep the plant's shape; the RHS gives only a pruning group number (11, in spring) without explaining it.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-phil"
+      ]
+    },
+    "repotting": {
+      "text": "NC State's genus page says to repot once the plant is root-bound, preferably in spring.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-phil"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State's species page recommends stem cuttings, and its genus page lists them too; no steps are given.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-eru",
+            "ncsu-phil"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The RHS says to layer in spring, and NC State's genus page lists layering.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs-eru",
+            "ncsu-phil"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed on the surface in spring and keep it between 19 and 24 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-eru"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Water sparingly outside the growing season (RHS); UMD's general advice is to skip fertiliser in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-eru",
+        "umd-fertilizer"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites, mealybugs, aphids, scale and thrips",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State tells growers to monitor for aphids, scale, mealybugs and spider mites, and names banded greenhouse thrips as a common problem; the RHS lists glasshouse red spider mite and scale insects.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-eru",
+            "rhs-eru"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects (general advice)",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces under the plant, with yellowing leaves, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD says to quarantine infested plants, use only products labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-eru"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "NC State says the plant is susceptible to leaf spot diseases; UMD's general signs are tan, reddish-brown or black round spots that can merge.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-eru",
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links it to water touching the leaves, and UMD says infection is less likely with lower humidity, drier leaves and better air movement.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-eru",
+            "umd-leaf-spot"
+          ]
+        },
+        "action": {
+          "text": "NC State says to water at the base of the plant and keep water off the leaves; UMD adds removing spotted leaves and improving air circulation.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-eru",
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leggy growth in low light",
+        "signs": {
+          "text": "UMD's general signs of too little light: spindly, stretched growth.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        },
+        "action": {
+          "text": "UMD says to bring the plant nearer a bright window or add a lamp.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Water at the base, avoid soggy mix and cold drafts, and give bright light without hard direct sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Philodendron Pertusum (listed as Philodendron spp)",
+        "Variegated Philodendron (listed as Scindapsus, Philodendron spp)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Calcium oxalates. The ASPCA's genus-level Philodendron entries name insoluble calcium oxalates (or calcium oxalate crystals), and NC State names calcium oxalate crystals for this species. The ASPCA has no entry for P. erubescens itself.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated",
+        "ncsu-eru"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Burning irritation and painful swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing, according to the ASPCA's Philodendron spp entries.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated"
+      ]
+    },
+    "people": {
+      "text": "Harmful if eaten and irritating to skin: NC State rates the poison severity low, listing mouth and stomach irritation and skin irritation from the sap; the RHS says harmful if eaten, a skin and eye irritant and allergen, and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry naming Philodendron erubescens. Its 'Philodendron Pertusum' entry (toxic to dogs, cats and horses) and its 'Variegated Philodendron' entry (dogs and cats) are filed under the genus (Philodendron spp), so they are genus matches. The ASPCA's 'Red Emerald' and 'Red Princess' entries, whose names NC State and the RHS use for cultivars of this species, are filed under Philodendron bipennifolium, a different species, and report dogs and cats as toxic. NC State's name 'red-leaf philodendron' is not an ASPCA entry name.",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated",
+        "aspca-red-emerald",
+        "aspca-red-princess",
+        "ncsu-eru"
+      ],
+      "resolution": "Genus match: the toxic findings carry over for safety. The app must say the ASPCA lists Philodendron (the genus) as toxic, not this species by name. Look up pet safety by scientific name only."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says to avoid direct sunlight, yet its site attributes list dappled sun to partial shade with 2 to 6 hours of direct sun. The RHS advises bright, filtered light kept out of hot sun, and lists partial shade as the position.",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ],
+      "resolution": "The app advises bright, indirect light and no hot direct sun, and notes that the outdoor-oriented fields allow some direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State gives no minimum; its preferred range is 65 to 85 °F (18 to 29 °C). The RHS's H1A rating means above 15 °C under glass all year.",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ],
+      "resolution": "minimum_c uses the higher figure, 18 °C (NC State's lower preferred bound, taken for safety, though it is a preference rather than a stated minimum)."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State's text says about 3 feet tall and 16 inches wide indoors, with an attribute range of 2 to 60 feet; the RHS gives 2.5 to 4 m tall.",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ],
+      "resolution": "The record gives both and notes that size depends heavily on support and conditions."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State: moist, well-drained and organic-rich. RHS: peat-free, loam-based compost.",
+      "sources": [
+        "ncsu-eru",
+        "rhs-eru"
+      ],
+      "resolution": "The app says a well-drained, organic-rich mix and mentions the RHS's peat-free advice."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. NC State and the RHS cover the species, with NC State's genus page filling pruning, repotting and propagation gaps; there is no Missouri Botanical Garden, Penn State or UF page for it. Light, temperature and size sources conflict. The ASPCA has no entry for the species, only genus-level Philodendron spp entries, so the match is genus and only toxic findings carry over. Stems and roots have no source, and UMD's general pages supply the watering checks and most pest and disease advice. minimum_c (18 °C) is NC State's lower preferred bound, not a stated minimum."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-low-light",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-eru",
+      "publisher": "NC State Extension",
+      "title": "Philodendron erubescens (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron-erubescens/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-phil",
+      "publisher": "NC State Extension",
+      "title": "Philodendron (genus page) (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-eru",
+      "publisher": "Royal Horticultural Society",
+      "title": "Philodendron erubescens, blushing philodendron (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/69146/philodendron-erubescens/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pertusum",
+      "publisher": "ASPCA",
+      "title": "Philodendron Pertusum (Philodendron spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/philodendron-pertusum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-variegated",
+      "publisher": "ASPCA",
+      "title": "Variegated Philodendron (Scindapsus, Philodendron spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-red-emerald",
+      "publisher": "ASPCA",
+      "title": "Red Emerald (Philodendron bipennifolium) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-emerald",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-red-princess",
+      "publisher": "ASPCA",
+      "title": "Red Princess (Philodendron bipennifolium) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-princess",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-eru",
+      "publisher": "World Flora Online",
+      "title": "Philodendron erubescens K.Koch & Augustin (wfo-0000268620): name match (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Philodendron%20erubescens",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-eru",
+      "publisher": "GBIF",
+      "title": "Philodendron erubescens, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2871297",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-eru",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Philodendron erubescens distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2871297/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

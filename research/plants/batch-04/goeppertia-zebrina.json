@@ -1,0 +1,732 @@
+{
+  "id": "goeppertia-zebrina",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Goeppertia zebrina",
+    "authorship": "(Sims) Nees",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000430828",
+    "gbif_key": 5302914,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Calathea zebrina",
+        "sources": [
+          "wfo-zeb-old",
+          "ncsu-zeb",
+          "mbg-zeb",
+          "rhs-zeb"
+        ]
+      },
+      {
+        "name": "Maranta zebrina",
+        "sources": [
+          "ncsu-zeb"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-zeb",
+      "wfo-zeb-old",
+      "gbif-zeb"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Zebra plant",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb"
+      ]
+    },
+    {
+      "name": "Zebra prayer plant",
+      "sources": [
+        "ncsu-zeb"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Snow White",
+      "description": {
+        "text": "Dark green leaves with white veining.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-zeb"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, clump-forming, rhizomatous perennial of the prayer-plant family, grown indoors for velvety dark green leaves with pale green bars along the veins, reddish-purple beneath.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "growth_habit": {
+      "text": "Compact, upright and clumping, with leaves held on long stalks that fold up in the evening and reopen in the morning (NC State).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-zeb"
+      ]
+    },
+    "leaves": {
+      "text": "Large, velvety, dark green leaves with light green or chartreuse stripes along the veins and a reddish-purple underside; the RHS describes the colours the other way round, light green leaves marked with dark green beside the midrib. NC State gives a length of up to 18 inches and Missouri Botanical Garden about 12 inches or more.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous, with leaves on long stalks from a basal rosette (NC State, Missouri Botanical Garden, RHS genus note).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "flowers": {
+      "text": "Small white or purple flowers on upright stalks, seldom produced indoors; the RHS says spikes in summer and Missouri Botanical Garden says spring.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State says up to about 3 feet (90 cm) tall and wide, Missouri Botanical Garden 1 to 3 feet tall and 1 to 2 feet wide, and the RHS 0.5 to 1 m tall and up to 0.5 m wide.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "native_range": {
+      "text": "Brazil: Kew's checklist (via GBIF) lists north-east, south-east and south Brazil as native and several Caribbean islands and Venezuela's Caribbean islands as introduced; NC State says Brazilian rainforests and Missouri Botanical Garden says south-eastern Brazil.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-zeb",
+        "ncsu-zeb",
+        "mbg-zeb"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Goeppertia insignis",
+        "id": "goeppertia-insignis",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Maranta leuconeura",
+        "id": "maranta-leuconeura",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia majestica",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe lubbersiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe oppenheimiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light or partial shade, out of direct sun. NC State and the RHS say bright indirect or filtered light, and Missouri Botanical Garden says bright shade, avoiding afternoon sun but tolerating some early morning or diffused sun. Too little light fades the colour and direct sun scorches (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State and Missouri Botanical Garden say 65 to 75 °F (18 to 24 °C), avoiding sudden changes and cold drafts; NC State says to bring outdoor plants in before it drops below 60 °F (16 °C). The RHS advises draught-free conditions and a steady temperature no lower than 16 °C.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu-zeb",
+          "mbg-zeb",
+          "rhs-zeb"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C. Missouri Botanical Garden gives USDA zones 11 to 12.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs-zeb",
+          "mbg-zeb"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High: NC State says above 60 percent; Missouri Botanical Garden says high humidity is hard to give in winter and suggests wet pebbles, misting or a humidified room; the RHS says high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "soil": {
+      "text": "Moist, well-drained and peaty: NC State suggests a peat-based or African violet mix, Missouri Botanical Garden a peaty mix, and the RHS a peat-free compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but not soggy: NC State says to use distilled or rain water because fluoride in tap water browns leaf edges and tips; the RHS says moderate watering during active growth and only light moisture over winter; Missouri Botanical Garden says to water regularly in the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-zeb",
+          "mbg-zeb",
+          "rhs-zeb"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter, when growth slows (Missouri Botanical Garden); the RHS says to keep the mix just moist then.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg-zeb",
+          "rhs-zeb"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause root rot. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-zeb",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says leaves curl from too little water or low humidity, and Missouri Botanical Garden says they roll or brown in low humidity. UMD's general signs for dry houseplants include wilting, curling, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-zeb",
+          "mbg-zeb",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Give a balanced liquid fertiliser monthly while the plant is growing (NC State and the RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "rhs-zeb"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-zeb"
+      ]
+    },
+    "repotting": {
+      "text": "NC State says to repot every 2 years. UMD's general advice is to move to a pot one size larger when roots fill the container.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant: NC State and the RHS both give division, and the RHS says to do it in late spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-zeb",
+            "rhs-zeb"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering in winter (Missouri Botanical Garden, RHS), fertilise only while growing (NC State, RHS), and bring a summer outdoor plant in before nights fall below 60 °F (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, scale, mealybugs and spider mites",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both list all four pests; the RHS names two greenhouse pests, a whitefly and a red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-zeb",
+            "mbg-zeb",
+            "rhs-zeb"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies (general advice)",
+        "signs": {
+          "text": "UMD's general signs: tiny white moth-like adults that flutter up when disturbed, flat nymphs on leaf undersides, sticky honeydew with black sooty mould, and stunted, distorted leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "action": {
+          "text": "UMD says to spray leaf undersides with an insecticidal soap labelled for the plant if needed, and to discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-zeb"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black round spots that can merge into larger patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Poor air circulation, or wetting the leaves while watering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-zeb"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown or curled leaves",
+        "signs": {
+          "text": "Leaf edges and tips brown, or the leaves roll or curl.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-zeb",
+            "mbg-zeb"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity (NC State and Missouri Botanical Garden), fluoride in tap water or too little water (NC State).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-zeb",
+            "mbg-zeb"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity and use distilled or rain water (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-zeb"
+          ]
+        }
+      },
+      {
+        "name": "Faded colour or leaf scorch",
+        "signs": {
+          "text": "Fading leaf colour, or scorched leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-zeb"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light fades the colour and direct sun scorches the leaves (NC State; Missouri Botanical Garden on scorch).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-zeb",
+            "mbg-zeb"
+          ]
+        },
+        "action": {
+          "text": "Give bright indirect light, out of direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-zeb",
+            "mbg-zeb",
+            "rhs-zeb"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the mix evenly moist but not wet, the air humid and the temperature steady, away from drafts and direct sun; use distilled or rain water and avoid wetting the leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Calathea (listed as Calathea spp.)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-calathea"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No page used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Goeppertia zebrina or Calathea zebrina. Its genus entry 'Calathea' (Calathea spp.) lists dogs, cats and horses as non-toxic. NC State tags this species non-toxic for cats, dogs and horses, but that is not an ASPCA species entry. The name 'zebra plant' collides with two ASPCA entries for other plants: 'Saffron Spike Zebra' (Aphelandra squarrosa) and 'Pheasant Plant' (Cryptanthus zonatus, which lists Zebra Plant as an additional name); its 'Caeroba' and 'Prayer Plant' entries, both filed under Calathea insignis, also list Zebra Plant as an additional name.",
+      "sources": [
+        "aspca-calathea",
+        "aspca-saffron",
+        "aspca-pheasant",
+        "aspca-caeroba",
+        "aspca-prayer",
+        "ncsu-zeb"
+      ],
+      "resolution": "Non-toxic never carries over from a genus entry or another plant's entry, so dogs, cats and horses are 'not-stated'. The app must say the ASPCA lists Calathea (the genus) as non-toxic but has no entry for this species, and may add that NC State tags it non-toxic. Look up pet safety by scientific name only, never by 'zebra plant', which is also Aphelandra squarrosa."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State lists 'peacock plant' for this species; it also gives that name to Goeppertia makoyana, and the ASPCA uses it for Kaempferia. Missouri Botanical Garden says the name 'prayer plant' is sometimes used for it; that is the usual name of Maranta leuconeura.",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "aspca-peacock"
+      ],
+      "resolution": "Only 'zebra plant' and 'zebra prayer plant' are recorded; 'peacock plant' and 'prayer plant' are left out because they collide with other plants. Search must not decide pet safety or care from a shared common name."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State and Missouri Botanical Garden describe dark green leaves with lighter stripes; the RHS describes light green leaves marked with dark green beside the midrib. NC State gives a length up to 18 inches, Missouri Botanical Garden 12 inches or more.",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ],
+      "resolution": "The app describes dark green velvety leaves with pale stripes along the veins, noting that the RHS words the contrast the other way."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden say 65 to 75 °F (about 18 to 24 °C); NC State's lower limit for bringing plants outdoors is 60 °F (about 16 °C); the RHS says no lower than 16 °C.",
+      "sources": [
+        "ncsu-zeb",
+        "mbg-zeb",
+        "rhs-zeb"
+      ],
+      "resolution": "minimum_c uses 18 °C, the highest minimum any source gives (the lower end of the 65 to 75 °F range); the lowest figure is 16 °C."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (Calathea zebrina is a WFO synonym). NC State, Missouri Botanical Garden (under Calathea zebrina) and the RHS each cover the plant and mostly agree. The ASPCA has only the genus entry 'Calathea spp.' (non-toxic), so pet findings are 'not-stated' with a genus match, and the name 'zebra plant' collides with the ASPCA's Aphelandra and Cryptanthus entries. Toxic principles, clinical signs and human toxicity have no source. Leaf colour wording differs between publishers, and minimum_c (18 °C) is the lower end of a recommended range."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-zeb",
+      "publisher": "NC State Extension",
+      "title": "Goeppertia zebrina (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/goeppertia-zebrina/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-zeb",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Goeppertia zebrina (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=533626&isprofile=1&basic=Goeppertia%20zebrina",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-zeb",
+      "publisher": "Royal Horticultural Society",
+      "title": "Goeppertia zebrina, zebra plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/357248/goeppertia-zebrina/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-calathea",
+      "publisher": "ASPCA",
+      "title": "Calathea (Calathea spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-caeroba",
+      "publisher": "ASPCA",
+      "title": "Caeroba (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caeroba",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-peacock",
+      "publisher": "ASPCA",
+      "title": "Peacock Plant (Kaempferia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peacock-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-saffron",
+      "publisher": "ASPCA",
+      "title": "Saffron Spike Zebra (Aphelandra squarrosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/saffron-spike-zebra",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pheasant",
+      "publisher": "ASPCA",
+      "title": "Pheasant Plant (Cryptanthus zonatus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pheasant-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-zeb",
+      "publisher": "World Flora Online",
+      "title": "Goeppertia zebrina (Sims) Nees (wfo-0000430828): accepted name (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Goeppertia%20zebrina",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-zeb-old",
+      "publisher": "World Flora Online",
+      "title": "Calathea zebrina Lindl. (wfo-0000343167): synonym of Goeppertia zebrina (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Calathea%20zebrina",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-zeb",
+      "publisher": "GBIF",
+      "title": "Goeppertia zebrina, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5302914",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-zeb",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Goeppertia zebrina distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/5302914/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

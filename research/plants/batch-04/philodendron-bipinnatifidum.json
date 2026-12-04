@@ -1,0 +1,797 @@
+{
+  "id": "philodendron-bipinnatifidum",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Philodendron bipinnatifidum",
+    "authorship": "Schott ex Endl.",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000268466",
+    "gbif_key": 10965694,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Philodendron selloum",
+        "sources": [
+          "rhs-bip"
+        ]
+      },
+      {
+        "name": "Philodendron selloanum",
+        "sources": [
+          "ncsu-bip"
+        ]
+      },
+      {
+        "name": "Thaumatophyllum bipinnatifidum",
+        "sources": [
+          "ncsu-bip"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-bip",
+      "gbif-bip"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Tree philodendron",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip"
+      ]
+    },
+    {
+      "name": "Horsehead philodendron",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    {
+      "name": "Split-leaf philodendron",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip"
+      ]
+    },
+    {
+      "name": "Cut-leaf philodendron",
+      "sources": [
+        "ncsu-bip"
+      ]
+    },
+    {
+      "name": "Fiddle-leaf philodendron",
+      "sources": [
+        "ncsu-bip",
+        "rhs-bip"
+      ]
+    },
+    {
+      "name": "Lacy tree philodendron",
+      "sources": [
+        "ncsu-bip"
+      ]
+    },
+    {
+      "name": "Panda plant",
+      "sources": [
+        "ncsu-bip",
+        "rhs-bip"
+      ]
+    },
+    {
+      "name": "Heartleaf philodendron",
+      "sources": [
+        "ncsu-bip"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A large, non-climbing, upright evergreen shrub of the arum family, grown for its huge, glossy, deeply lobed leaves. Indoors it is a bold specimen plant that can outgrow a small home.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "growth_habit": {
+      "text": "An upright shrub with a short, stout stem and leaves rising from the crown in a rosette. Missouri Botanical Garden calls it non-climbing; NC State says it creeps or reclines with age, can climb by adventitious roots if given support, and sends aerial roots down the trunk.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip"
+      ]
+    },
+    "leaves": {
+      "text": "Glossy, leathery, deep green leaves with wavy margins, cut into deep lobes (and in mature leaves the lobes carry smaller lobes) on long stalks. Length quoted: up to 4 feet (1.2 m) by NC State, 3 feet (0.9 m) by Missouri Botanical Garden, and about 1 m by the RHS.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "A stout green stem marked with leaf scars and carrying adventitious roots; NC State adds that the aerial roots can absorb water and nutrients, and that the stem's leaf scars are ringed with stiff scales.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-bip"
+      ]
+    },
+    "flowers": {
+      "text": "Rarely flowers as a houseplant; NC State says it can take 10 to 15 years indoors. The tiny white flowers sit on a spadix inside a purplish-red hooded spathe, followed by white-to-red berries.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "Sources differ. NC State gives 4 to 10 feet (1.2 to 3 m) tall and 6 to 10 feet (1.8 to 3 m) wide. Missouri Botanical Garden gives 10 to 15 feet outdoors and says container plants stay much smaller. The RHS gives a maximum of 2.5 to 4 m.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "native_range": {
+      "text": "South America. NC State gives eastern Bolivia to south-eastern and southern Brazil and north-eastern Argentina. Missouri Botanical Garden's description names Paraguay and south-eastern Brazil, and the RHS says South America. Kew's checklist (via GBIF) has no distribution rows for this species.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Philodendron hederaceum",
+        "id": "philodendron-hederaceum",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Monstera epipremnoides",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light that is filtered rather than harsh: Missouri Botanical Garden suggests a sunny window behind a thin curtain, and the RHS says bright light diffused through a screen and protected from hot sun. NC State says it prefers high light but tolerates low light, that full sun can scorch the leaves, and that low light with overwatering gives smaller leaves with fewer lobes. NC State's site attributes list dappled sun to partial shade (2 to 6 hours of direct sun).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State and Missouri Botanical Garden both say to bring a container plant indoors once temperatures fall below 60 °F (16 °C). Missouri Botanical Garden adds that indoor plants like daytime temperatures above 70 °F (21 °C) in summer and above 60 °F (16 °C) in winter. The RHS rates it H2 (about 1 to 5 °C), a much lower figure.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu-bip",
+          "mbg-bip",
+          "rhs-bip"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "The RHS rates it H2, meaning it copes with low temperatures but not with being frozen.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-bip"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "NC State says moderate humidity; the RHS says to mist daily under glass, which implies higher.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-bip",
+        "rhs-bip"
+      ]
+    },
+    "soil": {
+      "text": "Moist, well-drained and rich in organic matter: NC State asks for high organic matter, Missouri Botanical Garden for moist, fertile and well-drained soil, and the RHS for a peat-free, loam-based compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water. NC State adds that the plant dislikes salt build-up, so flush the soil regularly.",
+      "basis": "confirmed",
+      "sources": [
+        "umd-watering",
+        "ncsu-bip"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix consistently, but not excessively, moist: NC State and Missouri Botanical Garden both say it needs regular moisture and does not tolerate drought, and the RHS says to water moderately while growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-bip",
+          "mbg-bip",
+          "rhs-bip"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water moderately while the plant is growing and sparingly at other times.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-bip"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State and Missouri Botanical Garden both link overly damp soil to root rot, and NC State says overwatering together with low light gives smaller leaves with fewer or no lobes. UMD's general signs of excess water are lower and inner leaves that wilt or turn yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-bip",
+          "mbg-bip",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State and Missouri Botanical Garden say the plant does not tolerate drought. UMD's general signs for dry houseplants are wilting, curling leaves, and with prolonged dryness yellowing, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-bip",
+          "mbg-bip",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to apply a balanced liquid fertiliser monthly while the plant is growing. UMD's general advice for houseplants is to feed only from March to September and not in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-bip",
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "NC State's page on the genus says pruning may be needed to keep the plant's shape; the RHS gives only a pruning group number (11, in spring), with no explanation.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-phil"
+      ]
+    },
+    "repotting": {
+      "text": "NC State's genus page says to repot when the plant is root-bound, ideally in spring.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-phil"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says seed should be surface-sown in spring and kept warm, between 19 and 24 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-bip"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "The RHS says to layer in spring, and NC State's genus page lists layering as a propagation method.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs-bip",
+            "ncsu-phil"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State's genus page lists stem cuttings; it gives no steps and does not say this species roots well that way.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-phil"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State and Missouri Botanical Garden both say a container plant can summer outdoors and should come back inside when temperatures fall below 60 °F (16 °C).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, mealybugs, scale, spider mites and thrips",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists occasional trouble from spider mites, banded greenhouse thrips, scale, mealybugs and aphids; Missouri Botanical Garden lists aphids, spider mites, mealybugs and scale; the RHS names glasshouse red spider mite and scale insects.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-bip",
+            "mbg-bip",
+            "rhs-bip"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects (general advice)",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is honeydew on leaves or on surfaces below the plant, with yellowing leaves, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD says to quarantine infested plants, use only products labelled for indoor use, and discard heavy infestations.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overly damp or overly moist soil (NC State and Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-bip",
+            "mbg-bip"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "Missouri Botanical Garden says leaf spots may occur; it does not describe them.",
+          "basis": "single-source",
+          "sources": [
+            "mbg-bip"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day, and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "Scorched leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-bip"
+          ]
+        },
+        "likely_causes": {
+          "text": "Full sun (NC State); Missouri Botanical Garden also says full direct sun often scorches the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-bip",
+            "mbg-bip"
+          ]
+        },
+        "action": {
+          "text": "Move the plant to bright, filtered light.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg-bip",
+            "rhs-bip"
+          ]
+        }
+      },
+      {
+        "name": "Small leaves with few lobes",
+        "signs": {
+          "text": "Leaves come out smaller with fewer lobes, or none.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-bip"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low light and overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-bip"
+          ]
+        },
+        "action": {
+          "text": "Give more light and avoid overwatering.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-bip"
+          ],
+          "reasoning": "Follows directly from the two causes NC State names; NC State does not state a remedy."
+        }
+      },
+      {
+        "name": "Salt build-up",
+        "signs": {
+          "text": "None of the pages used here describes the signs of salt build-up on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says the plant does not tolerate salt build-up.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-bip"
+          ]
+        },
+        "action": {
+          "text": "NC State suggests flushing the soil regularly, letting rain fall on it, or watering with distilled water; UMD's general advice is to leach the pot with plenty of clear water every four to six months.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-bip",
+            "umd-watering"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Provide bright filtered light, steady moisture without waterlogging, and warmth; flush the pot to prevent salts.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "umd-watering"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Lacy Tree Philodendron (listed as Philodendron selloum, a synonym)",
+        "Tree Philodendron (same)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-lacy",
+        "aspca-treephil"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Calcium oxalates: the ASPCA's two entries filed under Philodendron selloum (a synonym recorded by the RHS) name insoluble calcium oxalate crystals, and NC State names calcium oxalate crystals. Lacy Tree Philodendron reports dogs, cats and horses toxic; Tree Philodendron lists dogs and cats.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-lacy",
+        "aspca-treephil",
+        "ncsu-bip"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Oral irritation, intense burning and pain, swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing, according to the two ASPCA entries.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-lacy",
+        "aspca-treephil"
+      ]
+    },
+    "people": {
+      "text": "Harmful if eaten, and the sap irritates skin: NC State rates the poison severity low and lists oral irritation, swelling, drooling, vomiting and trouble swallowing, with contact dermatitis from the sap; the RHS says harmful if eaten, a skin and eye irritant and allergen, and advises gloves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-bip",
+        "rhs-bip"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for the name Philodendron bipinnatifidum. Its 'Lacy Tree Philodendron' and 'Tree Philodendron' entries are filed under Philodendron selloum, which the RHS lists as a synonym, so they count as species matches. Its 'Horsehead Philodendron' entry names Lacy Tree Philodendron and Selloum as extra common names but is filed under Philodendron bipennifolium, a different species. NC State's common names 'Heartleaf Philodendron' and 'Panda Plant' are also ASPCA names for other plants (P. hederaceum and P. bipennifolium). All of these entries report toxic results.",
+      "sources": [
+        "aspca-lacy",
+        "aspca-treephil",
+        "aspca-horsehead",
+        "rhs-bip",
+        "ncsu-bip"
+      ],
+      "resolution": "Toxic to dogs, cats and horses is recorded from the two species-level entries. Pet safety must be looked up by this record's scientific name only, never by 'tree philodendron', 'horsehead philodendron', 'panda plant' or 'heartleaf philodendron'."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "WFO and GBIF both accept Philodendron bipinnatifidum, and WFO also returns a second candidate with a different author string (Schott ex Kunth). NC State lists Thaumatophyllum bipinnatifidum and Philodendron selloanum as previous names, and its genus page lists Thaumatophyllum and Meconostigma as former names of Philodendron. The RHS lists Philodendron selloum as a synonym. The catalogue notes the plant may be Thaumatophyllum bipinnatifidum.",
+      "sources": [
+        "wfo-bip",
+        "gbif-bip",
+        "ncsu-bip",
+        "ncsu-phil",
+        "rhs-bip"
+      ],
+      "resolution": "The id stays Philodendron bipinnatifidum (WFO and GBIF agree). Thaumatophyllum bipinnatifidum, P. selloum and P. selloanum are recorded as synonyms only because NC State and the RHS give them; a botanist should confirm whether the Thaumatophyllum placement should replace the current name."
+    },
+    {
+      "field": "identification.growth_habit",
+      "description": "Missouri Botanical Garden calls it a big shrub that does not climb. NC State says it leans or creeps as it ages and may cling to a support by adventitious roots.",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip"
+      ],
+      "resolution": "The record says upright and rosette-forming, and notes that it may lean or climb a support when old."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: height 4 to 10 feet, width 6 to 10 feet. Missouri Botanical Garden: 10 to 15 feet tall and wide outdoors, much smaller in a container. RHS: up to 2.5 to 4 m tall and wide.",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ],
+      "resolution": "The record gives NC State's houseplant range and notes the larger figures."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State: eastern Bolivia to south-eastern and southern Brazil and north-eastern Argentina. Missouri Botanical Garden's description: Paraguay and south-eastern Brazil (its summary line says only South America). RHS: South America. Kew's checklist (via GBIF) has no rows for the species.",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ],
+      "resolution": "The record says South America and names both lists."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says it prefers high light yet tolerates low light and that full sun scorches; its attributes list dappled sun to partial shade with 2 to 6 hours of direct sun. Missouri Botanical Garden and the RHS both advise bright, filtered light that avoids hot or full sun.",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ],
+      "resolution": "The app advises bright, filtered light without hot direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden: bring it indoors below 60 °F (16 °C), with 60 °F also given as the winter indoor floor. The RHS rates it H2 (1 to 5 °C).",
+      "sources": [
+        "ncsu-bip",
+        "mbg-bip",
+        "rhs-bip"
+      ],
+      "resolution": "minimum_c uses the highest figure, 16 °C (safety first); the RHS band is shown as the outdoor hardiness rating."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State: moderate humidity. RHS: mist daily under glass.",
+      "sources": [
+        "ncsu-bip",
+        "rhs-bip"
+      ],
+      "resolution": "The app says moderate humidity and notes the RHS's advice to mist."
+    },
+    {
+      "field": "identification.look_alikes",
+      "description": "NC State's page lists Philodendron hederaceum as often confused with this plant, and also lists 'Heartleaf Philodendron' among this plant's common names, which is the ASPCA's name for P. hederaceum.",
+      "sources": [
+        "ncsu-bip",
+        "aspca-treephil"
+      ],
+      "resolution": "No difference is described by any source; the two are separate records and must not be merged."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (WFO returns a second candidate with another author string, and NC State records Thaumatophyllum bipinnatifidum as a previous name; a botanist should confirm). NC State, Missouri Botanical Garden and the RHS all cover the species, and the ASPCA has species-level entries under the synonym Philodendron selloum, so pet safety rests on the ASPCA with the synonym link supplied by the RHS. Size, native range, light, temperature and humidity conflict between sources. Kew's checklist has no distribution rows. Propagation, pruning and repotting rely on NC State's genus page. There is no Penn State, UF or UMD page for the species; UMD's general houseplant pages cover checks, pests and disease. minimum_c (16 °C) is the highest figure any page gives."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-bip",
+      "publisher": "NC State Extension",
+      "title": "Philodendron bipinnatifidum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron-bipinnatifidum/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-phil",
+      "publisher": "NC State Extension",
+      "title": "Philodendron (genus page) (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-bip",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Philodendron bipinnatifidum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276569&isprofile=1&basic=Philodendron%20bipinnatifidum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-bip",
+      "publisher": "Royal Horticultural Society",
+      "title": "Philodendron bipinnatifidum, horsehead philodendron (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/12672/philodendron-bipinnatifidum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lacy",
+      "publisher": "ASPCA",
+      "title": "Lacy Tree Philodendron (Philodendron selloum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lacy-tree-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-treephil",
+      "publisher": "ASPCA",
+      "title": "Tree Philodendron (Philodendron selloum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tree-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-horsehead",
+      "publisher": "ASPCA",
+      "title": "Horsehead Philodendron (Philodendron bipennifolium) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/horsehead-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-bip",
+      "publisher": "World Flora Online",
+      "title": "Philodendron bipinnatifidum Schott ex Endl. (wfo-0000268466): name match; a second candidate, wfo-0001084309, is also returned (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Philodendron%20bipinnatifidum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-bip",
+      "publisher": "GBIF",
+      "title": "Philodendron bipinnatifidum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/10965694",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

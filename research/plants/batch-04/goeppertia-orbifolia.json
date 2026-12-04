@@ -1,0 +1,618 @@
+{
+  "id": "goeppertia-orbifolia",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Goeppertia orbifolia",
+    "authorship": "(Linden) Borchs. & S.Suárez",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001317760",
+    "gbif_key": 7476815,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Calathea orbifolia",
+        "sources": [
+          "wfo-orb-old",
+          "ncsu-orb",
+          "rhs-orb"
+        ]
+      },
+      {
+        "name": "Calathea rotundifolia",
+        "sources": [
+          "ncsu-orb",
+          "rhs-orb"
+        ]
+      },
+      {
+        "name": "Maranta orbifolia",
+        "sources": [
+          "ncsu-orb"
+        ]
+      },
+      {
+        "name": "Maranta rotundifolia",
+        "sources": [
+          "ncsu-orb"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-orb",
+      "wfo-orb-old",
+      "gbif-orb"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Round-leaved calathea",
+      "sources": [
+        "rhs-orb"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, clump-forming perennial of the prayer-plant family, grown indoors for large, round, glossy leaves striped in silvery green. Most trade listings still call it Calathea orbifolia.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "growth_habit": {
+      "text": "Compact, dense and upright, forming clumps (NC State: columnar; the RHS: clump-forming and columnar upright).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "leaves": {
+      "text": "Large, round, dark green leaves with silvery-green stripes and a pale green to silver underside. NC State says a leaf can be up to 12 inches (30 cm) wide.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "The RHS describes the genus as rhizomatous, and says this plant is propagated by dividing its rhizomes.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-orb"
+      ]
+    },
+    "flowers": {
+      "text": "Small white flowers show up only under ideal conditions and houseplants seldom bloom (NC State); the RHS likewise says flower spikes are uncommon in cultivation.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 2 to 3 feet (0.6 to 0.9 m) tall and 1 to 2 feet (0.3 to 0.6 m) wide according to NC State; the RHS says up to about 75 cm tall, with a maximum height and spread of 0.5 to 1 m.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "native_range": {
+      "text": "Eastern Brazil: NC State gives the north-east and south-east, and Kew's checklist (via GBIF) lists Brazil North-east and South-east as native.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "kew-orb"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect or filtered light, or partial shade; NC State warns that direct sun can scorch the leaves. NC State's site attributes, however, list partial shade with 2 to 6 hours of direct sun, and the RHS position field says partial shade.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State recommends steady 65 to 75 °F (18 to 24 °C) and says to avoid cold drafts and swings in room temperature. The RHS says it needs steady warmth of no less than 16 °C and is best grown under glass.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu-orb",
+          "rhs-orb"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-orb"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High: NC State says at least 60 percent, raised with a humidifier or a tray of wet pebbles, and the RHS says high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "soil": {
+      "text": "A moist, well-drained mix: NC State says a slightly acidic potting mix, and the RHS says a peat-free potting compost, moist but well drained.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep it moist but never soggy: NC State says consistently moist but not wet, and the RHS says to water moderately while it is growing. NC State prefers distilled or rain water, because fluoride in tap water can brown the leaf tips; UMD's general advice also favours mineral-free water such as rainwater.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-orb",
+          "rhs-orb",
+          "umd-watering"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water moderately when the plant is in growth and to keep it just moist in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-orb"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause root rot and that wetting the foliage can cause leaf spot. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-orb",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State links curling leaves to too little water or low humidity. UMD's general signs for dry houseplants include wilting and curling leaves, and with long dryness yellowing, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-orb",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "Feed monthly while the plant is growing: NC State says monthly in the growing season and the RHS says a balanced liquid fertiliser monthly. UMD's general advice is to skip feeding in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb",
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says to cut away dead leaves as needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-orb"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps for houseplants: use a pot with a drainage hole, loosen the outer roots, trim away dead brown roots, set the plant at the right depth in fresh mix and water well afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the clump: NC State names spring division as the recommended method, and the RHS says to divide the rhizomes in summer.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu-orb",
+            "rhs-orb"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Keep it just moist in winter and avoid cold drafts and temperature swings.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-orb",
+        "ncsu-orb"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs, spider mites, aphids, scale and whitefly",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names scale, aphids, spider mites and mealybugs as the pests to watch for; the RHS names red spider mite and whitefly, the usual glasshouse pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-orb",
+            "rhs-orb"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies (general advice)",
+        "signs": {
+          "text": "UMD's general signs: tiny white moth-like adults that flutter up when disturbed, flat nymphs on leaf undersides, sticky honeydew with black sooty mould, and stunted, distorted leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "action": {
+          "text": "UMD says to spray leaf undersides with an insecticidal soap labelled for the plant if needed, and to discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black round spots that can merge into larger patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links it to wetting the foliage when watering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Brown leaf tips and edges",
+        "signs": {
+          "text": "Browning at the leaf tips and edges.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity or fluoride in tap water (NC State); UMD's general guidance lists brown leaf tips among the signs of dissolved-mineral build-up in the mix.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-orb",
+            "umd-watering"
+          ]
+        },
+        "action": {
+          "text": "Use distilled or rain water and raise the humidity (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        }
+      },
+      {
+        "name": "Faded leaf colour",
+        "signs": {
+          "text": "The leaf colour fades.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        },
+        "action": {
+          "text": "Move it to brighter indirect light, away from direct sun, which can scorch the leaves (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-orb"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the mix evenly moist, the air humid and the temperature steady, away from drafts and direct sun; wipe dust off the leaves, since dust slows photosynthesis (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Calathea (listed as Calathea spp.)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-calathea"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No page used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Goeppertia orbifolia or its old name Calathea orbifolia. Its genus entry 'Calathea' (Calathea spp.) lists dogs, cats and horses as non-toxic. NC State's page tags this species as non-toxic for cats and dogs, but its tags are not an ASPCA species entry.",
+      "sources": [
+        "aspca-calathea",
+        "ncsu-orb"
+      ],
+      "resolution": "Non-toxic never carries over from a genus entry, so dogs, cats and horses are 'not-stated'. The app must say the ASPCA lists Calathea (the genus) as non-toxic but has no entry for this species, and may add that NC State tags it non-toxic for cats and dogs. Look up pet safety by scientific name only."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text and the RHS cultivation text say bright, indirect or filtered light, and NC State says direct sun can scorch. NC State's attributes list partial shade with 2 to 6 hours of direct sun, and the RHS position field says partial shade.",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ],
+      "resolution": "The app advises bright, indirect light and no hot direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State: steady 65 to 75 °F (18 to 24 °C). RHS: at least 16 °C, constant, and an H1A rating (above 15 °C).",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ],
+      "resolution": "minimum_c uses the higher figure, 18 °C, which is NC State's lower end of its recommended range rather than a stated minimum; safety first."
+    },
+    {
+      "field": "care.propagation[0].how",
+      "description": "NC State says to divide in spring; the RHS says to divide the rhizomes in summer.",
+      "sources": [
+        "ncsu-orb",
+        "rhs-orb"
+      ],
+      "resolution": "The app says division during the warm growing season, spring to summer."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (the old name Calathea orbifolia is a WFO synonym). NC State and the RHS cover the species; there is no Missouri Botanical Garden, Penn State or UF page for it, so several care claims are confirmed by only those two publishers plus UMD's general pages. Light, temperature and propagation timing differ slightly between sources. The ASPCA has only the genus entry 'Calathea spp.' (non-toxic), so pet findings are 'not-stated' and the match is genus. Toxic principles, clinical signs and human toxicity have no source. minimum_c (18 °C) is NC State's lower recommended bound."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-orb",
+      "publisher": "NC State Extension",
+      "title": "Goeppertia orbifolia (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/goeppertia-orbifolia/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-orb",
+      "publisher": "Royal Horticultural Society",
+      "title": "Goeppertia orbifolia, round-leaved calathea (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/357191/goeppertia-orbifolia/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-calathea",
+      "publisher": "ASPCA",
+      "title": "Calathea (Calathea spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-orb",
+      "publisher": "World Flora Online",
+      "title": "Goeppertia orbifolia (Linden) Borchs. & S.Suárez (wfo-0001317760): accepted name (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Goeppertia%20orbifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-orb-old",
+      "publisher": "World Flora Online",
+      "title": "Calathea orbifolia (Linden) H.Kenn. (wfo-0000343022): synonym of Goeppertia orbifolia (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Calathea%20orbifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-orb",
+      "publisher": "GBIF",
+      "title": "Goeppertia orbifolia, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7476815",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-orb",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Goeppertia orbifolia distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/7476815/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

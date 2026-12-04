@@ -1,0 +1,667 @@
+{
+  "id": "goeppertia-makoyana",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Goeppertia makoyana",
+    "authorship": "(É.Morren) Borchs. & S.Suárez",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001317754",
+    "gbif_key": 7708211,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Calathea makoyana",
+        "sources": [
+          "wfo-mak-old",
+          "ncsu-mak",
+          "mbg-mak",
+          "rhs-mak"
+        ]
+      },
+      {
+        "name": "Maranta makoyana",
+        "sources": [
+          "ncsu-mak"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-mak",
+      "wfo-mak-old",
+      "gbif-mak"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Peacock plant",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    {
+      "name": "Peacock calathea",
+      "sources": [
+        "ncsu-mak"
+      ]
+    },
+    {
+      "name": "Cathedral windows",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    {
+      "name": "Brain plant",
+      "sources": [
+        "ncsu-mak",
+        "rhs-mak"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A compact, evergreen, clump-forming perennial of the prayer-plant family, grown indoors for broad, papery leaves whose feather-like dark green patterning on a pale background resembles a peacock's tail, with reddish-purple undersides.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "growth_habit": {
+      "text": "Compact and clumping with upright leaves on long stalks. NC State says the leaves fold up in the evening and reopen at sunrise.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-mak"
+      ]
+    },
+    "leaves": {
+      "text": "Broad, oval, wavy-edged leaves up to about 12 inches (30 cm) long, pale green to cream with a dark green feathered pattern, oval dark blotches along the midrib and a dark border, and reddish-purple beneath. NC State adds that new leaves unroll showing pinkish-red undersides; Missouri Botanical Garden adds reddish stalks.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Short, erect stems that grow from rhizomes; NC State recommends dividing the rhizomatous roots, and the RHS describes the genus as rhizomatous.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "rhs-mak"
+      ]
+    },
+    "flowers": {
+      "text": "Small white flowers with purple lobes in pairs, in spikes; they rarely appear on houseplants.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 1 to 2 feet (30 to 60 cm) tall and 8 to 12 inches (20 to 30 cm) wide in NC State; Missouri Botanical Garden gives a similar height and a spread of up to a foot, and the RHS a maximum of 0.1 to 0.5 m.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "native_range": {
+      "text": "South-eastern Brazil: Kew's checklist (via GBIF) lists Brazil South-east as native, NC State names Espírito Santo, Missouri Botanical Garden says eastern Brazil and the RHS says Brazil.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-mak",
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Goeppertia insignis",
+        "id": "goeppertia-insignis",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Maranta leuconeura",
+        "id": "maranta-leuconeura",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia majestica",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe amabilis",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe lubbersiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe oppenheimiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light or partial shade. NC State says it cannot take low light or direct sun, while the RHS says it will tolerate low light and that bright light can scorch it; Missouri Botanical Garden suggests part shade to shade with little direct sun. NC State's attributes also list 2 to 6 hours of direct sun.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says to hold it at 65 to 75 °F (18 to 24 °C) and avoid low or fluctuating temperatures and cold drafts.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-mak"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C. It also says it can be grown outdoors only in a warm, sheltered, frost-free spot.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-mak"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High: NC State says to maintain about 60 percent, and Missouri Botanical Garden says it needs high humidity, which can be hard to provide in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak"
+      ]
+    },
+    "soil": {
+      "text": "Moist, well-drained and organic: NC State recommends a mix high in organic matter with perlite, Missouri Botanical Garden a humusy mix, and the RHS a peat-free compost.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix moist but not wet or soggy: NC State says so and prefers distilled or rain water because fluoride in tap water can brown the leaves, and Missouri Botanical Garden says to water regularly to keep the soil moist while growing. UMD's general advice also favours mineral-free water such as rainwater.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mak",
+          "mbg-mak",
+          "umd-watering"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less from fall through late winter: NC State says to decrease watering in winter, and Missouri Botanical Garden says the plant appreciates a rest with less water from fall to late winter, though it needs no true dormancy.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mak",
+          "mbg-mak"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can cause root rot and that the plant dislikes wet soil. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mak",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says the plant dislikes dry soil, and NC State and Missouri Botanical Garden both say leaves roll or brown in low humidity. UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-mak",
+          "mbg-mak",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "NC State says to give a balanced fertiliser about every four weeks during the growing season and none in winter.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-mak"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed; NC State recommends gently wiping dust from the leaves with a damp cloth.",
+      "basis": "conflicting",
+      "sources": [
+        "rhs-mak",
+        "ncsu-mak"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps for houseplants: use a pot with a drainage hole, loosen the outer roots, trim away dead brown roots, set the plant at the right depth in fresh mix and water well afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide in late spring: NC State prefers dividing the rhizomatous roots then, and the RHS agrees. NC State also suggests dividing every two years to keep the plant vigorous.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "rhs-mak"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering from fall to late winter and stop fertilising in winter (NC State); Missouri Botanical Garden agrees on the water, and adds that the plant has no need for true dormancy.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, scale, mealybugs and spider mites",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both list aphids, scale and spider mites; NC State also lists mealybugs, and the RHS names aphids and glasshouse red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "mbg-mak",
+            "rhs-mak"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering and wet soil (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-mak"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Rolled or browned leaves",
+        "signs": {
+          "text": "Leaves roll up or brown.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "mbg-mak"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity (NC State and Missouri Botanical Garden); NC State adds fluoride in tap water as a cause of browning.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "mbg-mak"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity and use distilled or rain water (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-mak"
+          ]
+        }
+      },
+      {
+        "name": "Leaf burn and faded colour",
+        "signs": {
+          "text": "Scorched leaves, or foliage colour that fades.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-mak"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun burns the leaves and too little light fades them (NC State); the RHS also says bright light can scorch them.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "rhs-mak"
+          ]
+        },
+        "action": {
+          "text": "Give bright indirect light, out of direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-mak",
+            "rhs-mak"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the mix moist but not wet, the air humid, the temperature steady and drafts away; use distilled or rain water and keep out of direct sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Calathea (listed as Calathea spp.)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-calathea"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming this species; its only related entry is the non-toxic genus listing 'Calathea spp.', which gives no toxic principle. No principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No page used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Goeppertia makoyana or Calathea makoyana. Its genus entry 'Calathea' (Calathea spp.) lists dogs, cats and horses as non-toxic. NC State tags this species non-toxic for cats, dogs and horses, but that is not an ASPCA species entry. The name 'peacock plant' also collides: the ASPCA's 'Peacock Plant' entry is Kaempferia (peacock ginger, a ginger relative, non-toxic), and its 'Caeroba' and 'Prayer Plant' entries, filed under Calathea insignis, list Peacock Plant as an extra common name.",
+      "sources": [
+        "aspca-calathea",
+        "aspca-peacock",
+        "aspca-caeroba",
+        "aspca-prayer",
+        "ncsu-mak"
+      ],
+      "resolution": "Non-toxic never carries over from a genus entry or from another plant's entry, so dogs, cats and horses are 'not-stated'. The app must say the ASPCA lists Calathea (the genus) as non-toxic but has no entry for this species, and may add that NC State tags it non-toxic. Look up pet safety by scientific name only, never by 'peacock plant'."
+    },
+    {
+      "field": "common_names",
+      "description": "'Peacock plant' is also NC State's name for Goeppertia zebrina (see that record) and the ASPCA's name for Kaempferia; 'cathedral windows' is also NC State's name for Maranta leuconeura.",
+      "sources": [
+        "ncsu-mak",
+        "aspca-peacock"
+      ],
+      "resolution": "Names are recorded as the sources give them; search must not decide pet safety or care from a shared common name."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text lists the plant as intolerant of low light and direct sun, with bright, indirect light or partial shade preferred, and its attributes list partial shade with 2 to 6 hours of direct sun. The RHS says it will tolerate low light levels and that bright light can scorch. Missouri Botanical Garden says part shade to shade, with little direct sun.",
+      "sources": [
+        "ncsu-mak",
+        "mbg-mak",
+        "rhs-mak"
+      ],
+      "resolution": "The app advises bright, indirect light with no direct sun, and notes that the RHS says low light is tolerated."
+    },
+    {
+      "field": "care.pruning",
+      "description": "The RHS says no pruning is required, while NC State recommends wiping dust from the leaves; they address different tasks and do not contradict each other.",
+      "sources": [
+        "rhs-mak",
+        "ncsu-mak"
+      ],
+      "resolution": "The app says no pruning is needed beyond removing dead leaves, and that leaves benefit from a gentle wipe."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (Calathea makoyana is a WFO synonym). NC State, Missouri Botanical Garden (under Calathea makoyana) and the RHS cover the plant, but each gives only part of the care, so temperature, fertilising and the winter rest rest on one or two sources. Light conflicts on low-light tolerance. The ASPCA has only the genus entry 'Calathea spp.' (non-toxic), so pet findings are 'not-stated' with a genus match, and the name 'peacock plant' collides with the ASPCA's Kaempferia entry. Toxic principles, clinical signs and human toxicity have no source. minimum_c (18 °C) is the lower end of NC State's recommended range."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-mak",
+      "publisher": "NC State Extension",
+      "title": "Goeppertia makoyana (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/goeppertia-makoyana/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-mak",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Calathea makoyana (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=244440&isprofile=1&basic=Calathea%20makoyana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-mak",
+      "publisher": "Royal Horticultural Society",
+      "title": "Goeppertia makoyana, peacock plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/357223/goeppertia-makoyana/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-calathea",
+      "publisher": "ASPCA",
+      "title": "Calathea (Calathea spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-caeroba",
+      "publisher": "ASPCA",
+      "title": "Caeroba (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caeroba",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-peacock",
+      "publisher": "ASPCA",
+      "title": "Peacock Plant (Kaempferia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peacock-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-mak",
+      "publisher": "World Flora Online",
+      "title": "Goeppertia makoyana (É.Morren) Borchs. & S.Suárez (wfo-0001317754): accepted name (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Goeppertia%20makoyana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-mak-old",
+      "publisher": "World Flora Online",
+      "title": "Calathea makoyana É.Morren (wfo-0000342983): synonym of Goeppertia makoyana (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Calathea%20makoyana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-mak",
+      "publisher": "GBIF",
+      "title": "Goeppertia makoyana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7708211",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-mak",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Goeppertia makoyana distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/7708211/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

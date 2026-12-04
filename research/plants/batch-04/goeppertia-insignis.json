@@ -1,0 +1,837 @@
+{
+  "id": "goeppertia-insignis",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Goeppertia insignis",
+    "authorship": "(W.Bull ex W.E.Marshall) J.M.A.Braga, L.J.T.Cardoso & R.Couto",
+    "family": "Marantaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001424482",
+    "gbif_key": 11035519,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Calathea lancifolia",
+        "sources": [
+          "wfo-lan",
+          "ncsu-ins",
+          "rhs-ins",
+          "mbg-lan"
+        ]
+      },
+      {
+        "name": "Calathea insignis",
+        "sources": [
+          "wfo-calins",
+          "ncsu-ins",
+          "rhs-ins"
+        ]
+      },
+      {
+        "name": "Goeppertia lancifolia",
+        "sources": [
+          "ncsu-ins",
+          "rhs-ins"
+        ]
+      },
+      {
+        "name": "Maranta insignis",
+        "sources": [
+          "wfo-marins",
+          "ncsu-ins"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo-ins",
+      "wfo-lan",
+      "wfo-calins",
+      "wfo-marins",
+      "gbif-ins"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Rattlesnake plant",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    {
+      "name": "Rattlesnake calathea",
+      "sources": [
+        "ncsu-ins"
+      ]
+    },
+    {
+      "name": "Prayer plant",
+      "sources": [
+        "ncsu-ins"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Fun Star'",
+      "description": {
+        "text": "Vivid green leaves with purple markings.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ins"
+        ]
+      }
+    },
+    {
+      "name": "'Saint Paul'",
+      "description": {
+        "text": "A popular form with green leaves marked by white brush-stroke patterns.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ins"
+        ]
+      }
+    },
+    {
+      "name": "'Silver Lance'",
+      "description": {
+        "text": "Silvery-green foliage striped in dark green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ins"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, clump-forming perennial of the prayer-plant family grown for long, wavy, pale green leaves marked with dark blotches like rattlesnake skin, and purple beneath. It is sold mostly as Calathea lancifolia.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "growth_habit": {
+      "text": "Clumping, with a fountain-like, spreading form (NC State) and clump-forming habit (RHS).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "rhs-ins"
+      ]
+    },
+    "leaves": {
+      "text": "Long, narrow, wavy-edged leaves, up to about 18 inches (46 cm) in NC State and Missouri Botanical Garden, pale to yellow-green with dark green blotches either side of the midrib and purple to maroon beneath. NC State says the leaves fold in half in the evening and reopen at sunrise.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Rhizomatous: Missouri Botanical Garden calls it a rhizomatous evergreen perennial, NC State describes short, erect aerial or rhizomatous stems, and the RHS describes the genus as rhizomatous.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg-lan",
+        "ncsu-ins",
+        "rhs-ins"
+      ]
+    },
+    "flowers": {
+      "text": "Small yellow flowers in short spikes: outdoors from late spring to early summer (NC State and Missouri Botanical Garden), in summer according to the RHS. Indoor plants rarely flower.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "About 1.5 feet (45 cm) tall indoors, reaching 2.5 feet (75 cm) outdoors, according to NC State and Missouri Botanical Garden; the RHS gives up to about 60 cm.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "native_range": {
+      "text": "South-eastern Brazil: Kew's checklist (via GBIF) lists Brazil South-east, NC State says south-eastern Brazil, and the RHS gives Rio de Janeiro; Missouri Botanical Garden says Brazil.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-ins",
+        "ncsu-ins",
+        "rhs-ins",
+        "mbg-lan"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Goeppertia makoyana",
+        "id": "goeppertia-makoyana",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia zebrina",
+        "id": "goeppertia-zebrina",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Maranta leuconeura",
+        "id": "maranta-leuconeura",
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Goeppertia majestica",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe amabilis",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe lubbersiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ctenanthe oppenheimiana",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's page for this plant lists the named plant among those it is often confused with, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright shade or limited sun, without strong direct sun: NC State says it tolerates early morning or diffused sun but not full sun, Missouri Botanical Garden says to avoid full sun, especially hot afternoon sun, and the RHS says bright indirect or filtered light. NC State's site attributes, though, list deep shade or partial shade with 2 to 6 hours of direct sun.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "Steady room temperatures of 65 to 75 °F (18 to 24 °C), away from drafts and sudden changes: NC State and Missouri Botanical Garden agree. The RHS says a constant minimum of 16 °C under glass.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu-ins",
+          "mbg-lan",
+          "rhs-ins"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": {
+        "text": "The RHS rates it H1A: under glass all year, above 15 °C.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-ins"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "High humidity: NC State calls it the hard part of caring for this plant, Missouri Botanical Garden says it can be difficult to provide in winter, both suggest a pebble tray or a humidified room, and the RHS says high humidity.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "soil": {
+      "text": "A uniformly moist, well-drained mix; NC State and Missouri Botanical Garden both specify a peaty one, while the RHS specifies a peat-free compost.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix uniformly moist but not wet in the growing season: NC State and Missouri Botanical Garden say regular watering to that effect, and the RHS says to water moderately while growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ins",
+          "mbg-lan",
+          "rhs-ins"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter when growth slows: NC State and Missouri Botanical Garden say to reduce watering, and the RHS says to keep it just moist.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ins",
+          "mbg-lan",
+          "rhs-ins"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering can lead to root rot, wetting the leaves can cause fungal leaf spots, and yellowing can come from over- or underwatering. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ins",
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "NC State says yellow leaves can come from underwatering as well as overwatering, and that leaf edges and tips brown or curl in low humidity. UMD's general signs for dry houseplants include wilting and curling leaves, browning and leaf drop.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu-ins",
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "A balanced fertiliser once a month in the growing season (NC State, Missouri Botanical Garden and the RHS); NC State and Missouri Botanical Garden add that feeding and watering are cut back in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-ins"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general steps for houseplants: use a pot with a drainage hole, loosen the outer roots, trim away dead brown roots, set the plant at the right depth in fresh mix and water well afterwards.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repotting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the plant: NC State and Missouri Botanical Garden recommend division, and the RHS says to divide in late spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ins",
+            "mbg-lan",
+            "rhs-ins"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering and feeding in winter, when growth slows (NC State and Missouri Botanical Garden); humidity is hardest to maintain then.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids, scale, mealybugs, spider mites and whitefly",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this plant specifically.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name spider mites, mealybugs, scale and aphids as the pests to look for; the RHS names glasshouse whitefly and red spider mite.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ins",
+            "mbg-lan",
+            "rhs-ins"
+          ]
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies (general advice)",
+        "signs": {
+          "text": "UMD's general signs: tiny white moth-like adults that flutter up when disturbed, flat nymphs on leaf undersides, sticky honeydew with black sooty mould, and stunted, distorted leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "action": {
+          "text": "UMD says to spray leaf undersides with an insecticidal soap labelled for the plant if needed, and to discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ins"
+          ]
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Fungal leaf spots",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black round spots that can merge into larger patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "Wetting the leaves when watering (NC State); Missouri Botanical Garden also says leaf spots may appear.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ins",
+            "mbg-lan"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Browning, curling or rolled leaves",
+        "signs": {
+          "text": "Leaf edges and tips brown or curl, or leaves roll up.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ins",
+            "mbg-lan"
+          ]
+        },
+        "likely_causes": {
+          "text": "Low humidity (NC State and Missouri Botanical Garden).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ins",
+            "mbg-lan"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity with a humidifier, a pebble tray or a humidified room.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu-ins",
+            "mbg-lan"
+          ]
+        }
+      },
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "Scorched foliage.",
+          "basis": "single-source",
+          "sources": [
+            "mbg-lan"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sun (Missouri Botanical Garden); NC State says the plant does not tolerate full sun.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg-lan",
+            "ncsu-ins"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of direct sun.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg-lan",
+            "ncsu-ins"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Keep the mix moist but not wet, the air humid, the temperature steady, and the plant out of full sun and drafts; wipe dust from the leaves, since dust slows photosynthesis (NC State).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Calathea Lancifolia 2 (listed as Maranta insignis, a synonym)",
+        "Calathea Lancifolia 3 (listed as Calathea insignis, a synonym)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-lan2",
+        "aspca-lan3"
+      ]
+    },
+    "toxic_principles": {
+      "text": "None is listed. The ASPCA's two entries for this plant (under its old names) report dogs, cats and horses as non-toxic, and NC State tags the plant non-toxic for cats, dogs and horses.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-lan2",
+        "aspca-lan3",
+        "ncsu-ins"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No page used here lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used here says whether this plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Two ASPCA entries, 'Calathea Lancifolia 2' (Maranta insignis) and 'Calathea Lancifolia 3' (Calathea insignis), are filed under old names of this plant and report dogs, cats and horses as non-toxic. Four other entries, 'Caeroba', 'Maranta', 'Prayer Plant' and 'Red Veined Prayer', are also filed under the bare name Calathea insignis with the same non-toxic result, but carry the common names of other plants (Peacock Plant, Zebra Plant, Prayer Plant, Maranta). WFO shows 'Calathea insignis' is ambiguous: one entry belongs to this plant and two (by Petersen) to Calathea crotalifera. The ASPCA's 'Calathea' genus entry is also non-toxic.",
+      "sources": [
+        "aspca-lan2",
+        "aspca-lan3",
+        "aspca-caeroba",
+        "aspca-maranta",
+        "aspca-prayer",
+        "aspca-redveined",
+        "wfo-calins"
+      ],
+      "resolution": "The species match rests only on the two Lancifolia entries, whose names clearly refer to this plant. The other four are not counted as this plant's entries. The app must not read 'prayer plant', 'peacock plant', 'zebra plant' or 'maranta' as meaning this plant; look up pet safety by scientific name only."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State and the RHS list Calathea insignis as a synonym of this plant, but WFO has three entries for that name and places two (authored by Petersen) under Calathea crotalifera. The RHS also lists a separate 'Calathea insignis Petersen' under C. crotalifera. NC State also gives Maranta insignis and Goeppertia lancifolia as previous names.",
+      "sources": [
+        "wfo-calins",
+        "ncsu-ins",
+        "rhs-ins"
+      ],
+      "resolution": "Calathea insignis is recorded as a synonym only in the sense of W.Bull; a botanist should confirm."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text and Missouri Botanical Garden say limited sun to bright shade with no full sun, and the RHS says bright indirect or filtered light. NC State's site attributes list deep shade or partial shade with 2 to 6 hours of direct sun, and the RHS position field says partial shade.",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ],
+      "resolution": "The app advises bright, indirect light with no hot direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State and Missouri Botanical Garden: 65 to 75 °F (18 to 24 °C). RHS: a constant minimum of 16 °C, with an H1A rating (above 15 °C).",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ],
+      "resolution": "minimum_c uses the higher figure, 18 °C (the lower end of the recommended range, for safety); the app shows the RHS's 16 °C."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State and Missouri Botanical Garden specify a peaty mix; the RHS specifies a peat-free compost.",
+      "sources": [
+        "ncsu-ins",
+        "mbg-lan",
+        "rhs-ins"
+      ],
+      "resolution": "The app says a moist, well-drained mix and mentions that the RHS advises peat-free."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State lists 'Prayer plant' among this plant's names, and the ASPCA files its 'Prayer Plant' entry under Calathea insignis, but 'prayer plant' is the standard name of Maranta leuconeura (see that record) and Missouri Botanical Garden also uses it for Goeppertia roseopicta.",
+      "sources": [
+        "ncsu-ins",
+        "aspca-prayer",
+        "mbg-lan"
+      ],
+      "resolution": "The name is recorded because NC State gives it; search by common name must not decide pet safety."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (the old names Calathea lancifolia and Maranta insignis are WFO synonyms). NC State, Missouri Botanical Garden (under Calathea lancifolia) and the RHS all cover the plant. The ASPCA has species-level entries under the old names Calathea lancifolia and Maranta insignis, and all report non-toxic, so the match is species; however, the name Calathea insignis is ambiguous in WFO and the ASPCA's other entries under it carry other plants' common names, which are recorded as a conflict. Light, temperature and soil conflict. Human toxicity, clinical signs and repotting have no species source. minimum_c (18 °C) is the lower end of the recommended range."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repotting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-ins",
+      "publisher": "NC State Extension",
+      "title": "Goeppertia insignis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/goeppertia-insignis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-lan",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Calathea lancifolia (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=244436&isprofile=1&basic=Calathea%20lancifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-ins",
+      "publisher": "Royal Horticultural Society",
+      "title": "Goeppertia insignis, rattlesnake plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/386634/goeppertia-insignis/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lan2",
+      "publisher": "ASPCA",
+      "title": "Calathea Lancifolia 2 (Maranta insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea-lancifolia-2",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-lan3",
+      "publisher": "ASPCA",
+      "title": "Calathea Lancifolia 3 (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea-lancifolia-3",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-caeroba",
+      "publisher": "ASPCA",
+      "title": "Caeroba (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caeroba",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-maranta",
+      "publisher": "ASPCA",
+      "title": "Maranta (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/maranta",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-prayer",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-redveined",
+      "publisher": "ASPCA",
+      "title": "Red Veined Prayer (Calathea insignis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/red-veined-prayer",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-ins",
+      "publisher": "World Flora Online",
+      "title": "Goeppertia insignis (W.Bull ex W.E.Marshall) J.M.A.Braga, L.J.T.Cardoso & R.Couto (wfo-0001424482): accepted name (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Goeppertia%20insignis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-lan",
+      "publisher": "World Flora Online",
+      "title": "Calathea lancifolia Boom (wfo-0000342935): synonym of Goeppertia insignis (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Calathea%20lancifolia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-calins",
+      "publisher": "World Flora Online",
+      "title": "Calathea insignis: three entries, one placed under Goeppertia insignis (wfo-0000342914) and two under Calathea crotalifera: name match with several candidates (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Calathea%20insignis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-marins",
+      "publisher": "World Flora Online",
+      "title": "Maranta insignis W.Bull ex W.E.Marshall (wfo-0001334430): synonym of Goeppertia insignis (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Maranta%20insignis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-ins",
+      "publisher": "GBIF",
+      "title": "Goeppertia insignis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/11035519",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-ins",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Goeppertia insignis distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/11035519/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}

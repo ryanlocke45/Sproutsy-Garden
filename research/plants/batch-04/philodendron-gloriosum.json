@@ -1,0 +1,477 @@
+{
+  "id": "philodendron-gloriosum",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Philodendron gloriosum",
+    "authorship": "André",
+    "family": "Araceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000268653",
+    "gbif_key": 2870786,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo-glo",
+      "gbif-glo"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Glorious philodendron",
+      "sources": [
+        "rhs-glo"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A species of Philodendron (arum family). The RHS lists it as 'glorious philodendron' with Colombia as its range, but its profile carries no description of the plant.",
+      "basis": "single-source",
+      "sources": [
+        "rhs-glo"
+      ]
+    },
+    "growth_habit": {
+      "text": "No page used here describes this species' habit. NC State's genus page divides philodendrons into climbing and non-climbing types without placing this species in either.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "leaves": {
+      "text": "No page used here describes this species' leaves.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "stems_and_roots": {
+      "text": "No page used here describes this species' stems or roots.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": {
+      "text": "No page used here describes this species' flowers.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "mature_size_indoors": {
+      "text": "No page used here gives a size for this species. NC State's genus page says philodendrons range from 3 to 30 feet tall.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "native_range": {
+      "text": "Colombia: the RHS and Kew's checklist (via GBIF) agree. Kew also lists Hawaii as a place it has been introduced.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs-glo",
+        "kew-glo"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "General Philodendron guidance from NC State's genus page, not specific to this species: bright, indirect light; direct sun can scorch the leaves, and some species need more light than others.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu-phil"
+      ],
+      "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+    },
+    "temperature": {
+      "summary": {
+        "text": "General Philodendron guidance from NC State's genus page, not specific to this species: 65 to 85 °F (18 to 29 °C), and sensitive to cold, so avoid drafts.",
+        "basis": "estimated",
+        "sources": [
+          "ncsu-phil"
+        ],
+        "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+      },
+      "ideal_c": [
+        18,
+        29
+      ],
+      "minimum_c": 18
+    },
+    "humidity": {
+      "text": "General Philodendron guidance from NC State's genus page, not specific to this species: high humidity is preferred, though most adapt to ordinary home humidity; a humidifier or a pebble tray can help in dry air.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu-phil"
+      ],
+      "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+    },
+    "soil": {
+      "text": "General Philodendron guidance from NC State's genus page, not specific to this species: a damp but free-draining mix with plenty of organic matter.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu-phil"
+      ],
+      "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: let water run freely from the drainage hole, empty saucers afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "General Philodendron guidance from NC State's genus page, not specific to this species: keep the mix moist but well drained; overwatering can rot the roots.",
+        "basis": "estimated",
+        "sources": [
+          "ncsu-phil"
+        ],
+        "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot to judge its weight, and water when it is dry rather than on a schedule.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No page used here gives seasonal watering advice for this species or the genus.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "General Philodendron guidance from NC State's genus page, not specific to this species: root rot can follow overwatering. UMD's general signs of too much water are lower and inner leaves that wilt or yellow.",
+        "basis": "estimated",
+        "sources": [
+          "ncsu-phil",
+          "umd-overwatered"
+        ],
+        "reasoning": "NC State's genus page names root rot; UMD's page is about houseplants in general. Neither covers this species."
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs for houseplants: wilting and curling leaves, and with long dryness yellowing, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general advice for houseplants: feed from March to September, monthly in summer with a diluted liquid fertiliser, and not in winter.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "General Philodendron guidance from NC State's genus page, not specific to this species: pruning may be needed to keep the plant's shape.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu-phil"
+      ],
+      "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+    },
+    "repotting": {
+      "text": "General Philodendron guidance from NC State's genus page, not specific to this species: repot when the plant is root-bound, ideally in spring.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu-phil"
+      ],
+      "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "General Philodendron guidance from NC State's genus page, not specific to this species: stem cuttings are a propagation method for the genus; no steps are given.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-phil"
+          ],
+          "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "General Philodendron guidance from NC State's genus page, not specific to this species: layering is a propagation method for the genus; no steps are given.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-phil"
+          ],
+          "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No page used here gives seasonal care for this species.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs, aphids, scale, thrips and spider mites",
+        "signs": {
+          "text": "None of the pages used here describes the signs of these pests on this species.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "General Philodendron guidance from NC State's genus page, not specific to this species: mealybugs, aphids, scale, spider mites and banded greenhouse thrips are the pests it lists.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-phil"
+          ],
+          "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+        },
+        "action": {
+          "text": "No page used here gives treatment for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs (general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides and stems, with yellowing leaves and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use insecticidal soap or a registered houseplant spray on heavy ones, following the label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general signs of root rot: yellowing and dieback of leaves, poor growth, and brown or black, soft roots.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "General Philodendron guidance from NC State's genus page, not specific to this species: overwatering can cause root rot.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-phil"
+          ],
+          "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+        },
+        "action": {
+          "text": "UMD says to avoid excess water, use clean pots and sterile mix, separate infected plants and discard badly infected ones.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spots",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black round spots that can merge into larger patches.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "General Philodendron guidance from NC State's genus page, not specific to this species: leaf spots can occur, and are prevented by good air circulation and keeping the leaves dry.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu-phil"
+          ],
+          "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+        },
+        "action": {
+          "text": "UMD's general advice: pick off spotted leaves, lower humidity and leaf wetness, water early in the day and allow air to circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": {
+      "text": "General Philodendron guidance from NC State's genus page, not specific to this species: avoid overwatering, give bright indirect light, and keep leaves dry with good air circulation.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu-phil"
+      ],
+      "reasoning": "No page used here covers this species' care. NC State's page on the whole genus is the only care text found, and it does not name Philodendron gloriosum, so it is applied here as general guidance only."
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Philodendron Pertusum (listed as Philodendron spp)",
+        "Variegated Philodendron (listed as Scindapsus, Philodendron spp)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Calcium oxalates. The ASPCA's genus-level Philodendron entries name insoluble calcium oxalates (or calcium oxalate crystals), and NC State's genus page names calcium oxalate crystals. The ASPCA has no entry for P. gloriosum itself.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated",
+        "ncsu-phil"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Burning irritation and painful swelling of the mouth, tongue and lips, heavy drooling, vomiting (not in horses) and difficulty swallowing, according to the ASPCA's Philodendron spp entries.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated"
+      ]
+    },
+    "people": {
+      "text": "NC State's genus page (not specific to this species) says philodendrons are poisonous if eaten by people or pets, rates the poison severity low, lists mouth, lip, tongue and throat pain and swelling, drooling, vomiting and trouble swallowing, and says the sap can irritate skin.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-phil"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry naming Philodendron gloriosum. Its 'Philodendron Pertusum' entry (toxic to dogs, cats and horses) and 'Variegated Philodendron' entry (dogs and cats) are filed under the genus (Philodendron spp), so they are genus matches. The catalogue's 'velvet philodendron' is not an ASPCA entry name.",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-variegated"
+      ],
+      "resolution": "Genus match: the toxic findings carry over for safety. The app must say the ASPCA lists Philodendron (the genus) as toxic, not this species by name. Look up pet safety by scientific name only."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF. Only one species-specific page was found (the RHS profile), and it has no description or care text; there is no NC State, Missouri Botanical Garden, Penn State or UF page for it. All care claims are estimates from NC State's genus page or from UMD's general houseplant pages, and identification (habit, leaves, stems, flowers, size) is unknown. The ASPCA has no species entry, only genus-level Philodendron spp entries, so only toxic findings carry over. The catalogue's common name 'velvet philodendron' has no cited source and is not recorded. Not for use in the app until improved."
+  },
+  "schema_version": "1.0",
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-phil",
+      "publisher": "NC State Extension",
+      "title": "Philodendron (genus page) (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/philodendron/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-glo",
+      "publisher": "Royal Horticultural Society",
+      "title": "Philodendron gloriosum, glorious philodendron (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/12678/philodendron-gloriosum/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pertusum",
+      "publisher": "ASPCA",
+      "title": "Philodendron Pertusum (Philodendron spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/philodendron-pertusum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-variegated",
+      "publisher": "ASPCA",
+      "title": "Variegated Philodendron (Scindapsus, Philodendron spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/variegated-philodendron",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-glo",
+      "publisher": "World Flora Online",
+      "title": "Philodendron gloriosum André (wfo-0000268653): name match (WFO name matching service, classification 2026-06)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Philodendron%20gloriosum",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-glo",
+      "publisher": "GBIF",
+      "title": "Philodendron gloriosum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2870786",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew-glo",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Philodendron gloriosum distribution, World Checklist of Vascular Plants",
+      "url": "https://api.gbif.org/v1/species/2870786/distributions?limit=300",
+      "accessed": "2026-12-04"
+    }
+  ]
+}
