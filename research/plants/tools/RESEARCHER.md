@@ -122,6 +122,22 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   rephrase any run that is wording rather than a plain name or fixed term.
 - **minimum_c uses every cited page**, including UMD's temperature page, not only the RHS band.
 
+## Lessons from the batch-3 check (apply every time)
+
+- **General advice has exceptions; read them.** UMD's finger test names succulents as an exception, so it is not the
+  check for a succulent (string of pearls, string of hearts). Use what the plant's own sources say, or mark the
+  difference as a conflict.
+- **A claim with a conflicts entry is `conflicting`, not `confirmed`.** If two sources agree on part and disagree on
+  part, write the agreed part as confirmed and the disputed part as its own conflict, or mark the whole claim
+  conflicting.
+- **A page that may be about a different plant confirms nothing.** If you can't be sure a page describes this species
+  (an RHS page that may be golden pothos), its claims count as single-source at most, and the doubt is a conflict.
+- **"Confirmed" needs two publishers for that exact fact.** A cultivar description from NC State alone is
+  single-source, even when another source mentions the cultivar's name.
+- **NC State's poison symptoms are about people** (repeated from batch 1 because it recurred). They go in
+  `safety.people`, never in `clinical_signs` for pets.
+- **Look-alike attributions:** say which source says what, and check the direction ("A is confused with B").
+
 ## What to report back
 
 For each plant, report:
