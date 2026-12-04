@@ -413,16 +413,30 @@
       {
         "name": "Spider mites, aphids and whitefly",
         "signs": {
-          "text": "The RHS lists red spider mite, aphids and whitefly as possible pests under glass. NC State and MBG say there are no serious insect or disease problems. None of the pages describes signs.",
-          "basis": "conflicting",
+          "text": "The RHS lists red spider mite, aphids and whitefly as possible pests under glass, without describing signs.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for these pests on this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "General pest and disease pressure",
+        "signs": {
+          "text": "NC State and MBG both say there are no serious insect or disease problems.",
+          "basis": "confirmed",
+          "sources": [
             "ncsu",
             "mbg"
           ]
         },
         "action": {
-          "text": "No source used here gives control advice for these pests on this plant.",
+          "text": "No advice needed according to those pages.",
           "basis": "unknown",
           "sources": []
         }
@@ -466,11 +480,10 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
-          "basis": "conflicting",
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rots",
-            "rhs"
+            "umd-root-rots"
           ]
         },
         "action": {
@@ -483,54 +496,6 @@
       }
     ],
     "disorders": [
-      {
-        "name": "Leaf scorch and drying",
-        "signs": {
-          "text": "No source used here describes the signs for this plant.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "likely_causes": {
-          "text": "NC State and MBG both say the plant must not be left to dry out, and MBG says it needs shelter from strong wind.",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg"
-          ]
-        },
-        "action": {
-          "text": "Keep the soil moist and sheltered from wind (NC State, MBG).",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg"
-          ]
-        }
-      },
-      {
-        "name": "Too much sun",
-        "signs": {
-          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
-          "basis": "single-source",
-          "sources": [
-            "umd-excess-light"
-          ]
-        },
-        "likely_causes": {
-          "text": "No species page says direct sun scorches this plant. UMD's general guidance is that strong sun on shade-adapted plants causes this damage.",
-          "basis": "single-source",
-          "sources": [
-            "umd-excess-light"
-          ]
-        },
-        "action": {
-          "text": "Move the plant out of strong direct sun; UMD's general advice is to give shade-loving plants less exposure.",
-          "basis": "single-source",
-          "sources": [
-            "umd-excess-light"
-          ]
-        }
-      },
       {
         "name": "Too little light",
         "signs": {
@@ -687,16 +652,6 @@
       "resolution": "All agree it likes constantly moist soil; the record does not give a drainage rating."
     },
     {
-      "field": "health.pests[0].signs",
-      "description": "The RHS names red spider mite, aphids and whitefly under glass. NC State and MBG say there are no serious insect or disease problems.",
-      "sources": [
-        "rhs",
-        "ncsu",
-        "mbg"
-      ],
-      "resolution": "Both are given; the pests may appear under glass but are not widely reported."
-    },
-    {
       "field": "safety.people",
       "description": "NC State says it does not cause contact dermatitis; the RHS says it is a skin and eye irritant. NC State's genus-wide Alocasia page lists contact dermatitis, but Colocasia is a different genus.",
       "sources": [
@@ -751,13 +706,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Low Light Impacts on Indoor Plants",
       "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-excess-light",
-      "publisher": "University of Maryland Extension",
-      "title": "Excess Light on Indoor Plants",
-      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

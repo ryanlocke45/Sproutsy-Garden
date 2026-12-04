@@ -289,11 +289,10 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
-          "basis": "conflicting",
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rots",
-            "rhs-cten"
+            "umd-root-rots"
           ]
         },
         "action": {
@@ -307,7 +306,7 @@
     ],
     "disorders": [
       {
-        "name": "Too much sun",
+        "name": "Too much sun (general)",
         "signs": {
           "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
           "basis": "single-source",
@@ -316,14 +315,14 @@
           ]
         },
         "likely_causes": {
-          "text": "Strong sun on a plant that does best in shade. The RHS recommends bright, indirect light for this plant.",
+          "text": "UMD's general guidance: strong direct sun on a plant that is adapted to shade.",
           "basis": "single-source",
           "sources": [
             "umd-excess-light"
           ]
         },
         "action": {
-          "text": "Move the plant out of strong direct sun; UMD's general advice is to give shade-loving plants less exposure.",
+          "text": "UMD's general advice is to give shade-loving plants less exposure.",
           "basis": "single-source",
           "sources": [
             "umd-excess-light"
@@ -391,15 +390,6 @@
     }
   },
   "conflicts": [
-    {
-      "field": "health.diseases[0].signs",
-      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
-      "sources": [
-        "rhs-cten",
-        "umd-root-rots"
-      ],
-      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
-    },
     {
       "field": "common_names",
       "description": "The catalogue's common name for this plant is 'never-never plant'. NC State and the RHS give that name for Ctenanthe oppenheimiana (the RHS for its 'Tricolor' form), a different species. GBIF (Catalogue of Life) gives 'fishbone prayer plant' for C. burle-marxii.",

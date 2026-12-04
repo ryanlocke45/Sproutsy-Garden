@@ -317,12 +317,10 @@
       {
         "name": "Root rot",
         "signs": {
-          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting. The RHS page for this plant says it is generally disease-free.",
-          "basis": "conflicting",
+          "text": "UMD's general signs: yellowing, browning and dieback of leaves, brown or black soft roots or crown, poor growth and sometimes wilting.",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rots",
-            "ncsu-g",
-            "rhs"
+            "umd-root-rots"
           ]
         },
         "action": {
@@ -331,6 +329,21 @@
           "sources": [
             "umd-root-rots"
           ]
+        }
+      },
+      {
+        "name": "Rot named for this plant",
+        "signs": {
+          "text": "NC State's Alocasia genus page links overwatering to root rot and to leaf spots.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-g"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives control advice for it on this plant.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -429,16 +442,6 @@
     }
   },
   "conflicts": [
-    {
-      "field": "health.diseases[0].signs",
-      "description": "The RHS page says the plant is generally disease-free, while UMD's general guidance (and, where cited, NC State) describes root rot after too much water.",
-      "sources": [
-        "rhs",
-        "umd-root-rots",
-        "ncsu-g"
-      ],
-      "resolution": "Both are given. Root rot from wet compost is a general houseplant risk; the RHS line is about disease in cultivation under glass."
-    },
     {
       "field": "safety.aspca",
       "description": "The ASPCA has no entry naming Alocasia zebrina. Its entry for Alocasia spp. ('Alocasia (Elephant's Ear)') covers the genus and lists dogs, cats and horses as toxic. 'Elephant's ear' is shared with Colocasia, Caladium and Xanthosoma, and the ASPCA's 'Elephant-Ear Begonia' entry is a begonia. UF's elephant-ear page covers Alocasia, Colocasia and Xanthosoma together.",
