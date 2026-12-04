@@ -87,7 +87,7 @@
     {
       "name": "Variegata",
       "description": {
-        "text": "Soft-tipped, flexible, pale green leaves about 30 to 46 cm long with wide cream stripes (NC State); UF says the stripe runs down the leaves and that the cultivar is becoming more popular.",
+        "text": "Leaves carry a cream stripe along their length (NC State, UF).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -108,12 +108,11 @@
       ]
     },
     "growth_habit": {
-      "text": "Upright, often with several stems: NC State calls it multi-stemmed and open, and the RHS says several trunks grow from near the ground and branch sparsely. UF says training can shape it as either a tree or a shrub. NC State rates growth as rapid.",
+      "text": "Upright, often with several stems: NC State calls it multi-stemmed and open, and the RHS says several trunks grow from near the ground.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "rhs",
-        "uf"
+        "rhs"
       ]
     },
     "leaves": {
@@ -127,16 +126,15 @@
       ]
     },
     "stems_and_roots": {
-      "text": "A thick, woody trunk (NC State) that thickens and roughens with age (MBG); NC State's older name for the plant referred to a trunk like an elephant's foot. NC State and UF both mention suckers at the base, which can be used for propagation.",
+      "text": "A thick, woody trunk (NC State) that thickens and roughens with age (MBG).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "mbg",
-        "uf"
+        "mbg"
       ]
     },
     "flowers": {
-      "text": "Large, creamy-white, bell-shaped flowers in clusters on stalks about 0.6 to 0.9 m tall, in late spring or summer (NC State, MBG, RHS, UF), and UF adds that they appear once the plant is about 8 to 10 ft tall and attract hummingbirds and moths. Houseplants rarely flower (NC State, MBG). NC State describes oval, fleshy brown fruit.",
+      "text": "Large, creamy-white, bell-shaped flowers in clusters on stalks about 0.6 to 0.9 m tall, in late spring or summer. Houseplants rarely flower (NC State, MBG).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -244,12 +242,10 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so for this plant rely on the plant-specific advice above. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot. The species sources say to let the mix dry between waterings (MBG), that the plant is drought-tolerant and that overwatering is the problem (NC State), so test that the mix has dried before watering rather than relying on a routine.",
-        "basis": "confirmed",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
+        "basis": "single-source",
         "sources": [
-          "umd-watering",
-          "ncsu",
-          "mbg"
+          "umd-watering"
         ]
       },
       "seasonal_adjustment": {
@@ -261,11 +257,9 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State and UF link root rot to overwatering or soil kept too moist. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "uf",
           "umd-overwatered"
         ]
       },
@@ -283,7 +277,7 @@
       ]
     },
     "pruning": {
-      "text": "Pruning is rarely or not normally needed (RHS, UF); the RHS says that in spring you can take off any damaged foliage and finished flower stems, and UF says training can shape it as a tree or a shrub.",
+      "text": "Pruning is rarely or not normally needed (RHS, UF).",
       "basis": "confirmed",
       "sources": [
         "rhs",
@@ -291,10 +285,9 @@
       ]
     },
     "repotting": {
-      "text": "MBG says the container size affects the size of the plant. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "confirmed",
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
       "sources": [
-        "mbg",
         "umd-repot"
       ]
     },
@@ -302,7 +295,7 @@
       {
         "method": "seed",
         "how": {
-          "text": "NC State and the RHS give seed; the RHS says to sow in spring at 19 to 24 C and that the flowers may have to be pollinated by hand before seed will set.",
+          "text": "NC State and the RHS give seed.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -334,24 +327,42 @@
       {
         "method": "offsets",
         "how": {
-          "text": "NC State and UF give suckers from the base; the RHS says to remove rooted suckers in spring.",
+          "text": "NC State and UF give suckers from the base.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "uf",
+            "uf"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow in spring at 19 to 24 C and that the flowers may have to be pollinated by hand before seed will set.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "The RHS says to remove rooted suckers in spring.",
+          "basis": "single-source",
+          "sources": [
             "rhs"
           ]
         }
       }
     ],
     "seasonal_care": {
-      "text": "Potted plants can spend summer outdoors (MBG, RHS) but must be brought in before frost or cold spells (MBG, UF); NC State says to bring it indoors below 50 F (10 C), and the RHS says to move it to a frost-free place over winter.",
+      "text": "Potted plants can spend summer outdoors (MBG, RHS) but must be brought in before frost or cold spells (MBG, UF).",
       "basis": "confirmed",
       "sources": [
         "mbg",
         "rhs",
-        "uf",
-        "ncsu"
+        "uf"
       ]
     }
   },

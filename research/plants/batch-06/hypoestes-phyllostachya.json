@@ -175,7 +175,7 @@
       ]
     },
     "growth_habit": {
-      "text": "Dense, mounding to spreading growth; the stems are green. NC State and MBG say pinching the tips keeps it bushy, and NC State says it grows leggy if starved of light.",
+      "text": "Dense, mounding to spreading growth; the stems are green. NC State and MBG say pinching the tips keeps it bushy.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -255,21 +255,19 @@
       ],
       "minimum_c": 16,
       "hardiness": {
-        "text": "USDA zones 10 to 11 (NC State, MBG); RHS rating H1B, meaning it can be grown outdoors in summer in the UK and needs protection when the minimum falls below 10 to 15 C.",
+        "text": "USDA zones 10 to 11 (NC State, MBG).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       }
     },
     "humidity": {
-      "text": "The RHS says moderate to high humidity. UMD's general guidance is that most homes are too dry, especially in winter, and that grouping plants, a pebble tray or a humidifier helps all houseplants except succulents; UMD doubts that misting really raises humidity.",
-      "basis": "confirmed",
+      "text": "The RHS says moderate to high humidity.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
-        "umd-temp"
+        "rhs"
       ]
     },
     "soil": {
@@ -357,11 +355,10 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "NC State says stem cuttings root easily in water in a bright place; the RHS says softwood cuttings in late spring, or firmer semi-ripe ones once summer arrives.",
-          "basis": "confirmed",
+          "text": "NC State says stem cuttings root easily in water in a bright place.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         }
       },
@@ -372,6 +369,16 @@
           "basis": "confirmed",
           "sources": [
             "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says softwood cuttings in late spring, or firmer semi-ripe ones once summer arrives.",
+          "basis": "single-source",
+          "sources": [
             "rhs"
           ]
         }
@@ -525,7 +532,7 @@
           ]
         },
         "likely_causes": {
-          "text": "Too much direct sun (NC State, UMD); UMD describes excess sun as bleaching leaf areas pale before they turn brown and brittle.",
+          "text": "Too much direct sun (NC State, UMD).",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -542,9 +549,9 @@
         }
       },
       {
-        "name": "Faded colour and leggy growth",
+        "name": "Leggy growth in low light",
         "signs": {
-          "text": "Leaves fade and the plant stretches and turns lanky (NC State); UMD describes spindly, lanky growth in low light.",
+          "text": "Growth stretches and turns leggy or lanky when light is too low (NC State, UMD).",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -565,6 +572,67 @@
           "sources": [
             "umd-low-light"
           ]
+        }
+      },
+      {
+        "name": "Dry indoor air",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: most homes are too dry, especially in winter, and grouping plants, a pebble tray or a humidifier helps all houseplants except succulents; UMD doubts that misting really raises humidity.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      },
+      {
+        "name": "Faded leaves in low light",
+        "signs": {
+          "text": "NC State says too little light fades the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says pinching back leggy plants keeps them more compact.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Bleached or browned leaves from excess light",
+        "signs": {
+          "text": "UMD describes excess sun as bleaching areas of the leaf pale before they turn brown and brittle.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "likely_causes": {
+          "text": "Excess light (UMD).",
+          "basis": "single-source",
+          "sources": [
+            "umd-excess-light"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],

@@ -136,7 +136,7 @@
       ]
     },
     "growth_habit": {
-      "text": "NC State and the RHS describe an upright, bushy shrub or small tree. NC State adds that young plants cling to other trees as epiphytes, that it becomes ground-rooted with age, that the thin green trunk turns woody and grey-brown, and that growth is rapid.",
+      "text": "NC State and the RHS describe an upright, bushy shrub or small tree.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -153,7 +153,7 @@
       ]
     },
     "stems_and_roots": {
-      "text": "NC State describes a thin green trunk that later becomes woody and grey-brown; MBG and NC State both say wild plants are tree-sized.",
+      "text": "NC State and MBG both say wild plants are tree-sized.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -226,12 +226,11 @@
       ],
       "minimum_c": 18,
       "hardiness": {
-        "text": "USDA zones 10 to 12 (NC State, MBG); RHS rating H1B, a minimum range of 10 to 15 C that can be grown outdoors in summer in the UK.",
+        "text": "USDA zones 10 to 12 (NC State, MBG).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       }
     },
@@ -262,7 +261,7 @@
   "care": {
     "watering": {
       "approach": {
-        "text": "Water regularly but moderately while the plant is growing (MBG; NC State says regularly). NC State says to use rainwater or filtered water.",
+        "text": "Water regularly but moderately while the plant is growing (MBG; NC State says regularly).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -284,18 +283,16 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State links bacterial leaf spot and soft rot to soil that is too wet. UMD's general signs of overwatering: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "umd-overwatered"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State says underwatered plants drop their leaves. UMD's general signs of drought: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting and curling leaves; prolonged drought brings yellowing, scorch, browning, leaf drop and stunted growth. A pot that has dried until the mix shrinks from the sides may need several rounds of watering to take up water again.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "umd-drought"
         ]
       }
@@ -306,12 +303,11 @@
       "sources": []
     },
     "pruning": {
-      "text": "NC State and MBG say pruning can keep its size in check, and NC State says it can be cut back in winter; the RHS says no pruning is required, so pruning is optional.",
+      "text": "NC State and MBG say pruning can keep its size in check.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "mbg",
-        "rhs"
+        "mbg"
       ]
     },
     "repotting": {
@@ -336,11 +332,10 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "NC State gives cuttings and the RHS semi-hardwood cuttings.",
-          "basis": "confirmed",
+          "text": "NC State gives cuttings.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         }
       },
@@ -353,10 +348,20 @@
             "ncsu"
           ]
         }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says semi-hardwood cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
       }
     ],
     "seasonal_care": {
-      "text": "NC State and MBG say it can stand outdoors in a sheltered place in summer, and NC State says it must come back indoors for winter and be kept from cold drafts and heating vents. MBG says to reduce watering from autumn to late winter, and NC State says it can be cut back in winter.",
+      "text": "NC State and MBG say it can stand outdoors in a sheltered place in summer.",
       "basis": "confirmed",
       "sources": [
         "ncsu",

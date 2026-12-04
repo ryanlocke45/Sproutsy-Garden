@@ -224,7 +224,7 @@
       ]
     },
     "stems_and_roots": {
-      "text": "Rhizomatous with white roots (NC State); stem sections sold as \"ti logs\" can be rooted (NC State, MBG).",
+      "text": "Stem sections sold as \"ti logs\" can be rooted (NC State, MBG).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -359,10 +359,9 @@
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State links browning leaf tips to overly dry air. UMD's general signs of drought: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting and curling leaves; prolonged drought brings yellowing, scorch, browning, leaf drop and stunted growth. A pot that has dried until the mix shrinks from the sides may need several rounds of watering to take up water again.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "umd-drought"
         ]
       }
@@ -410,7 +409,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "NC State and MBG say to cut back watering from late autumn or autumn to late winter; MBG says the winter minimum is 65 F (18 C).",
+      "text": "NC State and MBG say to cut back watering from late autumn or autumn to late winter.",
       "basis": "confirmed",
       "sources": [
         "ncsu",

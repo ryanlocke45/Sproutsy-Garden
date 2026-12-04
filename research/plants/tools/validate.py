@@ -2,7 +2,7 @@
 """Check plant records against schema.json and the research rules.
 
 Standard library only (a small JSON Schema subset: type, enum, const, required,
-additionalProperties, properties, items, $ref, pattern, minItems, maxItems),
+additionalProperties, properties, items, $ref, anyOf, pattern, minItems, maxItems),
 plus the rules JSON Schema cannot express:
 
   * every source id a claim names exists in the record's sources;
@@ -37,6 +37,20 @@ def resolve(node):
 
 def check(value, node, path, errors):
     node = resolve(node)
+    if "anyOf" in node:
+        tries = []
+        for branch in node["anyOf"]:
+            errs = []
+            check(value, branch, path, errs)
+            if not errs:
+                break
+            tries.append(errs)
+        else:
+            # Report the branch whose type matches the value, else the one with fewest errors.
+            typed = [e for br, e in zip(node["anyOf"], tries)
+                     if resolve(br).get("type") == ("array" if isinstance(value, list) else "object")]
+            errors.extend(typed[0] if typed else min(tries, key=len))
+            return
     if "const" in node and value != node["const"]:
         errors.append(f"{path}: must be {node['const']!r}")
     if "enum" in node and value not in node["enum"]:
@@ -103,7 +117,8 @@ def rules(rec, errors):
             errors.append(f"{path}: 'confirmed' needs two or more publishers, has {sorted(pubs)}")
         if b == "single-source" and len(pubs) != 1:
             errors.append(f"{path}: 'single-source' needs exactly one publisher, has {sorted(pubs)}")
-        if b == "conflicting" and not any(path == f or path.startswith(f + ".") or f.startswith(path) for f in conflict_fields):
+        if b == "conflicting" and not any(path == f or path.startswith((f + ".", f + "[")) or f.startswith(path)
+                                           for f in conflict_fields):
             errors.append(f"{path}: 'conflicting' but no conflicts entry for this field")
         if b == "estimated" and not c.get("reasoning", "").strip():
             errors.append(f"{path}: 'estimated' needs reasoning")
@@ -150,9 +165,11 @@ def rules(rec, errors):
     if last > datetime.date.today().isoformat():
         errors.append("last_verified is in the future")
     if rec["research_confidence"]["level"] == "high":
-        core = {"growing_conditions.light": rec["growing_conditions"]["light"]["basis"],
-                "care.watering.approach": rec["care"]["watering"]["approach"]["basis"]}
-        weak = [k for k, b in core.items() if b != "confirmed"]
+        core = {"growing_conditions.light": rec["growing_conditions"]["light"],
+                "care.watering.approach": rec["care"]["watering"]["approach"]}
+        # A field may hold one claim or a list; 'high' needs a confirmed claim in it.
+        weak = [k for k, v in core.items()
+                if not any(c["basis"] == "confirmed" for c in (v if isinstance(v, list) else [v]))]
         if weak:
             errors.append(f"research_confidence: 'high' needs light and watering confirmed; {weak} are not")
     cat = CATALOGUE.get(rec["id"])

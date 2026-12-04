@@ -54,7 +54,10 @@ Grove Plant Care (an installed plugin) is used only to find primary sources. It 
 ## The rules every record follows
 
 1. **Nothing invented.** Every statement is a *claim* with `text`, `basis` and `sources`. A missing fact is written as
-   `basis: "unknown"` with no sources. It is never filled in.
+   `basis: "unknown"` with no sources. It is never filled in. A field holds one claim, or a list of claims when
+   publishers give different facts for it (`claimSlot` in schema.json): a fact two publishers state is one `confirmed`
+   claim, and each publisher's own fact is its own `single-source` claim. Facts from different publishers are never
+   bundled into one claim, and a sourced fact is never dropped because the field already holds a claim.
 2. **Text is in our own words.** Sources are paraphrased, never copied, and every claim keeps its source ids. Each
    source carries a URL and the date it was accessed.
 3. **The basis of every claim:**
@@ -123,7 +126,7 @@ Each record's `id` is the same id the app's species list uses (`src/data/species
 as `epipremnum-aureum`). The import step, not built yet, will:
 
 1. take only records with `provenance.human_reviewed: true`;
-2. map each claim to a care-guide section (Watering, Sunlight, Temperature in °C and °F, Humidity, Soil, Fertiliser,
+2. map each claim (or each claim in a field's list) to a care-guide section (Watering, Sunlight, Temperature in °C and °F, Humidity, Soil, Fertiliser,
    Growth, Propagation, Toxicity and Problems);
 3. show `estimated` claims as general guidance and `conflicting` claims with both views;
 4. keep each section's source links.

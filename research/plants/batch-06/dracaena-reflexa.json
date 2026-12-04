@@ -131,7 +131,7 @@
       ]
     },
     "leaves": {
-      "text": "Narrow, glossy, dark green leaves arranged in spirals or whorls (all three sources); MBG gives them as narrow lance-shaped to elliptic, about 4 to 6 in (10 to 15 cm) long, with parallel veins.",
+      "text": "Narrow, glossy, dark green leaves arranged in spirals or whorls.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -202,17 +202,16 @@
       ],
       "minimum_c": 18,
       "hardiness": {
-        "text": "USDA zones 11 to 12 (NC State, MBG); RHS band H1B, which the RHS defines as a plant that can be put outside in summer.",
+        "text": "USDA zones 11 to 12 (NC State, MBG).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       }
     },
     "humidity": {
-      "text": "High humidity (NC State, MBG). Both suggest setting the pot on a tray of wet pebbles; NC State also suggests a humidifier and MBG regular misting.",
+      "text": "High humidity (NC State, MBG); both suggest setting the pot on a tray of wet pebbles.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -262,20 +261,16 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State names root rot from overwatering, and MBG says root rot can follow a poorly drained or overwet mix and that leaf tips and margins can brown if the soil is too wet. NC State also says yellow leaves can come from over- or underwatering. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "mbg",
           "umd-overwatered"
         ]
       },
       "signs_of_underwatering": {
-        "text": "MBG says leaf tips and margins can brown if the soil is too dry, and NC State says yellow leaves can come from underwatering. UMD's general signs: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting and curling leaves; prolonged drought brings yellowing, scorch, browning, leaf drop and stunted growth. A pot that has dried until the mix shrinks from the sides may need several rounds of watering to take up water again.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
-          "ncsu",
           "umd-drought"
         ]
       }
@@ -296,10 +291,9 @@
       ]
     },
     "repotting": {
-      "text": "The RHS suggests refreshing the top layer of mix or moving to a larger pot in spring. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "confirmed",
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
         "umd-repot"
       ]
     },
@@ -307,12 +301,11 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "NC State and MBG recommend stem cuttings. The RHS says to take half-ripe cuttings from late spring into early summer, adding warmth from below if they are slow to root.",
+          "text": "NC State and MBG recommend stem cuttings.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg",
-            "rhs"
+            "mbg"
           ]
         }
       },
@@ -325,14 +318,23 @@
             "rhs"
           ]
         }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says to take half-ripe cuttings from late spring into early summer, adding warmth from below if they are slow to root.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
       }
     ],
     "seasonal_care": {
-      "text": "The RHS says water sparingly in winter and pot on in spring. MBG says to keep the plant out of drafts and at a steady temperature all year, never below 65 F (18 C).",
-      "basis": "confirmed",
+      "text": "The RHS says water sparingly in winter and pot on in spring.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
-        "mbg"
+        "rhs"
       ]
     }
   },
@@ -590,6 +592,36 @@
           "text": "No source used here gives a separate remedy beyond brighter light.",
           "basis": "unknown",
           "sources": []
+        }
+      },
+      {
+        "name": "Pot or mix needing refresh",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "The RHS suggests refreshing the top layer of mix or moving to a larger pot in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Cold or drafty position",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "MBG says to keep the plant out of drafts and at a steady temperature all year, never below 65 F (18 C).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
         }
       }
     ],

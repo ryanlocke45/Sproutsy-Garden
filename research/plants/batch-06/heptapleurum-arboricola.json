@@ -264,7 +264,7 @@
       }
     },
     "humidity": {
-      "text": "High humidity: NC State says it likes it and suggests a tray of wet pebbles (water below the pebble tops), and MBG says warm, humidified spots and suggests misting or wet pebbles.",
+      "text": "High humidity (NC State, MBG); both suggest a tray of wet pebbles.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -281,11 +281,10 @@
       ]
     },
     "container_and_drainage": {
-      "text": "UMD's general advice for houseplants: water until the excess drains freely, empty the saucer afterwards and never leave the pot sitting in water. NC State adds that on a pebble tray the water level should stay below the pebble tops so the pot does not stand in water.",
-      "basis": "confirmed",
+      "text": "UMD's general advice: water until the excess drains freely from the base, empty the saucer afterwards, and never leave the pot sitting in water.",
+      "basis": "single-source",
       "sources": [
-        "umd-watering",
-        "ncsu"
+        "umd-watering"
       ]
     }
   },
@@ -301,11 +300,10 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar. MBG says to wait until the mix is nearly dry before the next deep watering.",
-        "basis": "confirmed",
+        "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
+        "basis": "single-source",
         "sources": [
-          "umd-watering",
-          "mbg"
+          "umd-watering"
         ]
       },
       "seasonal_adjustment": {
@@ -317,20 +315,16 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "NC State and MBG say leaf fall follows soil that is kept too wet (or too dry). UMD's general signs of overwatering: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "mbg",
           "umd-overwatered"
         ]
       },
       "signs_of_underwatering": {
-        "text": "NC State and MBG say leaf fall follows soil that is kept too dry (or too wet). UMD's general signs of drought: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting and curling leaves; prolonged drought brings yellowing, scorch, browning, leaf drop and stunted growth. A pot that has dried until the mix shrinks from the sides may need several rounds of watering to take up water again.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
-          "mbg",
           "umd-drought"
         ]
       }
@@ -371,11 +365,10 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "NC State gives stem cuttings and the RHS semi-ripe cuttings.",
-          "basis": "confirmed",
+          "text": "NC State gives stem cuttings.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "rhs"
+            "ncsu"
           ]
         }
       },
@@ -388,10 +381,20 @@
             "rhs"
           ]
         }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says semi-ripe cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
       }
     ],
     "seasonal_care": {
-      "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot (NC State: only when it will not fall below 60 F or 16 C); MBG says to reduce watering a little from autumn to late winter and to keep indoor winter temperatures above 60 F (16 C).",
+      "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot.",
       "basis": "confirmed",
       "sources": [
         "ncsu",

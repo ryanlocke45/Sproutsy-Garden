@@ -125,12 +125,11 @@
       ]
     },
     "leaves": {
-      "text": "Narrow, lance-shaped, bright green leaves spaced well apart along the stems: over 15 cm long (NC State), up to about 18 cm long and 4 cm wide (MBG). The RHS describes the variegated form with glossy leaves striped white lengthways.",
+      "text": "Narrow, lance-shaped, bright green leaves spaced well apart along the stems (NC State, MBG).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
-        "mbg",
-        "rhs-sanderiana"
+        "mbg"
       ]
     },
     "stems_and_roots": {
@@ -234,19 +233,17 @@
       ]
     },
     "container_and_drainage": {
-      "text": "Two growing methods are described, both as culture rather than a watering routine. In a pot, UMD's general advice for houseplants is to let the excess drain freely, empty the saucer afterwards and never leave the pot sitting in water. Grown in water, NC State and MBG say the roots need a base such as pebbles to anchor in; NC State says to use chlorine-free water and adds that the pebbles also weigh the container down. Neither gives a way to check how much water to hold.",
-      "basis": "confirmed",
+      "text": "For a plant in a pot, UMD's general advice for houseplants is to let the excess drain freely, empty the saucer afterwards and never leave the pot sitting in water.",
+      "basis": "single-source",
       "sources": [
-        "umd-watering",
-        "ncsu",
-        "mbg"
+        "umd-watering"
       ]
     }
   },
   "care": {
     "watering": {
       "approach": {
-        "text": "For a plant in a pot, keep the mix moist (NC State) or evenly moist (MBG). For a plant grown in water, NC State says to use chlorine-free water, and MBG says heavily treated water, chlorine for example, can brown leaf tips and that filtered or rain water may help. NC State gives a reason for changing the water, to stop mosquitoes, but this record gives no timetable.",
+        "text": "For a plant in a pot, keep the mix moist (NC State) or evenly moist (MBG). A plant grown in water needs pebbles or a similar base for its roots (NC State, MBG), and both warn about chlorine in the water: NC State says to use chlorine-free water and MBG says chlorine can brown leaf tips. This record gives no water-change timetable.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -266,10 +263,9 @@
         "sources": []
       },
       "signs_of_overwatering": {
-        "text": "NC State says overwatering can yellow the leaves and rot the stems. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "umd-overwatered"
         ]
       },
@@ -289,11 +285,10 @@
       ]
     },
     "pruning": {
-      "text": "MBG says to cut older, lanky stems back to the base to bring new growth; the RHS says no pruning is needed unless growth is weak, when it should be cut back hard in spring.",
-      "basis": "confirmed",
+      "text": "MBG says to cut older, lanky stems back to the base to bring new growth.",
+      "basis": "single-source",
       "sources": [
-        "mbg",
-        "rhs-sanderiana"
+        "mbg"
       ]
     },
     "repotting": {
@@ -307,10 +302,19 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "NC State lists stem cuttings as the recommended method; the RHS says semi-ripe or hardwood cuttings.",
-          "basis": "confirmed",
+          "text": "NC State lists stem cuttings as the recommended method.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says semi-ripe or hardwood cuttings.",
+          "basis": "single-source",
+          "sources": [
             "rhs-sanderiana"
           ]
         }
@@ -472,7 +476,7 @@
           ]
         },
         "likely_causes": {
-          "text": "Low humidity (NC State, MBG); MBG also names wrong lighting and heavily treated water, chlorine being its example.",
+          "text": "Low humidity (NC State, MBG).",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -531,6 +535,56 @@
           "sources": [
             "mbg"
           ]
+        }
+      },
+      {
+        "name": "Toppling container (grown in water)",
+        "signs": {
+          "text": "NC State says a few pebbles in the bottom of the container add weight so it does not tip over.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Weak growth",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "The RHS says no pruning is needed unless growth is weak, when it should be cut back hard in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-sanderiana"
+          ]
+        }
+      },
+      {
+        "name": "Brown tips from other causes",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG names incorrect lighting and heavily treated water, chlorine being its example.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],

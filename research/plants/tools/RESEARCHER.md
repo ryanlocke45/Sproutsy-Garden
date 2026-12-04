@@ -165,6 +165,9 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
 - **A remedy you inferred from a cause is `estimated`,** not `single-source`.
 - **Compatible advice is not a conflict.** Two pages that say different but compatible things (pinch tips, cut back
   leggy stems) are two claims, not a conflict.
+- **A field can hold a list of claims (schema `claimSlot`).** When two publishers give different facts for one field,
+  write one claim per fact instead of bundling or dropping one: `[{confirmed shared fact}, {single-source fact A},
+  {single-source fact B}]`. Use a list only when there really are several facts; one claim stays a plain object.
 
 ## What to report back
 

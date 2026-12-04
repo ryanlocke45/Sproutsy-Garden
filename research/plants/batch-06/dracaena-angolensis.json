@@ -127,7 +127,7 @@
       ]
     },
     "stems_and_roots": {
-      "text": "Rhizomatous (MBG, RHS); MBG says the roots are shallow, so tall leaves can make a pot top-heavy.",
+      "text": "Rhizomatous (MBG, RHS).",
       "basis": "confirmed",
       "sources": [
         "mbg",
@@ -203,11 +203,10 @@
       ],
       "minimum_c": 16,
       "hardiness": {
-        "text": "USDA zones 10 to 11 (MBG); RHS rating H1B, a minimum range of 10 to 15 C that can be grown outdoors in summer in the UK, and the RHS adds a frost-free, sheltered spot outdoors.",
-        "basis": "confirmed",
+        "text": "USDA zones 10 to 11 (MBG).",
+        "basis": "single-source",
         "sources": [
-          "mbg",
-          "rhs"
+          "mbg"
         ]
       }
     },
@@ -228,11 +227,10 @@
       ]
     },
     "container_and_drainage": {
-      "text": "MBG recommends shallow clay pots, since the roots are shallow and tall leaves can topple a pot. NC State and MBG both want a well-draining mix.",
-      "basis": "confirmed",
+      "text": "MBG recommends shallow clay pots, since the roots are shallow and tall leaves can topple a pot.",
+      "basis": "single-source",
       "sources": [
-        "mbg",
-        "ncsu"
+        "mbg"
       ]
     }
   },
@@ -248,13 +246,10 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so for this plant rely on the plant-specific advice above. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot. Of the species sources, NC State lists soil that is occasionally to very dry, MBG says the mix may be evenly moist to dry and that the plant tolerates drought, and the RHS says to protect it from wet in winter and that it tolerates neglect, so the mix should be allowed to dry and not left wet.",
-        "basis": "confirmed",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
+        "basis": "single-source",
         "sources": [
-          "umd-watering",
-          "ncsu",
-          "mbg",
-          "rhs"
+          "umd-watering"
         ]
       },
       "seasonal_adjustment": {
@@ -267,10 +262,9 @@
         ]
       },
       "signs_of_overwatering": {
-        "text": "MBG says overwatering often brings root rot. UMD's general signs: wilting or yellowing of the lower and inner leaves, then scorch and leaf drop.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves; if the excess water continues, scorch, leaf drop and plant death can follow, and the symptoms resemble root rot or drought.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
           "umd-overwatered"
         ]
       },
@@ -293,11 +287,9 @@
       ]
     },
     "repotting": {
-      "text": "The RHS says to pot on only when the plant is pot-bound. MBG recommends shallow clay pots. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "confirmed",
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
-        "mbg",
         "umd-repot"
       ]
     },
@@ -316,17 +308,26 @@
       {
         "method": "leaf cuttings",
         "how": {
-          "text": "The RHS gives leaf cuttings; NC State notes that nurseries commonly sell rooted leaf pieces, from whose bases new plants eventually grow.",
-          "basis": "confirmed",
+          "text": "The RHS gives leaf cuttings.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "NC State notes that nurseries commonly sell rooted leaf pieces, from whose bases new plants eventually grow.",
+          "basis": "single-source",
+          "sources": [
             "ncsu"
           ]
         }
       }
     ],
     "seasonal_care": {
-      "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots), NC State says to bring it in below 55 F (13 C), and MBG says to cut watering sharply from autumn to winter.",
+      "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots).",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -556,6 +557,21 @@
           "basis": "single-source",
           "sources": [
             "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Pot-bound roots",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "The RHS says to pot on only when the plant is pot-bound.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
           ]
         }
       }

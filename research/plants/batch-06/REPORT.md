@@ -28,16 +28,16 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 
 | Record | Sources used | c | s | x | e | u | Conflicts | Confidence |
 |---|---|---|---|---|---|---|---|---|
-| hypoestes-phyllostachya | ASPCA 5, GBIF 3, Kew, MBG, NC State, RHS, UMD 12, WFO | 19 | 29 | 5 | 1 | 2 | 5 | medium |
-| codiaeum-variegatum | GBIF 4, Kew, MBG 2, NC State, RHS 2, UF, UMD 8, WFO | 19 | 29 | 5 | 0 | 5 | 6 | medium |
-| cordyline-fruticosa | ASPCA 5, GBIF 3, Kew, MBG, NC State, RHS, UMD 8, WFO | 15 | 34 | 6 | 0 | 7 | 8 | medium |
-| dracaena-reflexa | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS 2, UMD 8, WFO | 19 | 30 | 6 | 0 | 8 | 8 | medium |
-| dracaena-braunii | ASPCA 5, GBIF 5, Kew 2, MBG, NC State, RHS 2, UMD 8, WFO 2 | 16 | 26 | 6 | 0 | 8 | 9 | medium |
-| dracaena-angolensis | ASPCA 4, GBIF 2, Kew, MBG, NC State, RHS, UMD 7, WFO | 20 | 26 | 3 | 0 | 10 | 6 | medium |
-| beaucarnea-recurvata | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 8, WFO | 19 | 19 | 5 | 0 | 8 | 7 | medium |
-| yucca-gigantea | ASPCA 2, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 7, WFO | 27 | 16 | 6 | 0 | 12 | 9 | medium |
-| heptapleurum-arboricola | ASPCA 4, GBIF 4, Kew, MBG, NC State, RHS, UMD 7, WFO 2 | 23 | 23 | 5 | 0 | 8 | 8 | medium |
-| heptapleurum-actinophyllum | ASPCA 4, GBIF 4, Kew, MBG, NC State, RHS, UMD 8, WFO 2 | 25 | 21 | 3 | 0 | 12 | 6 | medium |
+| hypoestes-phyllostachya | ASPCA 5, GBIF 3, Kew, MBG, NC State, RHS, UMD 12, WFO | 17 | 38 | 5 | 1 | 4 | 5 | medium |
+| codiaeum-variegatum | GBIF 4, Kew, MBG 2, NC State, RHS 2, UF, UMD 8, WFO | 17 | 34 | 5 | 0 | 7 | 6 | medium |
+| cordyline-fruticosa | ASPCA 5, GBIF 3, Kew, MBG, NC State, RHS, UMD 8, WFO | 14 | 35 | 6 | 0 | 7 | 8 | medium |
+| dracaena-reflexa | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS 2, UMD 8, WFO | 15 | 37 | 6 | 0 | 10 | 8 | medium |
+| dracaena-braunii | ASPCA 5, GBIF 5, Kew 2, MBG, NC State, RHS 2, UMD 8, WFO 2 | 12 | 34 | 6 | 0 | 12 | 9 | medium |
+| dracaena-angolensis | ASPCA 4, GBIF 2, Kew, MBG, NC State, RHS, UMD 7, WFO | 14 | 34 | 3 | 0 | 11 | 6 | medium |
+| beaucarnea-recurvata | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 8, WFO | 15 | 23 | 6 | 0 | 9 | 8 | medium |
+| yucca-gigantea | ASPCA 2, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 7, WFO | 24 | 21 | 6 | 0 | 12 | 9 | medium |
+| heptapleurum-arboricola | ASPCA 4, GBIF 4, Kew, MBG, NC State, RHS, UMD 7, WFO 2 | 18 | 29 | 5 | 0 | 8 | 8 | medium |
+| heptapleurum-actinophyllum | ASPCA 4, GBIF 4, Kew, MBG, NC State, RHS, UMD 8, WFO 2 | 22 | 25 | 3 | 0 | 12 | 6 | medium |
 
 (The ASPCA counts include entries cited only in a conflict. UMD counts are general shared pages. hypoestes and codiaeum have no ASPCA entry cited as toxic or non-toxic for the plant; see below.)
 
@@ -63,13 +63,34 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 - No ASPCA entry names croton or hypoestes under the plant's name (see the records' safety sections); not listed is not safe.
 - Ideal temperature ranges come only from MBG (cordyline), NC State, or UMD's general foliage range; dracaena-braunii and heptapleurum-arboricola have none from a species source.
 
+## Sourced details with no free slot
+
+Each detail below is stated by a cited page, but the only slot for it already holds a claim from other publishers, and the schema allows one claim per slot, so it is listed here instead of being bundled into a `confirmed` claim. The schema could be widened later.
+
+| Record | Detail (own words) | Source | Slot that is full |
+|---|---|---|---|
+| beaucarnea-recurvata | UF: on tree-sized outdoor plants the caudex reaches about 7 ft (2.1 m) across | https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/ponytail-palm/ | identification.stems_and_roots (NC State, MBG, RHS) |
+| beaucarnea-recurvata | UF: outdoor plants in Florida flower in spring or summer, some two or three times a year, and spent seed clusters can be eased off by hand to tidy the plant | same UF page | identification.flowers (NC State, MBG, RHS) |
+| beaucarnea-recurvata | MBG: it overwinters well with furnace heat | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282253&isprofile=1&basic=Beaucarnea%20recurvata | care.seasonal_care (NC State, MBG, UF) and growing_conditions.humidity (NC State, MBG) |
+| cordyline-fruticosa | NC State: rhizomatous, with white roots | https://plants.ces.ncsu.edu/plants/cordyline-fruticosa/ | identification.stems_and_roots (NC State, MBG) |
+| heptapleurum-actinophyllum | NC State: thin green trunk that turns woody and grey-brown with age; young plants cling to other trees as epiphytes and it roots in the ground when older; growth is rapid | https://plants.ces.ncsu.edu/plants/heptapleurum-actinophyllum/ | identification.stems_and_roots and growth_habit (NC State, MBG, RHS) |
+| heptapleurum-actinophyllum | NC State: use rainwater or filtered water | same NC State page | care.watering.approach (NC State, MBG); care.seasonal_care (NC State, MBG) |
+| heptapleurum-actinophyllum | NC State: it can be cut back in winter | same NC State page | care.pruning (NC State, MBG) |
+| yucca-gigantea | UF: flowers appear once the plant is about 8 to 10 ft tall and attract hummingbirds and moths; UF: training can shape it as a tree or a shrub | https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/spineless-yucca/ | identification.flowers; identification.growth_habit |
+| yucca-gigantea | NC State: oval, fleshy brown fruit; its older name referred to a trunk like an elephant's foot | https://plants.ces.ncsu.edu/plants/yucca-gigantea/ | identification.flowers; identification.stems_and_roots |
+| dracaena-braunii | RHS: the variegated form has glossy leaves striped white lengthways | https://www.rhs.org.uk/plants/6097/dracaena-sanderiana-v/details | identification.leaves (NC State, MBG) |
+| dracaena-reflexa | MBG: leaves narrow lance-shaped to elliptic, about 4 to 6 in (10 to 15 cm) long, with parallel veins | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=264736&isprofile=1&basic=Dracaena%20reflexa | identification.leaves (NC State, MBG, RHS) |
+| dracaena-reflexa | NC State suggests a humidifier and MBG regular misting (in addition to a wet-pebble tray) | https://plants.ces.ncsu.edu/plants/dracaena-reflexa-var-reflexa/ and the MBG page above | growing_conditions.humidity (NC State, MBG) |
+
+Disorder entries added during the split each carry a real sourced fact (the other fields hold the schema-required "no source" unknown); none is a placeholder only, so none was removed.
+
 ## Concerns
 
 1. **Pet safety is carried over, not named**: dracaena-braunii, dracaena-angolensis, yucca-gigantea and heptapleurum-arboricola rely on genus or related-species ASPCA entries; horses for braunii and arboricola rest on related-species entries. Each has a safety.aspca conflict, and the app must say the ASPCA lists the genus or a related species, not the plant by name.
 2. **Beaucarnea non-toxic result**: it rests on species-matching entries, but "elephant foot" and "palm" names collide with toxic Yucca and other plants. The app must look up pet safety by scientific name only.
 3. **minimum_c from UMD's general range**: dracaena-braunii (16, with ideal_c 21 to 27), dracaena-angolensis, beaucarnea-recurvata and yucca-gigantea (16) use UMD's general recommended range for foliage plants, because no species source gave a figure at or above 16 C. These are care guidance, not hardiness limits.
 4. **Provisional name rulings**: dracaena-braunii and heptapleurum-arboricola follow provisional rulings (name_check "conflict"); MBG and RHS pages are filed under old names or cultivars (reflexa 'Variegata', yucca under elephantipes, sanderiana (v)).
-5. **UMD-bundled claims still labelled confirmed**: `confirmed` counts UMD's general houseplant pages as a second publisher, but in several claims the text attributes different facts to each publisher (a plant-specific fact from one source, UMD's general signs from another). The text names each publisher, but these should be split in review: check_before_watering (beaucarnea, dracaena-angolensis, yucca, heptapleurum-arboricola); signs_of_overwatering and signs_of_underwatering (dracaena-reflexa, dracaena-angolensis, dracaena-braunii, cordyline, codiaeum, both heptapleurums, yucca); repotting (beaucarnea, dracaena-angolensis, dracaena-reflexa, yucca); container_and_drainage (dracaena-braunii, heptapleurum-arboricola); hypoestes humidity and two light disorders. UMD scale-host sentences were already moved into the UMD-only signs claim of the pest entries in the other records, except codiaeum and cordyline, where UMD names the plant itself as a host and the claim stays confirmed.
+5. **Bundled claims split** (checker request after the first checkpoint): check_before_watering is now UMD-only in the records that had mixed it (the species publishers' own advice is in `approach`); signs_of_overwatering and signs_of_underwatering are UMD-only `single-source` claims, with each species publisher's watering symptoms kept in its own disorder entries; repotting is UMD-only, with RHS repotting advice as separate single-source disorder entries (beaucarnea, dracaena-angolensis, dracaena-reflexa); container_and_drainage is one publisher per record (dracaena-braunii's water-culture pebbles moved into `approach`, NC State's pebble-weight remark into its own disorder entry); hypoestes humidity is RHS-only with UMD's general humidity advice and the excess-light and low-light facts in separate entries. Every other `confirmed` claim was re-read: the ones that attributed different facts to different publishers were trimmed to the fact the cited publishers share (hardiness is now the USDA zones only, the RHS band staying in the temperature summary), propagation methods that differ in detail are one entry per publisher, and beaucarnea's mature size is now `conflicting` with a new conflicts entry. Small publisher-specific details that could not be placed in a slot are listed, with source URLs, under "Sourced details with no free slot" instead of being left inside a `confirmed` claim.
 6. **Left out of the records**: NC State's fixed watering frequencies (dracaena-angolensis and others) and NC State's weekly water change for lucky bamboo; water culture is recorded as a growing method only.
 7. **Confidence is medium everywhere**: no record has light and watering both confirmed from species sources, and each rests largely on one species page per publisher.
 8. **Batch-5 re-check lessons applied**: safety.toxic_principles in every record holds only a toxic principle (no pet remarks from non-ASPCA publishers); the one remedy inferred from a cause (hypoestes disorders[0].action) is now `estimated`; no claim adds a premise a cited page does not give.

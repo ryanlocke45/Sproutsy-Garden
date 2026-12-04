@@ -126,28 +126,26 @@
       ]
     },
     "stems_and_roots": {
-      "text": "A large, swollen, flask-like base (caudex) that stores water (NC State, MBG); the RHS calls it a bulbous trunk-like stem. UF gives a caudex of up to about 7 ft (2.1 m) across on tree-sized outdoor plants.",
+      "text": "A large, swollen, flask-like base (caudex) that stores water (NC State, MBG); the RHS calls it a bulbous, trunk-like stem.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
         "mbg",
-        "rhs",
-        "uf"
+        "rhs"
       ]
     },
     "flowers": {
-      "text": "Creamy white flowers in clusters, rare on houseplants (NC State, MBG, RHS). UF says outdoor plants in Florida flower in spring or summer, some two or three times a year, and that spent seed clusters can be eased off by hand if reachable, to tidy the plant.",
+      "text": "Creamy white flowers in clusters, rare on houseplants.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
         "mbg",
-        "rhs",
-        "uf"
+        "rhs"
       ]
     },
     "mature_size_indoors": {
       "text": "NC State and MBG say 6 to 8 ft (1.8 to 2.4 m) tall and 3 to 5 ft (0.9 to 1.5 m) wide as a houseplant; the RHS says a maximum of 1.5 to 2.5 m tall and 1 to 1.5 m wide, taking 20 to 50 years. Outdoors it reaches about 30 ft (NC State, MBG) or up to about 20 ft in Florida (UF).",
-      "basis": "confirmed",
+      "basis": "conflicting",
       "sources": [
         "ncsu",
         "mbg",
@@ -234,22 +232,19 @@
   "care": {
     "watering": {
       "approach": {
-        "text": "Drought-tolerant. In summer, water deeply (NC State) or regularly (MBG), but let the mix dry out between waterings (both). The RHS says to water moderately while the plant is growing. UF says outdoor plants are drought-tolerant all year.",
+        "text": "Drought-tolerant (NC State, MBG, UF). In summer water deeply (NC State) or regularly (MBG), but let the mix dry out between waterings (both).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg",
-          "rhs",
           "uf"
         ]
       },
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so for this plant rely on the plant-specific advice above. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot. The species sources say to let the mix dry out between waterings in the growing season (NC State, MBG), and NC State's attributes list soil that is occasionally dry, so test that the mix has dried before watering rather than relying on a routine.",
-        "basis": "confirmed",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
+        "basis": "single-source",
         "sources": [
-          "umd-watering",
-          "ncsu",
-          "mbg"
+          "umd-watering"
         ]
       },
       "seasonal_adjustment": {
@@ -289,11 +284,9 @@
       ]
     },
     "repotting": {
-      "text": "The RHS suggests topping up the surface mix or moving to a larger pot in spring, while MBG favours a snug pot. UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
-      "basis": "confirmed",
+      "text": "UMD's general repotting steps: put a shard over the drainage hole (no gravel layer), loosen the root ball and trim dead brown roots, set the plant in fresh mix so there is room below the rim for watering, firm the mix lightly, then water thoroughly and wait for the top of the mix to dry before watering again.",
+      "basis": "single-source",
       "sources": [
-        "rhs",
-        "mbg",
         "umd-repot"
       ]
     },
@@ -320,7 +313,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly. NC State says it prefers dry winters and MBG that it overwinters well with furnace heat.",
+      "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -481,11 +474,10 @@
       {
         "name": "Overall disease record",
         "signs": {
-          "text": "The RHS calls it generally disease-free, and UF calls it mostly pest-free.",
-          "basis": "confirmed",
+          "text": "The RHS calls it generally disease-free.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
-            "uf"
+            "rhs"
           ]
         },
         "action": {
@@ -515,6 +507,21 @@
           "basis": "single-source",
           "sources": [
             "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Pot or mix needing refresh",
+        "signs": {
+          "text": "No source used here describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "The RHS suggests topping up the surface mix or moving to a larger pot in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
           ]
         }
       }
@@ -649,6 +656,17 @@
         "aspca-bottle-palm-2"
       ],
       "resolution": "All three ASPCA entries say non-toxic to dogs, cats and horses, and all name this plant or its synonym, so they agree. The app must look pet safety up by this record id, never by 'palm'. NC State also tags the plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and MBG give 6 to 8 ft tall and 3 to 5 ft wide as a houseplant; the RHS gives a maximum of 1.5 to 2.5 m tall and 1 to 1.5 m wide after 20 to 50 years; for outdoor plants NC State and MBG say about 30 ft and UF about 20 ft in Florida.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "All figures are reported; they differ in what is measured (houseplant, glasshouse maximum, outdoor tree) and no source reconciles them."
     }
   ],
   "sources": [

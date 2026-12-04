@@ -284,12 +284,11 @@
       "ideal_c": null,
       "minimum_c": 10,
       "hardiness": {
-        "text": "USDA zones 11 to 12 (NC State, MBG); RHS rating H1B, which means it can be grown outdoors in summer in the UK with a minimum of 10 to 15 C.",
+        "text": "USDA zones 11 to 12 (NC State, MBG).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs-pictum"
+          "mbg"
         ]
       }
     },
@@ -324,7 +323,7 @@
   "care": {
     "watering": {
       "approach": {
-        "text": "Keep the mix evenly moist but not wet in the growing season and cut back from autumn to late winter (NC State, MBG); UF says to water frequently but not excessively and that new leaves wilt when it is thirsty.",
+        "text": "Keep the mix evenly moist but not wet in the growing season and cut back from autumn to late winter (NC State, MBG); UF says to water frequently but not excessively.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -355,10 +354,9 @@
         ]
       },
       "signs_of_underwatering": {
-        "text": "UF says the new foliage wilts when the plant is thirsty. UMD's general signs: wilting and curling leaves, then yellowing, scorch, browning, leaf drop and stunting if drought continues.",
-        "basis": "confirmed",
+        "text": "UMD's general signs: wilting and curling leaves; prolonged drought brings yellowing, scorch, browning, leaf drop and stunted growth. A pot that has dried until the mix shrinks from the sides may need several rounds of watering to take up water again.",
+        "basis": "single-source",
         "sources": [
-          "uf",
           "umd-drought"
         ]
       }
@@ -388,11 +386,10 @@
       {
         "method": "stem cuttings",
         "how": {
-          "text": "UF says to root a 3 to 4 in (8 to 10 cm) cutting with 3 to 5 leaves, using rooting hormone and a moist mix kept at about 70 to 80 F (21 to 27 C); the RHS says softwood cuttings in summer with bottom heat, the cut ends dipped in charcoal powder to reduce bleeding.",
-          "basis": "confirmed",
+          "text": "UF says to root a 3 to 4 in (8 to 10 cm) cutting with 3 to 5 leaves, using rooting hormone and a moist mix kept at about 70 to 80 F (21 to 27 C).",
+          "basis": "single-source",
           "sources": [
-            "uf",
-            "rhs-pictum"
+            "uf"
           ]
         }
       },
@@ -400,6 +397,16 @@
         "method": "air layering",
         "how": {
           "text": "The RHS says air layering in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-pictum"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says softwood cuttings in summer with bottom heat, the cut ends dipped in charcoal powder to reduce bleeding.",
           "basis": "single-source",
           "sources": [
             "rhs-pictum"
@@ -536,12 +543,11 @@
       {
         "name": "Lost colour and dropped lower leaves",
         "signs": {
-          "text": "NC State and MBG say it may lose its lower leaves in too much shade, and UF says even the more colourful cultivars lose some colour indoors without enough light.",
+          "text": "NC State and MBG say it may lose its lower leaves in too much shade.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg",
-            "uf"
+            "mbg"
           ]
         },
         "likely_causes": {
@@ -584,6 +590,36 @@
           "sources": [
             "uf"
           ]
+        }
+      },
+      {
+        "name": "Wilting new leaves when thirsty",
+        "signs": {
+          "text": "UF says the new foliage wilts when the plant is thirsty.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Colour loss indoors",
+        "signs": {
+          "text": "UF says even the more colourful cultivars lose some colour indoors without enough light.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives a separate remedy.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],

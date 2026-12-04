@@ -134,7 +134,7 @@
             "type": "string"
           },
           "description": {
-            "$ref": "#/$defs/claim"
+            "$ref": "#/$defs/claimSlot"
           }
         }
       }
@@ -154,25 +154,25 @@
       ],
       "properties": {
         "summary": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "growth_habit": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "leaves": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "stems_and_roots": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "flowers": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "mature_size_indoors": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "native_range": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "look_alikes": {
           "type": "array",
@@ -194,7 +194,7 @@
                 ]
               },
               "how_to_tell_apart": {
-                "$ref": "#/$defs/claim"
+                "$ref": "#/$defs/claimSlot"
               }
             }
           }
@@ -213,7 +213,7 @@
       ],
       "properties": {
         "light": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "temperature": {
           "type": "object",
@@ -225,7 +225,7 @@
           ],
           "properties": {
             "summary": {
-              "$ref": "#/$defs/claim"
+              "$ref": "#/$defs/claimSlot"
             },
             "ideal_c": {
               "type": [
@@ -253,13 +253,13 @@
           }
         },
         "humidity": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "soil": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "container_and_drainage": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         }
       }
     },
@@ -288,30 +288,30 @@
           "description": "Never a fixed schedule: when to water depends on light, temperature, pot and season. tools/validate.py rejects 'every N days/weeks'.",
           "properties": {
             "approach": {
-              "$ref": "#/$defs/claim"
+              "$ref": "#/$defs/claimSlot"
             },
             "check_before_watering": {
-              "$ref": "#/$defs/claim"
+              "$ref": "#/$defs/claimSlot"
             },
             "seasonal_adjustment": {
-              "$ref": "#/$defs/claim"
+              "$ref": "#/$defs/claimSlot"
             },
             "signs_of_overwatering": {
-              "$ref": "#/$defs/claim"
+              "$ref": "#/$defs/claimSlot"
             },
             "signs_of_underwatering": {
-              "$ref": "#/$defs/claim"
+              "$ref": "#/$defs/claimSlot"
             }
           }
         },
         "fertilising": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "pruning": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "repotting": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "propagation": {
           "type": "array",
@@ -343,13 +343,13 @@
                 ]
               },
               "how": {
-                "$ref": "#/$defs/claim"
+                "$ref": "#/$defs/claimSlot"
               }
             }
           }
         },
         "seasonal_care": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         }
       }
     },
@@ -383,7 +383,7 @@
           }
         },
         "prevention": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         }
       }
     },
@@ -460,13 +460,13 @@
           }
         },
         "toxic_principles": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "clinical_signs": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         },
         "people": {
-          "$ref": "#/$defs/claim"
+          "$ref": "#/$defs/claimSlot"
         }
       }
     },
@@ -681,6 +681,21 @@
           "$ref": "#/$defs/claim"
         }
       }
+    },
+    "claimSlot": {
+      "description": "One claim, or a list of claims when publishers give different facts for this field: one claim per fact (a fact two publishers state is one 'confirmed' claim; each publisher's own fact is its own 'single-source' claim). Never bundle facts from different publishers into one claim, and never drop a sourced fact because the field already holds a claim.",
+      "anyOf": [
+        {
+          "$ref": "#/$defs/claim"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        }
+      ]
     }
   }
 }
