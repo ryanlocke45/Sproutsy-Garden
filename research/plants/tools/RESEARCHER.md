@@ -106,6 +106,22 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
 - **Cite the URL you read.** For GBIF and Kew, cite the API URL you fetched, including `?limit=300`. For WFO, cite
   the matching-service URL. Never cite a page that refused you.
 
+## Lessons from the batch-2 check (apply every time)
+
+- **Re-read shared pages for every plant.** UMD's general pages are cited by many records. Never carry another
+  record's wording over: the batch-2 check found "cut away mushy roots" cited to UMD's root-rot page in eight records,
+  and the page doesn't say it (it says use clean pots and sterile mix, and discard badly infected plants). Write
+  only what the page you cite says.
+- **`unknown` means no cited source covers it.** Before writing `unknown` (flowers, pruning, pest signs, cultivars),
+  search every page you already cite. If NC State or UF describes a cultivar, describe it; never write "no source
+  describes it". Re-read `research_confidence.reason` at the end so it doesn't still say "no source".
+- **RHS toxicity lines name who they're about.** "Pets (dogs, cats, rabbits, rodents): Harmful if eaten" is about
+  pets, not people. Pet values still come only from the ASPCA; the RHS line can be a pet claim or a conflict.
+- **Humidity and position attributes count as conflicts too**, not only light (NC State attributes, RHS position).
+- **Short copied runs.** copycheck flags 10 words or more. Also run `python3 -I tools/copycheck.py --n 7 <file>` and
+  rephrase any run that is wording rather than a plain name or fixed term.
+- **minimum_c uses every cited page**, including UMD's temperature page, not only the RHS band.
+
 ## What to report back
 
 For each plant, report:
