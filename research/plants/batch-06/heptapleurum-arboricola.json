@@ -406,7 +406,7 @@
       ]
     },
     "pruning": {
-      "text": "MBG says to prune to control size and to remove yellow leaves as they appear.",
+      "text": "MBG says to prune to control size.",
       "basis": "single-source",
       "sources": [
         "mbg"
@@ -463,10 +463,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "Both NC State and MBG say it can summer outdoors in a sheltered spot.",
-      "basis": "confirmed",
+      "text": "MBG says it can summer outdoors in a sheltered spot.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
         "mbg"
       ]
     }

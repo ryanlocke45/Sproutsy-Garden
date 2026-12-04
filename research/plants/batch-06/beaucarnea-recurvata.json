@@ -205,7 +205,7 @@
     ],
     "temperature": {
       "summary": {
-        "text": "NC State says it is hardy to 50 F (10 C) and does well in heated indoor air; MBG says it likes sunny, warm, dry spots. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "NC State says it is hardy to 50 F (10 C); MBG says it likes sunny, warm, dry spots. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -297,7 +297,7 @@
         }
       ],
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check is lifting the pot to see how much lighter it has become; for large containers it says to push a stick or dowel into the mix.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -318,13 +318,6 @@
           "basis": "single-source",
           "sources": [
             "ncsu"
-          ]
-        },
-        {
-          "text": "MBG says plants kept indoors over winter should get less water.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
           ]
         },
         {
@@ -401,15 +394,31 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "Moving the plant outdoors for summer needs gradual adjustment: NC State says to adjust to the temperature slowly and use a protected patio, MBG says to wait until after the last spring frost and adjust gradually to full sun and cooler temperatures, and UF says to transition slowly.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "uf"
-      ]
-    }
+    "seasonal_care": [
+      {
+        "text": "Move the plant outdoors for summer gradually (NC State, MBG, UF).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf"
+        ]
+      },
+      {
+        "text": "NC State says to use a protected patio.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says to wait until after the last spring frost.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [
@@ -723,7 +732,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA lists this plant as 'Pony Tail' and 'Bottle Palm' (Beaucarnea recurvata) and 'Bottle Palm 2' (its synonym Nolina tuberculata): non-toxic to dogs, cats and horses. 'Elephant foot tree' is also a name this batch's yucca-gigantea record uses for Yucca gigantea (elephantipes), and the ASPCA lists the genus Yucca (Yucca spp.) as toxic to dogs, cats and horses. NC State also tags this plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding.",
+      "description": "The ASPCA lists this plant as 'Pony Tail' and 'Bottle Palm' (Beaucarnea recurvata) and 'Bottle Palm 2' (its synonym Nolina tuberculata): non-toxic to dogs, cats and horses. 'Elephant foot tree' is also a name the yucca-gigantea record uses for Yucca gigantea (elephantipes), and the ASPCA lists the genus Yucca (Yucca spp.) as toxic to dogs, cats and horses. NC State also tags this plant non-toxic for cats, dogs and horses, which agrees but is not an ASPCA finding.",
       "sources": [
         "aspca-pony-tail",
         "aspca-bottle-palm",

@@ -115,7 +115,7 @@
   "identification": {
     "summary": [
       {
-        "text": "A tropical evergreen shrub or small tree with narrow, dark green leaves, grown indoors as a foliage plant and sold as song of India.",
+        "text": "A tropical evergreen shrub or small tree with narrow, dark green leaves, grown indoors as a foliage plant and known as song of India.",
         "basis": "confirmed",
         "sources": [
           "mbg",
@@ -311,22 +311,14 @@
           ]
         },
         {
-          "text": "The plant dislikes tap water (NC State, RHS).",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "rhs"
-          ]
-        },
-        {
-          "text": "NC State says it does not tolerate the fluoride and chlorine in tap water and advises room-temperature filtered water.",
+          "text": "NC State advises filtered water at room temperature, because the plant reacts badly to the fluoride and chlorine that tap water carries.",
           "basis": "single-source",
           "sources": [
             "ncsu"
           ]
         },
         {
-          "text": "The RHS says to water moderately while it grows, preferably with rainwater.",
+          "text": "The RHS says plants dislike tap water, so water moderately while it grows, preferably with rainwater.",
           "basis": "single-source",
           "sources": [
             "rhs"
@@ -811,7 +803,7 @@
         "aspca-malaysian-dracaena",
         "aspca-lance-pleomele"
       ],
-      "resolution": "Common names are searchable, but the app must look up pet safety by this record id, never by 'dracaena' or 'pleomele'. This record covers the species and the variegated plant sold as song of India; the UF 'dracaena' page redirects to a different plant (D. marginata) and was not used, and Dracaena marginata has its own record."
+      "resolution": "Common names are searchable, but the app must look up pet safety by this record id, never by 'dracaena' or 'pleomele'. This record covers the species and the variegated plant known as song of India; the UF 'dracaena' page redirects to a different plant (D. marginata) and was not used, and Dracaena marginata has its own record."
     }
   ],
   "sources": [

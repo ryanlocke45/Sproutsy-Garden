@@ -300,7 +300,7 @@
         }
       ],
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check is lifting the pot to judge how much lighter it has become.",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check is lifting the pot to see how much lighter it has become; for large containers it says to push a stick or dowel into the mix.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -398,12 +398,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "NC State and MBG both say it can spend summer outdoors (NC State: morning sun only; MBG: shady spots).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
+      "text": "No source used here gives further seasonal advice beyond the winter watering reduction (see watering) and the summer-outdoors advice (see sunburn under disorders).",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -436,19 +433,28 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage. UMD lists 'snake plant (Sansevieria/Dracaena)', a different, genus-level entry, among host houseplants of brown soft scale and fern scale.",
+          "text": "UMD says soft scale shows mainly as honeydew on leaves or on surfaces below the plant, with leaf yellowing, early leaf drop and stunting. Armoured fern scale instead shows as white flecking from the male covers and yellow spotting on the foliage.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
           ]
         },
-        "likely_causes": {
-          "text": "NC State names fern scale.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "NC State names fern scale.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "UMD lists 'snake plant (Sansevieria/Dracaena)', a different, genus-level entry, among host houseplants of brown soft scale and fern scale.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
         "action": {
           "text": "UMD's general advice: quarantine the plant, scrape scale off with a fingernail or soft brush, use only horticultural oil, soap or other treatments labelled for indoor use, and discard heavily infested plants.",
           "basis": "single-source",

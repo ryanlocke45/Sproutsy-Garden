@@ -251,14 +251,22 @@
       }
     ],
     "temperature": {
-      "summary": {
-        "text": "NC State says above 60 F (16 C), with a preferred range of 65 to 90 F (18 to 32 C), and to avoid cold drafts and heating vents.",
-        "basis": "conflicting",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      },
+      "summary": [
+        {
+          "text": "NC State says above 60 F (16 C), with a preferred range of 65 to 90 F (18 to 32 C), and to avoid cold drafts and heating vents.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B, a minimum range of 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
       "ideal_c": [
         18,
         32

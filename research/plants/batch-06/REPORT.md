@@ -28,18 +28,18 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 
 | Record | Sources used | c | s | x | e | u | Conflicts | Confidence |
 |---|---|---|---|---|---|---|---|---|
-| hypoestes-phyllostachya | ASPCA 5, GBIF 3, Kew, MBG, NC State, RHS, UMD 12, WFO | 15 | 46 | 5 | 1 | 5 | 6 | medium |
-| codiaeum-variegatum | GBIF 4, Kew, MBG 2, NC State, RHS 2, UF, UMD 8, WFO | 17 | 44 | 4 | 0 | 8 | 5 | medium |
+| hypoestes-phyllostachya | ASPCA 7, GBIF 3, Kew, MBG, NC State, RHS, UMD 12, WFO | 15 | 46 | 5 | 1 | 4 | 6 | medium |
+| codiaeum-variegatum | ASPCA, GBIF 4, Kew, MBG 2, NC State, RHS 2, UF, UMD 8, WFO | 16 | 44 | 4 | 0 | 8 | 5 | medium |
 | cordyline-fruticosa | ASPCA 5, GBIF 3, Kew, MBG, NC State, RHS, UMD 8, WFO | 12 | 40 | 6 | 0 | 8 | 8 | medium |
-| dracaena-reflexa | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS 2, UMD 8, WFO | 17 | 45 | 5 | 0 | 9 | 7 | medium |
-| dracaena-braunii | ASPCA 5, GBIF 5, Kew 2, MBG, NC State, RHS 2, UMD 8, WFO 2 | 13 | 38 | 7 | 0 | 11 | 9 | medium |
-| dracaena-angolensis | ASPCA 4, GBIF 2, Kew, MBG, NC State, RHS, UMD 7, WFO | 14 | 38 | 6 | 0 | 10 | 7 | medium |
-| beaucarnea-recurvata | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 8, WFO | 17 | 32 | 4 | 1 | 8 | 7 | medium |
+| dracaena-reflexa | ASPCA 3, GBIF 3, Kew, MBG, NC State, RHS 2, UMD 8, WFO | 16 | 45 | 5 | 0 | 9 | 7 | medium |
+| dracaena-braunii | ASPCA 7, GBIF 5, Kew 2, MBG, NC State, RHS 2, UMD 8, WFO 2 | 13 | 38 | 7 | 0 | 9 | 9 | medium |
+| dracaena-angolensis | ASPCA 4, GBIF 2, Kew, MBG, NC State, RHS, UMD 7, WFO | 13 | 39 | 6 | 0 | 11 | 7 | medium |
+| beaucarnea-recurvata | ASPCA 4, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 8, WFO | 17 | 33 | 4 | 1 | 8 | 7 | medium |
 | yucca-gigantea | ASPCA 2, GBIF 3, Kew, MBG, NC State, RHS, UF, UMD 7, WFO | 24 | 31 | 6 | 0 | 12 | 9 | medium |
-| heptapleurum-arboricola | ASPCA 4, GBIF 4, Kew, MBG, NC State, RHS, UMD 7, WFO 2 | 20 | 36 | 5 | 0 | 8 | 7 | medium |
-| heptapleurum-actinophyllum | ASPCA 4, GBIF 4, Kew, MBG, NC State, RHS, UMD 8, WFO 2 | 22 | 36 | 2 | 0 | 12 | 5 | medium |
+| heptapleurum-arboricola | ASPCA 5, GBIF 4, Kew, MBG, NC State, RHS, UMD 7, WFO 2 | 19 | 37 | 5 | 0 | 8 | 7 | medium |
+| heptapleurum-actinophyllum | ASPCA 5, GBIF 4, Kew, MBG, NC State, RHS, UMD 8, WFO 2 | 22 | 37 | 2 | 0 | 12 | 5 | medium |
 
-(The ASPCA counts include entries cited only in a conflict. UMD counts are general shared pages. hypoestes cites five ASPCA entries (all non-toxic); codiaeum has no ASPCA entry (not-listed).)
+(The ASPCA counts include entries cited only in a conflict. UMD counts are general shared pages. Hypoestes cites seven ASPCA entries (five name the plant, all non-toxic, plus two collision entries); codiaeum cites one (Joseph's Coat, a collision entry) and has no entry for the plant itself (not-listed).)
 
 ## Per plant: conflicts and oddities
 
@@ -60,7 +60,7 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 - UMD's spider-mite and aphid pages returned HTTP 403, so pest signs and control are `unknown` where no species source gives them.
 - UF has no pages for lucky bamboo, snake plant, polka dot plant, ti plant, croton (beyond the page cited) or schefflera; its "dracaena" page redirects to D. marginata and was not used.
 - The RHS page filed under D. braunii is empty.
-- No ASPCA entry names croton or hypoestes under the plant's name (see the records' safety sections); not listed is not safe.
+- No ASPCA entry names croton under the plant's name (see the codiaeum safety section); not listed is not safe. Hypoestes has five ASPCA entries naming the plant (non-toxic).
 - Ideal temperature ranges come only from MBG (cordyline), NC State, or UMD's general foliage range; dracaena-braunii and heptapleurum-arboricola have none from a species source.
 
 ## Sourced details
@@ -87,7 +87,7 @@ Response to batch-06/VERIFICATION.md (0 Critical, 12 Important, 21 Minor). One l
 - **R2** fixed: the bundled claims in hypoestes (growth_habit, leaves, flowers), codiaeum (flowers, growth_habit, leaves, seasonal_care), cordyline (leaves), dracaena-reflexa (watering.approach) and dracaena-angolensis (seasonal_adjustment) are split into one claim per fact in claim lists.
 - **R3** fixed: the collisions are in each record's `safety.aspca` conflict with the other plant's ASPCA result: flamingo plant and baby's tears (hypoestes), Joseph's coat (codiaeum), ribbon plant (braunii), elephant foot tree (beaucarnea, new `safety.aspca` entry), umbrella plant (arboricola). The ASPCA pages were fetched and are cited.
 - **R4** no change needed (aspca-index.json is gitignored); RESEARCH_CACHE stays unset.
-- **R5** fixed: repeated facts are kept once (seasonal_care no longer repeats seasonal_adjustment or the temperature summary in codiaeum, cordyline, reflexa, angolensis, beaucarnea, yucca, arboricola, actinophyllum; yucca's 50 F point is only in the temperature summary; angolensis shallow roots only in container_and_drainage; arboricola's pebble tray only in humidity; hypoestes pinching only in pruning; cordyline ti logs only in propagation). Where a cordyline or reflexa seasonal_care had nothing left, it says no further source advice. dracaena-braunii disorders[4] was renamed "Other causes of brown leaf tips" but still sits beside disorders[0], because the schema gives `likely_causes` one claim.
+- **R5** partly fixed in round 1 (cordyline, reflexa, actinophyllum, and the repeats named there); the remaining repeats in codiaeum, yucca, arboricola, angolensis, beaucarnea, hypoestes, reflexa and braunii were reopened by the re-check and are fixed in round 2 below.
 - **R6** fixed: RHS repotting advice is a `single-source` item in `care.repotting` for reflexa, beaucarnea and angolensis; the disorder entries are removed.
 - **R7** fixed: NC State's non-toxic tags (hypoestes), toxic-to-pets remark (cordyline) and pet symptoms (yucca) are named in the `safety.aspca` conflicts.
 - **R8** fixed: codiaeum conflicts[4], beaucarnea light, arboricola and actinophyllum light, reflexa soil and braunii soil conflicts are removed; each field is a confirmed claim plus per-publisher single-source claims.
@@ -116,3 +116,27 @@ Response to batch-06/VERIFICATION.md (0 Critical, 12 Important, 21 Minor). One l
 - **HC1** fixed: the temperature summary cites ncsu and rhs.
 - **HC2** fixed: the overall disease entry cites only the RHS.
 - **HC3** fixed: the ASPCA Starleaf entry is in `listed_as`.
+
+## Fix round 2
+
+- **R5** fixed: codiaeum seasonal_care is `unknown` (no further source advice), the cut-back sentence is out of `approach`, and the "wilting new leaves" disorder is deleted (it repeated the check before watering); yucca, angolensis, arboricola, beaucarnea, hypoestes and reflexa each keep a fact once (see N7, N8, N10, N11, N14, N15); braunii disorders[4] is merged into disorders[0].likely_causes as a second single-source MBG claim and deleted.
+- **HY4** fixed: hypoestes disorders[1] and [2] are one entry, "Fading and leggy growth in low light", with a confirmed leggy-growth sign, NC State's fading sign, one cause, and two single-source actions (UMD nearer light or artificial light; NC State bright, filtered light).
+- **N1** fixed: beaucarnea and yucca (and angolensis, which shared the sentence) now say UMD advises lifting the pot and, for large containers, pushing in a stick or dowel; "can be used with any pot" is removed.
+- **N2** fixed: codiaeum `approach` is a confirmed "evenly moist but not wet while growing" claim plus a separate single-source UF "water frequently, but not excessively" claim.
+- **N3** fixed: cordyline growth_habit drops "describes an upright plant" (MBG does not say it).
+- **N4** fixed: codiaeum repeats removed (see R5).
+- **N5** fixed: "sold as" replaced with "commonly called" or "known as" in braunii and reflexa (summary, conflicts).
+- **N6** fixed: yucca temperature summary says NC State (for outdoor plants) and UF both give 70 to 90 F.
+- **N7** fixed: yucca "bring indoors" is only in disorders[0].action; seasonal_care is MBG and RHS summer outdoors plus the RHS frost-free entry.
+- **N8** fixed: beaucarnea heated air only in humidity; seasonal_adjustment keeps the "water less in winter" claim plus NC State and RHS items without the repeated "reduce"; seasonal_care is split by publisher.
+- **N9** fixed: "this batch's" removed from the beaucarnea and yucca conflict text.
+- **N10** fixed: angolensis seasonal_care is `unknown`; the UMD host-list remark moved to pests[1].likely_causes as a second single-source claim.
+- **N11** fixed: arboricola pruning keeps only size control; seasonal_care keeps only MBG's sheltered-spot summer outdoors.
+- **N12** fixed: braunii toppling-container signs are `unknown`; the action is NC State's pebbles-for-weight remark.
+- **N13** fixed: actinophyllum temperature.summary has a separate single-source RHS entry (H1B, 10 to 15 C); the NC State claim cites ncsu only.
+- **N14** fixed: hypoestes approach[0] no longer says "sparingly in winter".
+- **N15** fixed: reflexa "dislikes tap water" duplicate removed; NC State (filtered water) and RHS (rainwater) claims kept.
+- **N16** fixed: ASPCA source counts, the R5 line and the stale croton/hypoestes lines are corrected, and all counts and source counts were regenerated from the JSON by script.
+
+Skipped: none.
+

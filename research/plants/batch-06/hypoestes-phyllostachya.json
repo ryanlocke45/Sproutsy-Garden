@@ -345,7 +345,7 @@
     "watering": {
       "approach": [
         {
-          "text": "The RHS says to water freely while the plant is growing and sparingly in winter.",
+          "text": "The RHS says to water freely while the plant is growing.",
           "basis": "single-source",
           "sources": [
             "rhs"
@@ -615,15 +615,24 @@
         }
       },
       {
-        "name": "Leggy growth in low light",
-        "signs": {
-          "text": "Growth stretches and turns leggy or lanky when light is too low (NC State, UMD).",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "umd-low-light"
-          ]
-        },
+        "name": "Fading and leggy growth in low light",
+        "signs": [
+          {
+            "text": "Growth stretches and turns leggy or lanky when light is too low (NC State, UMD).",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "NC State says too little light fades the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
         "likely_causes": {
           "text": "Too little light (NC State, UMD).",
           "basis": "confirmed",
@@ -632,35 +641,22 @@
             "umd-low-light"
           ]
         },
-        "action": {
-          "text": "UMD says to bring the plant nearer a light source or supply artificial light.",
-          "basis": "single-source",
-          "sources": [
-            "umd-low-light"
-          ]
-        }
-      },
-      {
-        "name": "Faded leaves in low light",
-        "signs": {
-          "text": "NC State says too little light fades the leaves.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        "likely_causes": {
-          "text": "Too little light (NC State).",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        "action": {
-          "text": "No source used here gives a remedy for faded leaves beyond the light advice for leggy growth.",
-          "basis": "unknown",
-          "sources": []
-        }
+        "action": [
+          {
+            "text": "UMD says to bring the plant nearer a light source or supply artificial light.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "NC State says it does best in bright, filtered light.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ]
       },
       {
         "name": "Bleached or browned leaves from excess light",

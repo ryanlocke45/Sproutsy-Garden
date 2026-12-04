@@ -236,7 +236,7 @@
     },
     "temperature": {
       "summary": {
-        "text": "NC State and UF both say it prefers 70 to 90 F (21 to 32 C), that cold or freezing weather damages it, and that potted plants must come indoors in cold weather; NC State sets the point at below 50 F (10 C) and says to avoid cold drafts and sudden changes. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
+        "text": "NC State (for plants grown outdoors) and UF both give 70 to 90 F (21 to 32 C) as its preferred range, and both say cold or freezing weather damages it; NC State sets the point at below 50 F (10 C) and says to avoid cold drafts and sudden changes. UMD's general guidance for foliage houseplants is 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, with drafts and heat or air-conditioning vents avoided.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -306,7 +306,7 @@
         ]
       },
       "check_before_watering": {
-        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check, lifting the pot to judge how much lighter it has become, can be used with any pot.",
+        "text": "UMD says the finger test works for most houseplants but that succulents and cacti need far less water, so the test is not applied to this plant. UMD's other check is lifting the pot to see how much lighter it has become; for large containers it says to push a stick or dowel into the mix.",
         "basis": "single-source",
         "sources": [
           "umd-watering"
@@ -431,12 +431,11 @@
     ],
     "seasonal_care": [
       {
-        "text": "Potted plants can spend summer outdoors (MBG, RHS) but must be brought in before frost or cold spells (MBG, UF).",
+        "text": "Potted plants can spend summer outdoors (MBG, RHS).",
         "basis": "confirmed",
         "sources": [
           "mbg",
-          "rhs",
-          "uf"
+          "rhs"
         ]
       },
       {
@@ -747,7 +746,7 @@
     },
     {
       "field": "growing_conditions.temperature.summary",
-      "description": "NC State says bring indoors below 50 F (10 C); the RHS band H2 implies 1 to 5 C; UF and NC State both prefer 70 to 90 F (21 to 32 C); UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C), lower than that preferred range.",
+      "description": "NC State says bring indoors below 50 F (10 C); the RHS band H2 implies 1 to 5 C; UF, and NC State for outdoor plants, both prefer 70 to 90 F (21 to 32 C); UMD's general night range for foliage plants is 60 to 68 F (16 to 20 C), lower than that preferred range.",
       "sources": [
         "ncsu",
         "uf",

@@ -109,7 +109,7 @@
   "identification": {
     "summary": [
       {
-        "text": "A tropical, evergreen plant from west-central Africa that is sold as lucky bamboo and grown as a houseplant either in a pot of mix or in water over pebbles; it is not a bamboo.",
+        "text": "A tropical, evergreen plant from west-central Africa that is commonly called lucky bamboo and grown as a houseplant either in a pot of mix or in water over pebbles; it is not a bamboo.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -531,14 +531,23 @@
             "mbg"
           ]
         },
-        "likely_causes": {
-          "text": "Low humidity (NC State, MBG).",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "Low humidity (NC State, MBG).",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "MBG also names incorrect lighting and water that has been heavily treated.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ],
         "action": {
           "text": "MBG says filtered or rain water may help.",
           "basis": "single-source",
@@ -596,36 +605,16 @@
       {
         "name": "Toppling container (grown in water)",
         "signs": {
-          "text": "NC State says a few pebbles in the bottom of the container add weight so it does not tip over.",
+          "text": "No source used here describes how the container tips over.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "NC State says a few pebbles in the bottom of the container give it weight so it does not tip over.",
           "basis": "single-source",
           "sources": [
             "ncsu"
           ]
-        },
-        "action": {
-          "text": "No source used here gives a separate remedy.",
-          "basis": "unknown",
-          "sources": []
-        }
-      },
-      {
-        "name": "Other causes of brown leaf tips",
-        "signs": {
-          "text": "No source used here describes the signs.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "likely_causes": {
-          "text": "MBG names incorrect lighting and heavily treated water, chlorine being its example.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        },
-        "action": {
-          "text": "No source used here gives a separate remedy.",
-          "basis": "unknown",
-          "sources": []
         }
       }
     ],

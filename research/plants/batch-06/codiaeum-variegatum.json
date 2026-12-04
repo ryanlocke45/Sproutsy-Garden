@@ -372,15 +372,23 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Keep the mix evenly moist but not wet in the growing season and cut back from autumn to late winter (NC State, MBG); UF says to water frequently but not excessively.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "uf"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Keep the mix evenly moist but not wet while the plant is growing (NC State, MBG).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "UF says to water frequently, but not excessively.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      ],
       "check_before_watering": [
         {
           "text": "UMD's general method for houseplants: push a finger about 2 in (5 cm) into the mix, or lift the pot and feel how light it is, and water when the mix has dried at that depth rather than by the calendar.",
@@ -474,12 +482,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "Bring plants that spent the summer outdoors indoors before night temperatures reach about 50 F (10 C) (NC State, MBG).",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
+      "text": "No source used here gives further seasonal advice beyond the winter watering reduction (see watering) and the temperature advice (see temperature).",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -651,21 +656,6 @@
           "sources": [
             "uf"
           ]
-        }
-      },
-      {
-        "name": "Wilting new leaves when thirsty",
-        "signs": {
-          "text": "UF says the new foliage wilts when the plant is thirsty.",
-          "basis": "single-source",
-          "sources": [
-            "uf"
-          ]
-        },
-        "action": {
-          "text": "No source used here gives a separate remedy.",
-          "basis": "unknown",
-          "sources": []
         }
       },
       {
