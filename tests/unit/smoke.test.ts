@@ -3,6 +3,6 @@ import { copy } from '@/copy';
 
 describe('smoke', () => {
   it('has the app name', () => {
-    expect(copy.app.name).toBe('Plant App');
+    expect(copy.app.name).toBe('Sproutsy Garden');
   });
 });

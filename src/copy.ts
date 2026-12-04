@@ -1,5 +1,5 @@
 export const copy = {
   app: {
-    name: 'Plant App',
+    name: 'Sproutsy Garden',
   },
 } as const;

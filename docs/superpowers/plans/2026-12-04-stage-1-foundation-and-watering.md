@@ -28,7 +28,7 @@
 - **Default categories:** Living Room, Kitchen, Bedroom, Bathroom, Office (indoor); Outdoor Garden, Greenhouse (outdoor).
 - **Copy:** calm and friendly, English only. All strings live in `src/copy.ts` so other languages can be added later.
 - **New dependencies:** only those listed in Tech Stack. Anything else must be raised with the owner first.
-- **App id:** `com.plantapp.journal`. It's a placeholder until the app is named (spec §6, stage 6), and must be changed before the first store upload.
+- **App name and id:** the owner named the app **Sproutsy Garden** (2026-12-04). App id `com.sproutsygarden.app`.
 
 ## Review Focus
 
@@ -101,9 +101,9 @@ git add design/mockups.html && git commit -m "design: stage 1 mockups approved b
 **Interfaces:**
 - Produces: the `@/` → `src/` import alias. npm scripts `dev`, `build`, `typecheck`, `lint`, `test` (unit: `tests/unit`), `test:db` (`tests/db`, serial, needs `QA_DB_URL`), `test:e2e` (Playwright). Tailwind colours mapped to the CSS tokens (`bg-paper`, `text-ink`, `bg-leaf-700`, …).
 
-- [ ] **Step 1: Write the failing test** `tests/unit/smoke.test.ts`: `import { copy } from '@/copy'` and assert `copy.app.name === 'Plant App'`.
+- [ ] **Step 1: Write the failing test** `tests/unit/smoke.test.ts`: `import { copy } from '@/copy'` and assert `copy.app.name === 'Sproutsy Garden'`.
 - [ ] **Step 2:** Run `npm test`. Expected: FAIL (no project yet).
-- [ ] **Step 3:** Scaffold with SpendFolio's versions (React 18.3, Vite 6.4, Tailwind 3.4, TypeScript 5.9, Vitest 4.1, ESLint 10). Copy the shape of SpendFolio's `vite.config.ts` aliases and `vitest.config.ts` (env `VITE_SUPABASE_URL=http://localhost:54321`, `VITE_SUPABASE_ANON_KEY=test-anon-key`), without its PWA plugin. Turn on `strict` TypeScript. Fill `tokens.css` from the approved mockups. `src/copy.ts` exports `copy` as a nested `as const` object, starting with `app.name: 'Plant App'`.
+- [ ] **Step 3:** Scaffold with SpendFolio's versions (React 18.3, Vite 6.4, Tailwind 3.4, TypeScript 5.9, Vitest 4.1, ESLint 10). Copy the shape of SpendFolio's `vite.config.ts` aliases and `vitest.config.ts` (env `VITE_SUPABASE_URL=http://localhost:54321`, `VITE_SUPABASE_ANON_KEY=test-anon-key`), without its PWA plugin. Turn on `strict` TypeScript. Fill `tokens.css` from the approved mockups. `src/copy.ts` exports `copy` as a nested `as const` object, starting with `app.name: 'Sproutsy Garden'`.
 - [ ] **Step 4:** Run `npm test && npm run typecheck && npm run lint && npm run build`. Expected: all pass.
 - [ ] **Step 5: Commit** `chore: scaffold app (React, Vite, Tailwind, Vitest)`
 
@@ -282,6 +282,7 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - Produces: `GardenActions` (each one writes locally, enqueues and triggers a drain):
   ```ts
   addPlant(input: NewPlantInput): Promise<string>
+  addPhoto(plantId: string, file: Blob): Promise<string>                // returns photo id; sets coverPhotoId when the plant had none
   updatePlant(id: string, patch: Partial<Pick<Plant,'nickname'|'categoryId'|'speciesId'|'customSpecies'|'acquiredOn'|'acquiredPrecision'|'waterEveryDays'|'notes'|'coverPhotoId'>>): Promise<void>
   setArchived(id: string, archived: boolean): Promise<void>
   deletePlant(id: string): Promise<void>
@@ -345,6 +346,7 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 
 **Interfaces:**
 - Produces (`species.ts`): `type Species = { id: string; common: string; scientific: string; otherNames: string[]; group: SpeciesGroup }`, where `SpeciesGroup = 'trailing' | 'upright-foliage' | 'succulents-cacti' | 'ferns' | 'palms' | 'flowering' | 'herbs-edibles' | 'trees-large'`. Also `SPECIES: Species[]` (the 150–200 most common houseplants; `id` = scientific name, lowercase, hyphenated, e.g. `epipremnum-aureum`), `searchSpecies(q: string): Species[]` (case- and accent-insensitive across common, scientific and other names; prefix matches first; at most 30 results) and `speciesById(id)`. This list becomes the stage 3/4 species list.
+- Produces (default pictures, owner request 2026-12-04): `src/assets/plants/{trailing,upright-foliage,succulents-cacti,ferns,palms,flowering,herbs-edibles,trees-large,custom}.svg`. These are illustrations in the approved mockups' style (`design/mockups.html` has the drawing style), each under 8 KB. `defaultPictureFor(plant: Plant): string` in `src/data/species.ts` returns the asset URL for the plant's species group, or `custom` when there is no species.
 - Produces (`photos.ts`): `preparePhoto(file: Blob): Promise<{ full: Blob; thumb: Blob; width: number; height: number }>`. It uses `createImageBitmap(file, { imageOrientation: 'from-image' })`, scales the long edge to 2000 (thumb 480) without upscaling, and encodes JPEG 0.85 through `OffscreenCanvas` (falling back to a `<canvas>`).
 - `addPlant` (spec §5.6): it writes the plant (`acquiredOn` defaults to today with precision `day`; `waterEveryDays` defaults to 7). With a photo, it calls `preparePhoto`, stores both blobs in `photo_blobs`, and sets `coverPhotoId`. With `lastWateredOn`, it adds a `watered` event. It enqueues, in this order: plant upsert, upload thumb, upload full, photo row upsert, event upsert.
 - Screen: a search field with results, then browse groups, then "Use '{typed text}' as a custom name". Then a photo picker (`<input type="file" accept="image/*">`, which offers both camera and library on iOS and Android), a category picker preselecting the last-used one (kept in `localStorage`), and Save. A "More details" disclosure holds nickname, acquisition date (day / month / year precision), last watered and watering frequency (1–365) plus notes. Save works offline. Aim for about 15 seconds per plant.
@@ -364,7 +366,7 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 
 **Interfaces:**
 - Produces (`gardenView.ts`): `viewPlants(plants: Plant[], opts: { query: string; sort: 'az' | 'oldest' | 'newest'; place: 'all' | 'indoor' | 'outdoor'; categoryId: string | null; archived: boolean }, ctx: { categories: Category[]; species: (id: string) => Species | undefined }): Plant[]`. "Oldest" and "newest" sort by `acquiredOn`, with ties broken by name. Search matches nickname, common name, scientific name and custom species.
-- `PlantImage({ photo, size: 'thumb' | 'full' })` reads `photo_blobs` first, otherwise downloads through `Remote.download` and caches. It renders `loading="lazy"` and shows a soft leaf placeholder when there's no photo, or when offline and not cached.
+- `PlantImage({ photo, plant, size: 'thumb' | 'full' })` shows `defaultPictureFor(plant)` when `photo` is null (the default picture, never a blank). Otherwise it reads `photo_blobs` first, otherwise downloads through `Remote.download` and caches. It renders `loading="lazy"` and shows a soft leaf placeholder when there's no photo, or when offline and not cached.
 - `PlantCard` (spec §5.5): photo, display name (`nickname ?? common ?? customSpecies`), `ageLabel(...)`, last watered (`Dec 4` or "Not yet"), next check, and an attention dot when the state is `due` or `late`. There are grid and list variants, and the chosen view and sort are remembered in `localStorage`.
 
 - [ ] **Step 1: Write the failing tests.** Unit: the sort, filter and search cases above; archived plants appear only with `archived: true`. **(Review Focus 3)** E2E: seed 300 plants with photos into the local stack, open My Garden on `pixel` → the first screen renders in under 1.5 s, only `_thumb.jpg` paths are requested, and fewer than 40 image requests happen before scrolling.
@@ -385,11 +387,12 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - Screen (spec §5.7 and §5.9), stage 1 scope:
   - **Header:** a large cover photo; the name and scientific name; "Added to garden" with the acquisition date (`December 4, 2026`, or `December 2026` / `2026` when approximate); "Age in collection"; "Last watered"; "Next check".
   - **Watering section:** a **Watered** button (today; long-press or "Other day…" picks an earlier date, plus an optional note); a **Later** button opening `LaterSheet` (Snooze to tomorrow / Skip this watering); a frequency stepper (1–365) with the line `Watering frequency is a guide: soil, light, pot size and season all change what your plant needs.`; and the history (newest first): `Watered by Sam · Dec 3` / `Skipped by Sam · Dec 3`, with notes.
+  - **Your own photo (owner request):** while the plant shows its default picture, the header carries a **Use your own photo** button (camera or library). It adds the photo with `addPhoto(plantId, file)` (a new `GardenActions` method: it prepares the photo, stores the blobs, enqueues the two uploads and then the photo row, and sets `coverPhotoId`), and the default is replaced straight away. Once the plant has a photo, the button reads **Change photo**: pick one of the plant's photos or add a new one. The same **Use your own photo** action appears on a My Garden card's default picture (long-press menu) and on the Add plant screen's species preview.
   - **Edit:** nickname, species, category, acquisition date and precision, notes, and cover photo (choose from the plant's photos or add a new one).
   - **Archive / Unarchive.** **Delete** uses `ConfirmHold`: the text `This removes {name}, its photos and all its history from your household's garden.` plus a 1.5 s hold. `deletePlant` calls `dropOpsFor`, deletes blobs, and enqueues `remove_object` for all photo paths and then the plant delete.
 - Timeline, propagation, notes and care guide sections arrive in stages 2–3. Don't show placeholders for them.
 
-- [ ] **Step 1: Write the failing tests.** Unit: `water clears snoozedUntil and adds one event per plant`, `skip on Dec 8 with frequency 7 gives nextCheck Dec 15`, `snooze twice on the same day stays at tomorrow`, and **(Review Focus 4)** `deletePlant with a queued upload leaves no upload in the outbox and enqueues remove_object for every photo path`. E2E: water with a note → history shows `Watered by {displayName} · {date}` and the note; Later → Skip → Next check moves; delete after a hold → the plant disappears from My Garden on both projects.
+- [ ] **Step 1: Write the failing tests.** Unit: `addPhoto on a plant with no photo sets coverPhotoId and enqueues thumb upload, full upload, photo row in that order`, `water clears snoozedUntil and adds one event per plant`, `skip on Dec 8 with frequency 7 gives nextCheck Dec 15`, `snooze twice on the same day stays at tomorrow`, and **(Review Focus 4)** `deletePlant with a queued upload leaves no upload in the outbox and enqueues remove_object for every photo path`. E2E: water with a note → history shows `Watered by {displayName} · {date}` and the note; Later → Skip → Next check moves; delete after a hold → the plant disappears from My Garden on both projects.
 - [ ] **Step 2:** Run the commands. Expected: FAIL.
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** Run the commands. Expected: PASS.
@@ -443,7 +446,7 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 ### Task 14: Android and iOS apps
 
 **Files:**
-- Create: `capacitor.config.ts` (`appId: 'com.plantapp.journal'`, `appName: 'Plant App'`, `webDir: 'dist'`, background colour from tokens, iOS `contentInset: 'never'`), `android/`, `ios/` (via `npx cap add`), app icon and splash placeholders from the design tokens, and `docs/phones.md` (how to build, install on the Pixel, and send to TestFlight)
+- Create: `capacitor.config.ts` (`appId: 'com.sproutsygarden.app'`, `appName: 'Sproutsy Garden'`, `webDir: 'dist'`, background colour from tokens, iOS `contentInset: 'never'`), `android/`, `ios/` (via `npx cap add`), app icon and splash placeholders from the design tokens, and `docs/phones.md` (how to build, install on the Pixel, and send to TestFlight)
 - Modify: `package.json` scripts `android:sync`, `ios:sync` (as in SpendFolio)
 - Test: `tests/e2e/offline.spec.ts`
 
