@@ -453,6 +453,23 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - [ ] **Step 4:** Run the same command. Expected: PASS.
 - [ ] **Step 5: Commit** `feat: one daily "check your plants" reminder per phone`
 
+### Task 13A: Dark theme (owner decision 2026-12-04)
+
+**Files:**
+- Modify: `src/theme/tokens.css` (a dark token set), `tailwind.config.js` if needed, `src/screens/Profile.tsx` (Appearance), `src/copy.ts`, `design/mockups.html` (dark frames)
+- Create: `src/lib/theme.ts`
+- Test: `tests/unit/theme.test.ts`, `tests/e2e/theme.spec.ts`
+
+**Interfaces:**
+- Produces: `type ThemeChoice = 'system' | 'light' | 'dark'`; `getTheme(): ThemeChoice` and `setTheme(choice: ThemeChoice): void`, saved on the device (`localStorage`, key `sproutsy:theme`, default `system`); `applyTheme()` sets `data-theme="dark"|"light"` on `<html>` and follows `prefers-color-scheme` while the choice is `system`.
+
+- [ ] **Step 0: The owner approves the look first.** Add dark versions of the Home, My Garden, plant profile and sign-in frames to `design/mockups.html` (same layout, dark tokens: deep green-black backgrounds, warm off-white text, the leaf greens lifted for contrast), publish privately, and wait for the owner's approval. No dark screens are built before that.
+- [ ] **Step 1: Write the failing tests.** Unit: `getTheme()` defaults to `system`; `setTheme('dark')` persists and `applyTheme()` sets `data-theme="dark"`; with `system`, a `prefers-color-scheme: dark` media change switches it. E2E (`pixel` and `tablet`, `colorScheme: 'dark'`): every stage 1 screen renders with dark tokens and no element has text contrast under 4.5:1 (computed from the rendered colours); Profile → Appearance → Light overrides the system setting and survives a reload; plant photos are never filtered or dimmed.
+- [ ] **Step 2:** Run `npm test -- theme` and `npm run test:e2e -- theme`. Expected: FAIL.
+- [ ] **Step 3:** Implement. Every colour comes from a token (no hard-coded colours in components; add a lint or unit check that `src/` has no hex colours outside `tokens.css`). Default pictures (SVGs) get dark-friendly fills through `currentColor`/tokens. The phone status bar and splash follow the theme (Task 14 uses `applyTheme` output).
+- [ ] **Step 4:** Run the same commands. Expected: PASS.
+- [ ] **Step 5: Commit** `feat: dark theme with system, light and dark choices`
+
 ### Task 14: Android and iOS apps
 
 **Files:**

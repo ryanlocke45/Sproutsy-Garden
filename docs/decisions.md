@@ -20,6 +20,9 @@ This file records the owner's decisions and the builder's rulings. Read it befor
 | 2026-12-04 | The mockups (`design/mockups.html`) were approved. Default plant pictures can be replaced with the person's own photo. |
 | 2026-12-04 | Realtime and the household work the same way as SpendFolio's. |
 | 2026-12-04 | The camera and security settings match SpendFolio's. The biometric lock is not copied, because SpendFolio offers it only on the website. |
+| 2026-12-04 | **Dark mode: yes.** Built in stage 1 as Task 13A (System / Light / Dark, default System), after the owner approves dark mockups. |
+| 2026-12-04 | **A hosted Supabase project: yes** (free tier for the household now, plus a separate staging project). Not created yet: see `docs/known-issues.md` Q3. |
+| 2026-12-04 | **Legal documents:** drafted by adapting SpendFolio's, in `docs/legal/`, for professional review. |
 | 2026-12-04 | **Permanent development, testing, security and release standards** apply, in `CLAUDE.md`. They are a commercial-quality bar: tablets, landscape, and Chrome, Safari, Firefox and Edge are supported. There are performance targets for gardens of up to 500 plants, a backup and recovery strategy, legal and privacy preparation for Canada and the US, and the milestone reporting format. |
 
 ## Builder's rulings
@@ -39,4 +42,4 @@ This file records the owner's decisions and the builder's rulings. Read it befor
 | R11 | Camera and security as in SpendFolio:<br>• in-app camera with a library fallback;<br>• password rules: at least 10 characters, a letter, a digit and a special character;<br>• Remember me, change password, sign out of this device;<br>• the browser is asked to keep the offline copy;<br>• `safeLog`;<br>• CSP and security headers;<br>• Android `allowBackup=false`;<br>• the iPhone's web storage is kept out of backups. | Owner request. | None. |
 | R12 | Only Chromium is installed in the build environment. The "iphone" e2e project uses the iPhone 14 profile on Chromium. WebKit (Safari) runs are recorded as **Unverified** until they run in CI or on a device. | Browser installs aren't allowed in this environment. | Safari-only bugs surface later. |
 | R13 | Following the owner's standards, every screen works at phone widths (360 and 430 px) and tablet widths (640–1024 px), in portrait and landscape. Wide screens use a centred content column. The e2e projects are `pixel`, `iphone`, `tablet` (Galaxy Tab S9) and `pixel-landscape`. Firefox, Edge, desktop Safari and iPad (WebKit) are added to the release checks. | Owner standards (2026-12-04). | Layout rework if the owner wants a different tablet layout. |
-| R14 | Dark mode is **not** in stage 1. The design is light only, and the theme tokens are kept in one file so a dark theme can be added. It is listed in `docs/known-issues.md` as an open question for the owner. | The standards say "dark mode if supported", and the approved mockups are light only. | Add a dark token set later. |
+| R14 | ~~Dark mode not in stage 1.~~ Superseded the same day: the owner said yes, so it is Task 13A. Dark mockups are approved before it is built. | Owner decision. | None. |

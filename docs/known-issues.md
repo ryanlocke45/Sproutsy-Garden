@@ -27,16 +27,16 @@ This is the register of known bugs, gaps, accepted risks and questions for the o
 
 | Id | Question | Why it matters |
 |---|---|---|
-| Q1 | Dark mode: should the app have a dark theme, and from which stage? (R14: not in stage 1) | The standards say "dark mode if supported". The approved mockups are light only. |
-| Q2 | Apple Developer account ($99/year, as an individual): when will it be set up? | It's needed for any iPhone or iPad build (TestFlight) and for real-device testing. |
-| Q3 | A hosted Supabase project: free tier for the household now, and a separate staging project? | Needed before the household can use the app on their phones. The backup plan (KI-1) depends on it. |
-| Q4 | Should the repository stay public? | Anyone can read the code and the documentation. No secrets are in it, but private is usual for a commercial app. |
-| Q5 | Legal documents: who will review the Privacy Policy and Terms (a lawyer, or a reviewed template)? | They need a professional review for Canada (PIPEDA, Quebec Law 25) and the US (CCPA/CPRA, FTC) before the store launch. |
+| Q2 | Apple Developer account ($99/year, as an individual): the owner says "soon". | It's needed for any iPhone or iPad build (TestFlight) and for real-device testing. |
+| Q3 | A hosted Supabase project. The owner said yes (2026-12-04), but it isn't created yet, for two reasons. First, this session's permission system refused the create call. Second, the Supabase organisation is on the free plan and already has 2 active projects (SpendFolio and an older \"bolt-native-database\"), which is the free plan's limit. **Options:** pause or delete the older project if it isn't used, or move the organisation to Pro ($25/month, more for each extra project). Then create \"Sproutsy Garden\" in Canada (ca-central-1), plus staging. The schema goes on after the stage 1 final review, with the owner's go-ahead. | Needed before the household can use the app on their phones. The backup plan (KI-1) depends on it. |
+| Q4 | Should the repository stay public? Recommendation (2026-12-04): **make it private** now. | Anyone can read the code and the documentation. No secrets are in it, but private is usual for a commercial app. |
+| Q5 | Legal documents: drafts adapted from SpendFolio's are in `docs/legal/`. Who will review them (a lawyer, or a reviewed template)? | They need a professional review for Canada (PIPEDA, Quebec Law 25) and the US (CCPA/CPRA, FTC) before the store launch. |
 
 ## Resolved
 
 | Id | Issue | Resolution |
 |---|---|---|
+| Q1 | Dark mode? | Yes, in stage 1 as Task 13A (owner, 2026-12-04) |
 | — | Join race could move a third person's garden into a household they never joined | Locks in id order, plus re-checks (6d738d1) |
 | — | Realtime delete events exposed other households' member ids | Published tables and replica identity changed to SpendFolio's design (6d738d1) |
 | — | Deleting an owner's account wiped the shared garden | `ON DELETE RESTRICT` (6d738d1) |
