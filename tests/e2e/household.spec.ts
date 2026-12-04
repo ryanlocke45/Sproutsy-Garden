@@ -50,7 +50,8 @@ const escaped = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
  * while the page is being closed, so a socket closed at any other time (a sync that subscribes and unsubscribes in a
  * loop, for example) still fails the test.
  */
-const REALTIME_CLOSED_ON_PAGEHIDE = new RegExp(
+// Built on first use, not when the spec loads: listing the tests must not need the local stack.
+const realtimeClosedOnPagehide = (): RegExp => new RegExp(
   `^warning: WebSocket connection to '${escaped(stack().url.replace(/^http/, 'ws'))}/realtime/v1/websocket\\?[^']*' failed: `
   + 'WebSocket is closed before the connection is established\\. @ [^ ]*/node_modules/\\.vite/deps/@supabase_supabase-js\\.js(\\?v=\\w+)?$',
 );
@@ -59,7 +60,8 @@ async function pageGoesAway(page: Page, step: () => Promise<void>) {
   const w = watched.find((x) => x.name === pageNames.get(page));
   const from = w ? w.problems.length : 0;
   await step();
-  if (w) w.problems.splice(from, w.problems.length - from, ...w.problems.slice(from).filter((p) => !REALTIME_CLOSED_ON_PAGEHIDE.test(p)));
+  const expected = realtimeClosedOnPagehide();
+  if (w) w.problems.splice(from, w.problems.length - from, ...w.problems.slice(from).filter((p) => !expected.test(p)));
 }
 
 const onlyPixel = (info: TestInfo) => test.skip(info.project.name !== 'pixel', 'a two-person flow: run once, on the Pixel project');
@@ -682,6 +684,9 @@ async function failedRemovalSwitch(browser: Browser, info: TestInfo) {
   const b = await newPerson(browser, info, 'B', 'Pixel 7');
   const owner = await apiPerson('fail-owner', 'Olive');
   const member = await joinedMember(b, owner, 'Fay');
+  let reads = 0; // reads of who owns a household (asked only after the phone has really moved)
+  b.on('request', (r) => { if (/\/rest\/v1\/households\?.*select=owner_id/.test(r.url())) reads++; });
+  const ownerReads = () => reads;
   await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBeGreaterThan(0);
   await b.evaluate(() => {
     const original = IDBObjectStore.prototype.clear;
@@ -690,15 +695,19 @@ async function failedRemovalSwitch(browser: Browser, info: TestInfo) {
   await owner.client.rpc('remove_household_member', { p_user_id: member.id });
   await b.evaluate(() => window.dispatchEvent(new Event('online')));
   await expect(b.getByText(copy.household.switchFailedRemovedTitle)).toBeVisible({ timeout: 15_000 });
-  allow(b, /warning: auth: switch household/);
-  return { b, owner };
+  allow(b, /^warning: auth: switch household: failed @ .*\/src\/lib\/safeLog\.ts$/);
+  return { b, owner, ownerReads };
 }
 
 test('a switch that fails shows its own message, and Try again finishes it, wipe included', async ({ browser }, info) => {
   onlyPixel(info);
-  const { b, owner } = await failedRemovalSwitch(browser, info);
+  const { b, owner, ownerReads } = await failedRemovalSwitch(browser, info);
   await expect(b.getByText(copy.household.switchFailedHint)).toBeVisible();
   await expect(b.getByText(copy.household.switchFailedSelfTitle)).toHaveCount(0); // the person made no change: no "your change went through"
+  // The phone hasn't moved and nothing was lost: no notice is stored that would say it moved, and no owner is looked up.
+  await b.waitForTimeout(1000);
+  expect(await b.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('plant_notice_')))).toEqual([]);
+  expect(ownerReads()).toBe(0);
   await b.getByRole('button', { name: copy.app.tryAgain }).click();
   await expect(b.getByRole('heading', { name: copy.household.title, level: 1 })).toBeVisible({ timeout: 15_000 });
   await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBe(0); // the old household is gone from the phone
@@ -706,7 +715,7 @@ test('a switch that fails shows its own message, and Try again finishes it, wipe
   await expect(b.getByText(copy.household.removedCalm)).toBeVisible();
   await b.reload(); // the stored notice is the one that was recounted on the retry
   await expect(b.getByText(copy.household.removedCalm)).toBeVisible();
-  // Closed right after the reload: the realtime socket may still be connecting (see REALTIME_CLOSED_ON_PAGEHIDE).
+  // Closed right after the reload: the realtime socket may still be connecting (see realtimeClosedOnPagehide).
   await pageGoesAway(b, () => b.context().close());
 });
 
@@ -863,7 +872,7 @@ test('a leave whose switch fails shows the app\'s own Try again screen with true
   await expect(b.getByRole('heading', { name: copy.household.title, level: 1 })).toBeVisible({ timeout: 15_000 });
   await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBe(0);
   await expect.poll(async () => (await localGarden(b)).members).toEqual(['Sol:owner']);
-  allow(b, /^warning: auth: switch household: string @ .*\/src\/lib\/safeLog\.ts$/);
+  allow(b, /^warning: auth: switch household: failed @ .*\/src\/lib\/safeLog\.ts$/);
   await b.context().close();
 });
 
@@ -887,4 +896,75 @@ test('a member list without the person: the household is checked again, and the 
   await expect(a.getByLabel(copy.household.codeInput)).toBeVisible({ timeout: 10_000 });
   allow(a, /^warning: household: load members: not_listed @ .*\/src\/lib\/safeLog\.ts$/);
   await a.context().close();
+});
+
+// ---- fix round 5 ----
+
+/** Holds the read of who owns a household (asked after a move, to word the notice) until the test lets it go. */
+async function holdOwnerRead(page: Page) {
+  let release: () => void = () => undefined;
+  const gate = new Promise<void>((r) => { release = r; });
+  let seen = 0;
+  await page.route(/\/rest\/v1\/households\?.*select=owner_id/, async (route) => {
+    seen++;
+    await gate;
+    await route.continue().catch(() => undefined);
+  });
+  return { release, seen: () => seen };
+}
+
+test('removed with a change still waiting: the count is kept even if the owner read never answers and the app reloads', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('hang-owner', 'Olive');
+  const member = await joinedMember(b, owner, 'Hal');
+  await seedHeld(b); // one change the cloud keeps refusing, held on the phone
+  const read = await holdOwnerRead(b);
+  await owner.client.rpc('remove_household_member', { p_user_id: member.id });
+  await b.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect.poll(async () => (await localGarden(b)).householdId, { timeout: 15_000 }).not.toBe(owner.householdId);
+  await expect.poll(read.seen).toBe(1); // the read is on its way and never answers
+  // The phone copy (with the held change) is wiped by now: the count must already be shown and stored.
+  await expect(b.getByText(copy.household.removedLost(1))).toBeVisible();
+  await b.reload(); // the app closes in the middle of the read
+  await expect(b.getByText(copy.household.removedLost(1))).toBeVisible();
+  read.release();
+  await pageGoesAway(b, () => b.context().close());
+});
+
+test('the notice is refined only while it is still the one shown: closed during the owner read, it stays closed', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('refine-owner', 'Olive');
+  const member = await joinedMember(b, owner, 'Rey');
+  const read = await holdOwnerRead(b);
+  await owner.client.rpc('remove_household_member', { p_user_id: member.id });
+  await b.evaluate(() => window.dispatchEvent(new Event('online')));
+  // Until the owner is known the notice says only what is sure.
+  await expect(b.getByText(copy.household.changedCalm)).toBeVisible({ timeout: 15_000 });
+  await b.getByRole('button', { name: copy.common.close }).click();
+  await expect(b.getByText(copy.household.changedCalm)).toHaveCount(0);
+  read.release();
+  await expect.poll(read.seen).toBe(1);
+  await b.waitForTimeout(1500); // the read has answered
+  await expect(b.getByText(copy.household.removedCalm)).toHaveCount(0);
+  expect(await b.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('plant_notice_')))).toEqual([]);
+  await b.context().close();
+});
+
+test('once the owner read answers, the notice says the person is back in their own garden', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('refined-owner', 'Olive');
+  const member = await joinedMember(b, owner, 'Ria');
+  const read = await holdOwnerRead(b);
+  await owner.client.rpc('remove_household_member', { p_user_id: member.id });
+  await b.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(b.getByText(copy.household.changedCalm)).toBeVisible({ timeout: 15_000 });
+  read.release();
+  await expect(b.getByText(copy.household.removedCalm)).toBeVisible();
+  await expect(b.getByText(copy.household.changedCalm)).toHaveCount(0);
+  await b.reload();
+  await expect(b.getByText(copy.household.removedCalm)).toBeVisible(); // the refined words are the stored ones
+  await pageGoesAway(b, () => b.context().close());
 });

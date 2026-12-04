@@ -125,6 +125,8 @@ function readNotice(uid: string): HouseholdNotice | null {
     return { kind: 'removed', lost, to: to === 'own' || to === 'other' ? to : 'unknown' };
   } catch { return null; }
 }
+const sameNotice = (a: HouseholdNotice | null, b: HouseholdNotice): boolean =>
+  a !== null && a.kind === b.kind && a.lost === b.lost && (a.kind !== 'removed' || (b.kind === 'removed' && a.to === b.to));
 function writeNotice(uid: string, v: HouseholdNotice | null): void {
   try { if (v) localStorage.setItem(noticeKey(uid), JSON.stringify(v)); else localStorage.removeItem(noticeKey(uid)); } catch { /* storage unavailable */ }
 }
@@ -198,21 +200,28 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setHouseholdId(id); setHouseholdLoaded(loaded); setHouseholdFailed(failed); setSwitchFailed(failed ? notify : null);
       },
     });
-    if (result.status === 'failed') logKind('auth: switch household', 'failed');
-    if (result.status === 'switched' || result.status === 'failed') {
-      let notice: HouseholdNotice | null = result.lost !== 0 ? { kind: 'lost', lost: result.lost } : null;
-      if (notify === 'removed') {
-        // Removed from the old household, or joined another one elsewhere: the notice says which is shown now.
-        const asked = switcher.epoch();
-        const own = await ownsHousehold(next, uid);
-        if (asked !== switcher.epoch()) return result; // signed out or moved again meanwhile: this notice is no longer true
-        notice = { kind: 'removed', lost: result.lost, to: own === null ? 'unknown' : own ? 'own' : 'other' };
-      }
-      if (notice) { // memory and storage always hold the same notice (a retried switch replaces the first attempt's)
-        setHouseholdNotice(notice);
-        writeNotice(uid, notice);
-      }
-    }
+    if (result.status === 'failed') logKind('auth: switch household', { code: 'failed' });
+    if (result.status !== 'switched' && result.status !== 'failed') return result;
+    const moved = result.status === 'switched';
+    // Written at once, before anything else can happen (the app closing, another switch): the phone copy is already
+    // wiped, so this is the only record of how many changes were lost. A removal that didn't move the phone says nothing
+    // about where it is (the failure screen says it) unless changes were lost. Memory and storage hold the same notice
+    // (a retried switch replaces the first attempt's).
+    const notice: HouseholdNotice | null = notify === 'removed'
+      ? (moved || result.lost !== 0 ? { kind: 'removed', lost: result.lost, to: 'unknown' } : null)
+      : (result.lost !== 0 ? { kind: 'lost', lost: result.lost } : null);
+    if (!notice) return result;
+    setHouseholdNotice(notice);
+    writeNotice(uid, notice);
+    if (notice.kind !== 'removed' || !moved) return result;
+    // Then, which household is shown now: the person's own (removed), or another one (joined elsewhere). Only applied
+    // while that notice is still the current one: not after a sign-out, another switch, or the person closing it.
+    const asked = switcher.epoch();
+    const own = await ownsHousehold(next, uid);
+    if (own === null || asked !== switcher.epoch() || !sameNotice(readNotice(uid), notice)) return result;
+    const refined: HouseholdNotice = { ...notice, to: own ? 'own' : 'other' };
+    setHouseholdNotice(refined);
+    writeNotice(uid, refined);
     return result;
   }, [uid, switcher, stopSyncCapped]);
 
