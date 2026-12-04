@@ -28,12 +28,12 @@ Source ids: ncsu = NC State, mbg = Missouri Botanical Garden, rhs / rhs-var = Ro
 | Plant | Confidence | ASPCA match | Claims | confirmed | single-source | conflicting | estimated | unknown | Sources cited |
 |---|---|---|---|---|---|---|---|---|---|
 | aglaonema-commutatum | low | related-species | 50 | 16 | 19 | 5 | 1 | 9 | umd-root-rot, umd-mealybugs, umd-scale, ncsu, uf-aglao, uf-air, mbg, rhs, wfo, wfo-modestum, gbif, kew-wcvp, aspca-chinese |
-| chlorophytum-comosum | medium | species | 54 | 25 | 20 | 2 | 0 | 7 | umd-watering, umd-root-rot, umd-scale, ncsu, uf-air, mbg, rhs, wfo, gbif, kew-wcvp, aspca-anthericum, aspca-chloro, aspca-ribbon, aspca-ivy, aspca-spider, aspca-walking |
+| chlorophytum-comosum | medium | species | 54 | 24 | 21 | 2 | 0 | 7 | umd-watering, umd-root-rot, umd-scale, ncsu, uf-air, mbg, rhs, wfo, gbif, kew-wcvp, aspca-anthericum, aspca-chloro, aspca-ribbon, aspca-ivy, aspca-spider, aspca-walking |
 | dracaena-trifasciata | medium | species | 64 | 18 | 36 | 2 | 2 | 6 | umd-watering, umd-root-rot, umd-mealybugs, umd-scale, umd-fertilizer, ncsu, mbg, rhs, aspca-nest, aspca-tongue, aspca-snake, wfo, gbif, kew-wcvp |
 | epipremnum-aureum | medium | species | 69 | 31 | 27 | 5 | 1 | 5 | ncsu, mbg, rhs, psu, aspca, aspca-devils-ivy, umd-watering, umd-overwatered, umd-root-rot, umd-mealybugs, umd-scale, umd-low-light, umd-leaf-spot, umd-botrytis, wfo, gbif, kew-wcvp, aspca-ivy-arum, aspca-taro-vine, aspca-marble-queen |
-| ficus-elastica | medium | genus | 56 | 15 | 29 | 1 | 0 | 11 | umd-watering, umd-mealybugs, umd-scale, ncsu, mbg, rhs, wfo, gbif, aspca-weeping, aspca-indian-rubber |
+| ficus-elastica | medium | genus | 57 | 16 | 29 | 1 | 0 | 11 | umd-watering, umd-mealybugs, umd-scale, ncsu, mbg, rhs, wfo, gbif, aspca-weeping, aspca-indian-rubber |
 | ficus-lyrata | medium | genus | 56 | 16 | 28 | 3 | 0 | 9 | umd-mealybugs, umd-scale, ncsu, uf-fin, mbg, rhs, wfo, gbif, kew-wcvp, aspca-weeping |
-| monstera-deliciosa | medium | species | 55 | 23 | 23 | 5 | 1 | 3 | umd-watering, umd-overwatered, umd-drought, umd-low-light, umd-root-rot, umd-mealybugs, umd-scale, umd-fungus-gnats, umd-fertilizer, ncsu, psu, mbg, rhs, aspca-ceriman, aspca-cutleaf, aspca-hurricane, aspca-breadfruit, aspca-mother, aspca-swiss, wfo, gbif, kew-wcvp |
+| monstera-deliciosa | medium | species | 55 | 23 | 23 | 5 | 1 | 3 | umd-watering, umd-overwatered, umd-drought, umd-low-light, umd-root-rot, umd-mealybugs, umd-scale, umd-fungus-gnats, umd-fertilizer, ncsu, psu, mbg, rhs, aspca-ceriman, aspca-cutleaf, aspca-hurricane, aspca-breadfruit, aspca-mother, aspca-swiss, aspca-pertusum, wfo, gbif, kew-wcvp |
 | philodendron-hederaceum | medium | species | 63 | 18 | 30 | 5 | 0 | 10 | umd-watering, umd-root-rot, umd-mealybugs, umd-scale, ncsu, uf-heart, psu-pothos, mbg, rhs, rhs-var, wfo, wfo-micans, gbif, kew-wcvp, aspca-heart, aspca-cordatum |
 | spathiphyllum-wallisii | low | genus | 49 | 7 | 28 | 7 | 0 | 7 | umd-watering, umd-mealybugs, umd-scale, ncsu, uf-pl, rhs, wfo, gbif, kew-wcvp, aspca-peace, aspca-mauna |
 | zamioculcas-zamiifolia | medium | none | 41 | 18 | 19 | 2 | 0 | 2 | umd-watering, umd-root-rot, umd-scale, ncsu, uf-zz, mbg, rhs, wfo, gbif, kew-wcvp |
@@ -45,7 +45,7 @@ Source ids: ncsu = NC State, mbg = Missouri Botanical Garden, rhs / rhs-var = Ro
 - Conflicts recorded: identification.native_range, growing_conditions.light, growing_conditions.soil, care.watering.approach, care.fertilising, health.pests, growing_conditions.temperature.
 
 ### monstera-deliciosa (medium)
-- Six ASPCA entries (species match). minimum_c 18 (RHS note for keeping it outdoors) with a temperature conflict; light now a conflict (NC State attributes and RHS position allow some direct sun). Fern scale given armoured-scale signs. NC State's human poisoning symptoms moved to safety.people. The ASPCA 'Mother-in-Law' entry is a Monstera deliciosa entry. Penn State prints 'Ablo Variegata' (typo).
+- Seven ASPCA entries (species match; the seventh, Philodendron Pertusum, is filed under the synonym and the genus-level name Philodendron spp, noted in a safety.aspca conflicts entry). minimum_c 18 (RHS note for keeping it outdoors) with a temperature conflict; light now a conflict (NC State attributes and RHS position allow some direct sun). Fern scale given armoured-scale signs. NC State's human poisoning symptoms moved to safety.people. The ASPCA 'Mother-in-Law' entry is a Monstera deliciosa entry. Penn State prints 'Ablo Variegata' (typo).
 - Conflicts recorded: identification.native_range, growing_conditions.soil, care.fertilising, growing_conditions.light, growing_conditions.temperature.
 
 ### dracaena-trifasciata (medium)
@@ -73,7 +73,7 @@ Source ids: ncsu = NC State, mbg = Missouri Botanical Garden, rhs / rhs-var = Ro
 - Conflicts recorded: growing_conditions.light, safety.aspca.
 
 ### philodendron-hederaceum (medium)
-- Two ASPCA entries (Heartleaf Philodendron, and Cordatum under the synonym P. oxycardium; species match). 'Micans' is a synonym only: no fetched page describes it as a cultivar, which differs from the catalogue ruling. Conflicts: temperature (UF 10 C vs RHS 15 C), soil, fertilising, pruning, watering. The two RHS pages differ on hardiness (H1A species, H1B var. hederaceum).
+- Two ASPCA entries (Heartleaf Philodendron, and Cordatum under the synonym P. oxycardium; species match). 'Micans' is a synonym only: no fetched page describes it as a cultivar, and the catalogue ruling now agrees. Conflicts: temperature (UF 10 C vs RHS 15 C), soil, fertilising, pruning, watering. The two RHS pages differ on hardiness (H1A species, H1B var. hederaceum).
 - Conflicts recorded: growing_conditions.temperature, growing_conditions.soil, care.fertilising, care.pruning, care.watering.approach.
 
 ### aglaonema-commutatum (low)
@@ -94,6 +94,6 @@ Source ids: ncsu = NC State, mbg = Missouri Botanical Garden, rhs / rhs-var = Ro
 ## Concerns
 
 1. Root cuttings: now recorded for rubber plant (NC State, single-source, no method details on the page). No source describes root cuttings for snake plant, so none are recorded there.
-2. 'Micans' remains a synonym only; no source describes it as a cultivar. The catalogue ruling says to cover it as a cultivar; the two should be brought into line.
+2. 'Micans' is recorded as a synonym only; no source describes it as a cultivar, and the catalogue ruling now says the same.
 3. Peace lily, both figs and the aglaonema rest on genus-level or related-species ASPCA matches. The toxic findings apply for safety; the app should say "the ASPCA lists the genus", not that the species is listed by name.
 4. Source independence: NC State and MBG text for fiddle-leaf fig is near-identical, and NC State's ZZ distribution matches Kew's.

@@ -175,11 +175,10 @@
       ]
     },
     "stems_and_roots": {
-      "text": "Long, arching flowering stems carry the flowers, and plantlets form along them.",
-      "basis": "confirmed",
+      "text": "The leaves rise from a short, compressed stem, and long green stolons grow from the plant carrying the flowers and the plantlets. The fleshy, tuberous roots are covered under repotting.",
+      "basis": "single-source",
       "sources": [
-        "ncsu",
-        "mbg"
+        "ncsu"
       ]
     },
     "flowers": {

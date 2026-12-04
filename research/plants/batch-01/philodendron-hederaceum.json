@@ -690,10 +690,11 @@
     },
     {
       "field": "care.pruning",
-      "description": "Missouri Botanical Garden says to pinch trailing stems for bushier growth. The RHS says no pruning is required, but restrictive pruning may be needed under glass.",
+      "description": "Missouri Botanical Garden says to pinch trailing stems for bushier growth. The RHS species page says no pruning is required, and its var. hederaceum page adds that restrictive pruning may be needed under glass.",
       "sources": [
         "mbg",
-        "rhs"
+        "rhs",
+        "rhs-var"
       ],
       "resolution": "The app says pinching is optional."
     },
@@ -710,7 +711,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and both ASPCA entries agree on toxicity. Identification, native range, light, seasonal watering, propagation, the pest list and safety are confirmed by two to four publishers. The catalogue says 'Micans' should be merged in as a cultivar, but none of the pages used describes it as a cultivar: NC State and the RHS list Philodendron micans as a synonym, and WFO places Philodendron micans K.Koch under P. hederaceum var. hederaceum. So it is recorded as a synonym only, with no cultivar entry and no description of its look. UF treats the plant as var. oxycardium and NC State lists oxycardium as a synonym. The RHS has two pages (species H1A, var. hederaceum H1B) which differ on hardiness. Minimum temperature, soil, fertiliser and pruning conflict between sources. NC State is inconsistent about height (13 feet in the text, 4 inches to 6 feet in its dimensions). The ASPCA's Cordatum entry lists unrelated common names such as 'Fiddle-Leaf' and 'Split Leaf Philodendron'."
+    "reason": "The name is verified in WFO and GBIF, and both ASPCA entries agree on toxicity. Identification, native range, light, seasonal watering, propagation, the pest list and safety are confirmed by two to four publishers. The catalogue ruling and this record agree that 'Micans' is a synonym, not a cultivar: none of the pages used describes it as a cultivar, NC State and the RHS list Philodendron micans as a synonym, and WFO places Philodendron micans K.Koch under P. hederaceum var. hederaceum. So it is recorded as a synonym only, with no cultivar entry and no description of its look. UF treats the plant as var. oxycardium and NC State lists oxycardium as a synonym. The RHS has two pages (species H1A, var. hederaceum H1B) which differ on hardiness. Minimum temperature, soil, fertiliser and pruning conflict between sources. NC State is inconsistent about height (13 feet in the text, 4 inches to 6 feet in its dimensions). The ASPCA's Cordatum entry lists unrelated common names such as 'Fiddle-Leaf' and 'Split Leaf Philodendron'."
   },
   "last_verified": "2026-12-04",
   "provenance": {

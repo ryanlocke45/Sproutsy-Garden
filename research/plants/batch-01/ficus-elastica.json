@@ -546,9 +546,10 @@
     },
     "toxic_principles": {
       "text": "The ASPCA has no entry naming Ficus elastica; its genus-level listing is applied for safety. Its Weeping Fig entry is filed under 'Ficus sp.' (genus-level) and reports it toxic to dogs, cats and horses, naming ficin (a protein-digesting enzyme) and ficusin (a psoralen). NC State tags this species as a problem for cats, dogs and horses, but does not give a toxic principle. (The ASPCA's separate Indian Rubber Plant entry is actually Ficus benjamina, not this plant.)",
-      "basis": "single-source",
+      "basis": "confirmed",
       "sources": [
-        "aspca-weeping"
+        "aspca-weeping",
+        "ncsu"
       ]
     },
     "clinical_signs": {

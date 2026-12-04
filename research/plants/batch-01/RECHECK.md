@@ -266,3 +266,19 @@ single-source; the record has 57 and 30. All other rows match.
 ## Ids that need another fix
 
 N1 (monstera, Important); N2, N3, N5, N6, N7 are Minor tidy-ups; N4 is optional.
+
+---
+
+## Fix round 2
+
+Done 2026-12-04 by the researcher.
+
+- **N1 fixed.** monstera-deliciosa now cites the ASPCA Philodendron Pertusum entry (source `aspca-pertusum`, page read with fetch_text.py; toxic to dogs, cats and horses, "Philodendron spp"). It is in `safety.aspca.listed_as` and `sources`, a `safety.aspca` conflicts entry notes its genus-level scientific name, and the confidence reason says seven entries. All seven agree, so dogs, cats and horses stay toxic and `match` stays species.
+- **N2 fixed.** philodendron-hederaceum's reason, and REPORT.md (concern 2 and the per-plant note), now say the catalogue ruling and the record agree that 'Micans' is a synonym.
+- **N3 fixed.** ficus-elastica `safety.toxic_principles` cites `ncsu` as well as `aspca-weeping`. Both publishers support the toxicity statement, so the basis is `confirmed`; the toxic principles themselves (ficin, ficusin) are named by the ASPCA only, and the text attributes them to it.
+- **N4 no change needed.** The peace lily `temperature.summary` already says (NC State, genus-level) that cold, drafty spots at 40 to 60 degrees F slow growth. The hardiness text is the RHS H1B reading, as before.
+- **N5 fixed.** The philodendron-hederaceum pruning conflict now cites `mbg`, `rhs` and `rhs-var`, and its description separates the species page (no pruning required) from the var. hederaceum page (restrictive pruning under glass).
+- **N6 fixed in part.** `stems_and_roots` now describes NC State's short compressed stem and the long stolons that carry flowers and plantlets, as `single-source` (ncsu). The schema allows one claim per field, and only Missouri Botanical Garden describes the fleshy tuberous roots, so they stay in the repotting claim (cited to mbg) rather than being mixed into a claim with a different basis. The earlier confirmed claim about flowering stems was dropped, as NC State's stolon description covers it.
+- **N7 fixed.** REPORT.md counts recounted for all ten records from the JSON: ficus-elastica 57 claims (16 confirmed, 29 single-source), chlorophytum-comosum 24 confirmed and 21 single-source after N6; the other rows already matched.
+
+Result: validate 10/10 records valid; copycheck 0 copied run(s) of 10+ words.

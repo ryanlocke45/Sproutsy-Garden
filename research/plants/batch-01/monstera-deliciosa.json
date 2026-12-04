@@ -591,7 +591,8 @@
         "Hurricane Plant",
         "Mexican Breadfruit",
         "Mother-in-Law",
-        "Swiss Cheese Plant"
+        "Swiss Cheese Plant",
+        "Philodendron Pertusum (listed as Philodendron spp)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -602,7 +603,8 @@
         "aspca-hurricane",
         "aspca-breadfruit",
         "aspca-mother",
-        "aspca-swiss"
+        "aspca-swiss",
+        "aspca-pertusum"
       ]
     },
     "toxic_principles": {
@@ -686,11 +688,20 @@
         "psu"
       ],
       "resolution": "The app uses the warmest minimum, 18 °C (safety first), and shows the others."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's Philodendron Pertusum entry is filed under the genus-level scientific name Philodendron spp, while its other six entries use Monstera deliciosa. All seven report the plant toxic to dogs, cats and horses, so the record's toxic values do not change.",
+      "sources": [
+        "aspca-pertusum",
+        "aspca-ceriman"
+      ],
+      "resolution": "All seven ASPCA entries agree, so the match stays at species level and dogs, cats and horses are recorded as toxic."
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF and toxicity comes from six ASPCA entries, which agree with NC State, Penn State and the RHS. Humidity, watering approach, propagation and the main pests are confirmed by two or more publishers. Open points: light (direct sun), minimum temperature, soil type, feeding and the native-range countries are recorded as conflicts; repotting and pruning are single-source; the sources do not describe aphid, mite or thrips damage. The RHS and UMD pages are general or glasshouse advice and are labelled as such."
+    "reason": "The name is verified in WFO and GBIF and toxicity comes from seven ASPCA entries (six name this species; the seventh, Philodendron Pertusum, is filed under the synonym and the genus-level name Philodendron spp), which agree with NC State, Penn State and the RHS. Humidity, watering approach, propagation and the main pests are confirmed by two or more publishers. Open points: light (direct sun), minimum temperature, soil type, feeding and the native-range countries are recorded as conflicts; repotting and pruning are single-source; the sources do not describe aphid, mite or thrips damage. The RHS and UMD pages are general or glasshouse advice and are labelled as such."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -852,6 +863,13 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Monstera deliciosa distribution, World Checklist of Vascular Plants",
       "url": "https://api.gbif.org/v1/species/2868241/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-pertusum",
+      "publisher": "ASPCA",
+      "title": "ASPCA Philodendron Pertusum (Toxic and Non-toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/philodendron-pertusum",
       "accessed": "2026-12-04"
     }
   ]
