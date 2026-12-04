@@ -57,8 +57,8 @@ function Gate() {
   if (householdFailed && !householdId) {
     return (
       <div className="grid min-h-dvh place-items-center bg-cream px-5">
-        <EmptyState icon={<CloudOff size={28} />} title={switchFailed === 'removed' ? copy.household.switchFailedRemovedTitle : switchFailed === 'self' ? copy.household.errors.failed : copy.app.loadFailed}
-          hint={switchFailed === 'removed' ? copy.household.switchFailedRemovedHint : switchFailed === 'self' ? copy.household.switchFailedSelfHint : copy.app.loadFailedHint}>
+        <EmptyState icon={<CloudOff size={28} />} title={switchFailed === 'removed' ? copy.household.switchFailedRemovedTitle : switchFailed === 'self' ? copy.household.switchFailedSelfTitle : copy.app.loadFailed}
+          hint={switchFailed ? copy.household.switchFailedHint : copy.app.loadFailedHint}>
           <Button className="mt-5" onClick={retryHousehold}>{copy.app.tryAgain}</Button>
         </EmptyState>
       </div>

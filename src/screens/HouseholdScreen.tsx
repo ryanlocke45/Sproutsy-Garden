@@ -5,9 +5,11 @@ import { useAuth } from '@/lib/auth';
 import { useGarden } from '@/lib/garden';
 import {
   DISPLAY_NAME_MAX, HOUSEHOLD_NAME_MAX, HouseholdActionError, createInvite, currentInvite, formatCode, joinWithCode,
-  leaveHousehold, nameProblem, readHouseholdName, removeMember, renameHousehold, setDisplayName, setNotice, peekNotice, clearNotice,
+  householdNoticeText, leaveHousehold, nameProblem, readHouseholdName, removeMember, renameHousehold, setDisplayName, setNotice, peekNotice,
+  clearNotice,
   type ActionError, type JoinError, type Notice,
 } from '@/lib/household';
+import { localAll } from '@/lib/local/db';
 import { allEntries, heldEntries } from '@/lib/local/outbox';
 import { pullHousehold } from '@/lib/local/sync';
 import { hrefFor } from '@/lib/route';
@@ -151,8 +153,8 @@ function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, whyUnsent,
       if (!result.ok) return setError(errorText(result.error));
       setNotice('joined');
       const moved = await onJoined(result.householdId);
-      if (moved !== 'switched') clearNotice(); // no switch: nothing will show the note
-      if (moved === 'failed') setError(`${copy.household.errors.failed} ${copy.household.catchUp}`);
+      // No switch: nothing will show the note. A failed switch replaces this screen with the app's Try again screen.
+      if (moved !== 'switched') clearNotice();
     } finally { setBusy(false); }
   };
 
@@ -198,7 +200,7 @@ function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, whyUnsent,
 }
 
 export default function HouseholdScreen() {
-  const { user, householdId, pendingChanges, refreshHousehold } = useAuth();
+  const { user, householdId, pendingChanges, refreshHousehold, recheckHousehold } = useAuth();
   const { members, plants } = useGarden();
   const online = useOnline();
   const [name, setName] = useState<string | null>(null);
@@ -214,16 +216,27 @@ export default function HouseholdScreen() {
   const isMember = me?.role === 'member';
 
   // Until the member list is on the phone the screen can't tell owner from member. It asks once itself, and says so when
-  // it can't (offline, or the pull failed) instead of waiting for ever.
+  // it can't (offline, or the pull failed) instead of waiting for ever. A list without the person means they are not in
+  // this household any more: the household is checked again (as after each sync), which moves the app if they are in
+  // another one; if not, the screen says it couldn't load, with Try again.
+  const uid = user?.id;
   const [membersTry, setMembersTry] = useState(0);
   const [membersFailed, setMembersFailed] = useState(false);
   useEffect(() => {
-    if (me || !householdId || !online) return;
+    if (me || !householdId || !uid || !online) return;
     let alive = true;
     setMembersFailed(false);
-    pullHousehold(realRemote, householdId).catch((e: unknown) => { logKind('household: load members', e); if (alive) setMembersFailed(true); });
+    void (async () => {
+      try {
+        await pullHousehold(realRemote, householdId);
+        if ((await localAll(householdId)).members.some((m) => m.userId === uid)) return; // the list shows once the garden reloads
+        if (!alive || await recheckHousehold()) return;
+        logKind('household: load members', { code: 'not_listed' });
+      } catch (e) { logKind('household: load members', e); }
+      if (alive) setMembersFailed(true);
+    })();
     return () => { alive = false; };
-  }, [me, householdId, online, membersTry]);
+  }, [me, householdId, uid, online, membersTry, recheckHousehold]);
 
   const loadName = useCallback(() => {
     if (!householdId) return;
@@ -252,8 +265,7 @@ export default function HouseholdScreen() {
       const id = await leaveHousehold();
       setNotice('left');
       const moved = await refreshHousehold(id);
-      if (moved !== 'switched') clearNotice();
-      if (moved === 'failed') setError(`${copy.household.errors.failed} ${copy.household.catchUp}`);
+      if (moved !== 'switched') clearNotice(); // a failed switch replaces this screen with the app's Try again screen
     } catch (err) { setError(errorText(kindOf(err))); }
     finally { setLeaveBusy(false); }
   };
@@ -292,14 +304,14 @@ export default function HouseholdScreen() {
       />
 
       {!me ? (
-        <div role="status" className="flex items-center gap-2 rounded-md bg-leaf-50 p-4 text-small text-leaf-800">
-          {!online ? <><CloudOff size={18} className="flex-none" aria-hidden="true" />{copy.household.membersOffline}</>
-            : membersFailed ? (
-              <span className="flex flex-1 flex-wrap items-center gap-3">
-                <span className="flex-1">{copy.household.membersFailed}</span>
-                <Button variant="soft" onClick={() => setMembersTry((n) => n + 1)}>{copy.app.tryAgain}</Button>
-              </span>
-            ) : <><Loader2 size={18} className="flex-none animate-spin" aria-hidden="true" />{copy.household.loadingMembers}</>}
+        // Only the words are the live region: the Try again button sits beside it, not inside it.
+        <div className="flex flex-wrap items-center gap-3 rounded-md bg-leaf-50 p-4 text-small text-leaf-800">
+          <p role="status" className="flex flex-1 items-center gap-2">
+            {!online ? <><CloudOff size={18} className="flex-none" aria-hidden="true" />{copy.household.membersOffline}</>
+              : membersFailed ? copy.household.membersFailed
+                : <><Loader2 size={18} className="flex-none animate-spin" aria-hidden="true" />{copy.household.loadingMembers}</>}
+          </p>
+          {online && membersFailed && <Button variant="soft" onClick={() => setMembersTry((n) => n + 1)}>{copy.app.tryAgain}</Button>}
         </div>
       ) : (<>
       <Card className="p-5">
@@ -352,14 +364,10 @@ export default function HouseholdScreen() {
 export function HouseholdChangeNotice() {
   const { householdNotice, dismissHouseholdNotice } = useAuth();
   if (!householdNotice) return null;
-  const { kind, lost } = householdNotice;
-  const text = kind === 'removed'
-    ? (lost === 0 ? copy.household.removedCalm : lost === 'unknown' ? copy.household.removedLostUnknown : copy.household.removedLost(lost))
-    : (lost === 'unknown' ? copy.household.switchLostUnknown : copy.household.switchLost(lost as number));
-  const bad = lost !== 0;
+  const bad = householdNotice.lost !== 0;
   return (
-    <div role="status" className={`mt-3 flex items-start gap-3 rounded-md px-4 py-2.5 ${bad ? 'border border-attention/30 bg-attention/10 text-attention' : 'bg-leaf-50 text-leaf-800'}`}>
-      <p className="flex-1 pt-1 text-small">{text}</p>
+    <div className={`mt-3 flex items-start gap-3 rounded-md px-4 py-2.5 ${bad ? 'border border-attention/30 bg-attention/10 text-attention' : 'bg-leaf-50 text-leaf-800'}`}>
+      <p role="status" className="flex-1 pt-1 text-small">{householdNoticeText(householdNotice)}</p>
       <button type="button" onClick={dismissHouseholdNotice} aria-label={copy.common.close} className="grid h-11 w-11 flex-none place-items-center rounded-full">
         <X size={18} aria-hidden="true" />
       </button>

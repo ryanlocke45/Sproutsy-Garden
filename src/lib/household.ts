@@ -1,5 +1,7 @@
 import { supabase } from './supabase';
 import { logKind } from './safeLog';
+import { copy } from '@/copy';
+import type { HouseholdNotice } from './auth';
 
 export type JoinError = 'invalid_code' | 'already_member' | 'household_full' | 'too_many_attempts' | 'owner_has_members' | 'failed';
 
@@ -125,6 +127,24 @@ export async function readHouseholdName(householdId: string): Promise<string | n
   const { data, error } = await supabase.from('households').select('name').eq('id', householdId).maybeSingle();
   if (error || !data) return null;
   return typeof data.name === 'string' ? data.name : null;
+}
+
+/** Whether the person owns the household (it is their own garden), or null when that can't be read (offline, an error). */
+export async function ownsHousehold(householdId: string, userId: string): Promise<boolean | null> {
+  try {
+    const { data, error } = await supabase.from('households').select('owner_id').eq('id', householdId).maybeSingle();
+    if (error || !data) { logKind('household: read owner', error ?? { code: 'not_found' }); return null; }
+    return data.owner_id === userId;
+  } catch (e) { logKind('household: read owner', e); return null; }
+}
+
+/** The words of the lasting household notice: each one says only what is true for its case. */
+export function householdNoticeText(n: HouseholdNotice): string {
+  const h = copy.household;
+  if (n.kind === 'lost') return n.lost === 'unknown' ? h.switchLostUnknown : h.switchLost(n.lost);
+  if (n.lost === 'unknown') return h.removedLostUnknown;
+  if (n.lost > 0) return h.removedLost(n.lost);
+  return n.to === 'own' ? h.removedCalm : n.to === 'other' ? h.movedCalm : h.changedCalm;
 }
 
 // A short note for the next time the Household screen opens: switching household reloads the app's screens.

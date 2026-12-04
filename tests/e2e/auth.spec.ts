@@ -39,8 +39,9 @@ async function signUp(page: Page, email: string, name = 'Ana') {
   await page.getByLabel(copy.auth.displayName).fill(name);
   await page.getByLabel(copy.auth.email).fill(email);
   await page.getByLabel(copy.auth.password, { exact: true }).fill(PASSWORD);
-  // The first pull of the household, answered up to its last request (the member list): sync started and finished.
-  const sync = page.waitForResponse((r) => /\/rest\/v1\/household_members/.test(r.url()) && r.ok());
+  // The first sync run, answered up to its last request: the household check after the pull (the member list is the
+  // pull's last). A test that goes offline before then would cut the check off and the app would log its failure.
+  const sync = page.waitForResponse((r) => /\/rpc\/my_household_id/.test(r.url()) && r.ok());
   await page.getByRole('button', { name: copy.auth.createAccount, exact: true }).click();
   await expect(page.getByText(copy.home.empty)).toBeVisible();
   await sync;

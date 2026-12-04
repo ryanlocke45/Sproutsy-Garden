@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { DISPLAY_NAME_MAX, HOUSEHOLD_NAME_MAX, actionError, formatCode, joinResult, nameProblem, normalizeCode } from '../../src/lib/household';
+import { copy } from '../../src/copy';
+import { DISPLAY_NAME_MAX, HOUSEHOLD_NAME_MAX, actionError, formatCode, householdNoticeText, joinResult, nameProblem, normalizeCode } from '../../src/lib/household';
 
 describe('invite codes', () => {
   it('are accepted with or without the dash, in any case, with stray spaces', () => {
@@ -52,5 +53,24 @@ describe('errors the database raises', () => {
     expect(actionError({ message: 'permission denied for table x' })).toBe('failed');
     expect(actionError({ message: 'TypeError: Failed to fetch' })).toBe('offline');
     expect(actionError(null)).toBe('failed');
+  });
+});
+
+describe('the lasting household notice says only what is true', () => {
+  const h = copy.household;
+  it('"back in your own garden" only when the household shown now is the person\'s own', () => {
+    expect(householdNoticeText({ kind: 'removed', lost: 0, to: 'own' })).toBe(h.removedCalm);
+    expect(householdNoticeText({ kind: 'removed', lost: 0, to: 'other' })).toBe(h.movedCalm);
+    expect(householdNoticeText({ kind: 'removed', lost: 0, to: 'unknown' })).toBe(h.changedCalm);
+    for (const text of [h.movedCalm, h.changedCalm]) expect(text).not.toMatch(/own garden/);
+  });
+  it('lost changes are counted whichever household is shown now, and the words name no household', () => {
+    for (const to of ['own', 'other', 'unknown'] as const) {
+      expect(householdNoticeText({ kind: 'removed', lost: 2, to })).toBe(h.removedLost(2));
+      expect(householdNoticeText({ kind: 'removed', lost: 'unknown', to })).toBe(h.removedLostUnknown);
+    }
+    expect(h.removedLost(1)).not.toMatch(/own garden/);
+    expect(householdNoticeText({ kind: 'lost', lost: 1 })).toBe(h.switchLost(1));
+    expect(householdNoticeText({ kind: 'lost', lost: 'unknown' })).toBe(h.switchLostUnknown);
   });
 });
