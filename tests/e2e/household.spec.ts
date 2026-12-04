@@ -462,6 +462,14 @@ test('removed with a change still waiting: a lasting notice says how many change
   await b.context().setOffline(false);
   await expect(b.getByText(copy.household.removedLost(1))).toBeVisible({ timeout: 15_000 });
   await expect.poll(async () => (await localGarden(b)).householdId).not.toBe(owner.householdId);
+  // The notice survives a reload until it is dismissed.
+  await b.reload();
+  await expect(b.getByText(copy.household.removedLost(1))).toBeVisible();
+  await b.getByRole('button', { name: copy.common.close }).click();
+  await expect(b.getByText(copy.household.removedLost(1))).toHaveCount(0);
+  await b.reload();
+  await expect(b.getByRole('heading', { name: copy.household.title, level: 1 })).toBeVisible();
+  await expect(b.getByText(copy.household.removedLost(1))).toHaveCount(0);
   allow(b, OFFLINE_NOISE);
   await b.context().close();
 });
@@ -628,4 +636,68 @@ test('a household check still on its way when the person signs out changes nothi
   await expect(page.getByText(copy.home.empty)).toBeVisible();
   await expect(page.getByText(copy.household.removedCalm)).toHaveCount(0);
   await expect(page.getByText(/no longer in that household/)).toHaveCount(0);
+});
+
+test('a switch that fails shows its own message, and Try again finishes it, wipe included', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('fail-owner', 'Olive');
+  const member = await joinedMember(b, owner, 'Fay');
+  await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBeGreaterThan(0);
+  // The first wipe of the phone copy fails (as a full disk or a closed database would).
+  await b.evaluate(() => {
+    const original = IDBObjectStore.prototype.clear;
+    IDBObjectStore.prototype.clear = function failOnce() { IDBObjectStore.prototype.clear = original; throw new Error('disk full'); };
+  });
+  await owner.client.rpc('remove_household_member', { p_user_id: member.id });
+  await b.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(b.getByText(copy.household.errors.failed)).toBeVisible({ timeout: 15_000 });
+  await expect(b.getByText(copy.household.catchUp)).toBeVisible();
+  allow(b, /warning: auth: switch household/);
+  await b.getByRole('button', { name: copy.app.tryAgain }).click();
+  await expect(b.getByRole('heading', { name: copy.household.title, level: 1 })).toBeVisible({ timeout: 15_000 });
+  await expect.poll(() => rowsOfHousehold(b, owner.householdId)).toBe(0); // the old household is gone from the phone
+  await expect.poll(async () => (await localGarden(b)).categories).toBe(7);
+  await b.context().close();
+});
+
+test('the unsent check runs again right before joining: a change queued while the question is open stops the join', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('recount-owner', 'Olive');
+  const code = await inviteCode(owner.client);
+  await signUp(b, uniqueEmail('recount'), 'Rex');
+  await seedPlant(b, 'Rex fern', false);
+  let joins = 0;
+  b.on('request', (r) => { if (/\/rpc\/join_household_with_code/.test(r.url())) joins++; });
+  await openHousehold(b);
+  await joinWith(b, code);
+  await expect(b.getByRole('dialog', { name: copy.household.bringTitle(1) })).toBeVisible();
+  await seedHeld(b); // a change appears while the question is open
+  await b.getByRole('button', { name: copy.household.bring, exact: true }).click();
+  await expect(b.getByText(copy.household.unsent)).toBeVisible();
+  expect(joins).toBe(0);
+  expect((await localGarden(b)).plants).toEqual(['Rex fern']);
+  await b.context().close();
+});
+
+test('right after a switch the screen says it is loading the household, and shows no Join box until it knows who is in it', async ({ browser }, info) => {
+  onlyPixel(info);
+  const b = await newPerson(browser, info, 'B', 'Pixel 7');
+  const owner = await apiPerson('load-owner', 'Olive');
+  await joinedMember(b, owner, 'Lou');
+  let release: () => void = () => undefined;
+  const hold = new Promise<void>((r) => { release = r; });
+  let holding = false;
+  await b.route('**/rest/v1/household_members*', async (route) => { if (holding) await hold; await route.continue().catch(() => undefined); });
+  await expect(b.getByRole('button', { name: copy.household.leave, exact: true })).toBeVisible();
+  holding = true;
+  await b.getByRole('button', { name: copy.household.leave, exact: true }).click();
+  await b.getByRole('dialog').getByRole('button', { name: copy.household.leaveConfirm, exact: true }).click();
+  await expect(b.getByText(copy.household.loadingMembers)).toBeVisible({ timeout: 10_000 });
+  await expect(b.getByLabel(copy.household.codeInput)).toHaveCount(0);
+  release();
+  await expect(b.getByLabel(copy.household.codeInput)).toBeVisible();
+  await expect(b.getByText(copy.household.loadingMembers)).toHaveCount(0);
+  await b.context().close();
 });

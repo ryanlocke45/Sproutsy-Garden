@@ -121,3 +121,25 @@ describe('an answer to "which household am I in?" that arrives late', () => {
     await running;
   });
 });
+
+describe('a different person signing in', () => {
+  it('ends a switch that was made for the person before, so it never claims the phone copy for them', async () => {
+    const s = createSwitcher();
+    s.bindUser('a'); s.setCurrent('old');
+    const f = fakes();
+    const p = s.switchTo('new', f.deps);
+    await tick(1);
+    s.bindUser('b'); // a direct switch of account
+    expect((await p).status).toBe('superseded');
+    expect(f.log).not.toContain('claim');
+    expect(s.isSwitching()).toBe(false);
+    expect(s.target()).toBeNull();
+  });
+
+  it('the same person again changes nothing', async () => {
+    const s = createSwitcher();
+    s.bindUser('a'); s.setCurrent('h');
+    s.bindUser('a');
+    expect(s.target()).toBe('h');
+  });
+});

@@ -28,6 +28,7 @@ export function createSwitcher() {
   let epoch = 0;
   let current: string | null = null; // the household on screen (null while switching or signed out)
   let switchingTo: string | null = null;
+  let user: string | null = null;
 
   return {
     epoch: () => epoch,
@@ -47,6 +48,8 @@ export function createSwitcher() {
       const shown = current;
       return shown === null || answer === shown ? null : answer;
     },
+    /** The person signed in now. A different person ends any switch made for the one before, so it can't claim the phone copy for them. */
+    bindUser(id: string | null) { if (id !== user) { user = id; this.cancel(); } },
     /** Sign-out (or sign-in of someone else): ends any switch in progress. */
     cancel() { epoch++; switchingTo = null; current = null; },
 

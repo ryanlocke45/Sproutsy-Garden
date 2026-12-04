@@ -97,3 +97,6 @@ this form:
 | 2026-12-04 | Unit | 113/113 | Pass | Task 7 fix round 1: household switch rules (7 new), join answer carries the household id |
 | 2026-12-04 | End-to-end (`household`) | 18 passed, 52 skipped by design (14 tests; 13 on `pixel` only) | Pass | Task 7 fix round 1. Before the fixes 5 of the 6 new tests failed (the sixth, the layout test, failed on a test mistake) |
 | 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design | Pass | Regression after the household-switch rewrite in `auth.tsx` |
+| 2026-12-04 | Unit | 119/119 | Pass | Task 7 fix round 2 (late answer guard, user binding) |
+| 2026-12-04 | End-to-end (`household`) | 22 passed, 68 skipped by design | Pass | Task 7 fix round 2 |
+| 2026-12-04 | End-to-end (`auth`) | 86 passed, 4 skipped by design (3 runs) | Pass | First run after round 2: 85 passed, 1 failed, test not captured and not reproduced in two further full runs (both 86 passed): unexplained, possibly timing |

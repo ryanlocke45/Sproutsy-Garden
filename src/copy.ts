@@ -164,6 +164,7 @@ export const copy = {
     switchLost: (n: number) => `${n === 1 ? '1 change' : `${n} changes`} made just now couldn't be saved.`,
     switchLostUnknown: "Some changes made just now may not have been saved.",
     catchUp: 'Your change went through. This phone will catch up the next time it syncs.',
+    loadingMembers: 'Loading your household',
     unsent: "Some of your changes haven't reached the cloud yet. Connect to the internet and try again.",
     errors: {
       invalid_code: "That code isn't right, or it has expired. Check it and try again.",

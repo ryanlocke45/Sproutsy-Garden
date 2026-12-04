@@ -48,7 +48,7 @@ function Shell() {
 }
 
 function Gate() {
-  const { user, loading, recovery, linkProblem, householdFailed, householdId, retryHousehold } = useAuth();
+  const { user, loading, recovery, linkProblem, householdFailed, switchFailed, householdId, retryHousehold } = useAuth();
   if (loading) {
     return <div role="status" className="grid min-h-dvh place-items-center bg-cream text-small text-muted">{copy.app.loading}</div>;
   }
@@ -57,7 +57,7 @@ function Gate() {
   if (householdFailed && !householdId) {
     return (
       <div className="grid min-h-dvh place-items-center bg-cream px-5">
-        <EmptyState icon={<CloudOff size={28} />} title={copy.app.loadFailed} hint={copy.app.loadFailedHint}>
+        <EmptyState icon={<CloudOff size={28} />} title={switchFailed ? copy.household.errors.failed : copy.app.loadFailed} hint={switchFailed ? copy.household.catchUp : copy.app.loadFailedHint}>
           <Button className="mt-5" onClick={retryHousehold}>{copy.app.tryAgain}</Button>
         </EmptyState>
       </div>

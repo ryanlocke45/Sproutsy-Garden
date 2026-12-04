@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { ArrowLeft, CloudOff, Share2, UserMinus, X } from 'lucide-react';
+import { ArrowLeft, CloudOff, Loader2, Share2, UserMinus, X } from 'lucide-react';
 import { copy } from '@/copy';
 import { useAuth } from '@/lib/auth';
 import { useGarden } from '@/lib/garden';
@@ -8,6 +8,7 @@ import {
   leaveHousehold, nameProblem, readHouseholdName, removeMember, renameHousehold, setDisplayName, setNotice, peekNotice, clearNotice,
   type ActionError, type JoinError, type Notice,
 } from '@/lib/household';
+import { allEntries } from '@/lib/local/outbox';
 import { pullHousehold } from '@/lib/local/sync';
 import { hrefFor } from '@/lib/route';
 import { unsentBeforeSignOut } from '@/lib/signOutCheck';
@@ -132,19 +133,20 @@ function InviteCard({ online }: { online: boolean }) {
   );
 }
 
-function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
-  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; onJoined: (householdId: string) => Promise<'switched' | 'same' | 'failed'>;
+function JoinCard({ online, plantCount, ensureAllSent, nothingQueued, onJoined }: {
+  online: boolean; plantCount: number; ensureAllSent: () => Promise<boolean>; nothingQueued: () => Promise<boolean>; onJoined: (householdId: string) => Promise<'switched' | 'same' | 'failed'>;
 }) {
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
   const [asking, setAsking] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const run = async (bring: boolean) => {
+  // `sent`: the unsent changes were already sent and counted for this attempt (before the question was asked), so this
+  // only counts again, right before joining: the question can stay open for minutes.
+  const run = async (bring: boolean, sent: boolean) => {
     setAsking(false); setBusy(true); setError(null);
     try {
-      // The question above can stay open for minutes: count what is unsent again right before joining.
-      if (!(await ensureAllSent())) return setError(copy.household.unsent);
+      if (!(await (sent ? nothingQueued() : ensureAllSent()))) return setError(copy.household.unsent);
       const result = await joinWithCode(code, bring);
       if (!result.ok) return setError(errorText(result.error));
       setNotice('joined');
@@ -156,11 +158,12 @@ function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
 
   const start = async () => {
     setError(null);
+    if (plantCount === 0) return run(false, false); // one send, then the count right before joining
     setBusy(true);
     try {
       if (!(await ensureAllSent())) return setError(copy.household.unsent);
     } finally { setBusy(false); }
-    if (plantCount > 0) setAsking(true); else await run(false); // run() counts again just before joining
+    setAsking(true);
   };
 
   return (
@@ -184,8 +187,8 @@ function JoinCard({ online, plantCount, ensureAllSent, onJoined }: {
           <h2 className="font-display text-heading font-medium text-ink">{copy.household.bringTitle(plantCount)}</h2>
           <p className="mb-5 mt-2 text-small text-muted">{copy.household.bringBody}</p>
           <div className="flex flex-col gap-2">
-            <Button block onClick={() => void run(true)}>{copy.household.bring}</Button>
-            <Button variant="ghost" block onClick={() => void run(false)}>{copy.household.leaveBehind}</Button>
+            <Button block onClick={() => void run(true, true)}>{copy.household.bring}</Button>
+            <Button variant="ghost" block onClick={() => void run(false, true)}>{copy.household.leaveBehind}</Button>
             <Button variant="text" block onClick={() => setAsking(false)}>{`${copy.common.cancel}`}</Button>
           </div>
         </Sheet>
@@ -203,6 +206,7 @@ export default function HouseholdScreen() {
   useEffect(() => { clearNotice(); }, []); // shown once
   const [removing, setRemoving] = useState<{ userId: string; name: string } | null>(null);
   const [leaving, setLeaving] = useState(false);
+  const [leaveBusy, setLeaveBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const me = members.find((m) => m.userId === user?.id);
@@ -222,10 +226,11 @@ export default function HouseholdScreen() {
 
   // Joining and leaving wipe this phone's copy of the old garden, so anything still unsent must reach the cloud first.
   const ensureAllSent = useCallback(async () => (await unsentBeforeSignOut(pendingChanges)) === 0, [pendingChanges]);
+  const nothingQueued = useCallback(async () => { try { return (await allEntries()).length === 0; } catch { return false; } }, []);
 
   const leave = async () => {
-    setLeaving(false); setError(null);
-    if (!(await ensureAllSent())) return setError(copy.household.unsent);
+    setLeaving(false); setError(null); setLeaveBusy(true);
+    if (!(await ensureAllSent())) { setLeaveBusy(false); return setError(copy.household.unsent); }
     try {
       const id = await leaveHousehold();
       setNotice('left');
@@ -233,6 +238,7 @@ export default function HouseholdScreen() {
       if (moved !== 'switched') clearNotice();
       if (moved === 'failed') setError(`${copy.household.errors.failed} ${copy.household.catchUp}`);
     } catch (err) { setError(errorText(kindOf(err))); }
+    finally { setLeaveBusy(false); }
   };
 
   const remove = async () => {
@@ -268,6 +274,11 @@ export default function HouseholdScreen() {
         onSave={async (n) => { await setDisplayName(n); await refreshMembers(); }}
       />
 
+      {!me ? (
+        <p role="status" className="flex items-center gap-2 rounded-md bg-leaf-50 p-4 text-small text-leaf-800">
+          <Loader2 size={18} className="flex-none animate-spin" aria-hidden="true" />{copy.household.loadingMembers}
+        </p>
+      ) : (<>
       <Card className="p-5">
         <h2 className="mb-3 font-display text-name font-medium">{copy.household.membersHeading}</h2>
         <ul className="divide-y divide-leaf-700/10">
@@ -287,12 +298,14 @@ export default function HouseholdScreen() {
           ))}
         </ul>
         {isMember && (
-          <Button variant="ghost" block className="mt-3" disabled={!online} onClick={() => setLeaving(true)}>{copy.household.leave}</Button>
+          <Button variant="ghost" block className="mt-3" disabled={!online || leaveBusy} aria-busy={leaveBusy} onClick={() => setLeaving(true)}
+            icon={leaveBusy ? <Loader2 size={18} className="animate-spin" aria-hidden="true" /> : undefined}>{copy.household.leave}</Button>
         )}
       </Card>
 
       {isOwner && <InviteCard online={online} />}
-      {!isMember && <JoinCard online={online} plantCount={plants.length} ensureAllSent={ensureAllSent} onJoined={refreshHousehold} />}
+      {!isMember && <JoinCard online={online} plantCount={plants.length} ensureAllSent={ensureAllSent} nothingQueued={nothingQueued} onJoined={refreshHousehold} />}
+      </>)}
 
       {removing && (
         <ConfirmHold
