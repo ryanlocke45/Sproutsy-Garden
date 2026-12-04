@@ -1,0 +1,903 @@
+{
+  "schema_version": "1.0",
+  "id": "ficus-microcarpa",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Ficus microcarpa",
+    "authorship": "L.f.",
+    "family": "Moraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000689298",
+    "gbif_key": 7467639,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Urostigma microcarpum",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Ginseng ficus",
+      "sources": [
+        "ncsu-ginseng"
+      ]
+    },
+    {
+      "name": "Chinese banyan",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Indian laurel",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Curtain fig",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Laurel fig",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Malayan banyan",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Gajumaru",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Glossy-leaf fig",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Pot-bellied ficus",
+      "sources": [
+        "ncsu-ginseng"
+      ]
+    },
+    {
+      "name": "Ficus ginseng",
+      "sources": [
+        "ncsu-ginseng"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Ginseng'",
+      "description": {
+        "text": "A bonsai subject with dense, glossy, dark green foliage and a wide, bulbous, exposed root that resembles ginseng. NC State adds that it is sometimes grafted with a smaller-leaved cultivar.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu",
+          "ncsu-ginseng"
+        ]
+      }
+    },
+    {
+      "name": "'Golden Gate'",
+      "description": {
+        "text": "A bonsai cultivar with a grey trunk and small, dark green, oval leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Green Island'",
+      "description": {
+        "text": "A very popular houseplant with glossy, deep green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Mini Flat Leaf'",
+      "description": {
+        "text": "A compact dwarf for bonsai whose branches grow sideways and downward, with oval, glossy, dark green leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen fig that looks like a shrub when young and becomes a large tree with aerial roots in warm climates; it is also used as an indoor tree and for bonsai.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "A tree with a rounded, dense crown. NC State says it reaches about 40 feet (12 m) tall with an equal crown outdoors in Mediterranean-type climates, and the RHS says over 12 m with a spread beyond 8 m.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "leaves": [
+      {
+        "text": "Glossy, dark green, leathery leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes leaves about 2 to 2.5 inches (5 to 6 cm) long with short, pointed, ridged tips; the RHS describes them as oval.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Aerial roots hang down from the branches; the RHS says they are abundant on trees in warm climates and NC State calls them long and thin.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes smooth grey bark and milky sap, and young stems that turn mustard-yellow where cut.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State says seedlings can sprout on a host tree or structure, send down aerial roots and strangle the host, and that the aerial roots can damage paving; it describes the species as invasive in numerous regions worldwide.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "As in other figs, the flowers are tiny and hidden inside a teardrop-shaped structure that becomes the fruit; the fruit ripens from green to reddish and is eaten by birds and other animals.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS gives dark fruit (black or purple) in autumn.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "The RHS says a bushy shrub to about 4 m (13 feet) in a container; NC State gives no indoor size.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southeast Asia and the western Pacific: Kew's checklist (via GBIF) lists India, Sri Lanka, southern China, Japan, Taiwan, Southeast Asia, Malesia, Queensland and Pacific islands as native; NC State says tropical and subtropical Asia and the RHS says the Ryukyu Islands, Micronesia, Solomon Islands, New Caledonia and Southeast Asia.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Ficus retusa",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says the ginseng form is commonly mislabelled as Ficus retusa, which it says is another plant that is not used for bonsai; it gives no features to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ginseng"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright light: NC State lists full sun or partial shade, and the RHS says full sun outdoors and full or filtered light under glass.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says to keep the ginseng form in a sunny, warm spot.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-ginseng"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it suits temperatures above 68 F (20 C) all year, which is why it is sold as a houseplant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu",
+            "ncsu-ginseng"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 20,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: it can be grown outside in the UK in summer, with a minimum of about 10 to 15 C, and outdoors only in frost-free areas.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says high humidity (70 to 100 percent) is preferable and seems to favour aerial roots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu",
+          "ncsu-ginseng"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Moist but well-drained, humus-rich soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says to use a peat-free, loam-based compost when growing it under glass.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "The RHS suggests it for patio and container growing and says it can be grown as bonsai.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Moist but well-drained soil.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says the ginseng form wants consistent moisture.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-ginseng"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page describes seasonal watering changes for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says root rot can follow overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS places it in pruning group 1; the page does not spell out what that involves.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "NC State says cuttings root easily, either in water or directly in sand or potting mix.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says to take leaf-bud or semi-hardwood cuttings.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal care for indoor plants.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both list scale insects among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs",
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both list mealybugs among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Fungal leaf spots",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black roughly round spots that can merge into large patches, and in severe cases leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists leaf spot among its diseases.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from overwatering",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says it can occur from overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Sunburn or leaf scorch",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of the strong sun and keep the mix from drying out completely.",
+          "basis": "estimated",
+          "sources": [
+            "umd-excesslight"
+          ],
+          "reasoning": "UMD names strong sun and dry soil as the cause but gives no remedy, so this is inferred from the cause."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State and the RHS list spider mites and thrips (NC State names banded greenhouse and Cuban laurel thrips).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State also names aphids, gray mould, fern scale and attack by dry-wood termites; the RHS names honey fungus.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Weeping Fig (listed as Ficus sp., a genus-level entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin). The ASPCA has no entry naming Ficus microcarpa.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-weeping-fig"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-fig"
+      ]
+    },
+    "people": {
+      "text": "The RHS says the plant is a skin allergen and advises wearing gloves and other protection when handling it.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "No ASPCA entry names Ficus microcarpa or its common names. The ASPCA's 'Weeping Fig' entry is filed under 'Ficus sp.' (the genus) and lists dogs, cats and horses as toxic. Its 'Fig' entry (Ficus benjamina) lists dogs, cats and horses as toxic, and its 'Indian Rubber Plant' entry (Ficus benjamina) lists dogs and cats.",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber"
+      ],
+      "resolution": "For safety the genus listing is applied: toxic to dogs, cats and horses. The app says that the ASPCA lists figs (Ficus) as toxic and has no entry for this species by name. A non-toxic finding would never carry over."
+    },
+    {
+      "field": "common_names",
+      "description": "'Banyan' is shared: NC State and the RHS use 'banyan' for Ficus benghalensis (NC State: 'Banyan Tree'), and this plant is called Chinese or Malayan banyan. The RHS spells one of its names 'Maylay banyan'.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "ncsu-fbengh",
+        "rhs-fbengh"
+      ],
+      "resolution": "Names containing 'banyan' are not used to pick a record; pet safety is looked up by scientific name only."
+    },
+    {
+      "field": "cultivars[0].description",
+      "description": "NC State treats 'Ginseng' as a cultivar and says it is commonly mislabelled Ficus retusa, which it calls another plant. The RHS lists 'Ginseng' as a synonym of Ficus microcarpa and 'ginseng' among its common names. WFO's matching service returns Ficus retusa L. as its own name.",
+      "sources": [
+        "ncsu",
+        "ncsu-ginseng",
+        "rhs",
+        "wfo-retusa"
+      ],
+      "resolution": "The record follows NC State and treats 'Ginseng' as a cultivar and F. retusa as a different plant, and notes the RHS's different treatment."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State says above 68 F (20 C) all year, the highest minimum given. UMD's general night temperature for foliage plants starts at 60 F (16 C), and the RHS H1B rating implies about 10 to 15 C.",
+      "sources": [
+        "ncsu",
+        "umd-temp",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 20, NC State's figure; it is a recommended minimum, not a survival limit."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excesslight",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungal",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ficus microcarpa L.f. (wfo-0000689298): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20microcarpa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ficus microcarpa, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7467639",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ficus microcarpa: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/7467639/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-retusa",
+      "publisher": "World Flora Online",
+      "title": "Ficus retusa L. (wfo-0000690044): WFO name matching service, a separate name from F. microcarpa",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20retusa",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Ficus microcarpa (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-microcarpa/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-ginseng",
+      "publisher": "NC State Extension",
+      "title": "Ficus microcarpa 'Ginseng' (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-microcarpa-ginseng/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus microcarpa, curtain fig (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/32855/ficus-microcarpa/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-fbengh",
+      "publisher": "NC State Extension",
+      "title": "Ficus benghalensis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-benghalensis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-fbengh",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus benghalensis, banyan (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/7196/ficus-benghalensis/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-weeping-fig",
+      "publisher": "ASPCA",
+      "title": "Weeping Fig (Ficus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-fig",
+      "publisher": "ASPCA",
+      "title": "Fig (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-indian-rubber",
+      "publisher": "ASPCA",
+      "title": "Indian Rubber Plant (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for the species, so the genus-level Weeping Fig (Ficus sp.) entry is applied for safety and the record has a genus match; its toxic findings carry over. NC State (species and 'Ginseng' pages) and the RHS are the only species sources, there is no Missouri Botanical Garden, UF or Penn State page, and many care fields rest on UMD's general houseplant pages. Light and watering are only partly confirmed, no source gives a seasonal watering change or clinical signs for this plant, and NC State describes the species as invasive in numerous regions worldwide."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

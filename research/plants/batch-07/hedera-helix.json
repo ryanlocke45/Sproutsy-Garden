@@ -1,0 +1,1120 @@
+{
+  "schema_version": "1.0",
+  "id": "hedera-helix",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Hedera helix",
+    "authorship": "L.",
+    "family": "Araliaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000979730",
+    "gbif_key": 8351737,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Hedera communis",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "name": "Hedera poetica",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "English ivy",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-english-ivy"
+      ]
+    },
+    {
+      "name": "Common ivy",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Baltic ivy",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Branching ivy",
+      "sources": [
+        "ncsu",
+        "aspca-branching-ivy"
+      ]
+    },
+    {
+      "name": "California ivy",
+      "sources": [
+        "ncsu",
+        "aspca-california-ivy"
+      ]
+    },
+    {
+      "name": "Glacier ivy",
+      "sources": [
+        "ncsu",
+        "aspca-glacier-ivy"
+      ]
+    },
+    {
+      "name": "Needlepoint ivy",
+      "sources": [
+        "ncsu",
+        "aspca-needlepoint-ivy"
+      ]
+    },
+    {
+      "name": "Sweetheart ivy",
+      "sources": [
+        "ncsu",
+        "aspca-sweetheart-ivy"
+      ]
+    },
+    {
+      "name": "Hahn's Self Branching English ivy",
+      "sources": [
+        "ncsu",
+        "aspca-hahns"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Arborescens'",
+      "description": {
+        "text": "A non-vining shrub form to about 3 feet (0.9 m), with oval leaves that are not lobed.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Baltica'",
+      "description": {
+        "text": "Smaller leaves and good hardiness (NC State); Missouri Botanical Garden also lists it, as var. baltica.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Bulgaria'",
+      "description": {
+        "text": "Described as hardy and tolerant of drought.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Buttercup'",
+      "description": {
+        "text": "Slow growing, with butter-yellow leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Glacier'",
+      "description": {
+        "text": "Triangular grey-green leaves with a creamy white margin; the RHS says shallowly lobed grey-green leaves with a narrow, uneven cream edge and no flowers.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs-glacier"
+        ]
+      }
+    },
+    {
+      "name": "'Gnome'",
+      "description": {
+        "text": "A small, slow-growing form with three-lobed triangular leaves, blackish to silvery green with a pale border, on dark maroon stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Gold Child' or 'Goldchild'",
+      "description": {
+        "text": "Grey-green leaves with a bright gold edge.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Green California'",
+      "description": {
+        "text": "Deep green leaves without variegation.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Hibernica'",
+      "description": {
+        "text": "Larger, shiny leaves; a popular form.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Ivalace'",
+      "description": {
+        "text": "Dark, shiny, five-lobed leaves with wavy or curled edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Midas Touch'",
+      "description": {
+        "text": "Green leaves variegated with gold, about 8 inches (20 cm) tall and 8 feet (2.4 m) wide, which NC State calls less invasive.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegated'",
+      "description": {
+        "text": "Lobed green leaves with cream or pale margins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A woody evergreen vine that climbs, or trails as a ground cover, with glossy lobed leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "It grows in two stages: a climbing or spreading juvenile stage with lobed leaves and clinging roots, and a shrubby, non-climbing adult stage on mature branches that bears the flowers.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Both NC State and Missouri Botanical Garden describe it as an aggressive, fast-growing vine that has escaped gardens. NC State lists it as invasive in North Carolina and spread through North American cities and disturbed woodland; Missouri Botanical Garden says it has naturalised in many eastern, midwestern and Pacific-coast states and is very invasive in both woodland and open ground in some climates.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": {
+      "text": "Juvenile leaves are glossy, dark green and three- to five-lobed, to about 4 inches (10 cm) long; adult-stage leaves are not lobed. NC State's attribute list, however, gives a leaf length of 1 to 3 inches, which does not match its own text.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": [
+      {
+        "text": "Climbing stems produce small clinging roots from the stem (adventitious roots).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says stems lying on the ground put down roots at their nodes.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "flowers": {
+      "text": "Adult-stage branches carry rounded clusters of small greenish flowers from early autumn, with blue-black berries after.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No cited page gives an indoor size. Outdoors, NC State gives 20 to 80 feet tall and 3 to 50 feet wide, while Missouri Botanical Garden gives climbing to 50-100 feet, or 6 to 9 inches tall spreading to 50-100 feet as a ground cover.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Europe, from Scandinavia east to Russia. Kew's checklist (via GBIF) lists it as native across much of Europe, Turkey and the North Caucasus, and as introduced in many US states, Canadian provinces, Mexico, South America, Australia and New Zealand.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Ficus pumila",
+        "id": "ficus-pumila",
+        "how_to_tell_apart": {
+          "text": "NC State says English ivy is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Hedera canariensis",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says English ivy is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "x Fatshedera lizei",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says English ivy is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Shade through full sun are all listed: NC State's attribute list names dappled shade, deep shade, partial shade and full sun; Missouri Botanical Garden says part to full shade and that it will also grow in full sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS page for the 'Glacier' cultivar says full sun or partial shade.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-glacier"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": {
+        "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 4a to 13b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 4 to 9.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates the 'Glacier' cultivar H5, hardy in most of the UK even in severe winters (about -15 to -10 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs-glacier"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": [
+      {
+        "text": "It tolerates a wide range of soils.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-glacier"
+        ]
+      },
+      {
+        "text": "It does best in fertile, well-drained soil, such as a rich loam.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs-glacier"
+        ]
+      },
+      {
+        "text": "The RHS says it grows best in alkaline soil, although its attribute list gives any pH.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-glacier"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Missouri Botanical Garden says small-leaved cultivars are often used for hanging baskets and as houseplants.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "It tolerates some drought.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says foliage colour is best in evenly moist soil.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page describes seasonal watering changes for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Missouri Botanical Garden says as a ground cover it rarely needs pruning, apart from trimming the edges where it spreads where it is not wanted.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS places the 'Glacier' cultivar in pruning group 11 and says pruning can be done at any time.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-glacier"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "It can be propagated from stem cuttings.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs-glacier"
+            ]
+          },
+          {
+            "text": "The RHS says to take semi-hardwood cuttings in summer.",
+            "basis": "single-source",
+            "sources": [
+              "rhs-glacier"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division among the propagation methods; the page gives no steps.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "root cuttings",
+        "how": {
+          "text": "NC State lists root cuttings among the propagation methods; the page gives no steps.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Both NC State and Missouri Botanical Garden list seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "Missouri Botanical Garden says sprawling stems take root along their nodes wherever they meet the soil.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal care for indoor plants.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD's scale page lists ivy (Hedera) among the foliage houseplants that brown soft scale attacks, and NC State, Missouri Botanical Garden and the RHS all list scale as a pest of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-scale",
+            "ncsu",
+            "mbg",
+            "rhs-glacier"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden list mealybugs among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Fungal leaf spots",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black roughly round spots that can merge into large patches, and in severe cases leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list leaf spots among its diseases.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs-glacier"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from excess water",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says poor drainage or overwatering starves roots of oxygen and can cause symptoms like those of root rot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Sunburn or leaf scorch",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of the strong sun and keep the mix from drying out completely.",
+          "basis": "estimated",
+          "sources": [
+            "umd-excesslight"
+          ],
+          "reasoning": "UMD names strong sun and dry soil as the cause but gives no remedy, so this is inferred from the cause."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State and Missouri Botanical Garden list aphids, caterpillars and loopers, and both say mites can be a significant problem; the RHS lists glasshouse red spider mite, aphids and vine weevil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-glacier"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden also list bacterial leaf spot, canker, powdery mildew and stem rot.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says it is rarely susceptible to honey fungus.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-glacier"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "English Ivy (Hedera helix)",
+        "Branching Ivy (Hedera helix)",
+        "California Ivy (Hedera helix)",
+        "Glacier Ivy (Hedera helix)",
+        "Hahn's Self Branching English Ivy (Hedera helix)",
+        "Needlepoint Ivy (Hedera helix)",
+        "Sweetheart Ivy (Hedera helix)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-english-ivy",
+        "aspca-branching-ivy",
+        "aspca-california-ivy",
+        "aspca-glacier-ivy",
+        "aspca-hahns",
+        "aspca-needlepoint-ivy",
+        "aspca-sweetheart-ivy"
+      ]
+    },
+    "toxic_principles": [
+      {
+        "text": "Triterpenoid saponins: the ASPCA names them (giving hederagenin as the saponin) and NC State names them too.",
+        "basis": "confirmed",
+        "sources": [
+          "aspca-english-ivy",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State also names polyacetylene compounds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "clinical_signs": {
+      "text": "The ASPCA's entries list vomiting, abdominal pain, heavy drooling and diarrhoea, and say the foliage is more toxic than the berries.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-english-ivy",
+        "aspca-branching-ivy",
+        "aspca-california-ivy",
+        "aspca-glacier-ivy",
+        "aspca-hahns",
+        "aspca-needlepoint-ivy",
+        "aspca-sweetheart-ivy"
+      ]
+    },
+    "people": [
+      {
+        "text": "Both NC State and the RHS say it is harmful if eaten and that contact with the sap or plant can irritate the skin or cause an allergic reaction; both advise protective gloves (NC State's poison-severity rating is medium).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs-glacier"
+        ]
+      },
+      {
+        "text": "NC State warns that sap on the skin brings severe irritation, with reddening, itching and blistering, berries cause a burning throat, and eating leaves can bring delirium, stupor, convulsions, hallucinations, fever, rash, vomiting, abdominal pain, heavy drooling and diarrhoea. It says the leaves are more toxic than the berries.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves",
+      "description": "NC State's text gives juvenile leaves about 4 inches long, matching Missouri Botanical Garden, but NC State's attribute list gives 1 to 3 inches.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record uses the 4-inch figure given in both texts and flags the attribute-list figure."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "No page gives an indoor size. The outdoor ranges differ: NC State 20 to 80 feet tall, Missouri Botanical Garden 50 to 100 feet when climbing.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both ranges are reported as outdoor sizes only."
+    },
+    {
+      "field": "identification.growth_habit[1]",
+      "description": "Whether it is invasive depends on place. NC State lists it as invasive in North Carolina; Missouri Botanical Garden says it has naturalised in many US states and is highly invasive in some climates, and calls it weedy and potentially invasive in the Midwest; Kew's checklist (via GBIF) lists it as introduced across much of the US and Canada. The RHS 'Glacier' page does not mention invasiveness.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "kew",
+        "rhs-glacier"
+      ],
+      "resolution": "The record states only what these sources say about its status and gives no advice on planting it outdoors."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "UMD's general night temperature for foliage houseplants is 60 to 68 F, giving 16 C, the highest minimum given. NC State, Missouri Botanical Garden and the RHS give outdoor hardiness down to well below freezing.",
+      "sources": [
+        "umd-temp",
+        "ncsu",
+        "mbg",
+        "rhs-glacier"
+      ],
+      "resolution": "minimum_c is 16, the low end of a general recommended range, not a survival limit. The hardiness entries describe outdoor plants."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this species under seven names, all as Hedera helix. Six entries (English Ivy, Branching Ivy, Sweetheart Ivy, Needlepoint Ivy, Glacier Ivy and Hahn's Self Branching English Ivy) list dogs, cats and horses as toxic; the California Ivy entry lists dogs and cats only. NC State tags it a problem for cats, dogs and horses, and the RHS says pets (dogs, cats, rabbits, rodents) are harmed if they eat it and may react to skin contact.",
+      "sources": [
+        "aspca-english-ivy",
+        "aspca-branching-ivy",
+        "aspca-california-ivy",
+        "aspca-glacier-ivy",
+        "aspca-hahns",
+        "aspca-needlepoint-ivy",
+        "aspca-sweetheart-ivy",
+        "ncsu",
+        "rhs-glacier"
+      ],
+      "resolution": "An animal counts as toxic if any entry says so, so horses are toxic. The NC State and RHS remarks agree and change nothing."
+    },
+    {
+      "field": "common_names",
+      "description": "'Ivy' names are shared with other plants. The ASPCA's Devils Ivy is Epipremnum aureum (toxic to dogs, cats and horses), its Swedish Ivy is Plectranthus australis (non-toxic) and its Grape Ivy is Cissus rhombifolia (non-toxic). 'Glacier', 'Needlepoint' and 'Sweetheart' are also cultivar names (NC State lists 'Glacier' as a cultivar).",
+      "sources": [
+        "aspca-devils-ivy",
+        "aspca-swedish-ivy",
+        "aspca-grape-ivy",
+        "ncsu"
+      ],
+      "resolution": "Pet safety must be looked up by the scientific name only, never by a name that contains 'ivy'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excesslight",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungal",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Hedera helix L. (wfo-0000979730): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Hedera%20helix",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Hedera helix, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/8351737",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Hedera helix: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/8351737/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Hedera helix (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/hedera-helix/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Hedera helix (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276595&isprofile=1&basic=Hedera%20helix",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-glacier",
+      "publisher": "Royal Horticultural Society",
+      "title": "Hedera helix 'Glacier' (v), ivy 'Glacier' (RHS Plant Profile for the cultivar; no species page was read)",
+      "url": "https://www.rhs.org.uk/plants/45202/hedera-helix-glacier-v/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-english-ivy",
+      "publisher": "ASPCA",
+      "title": "English Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-branching-ivy",
+      "publisher": "ASPCA",
+      "title": "Branching Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/branching-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-california-ivy",
+      "publisher": "ASPCA",
+      "title": "California Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/california-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-glacier-ivy",
+      "publisher": "ASPCA",
+      "title": "Glacier Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/glacier-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hahns",
+      "publisher": "ASPCA",
+      "title": "Hahn's Self Branching English Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hahns-self-branching-english-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-needlepoint-ivy",
+      "publisher": "ASPCA",
+      "title": "Needlepoint Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/needlepoint-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-sweetheart-ivy",
+      "publisher": "ASPCA",
+      "title": "Sweetheart Ivy (Hedera helix) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweetheart-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-devils-ivy",
+      "publisher": "ASPCA",
+      "title": "Devils Ivy (Epipremnum aureum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-swedish-ivy",
+      "publisher": "ASPCA",
+      "title": "Swedish Ivy (Plectranthus australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swedish-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-grape-ivy",
+      "publisher": "ASPCA",
+      "title": "Grape Ivy (Cissus rhombifolia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grape-ivy",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species under seven names, all toxic. NC State and Missouri Botanical Garden pages are written for outdoor ground cover and say little about houseplant care, so light, watering and soil are not houseplant-specific, and several fields rest on UMD's general houseplant pages or are unknown. The only RHS page read is for the cultivar 'Glacier', so its claims are single-source at most. There is no UF or Penn State page. Invasiveness and the NC State leaf-length mismatch are recorded as conflicts."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "schema_version": "1.0",
+  "id": "fatsia-japonica",
+  "group": "upright-foliage",
+  "taxonomy": {
+    "scientific_name": "Fatsia japonica",
+    "authorship": "(Thunb.) Decne. & Planch.",
+    "family": "Araliaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000966907",
+    "gbif_key": 3039046,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aralia japonica",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Aralia sieboldii",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Japanese aralia",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-japanese-aralia"
+      ]
+    },
+    {
+      "name": "Glossy-leaved paper plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-japanese-aralia"
+      ]
+    },
+    {
+      "name": "Big-leaf paper plant",
+      "sources": [
+        "ncsu",
+        "aspca-japanese-aralia"
+      ]
+    },
+    {
+      "name": "Paper plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Japanese fatsia",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Fatsia",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Figleaf palm",
+      "sources": [
+        "aspca-figleaf-palm"
+      ]
+    },
+    {
+      "name": "Fig-leaf palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Formosa rice tree",
+      "sources": [
+        "aspca-japanese-aralia"
+      ]
+    },
+    {
+      "name": "Castor oil plant",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Fatsi",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Murakumo-nishiki' (also called 'Camouflage')",
+      "description": {
+        "text": "Leaves marked in yellowish gold with uneven dark green edges.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Spider's Web'",
+      "description": {
+        "text": "Leaves flecked with white near the margins, or white across the whole blade.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Leaf lobes variegated at the tips in white or yellow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen shrub or small tree from Japan and Korea whose big, glossy, lobed leaves give a tropical look; NC State and Missouri Botanical Garden say it can be grown as a houseplant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A woody evergreen shrub or small tree.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes a rounded, spreading form that can reach about 19 feet (6 m) outdoors.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes an open, spreading, suckering habit.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Large leaves cut into several pointed lobes (palmate), glossy and dark green.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Lobe count and leaf width differ: NC State gives 7 to 11 lobes and a blade up to 18 inches (46 cm) across, Missouri Botanical Garden 7 to 9 deep lobes and up to 16 inches (41 cm), and the RHS up to 45 cm.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "NC State describes stout, coarse stems with prominent leaf scars.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS genus description says stems are stout and sparsely branched.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Small white to cream flowers in rounded clusters (umbels), followed by small black fruits.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Flowering is in autumn, and the plant seldom flowers or fruits when grown indoors.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Sources differ: Missouri Botanical Garden says about 6 feet (1.8 m) tall when grown indoors, NC State's height range is 6 to 19.5 feet (1.8 to 6 m) without saying whether indoors, and the RHS says 2.5 to 4 m for garden plants.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Japan and Korea, with the Nansei-shoto islands: NC State and Kew's checklist (via GBIF) give Japan, Korea and the Nansei-shoto; Missouri Botanical Garden says Japan and Korea; the RHS says Japan and South Korea.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "x Fatshedera lizei",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says Fatsia japonica is often confused with this plant, a hybrid between Fatsia and English ivy, but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "NC State and Missouri Botanical Garden say part to full shade and, for a houseplant, bright shady conditions with no long summer sun; the RHS says full sun, partial shade or full shade for UK gardens. NC State adds that outdoor leaves brown in full sun.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden says it likes cool temperatures of 60 to 70 F (16 to 21 C).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        21
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 7b to 10b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 8 to 10.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H5, hardy in most of the UK even in severe winters (about -15 to -10 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": [
+      {
+        "text": "A humus-rich, well-drained growing medium.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Moist but well-drained.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it grows best in acidic soil.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says it tolerates acid, alkaline or neutral soil, in chalk, clay, loam or sand.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Missouri Botanical Garden lists large containers among its uses.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Missouri Botanical Garden says to water regularly while it is growing.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it prefers moist, well-drained soil and tolerates drought once established (a statement about outdoor plants).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Missouri Botanical Garden says to cut watering back substantially from fall to late winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "Feed during the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "No feeding in winter, when it is not growing (NC State), which matches UMD's general advice for houseplants of no winter feeding.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "umd-fertilizer"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "Prune to shape as needed.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says pruning can be done at any time of year, and that next year's flowers form on new growth.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS places it in pruning group 9; the page does not spell out what that involves.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says to propagate by semi-hardwood cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Potted plants can spend summer on a shady patio.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list scale among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list mealybugs among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Fungal leaf spots (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black roughly round spots that can merge into large patches, and in severe cases leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from wet soil",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both say that soil kept too moist can lead to root rot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Browned leaves outdoors",
+        "signs": {
+          "text": "NC State says leaves brown when the plant sits in full sun or a windy spot outdoors.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Full sun or wind exposure (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Missouri Botanical Garden says to site it in part to full shade, without prolonged summer sun.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "name": "Sunburn or leaf scorch",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of the strong sun and keep the mix from drying out completely.",
+          "basis": "estimated",
+          "sources": [
+            "umd-excesslight"
+          ],
+          "reasoning": "UMD names strong sun and dry soil as the cause but gives no remedy, so this is inferred from the cause."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Keep the soil from staying wet, and keep the plant out of strong sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden also name aphids, spider mites and thrips as occasional pests of indoor plants.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Japanese Aralia (Fatsia japonica)",
+        "Figleaf Palm (Fatsia japonica)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-japanese-aralia",
+        "aspca-figleaf-palm"
+      ]
+    },
+    "toxic_principles": {
+      "text": "None: both ASPCA entries for this species give its toxic principles as non-toxic.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-japanese-aralia",
+        "aspca-figleaf-palm"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Neither ASPCA entry for this species lists clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "The RHS says the fruit is ornamental and not to be eaten, and advises gloves when handling the plant.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.leaves[1]",
+      "description": "Lobe count: NC State 7 to 11, Missouri Botanical Garden 7 to 9. Width: NC State up to 18 inches, Missouri Botanical Garden up to 16 inches, RHS up to 45 cm.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three figures are reported; none is treated as the standard."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden says about 6 feet when grown indoors; NC State's range of 6 to 19.5 feet and the RHS's 2.5 to 4 m are not specific to indoor plants.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record gives all three and treats Missouri Botanical Garden's as the only indoor figure."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and Missouri Botanical Garden say part to full shade, with no long summer sun; the RHS position field lists full sun, partial shade and full shade, and its cultivation text says full sun or partial shade. NC State's attribute list names only deep shade and partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "For indoor use the record follows the houseplant advice of bright shade and no long strong sun, and does not apply the RHS's UK garden position."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "Missouri Botanical Garden prefers 60 to 70 F and UMD's general night temperature for foliage plants is 60 to 68 F, so 16 C is the highest low end given. The RHS (H5) and the USDA zones describe outdoor hardiness down to well below freezing.",
+      "sources": [
+        "mbg",
+        "umd-temp",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "minimum_c is 16, the low end of a recommended range, not a survival limit; no cited page gives an indoor lower limit. The hardiness entries are for outdoor gardens."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this species (as Japanese Aralia and Figleaf Palm) as non-toxic to dogs, cats and horses. NC State agrees with a non-toxic tag for cats, dogs and horses, while the RHS says the fruit is ornamental, not to be eaten, and gives the same caution for pets.",
+      "sources": [
+        "aspca-japanese-aralia",
+        "aspca-figleaf-palm",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The ASPCA values stand. The app can mention the RHS's caution about eating the fruit."
+    },
+    {
+      "field": "common_names",
+      "description": "'Aralia' names are shared with other plants: the ASPCA lists Geranium-Leaf Aralia (Polyscias guilfoylei) as toxic to dogs, cats and horses, while its Japanese Aralia entry is Fatsia japonica and non-toxic.",
+      "sources": [
+        "aspca-geranium-leaf-aralia",
+        "aspca-japanese-aralia"
+      ],
+      "resolution": "Pet safety must be looked up by the scientific name only, never by a name containing 'aralia'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excesslight",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungal",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Fatsia japonica (Thunb.) Decne. & Planch. (wfo-0000966907): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Fatsia%20japonica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Fatsia japonica, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3039046",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Fatsia japonica, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3039046/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Fatsia japonica: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/3039046/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Fatsia japonica (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/fatsia-japonica/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Fatsia japonica (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276608&isprofile=1&basic=Fatsia%20japonica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Fatsia japonica, Japanese aralia (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/7147/fatsia-japonica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-japanese-aralia",
+      "publisher": "ASPCA",
+      "title": "Japanese Aralia (Fatsia japonica) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-figleaf-palm",
+      "publisher": "ASPCA",
+      "title": "Figleaf Palm (Fatsia japonica) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/figleaf-palm",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-geranium-leaf-aralia",
+      "publisher": "ASPCA",
+      "title": "Geranium-Leaf Aralia (Polyscias guilfoylei) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium-leaf-aralia",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species by name (non-toxic). Identification, flowers, soil, fertilising and pruning each have two or three publishers, but light is conflicting and watering rests on Missouri Botanical Garden and UMD's general pages. There is no Penn State or UF page. Humidity, container advice, repotting and several problems rest on UMD's general houseplant pages. NC State's and Missouri Botanical Garden's pages are mainly about outdoor use, and the RHS advice is for UK gardens."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

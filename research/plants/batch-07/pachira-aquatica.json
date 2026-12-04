@@ -1,0 +1,1070 @@
+{
+  "schema_version": "1.0",
+  "id": "pachira-aquatica",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Pachira aquatica",
+    "authorship": "Aubl.",
+    "family": "Malvaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000397427",
+    "gbif_key": 3152235,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Bombax aquaticum",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Bombax macrocarpum",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Bombax glabrum",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Money tree",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-money-tree"
+      ]
+    },
+    {
+      "name": "Money plant",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-money-tree"
+      ]
+    },
+    {
+      "name": "Guiana chestnut",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Malabar chestnut",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Water chestnut",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "French peanut",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Mexican fortune tree",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Provision tree",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Lemon Blush'",
+      "description": {
+        "text": "Missouri Botanical Garden planted it in 2004 but it did not survive; the page says no accurate description is known and the cultivar no longer seems to be sold.",
+        "basis": "single-source",
+        "sources": [
+          "mbg-lemonblush"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical tree sold as a houseplant, often with several young trunks braided together, under the names money tree and money plant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A tree or large shrub that reaches about 60 feet (18 m) in the wild and about 30 feet (9 m) when cultivated outdoors.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says it can reach 20 m in the tropics.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Glossy green compound leaves made of five or more leaflets arranged like fingers of a hand.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Each leaf has 5 to 9 leaflets, each about 5 to 10 inches (13 to 25 cm) long.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "The trunk is flexible, and several are often braided together in houseplants.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the bark is furrowed and dark brown to grey, with a swollen base (caudex) that stores water.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says young stems are bright green, turning grey-brown.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Large flowers with five long cream petals around 200 or more stamens (red-tipped per NC State and Missouri Botanical Garden, gold and crimson per the RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Houseplants seldom flower: Missouri Botanical Garden says rarely, while NC State says it will not flower indoors or when braided.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Each flower lasts one day and scents the night air; the fruit is a large woody brown capsule up to about 12 inches (30 cm) long that opens to release seeds.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Missouri Botanical Garden and NC State say houseplants typically reach 6 to 8 feet (1.8 to 2.4 m), but the RHS says one is unlikely to exceed 1.5 m in a pot.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Mexico, Central America and northern South America: Kew's checklist (via GBIF) lists Mexico, Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, Colombia, Venezuela, the Guianas, Ecuador, Peru, Bolivia and northern and north-eastern Brazil as native, and many other places as introduced. NC State says Mexico to tropical South America and Missouri Botanical Garden says Mexico to northern South America.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Pachira glabra",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "WFO and GBIF list Pachira glabra as a separate name. No cited page describes it or how to tell it from this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect light or partial shade.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says houseplants do best in bright light.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says direct sun can scorch the leaves.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it thrives at 65 to 75 F (18 to 24 C) and, where winters are cold, should come indoors before temperatures fall to 45 F (7 C).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 10 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 10 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: it can be grown outside in the UK in summer, with a minimum of about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says it thrives in a humid environment.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A free-draining potting mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State suggests a moist, well-drained mix based on peat moss, perlite, loam or sand.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Keep the mix evenly moist but never waterlogged: Missouri Botanical Garden says moderate, even moisture, and NC State says standing water is not tolerated.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page describes seasonal watering changes for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says standing water can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "Leaves drop if the soil becomes dry.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought",
+            "umd-overwatered"
+          ]
+        }
+      ]
+    },
+    "fertilising": [
+      {
+        "text": "NC State links yellow leaves to too little nutrition in the soil.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "The RHS says to cut back shoots as needed to control size, in spring.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "NC State says to use softwood cuttings.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says to use semi-ripe cuttings.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "NC State lists layering; the page gives no steps.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "air layering",
+        "how": {
+          "text": "The RHS lists air-layering; the page gives no steps.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Both NC State and the RHS list seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal care for indoor plants.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both list scale among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists mealybugs among its pests.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "UMD says they are tiny dark flies seen around lamps and windows whose larvae live in damp potting mix; UMD calls them annoying but harmless and not a significant source of plant damage.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists fungus gnats among its pests, and UMD says overwatering encourages the fungi the larvae feed on.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-gnats"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: dry out the potting mix, since the larvae die as it dries, change how the plants are watered so the mix does not stay wet, and use yellow sticky traps to monitor. UMD also mentions Bti soil drenches labelled for indoor plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Fungal leaf spots",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black roughly round spots that can merge into large patches, and in severe cases leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS lists a leaf spot among the problems it may suffer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from standing water",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says standing water can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Leaf drop from dry soil",
+        "signs": {
+          "text": "The plant drops leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Soil that has dried out.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Check the mix and water when it is dry, without letting it become soggy.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ],
+          "reasoning": "Inferred from the cause (dry soil) and from the sources' advice to keep the mix evenly moist."
+        }
+      },
+      {
+        "name": "Yellow leaves",
+        "signs": {
+          "text": "Leaves turn yellow.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names low humidity or too few nutrients in the soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Check the humidity and the feeding routine.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "Inferred from the two causes NC State names; no page gives a remedy."
+        }
+      },
+      {
+        "name": "Leaf scorch from direct sun",
+        "signs": {
+          "text": "NC State says leaf scorch can occur.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move the plant to bright indirect light.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "Inferred from the cause; NC State recommends indirect light."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State also names aphids, anthracnose and powdery mildew; the RHS names aphids and glasshouse red spider mite.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it has no serious insect or disease problems.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Money Tree (Pachira aquatica; additional name Money Plant)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-money-tree"
+      ]
+    },
+    "toxic_principles": [
+      {
+        "text": "The ASPCA entry gives no toxic principles ('None').",
+        "basis": "single-source",
+        "sources": [
+          "aspca-money-tree"
+        ]
+      },
+      {
+        "text": "NC State names cyclopropenoid fatty acids in the seeds as a possible concern for people.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "clinical_signs": {
+      "text": "Although the entry is non-toxic, the ASPCA lists nausea, vomiting and loose stool as clinical signs.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-money-tree"
+      ]
+    },
+    "people": [
+      {
+        "text": "NC State rates the poison severity low and says there is a possible cancer risk if the seeds are eaten; it notes that houseplants never produce seeds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The seeds are described as edible nuts by Missouri Botanical Garden, while NC State says information on their toxicity conflicts and advises research before eating them.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "common_names",
+      "description": "'Money plant' and 'money tree' are not unique to this plant. NC State lists 'Money Plant' as a common name of Crassula ovata (jade plant) and of Lunaria annua (honesty), and the ASPCA lists 'Money Plant' only as an additional name of this plant.",
+      "sources": [
+        "ncsu-crassula",
+        "ncsu-lunaria",
+        "ncsu",
+        "aspca-money-tree"
+      ],
+      "resolution": "Pet safety must be looked up by the scientific name only, never by 'money plant' or 'money tree'. No cited page names a pothos as a money plant."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State lists Bombax glabrum among this plant's former names, but WFO's matching service returns Pachira glabra Pasq. as its own name and GBIF accepts it. No fetched page states which species the money trees sold as houseplants actually are, and no cited page describes Pachira glabra.",
+      "sources": [
+        "ncsu",
+        "wfo",
+        "wfo-glabra",
+        "gbif-glabra"
+      ],
+      "resolution": "Every fact in this record comes from pages about Pachira aquatica. No fact is taken from a Pachira glabra page, and the trade-plant identity is left unresolved for review."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this species as non-toxic to dogs, cats and horses, though its entry lists nausea, vomiting and loose stool as clinical signs. NC State tags the plant 'Problem for Cats' and says mild to moderate stomach upset (vomiting, diarrhoea, drooling) can occur in cats.",
+      "sources": [
+        "aspca-money-tree",
+        "ncsu"
+      ],
+      "resolution": "The ASPCA values stand. The app can mention NC State's caution for cats and the ASPCA's listed signs."
+    },
+    {
+      "field": "identification.flowers[1]",
+      "description": "Missouri Botanical Garden says houseplants rarely flower; NC State says they will not flower indoors or when braided.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are reported."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden and NC State give 6 to 8 feet for houseplants; the RHS says unlikely to exceed 1.5 m in a pot.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All figures are reported."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State's recommended range starts at 65 F (18 C), the highest minimum given. The RHS H1B rating implies about 10 to 15 C, and NC State says to bring plants indoors before 45 F (7 C). UMD's general night temperature for foliage plants starts at 60 F (16 C).",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 18, the low end of NC State's recommended range, not a survival limit."
+    },
+    {
+      "field": "safety.people[1]",
+      "description": "Missouri Botanical Garden describes the seeds as edible nuts; NC State says reports on their toxicity conflict and advises research before eating them.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record gives no advice on eating the seeds."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungal",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Pachira aquatica Aubl. (wfo-0000397427): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pachira%20aquatica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Pachira aquatica, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3152235",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Pachira aquatica, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3152235/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Pachira aquatica: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/3152235/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-glabra",
+      "publisher": "World Flora Online",
+      "title": "Pachira glabra Pasq. (wfo-0000397356): WFO name matching service, a separate name from P. aquatica",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pachira%20glabra",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-glabra",
+      "publisher": "GBIF",
+      "title": "Pachira glabra Pasq., GBIF Backbone Taxonomy name match (accepted, key 4073899)",
+      "url": "https://api.gbif.org/v1/species/match?name=Pachira%20glabra",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Pachira aquatica (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/pachira-aquatica/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Pachira aquatica (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277941&isprofile=1&basic=Pachira%20aquatica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg-lemonblush",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Pachira aquatica 'Lemon Blush' (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=258906&isprofile=1&basic=Pachira%20aquatica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Pachira aquatica, French peanut (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/12078/pachira-aquatica/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-money-tree",
+      "publisher": "ASPCA",
+      "title": "Money Tree (Pachira aquatica; also called Money Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-crassula",
+      "publisher": "NC State Extension",
+      "title": "Crassula ovata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/crassula-ovata/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-lunaria",
+      "publisher": "NC State Extension",
+      "title": "Lunaria annua (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/lunaria-annua/",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the ASPCA lists the species by name (non-toxic). Identification and soil have two or three publishers, but the light and watering claims are only partly confirmed and watering checks rest on UMD's general pages. There is no UF or Penn State page. Which species the trade money tree is remains unresolved: Pachira glabra is a separate name in WFO and GBIF and no cited page describes it. Indoor size and flowering differ between sources, and NC State flags a cat concern the ASPCA does not."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "schema_version": "1.0",
+  "id": "polyscias-scutellaria",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Polyscias scutellaria",
+    "authorship": "(Burm.f.) Fosberg",
+    "family": "Araliaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000280144",
+    "gbif_key": 3035778,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aralia cochleata",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Crassula scutellaria",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Nothopanax scutellarius",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Panax scutellarioides",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Polyscias scutellarioides",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Polyscias tricochleata",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Shield aralia",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "The RHS profile for this species gives only its family (Araliaceae) and a genus description that covers evergreen shrubs and small trees whose leaves may be simple, pinnate or palmately divided.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "No page cited for this species describes its growth habit; the RHS genus description says evergreen shrubs and small trees.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "leaves": {
+      "text": "RHS genus description: leaves simple, pinnate or palmately dissected across the genus. This is not specific to this species.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "No cited page describes the stems or roots of this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": {
+      "text": "RHS genus description: small greenish flowers in umbels gathered into panicles, sometimes followed by small black berries. This is not specific to this species.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No cited page gives a size for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "native_range": [
+      {
+        "text": "Both the RHS and Kew's checklist (via GBIF) place the species in Malesia and the southwest Pacific; Kew's rows without an introduced marker are Maluku, New Guinea, the Santa Cruz Islands, the Solomon Islands and Vanuatu.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "kew"
+        ]
+      },
+      {
+        "text": "Kew's checklist rows marked introduced include the Caroline, Gilbert, Line, Marianas, Marshall and Society Islands, the Leeward Islands, Thailand, Haiti, the Dominican Republic, Puerto Rico and Trinidad-Tobago.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      }
+    ],
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "No cited page gives a light requirement for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "temperature": {
+      "summary": {
+        "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "No cited page gives a hardiness band or USDA zone for this species.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "humidity": {
+      "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": {
+      "text": "No cited page describes soil for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "No cited page gives watering guidance for this species.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page describes seasonal watering changes for this species.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No cited page gives pruning advice for this species.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal care for this species.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No cited page gives prevention advice for this species.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Coffee Tree (listed as Polyscias guilfoylei, a different species)",
+        "Geranium-Leaf Aralia (same)",
+        "Wild Coffee (same)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-coffee-tree",
+        "aspca-geranium-leaf-aralia",
+        "aspca-wild-coffee"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry naming Polyscias scutellaria or the genus; its three entries for the related Polyscias guilfoylei name saponin.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-coffee-tree",
+        "aspca-geranium-leaf-aralia",
+        "aspca-wild-coffee"
+      ]
+    },
+    "clinical_signs": {
+      "text": "From the ASPCA's entries for P. guilfoylei: contact dermatitis, vomiting, loss of appetite and depression.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-coffee-tree",
+        "aspca-geranium-leaf-aralia",
+        "aspca-wild-coffee"
+      ]
+    },
+    "people": {
+      "text": "No cited page about this species gives information on sap, skin or ingestion effects in people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Polyscias scutellaria, shield aralia or the genus Polyscias. It lists the related Polyscias guilfoylei under three entries (Coffee Tree, Geranium-Leaf Aralia, Wild Coffee), each toxic to dogs, cats and horses.",
+      "sources": [
+        "aspca-coffee-tree",
+        "aspca-geranium-leaf-aralia",
+        "aspca-wild-coffee"
+      ],
+      "resolution": "Match is related-species; the toxic findings carry over for safety. The app must say the ASPCA lists a related species (P. guilfoylei), not this plant by name. No non-toxic finding is applied."
+    },
+    {
+      "field": "identification.summary",
+      "description": "NC State's Plant Toolbox has a detailed page for Polyscias balfouriana (dinner plate aralia), but no page for P. scutellaria could be found there. WFO and GBIF each list P. balfouriana as its own accepted species, separate from P. scutellaria.",
+      "sources": [
+        "ncsu-balf",
+        "wfo-balf",
+        "gbif-balf",
+        "wfo",
+        "gbif"
+      ],
+      "resolution": "None of NC State's P. balfouriana care or description is recorded for P. scutellaria. For reference only: NC State rates P. balfouriana low severity poisonous to people (saponins, mouth irritation, nausea, vomiting, skin irritation on contact). This is not applied to P. scutellaria, so safety.people stays unknown."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "No page about this species gives a temperature. UMD's general night temperature for foliage houseplants starts at 60 F (16 C), and its daytime range at 70 F (21 C). The RHS has no hardiness rating for it.",
+      "sources": [
+        "umd-temp"
+      ],
+      "resolution": "minimum_c 16 is UMD's general low end for foliage houseplants, not a figure for this species."
+    },
+    {
+      "field": "common_names",
+      "description": "'Aralia' names are shared with other plants: the ASPCA's Japanese Aralia is Fatsia japonica and its False Aralia is Dizygotheca elegantissima, both non-toxic to dogs, cats and horses, while its Geranium-Leaf Aralia is Polyscias guilfoylei (toxic).",
+      "sources": [
+        "aspca-japanese-aralia",
+        "aspca-false-aralia",
+        "aspca-geranium-leaf-aralia"
+      ],
+      "resolution": "Pet safety must be looked up by scientific name, never by a name containing 'aralia'; the non-toxic entries are not applied here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Polyscias scutellaria (Burm.f.) Fosberg (wfo-0000280144): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Polyscias%20scutellaria",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Polyscias scutellaria, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3035778",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Polyscias scutellaria, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/3035778/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Polyscias scutellaria: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/3035778/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Polyscias scutellaria (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/516945/polyscias-scutellaria/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-balf",
+      "publisher": "NC State Extension",
+      "title": "Polyscias balfouriana (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/polyscias-balfouriana/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-balf",
+      "publisher": "World Flora Online",
+      "title": "Polyscias balfouriana: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Polyscias%20balfouriana",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-balf",
+      "publisher": "GBIF",
+      "title": "Polyscias balfouriana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3035891",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-coffee-tree",
+      "publisher": "ASPCA",
+      "title": "Coffee Tree (Polyscias guilfoylei) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coffee-tree",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-geranium-leaf-aralia",
+      "publisher": "ASPCA",
+      "title": "Geranium-Leaf Aralia (Polyscias guilfoylei) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium-leaf-aralia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-wild-coffee",
+      "publisher": "ASPCA",
+      "title": "Wild Coffee (Polyscias guilfoylei) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wild-coffee",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-japanese-aralia",
+      "publisher": "ASPCA",
+      "title": "Japanese Aralia (Fatsia japonica) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-aralia",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-false-aralia",
+      "publisher": "ASPCA",
+      "title": "False Aralia (Dizygotheca elegantissima) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/false-aralia",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF, but only the RHS (a genus description with a range) and Kew's distribution rows describe the species. NC State, Missouri Botanical Garden and UF have no page for it, and the NC State page for P. balfouriana is a separate species, so it was not used. Light, soil, watering, temperature, size and hardiness are unknown. The ASPCA has no entry for it or its genus, only P. guilfoylei, so the pet-safety finding is a related-species match."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

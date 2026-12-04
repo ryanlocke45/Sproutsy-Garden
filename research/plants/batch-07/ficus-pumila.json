@@ -1,0 +1,820 @@
+{
+  "schema_version": "1.0",
+  "id": "ficus-pumila",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Ficus pumila",
+    "authorship": "L.",
+    "family": "Moraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000689922",
+    "gbif_key": 5361930,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Ficus repens",
+        "sources": [
+          "mbg",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Creeping fig",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Climbing fig",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Curly'",
+      "description": {
+        "text": "Leaves are curled and have a variegated stripe down the middle.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Minima' (miniature creeping fig)",
+      "description": {
+        "text": "Slow-growing and mat-forming, with a quilted leaf surface; used in terrariums and as a container ground cover.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Quercifolia' (miniature oakleaf fig)",
+      "description": {
+        "text": "A tiny ground cover suited to pots or terrariums.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "Little heart-shaped green leaves with broad white margins on wiry creeping or climbing stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen climbing vine that grows quickly and, seen from afar, hardly resembles a fig.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A vigorous climber that clings to walls and other supports with short roots; indoors it can be grown on a trellis, in a hanging basket or draped over a shelf.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says outdoor plants may spread rapidly, and NC State says it cements itself to porous surfaces and covers moist ones quickly.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says varieties with variegated or oak-like lobed leaves are sold.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": {
+      "text": "Young, climbing stems have small heart-shaped leaves about 1 inch (2.5 cm) long; the leaves on fruiting stems are larger, oval to oblong and reach about 4 inches (10 cm).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "stems_and_roots": [
+      {
+        "text": "The stems have milky sap, and juvenile stems are slender and climb by small roots along the stem.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says adult shoots do not climb but extend sideways from the support, bear larger leaves, and carry the figs.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Hairy, pear-shaped figs up to about 2.5 inches (6 cm) long ripen from green to purple on outdoor plants; flowers and fruit rarely appear on indoor plants.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the figs are bland and not worth eating.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Neither source gives an indoor size. As a climber, NC State gives 8 to 15 feet tall and 3 to 6 feet wide, and Missouri Botanical Garden gives 10 to 15 feet tall and 3 to 6 feet wide, adding that outdoor plants can pass 15 feet.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Eastern Asia: Kew's checklist (via GBIF) lists China, Japan, Korea, Laos, Myanmar, Taiwan, Vietnam and the Nansei-shoto and Ogasawara islands as native; NC State gives central and southern China plus eastern Asia, Missouri Botanical Garden says eastern Asia, and the RHS says East Asia.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Euonymus fortunei",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says creeping fig is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Hedera helix",
+        "id": "hedera-helix",
+        "how_to_tell_apart": {
+          "text": "NC State says creeping fig is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Peperomia caperata",
+        "id": "peperomia-caperata",
+        "how_to_tell_apart": {
+          "text": "NC State says creeping fig is often confused with this plant but gives no way to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "NC State and Missouri Botanical Garden both say bright indirect light or part shade for an indoor plant, with protection from afternoon sun. NC State's own attribute list also includes full sun and dappled sun, and the RHS says full sun outdoors and full or filtered light under glass.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says winters in most of North Carolina are too cold for it to be dependable outdoors, with severe cold killing it back to the ground; it names a houseplant or greenhouse as the usual way to grow it there. No cited page gives an indoor temperature.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 8a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 9 to 11.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2, meaning it copes with low temperatures but cannot survive freezing (about 1 to 5 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says it does best in high humidity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": {
+      "text": "A soil-based (loam-based) potting mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": [
+      {
+        "text": "The RHS suggests it for patio and container growing, and Missouri Botanical Garden says it suits hanging baskets.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Water regularly during the growing season.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says to avoid overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "NC State and Missouri Botanical Garden both advise watering less between autumn and late winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Prune as needed.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS places it in pruning group 1; the page does not spell out what that involves.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says to use leaf-bud or semi-hardwood cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State and Missouri Botanical Garden both advise watering less between autumn and late winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list scale among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs",
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all list mealybugs among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [
+      {
+        "name": "Root rot from excess water",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says poor drainage or overwatering starves roots of oxygen and can cause symptoms like root rot; Missouri Botanical Garden advises avoiding overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "umd-overwatered",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Sunburn or leaf scorch",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of the strong sun and keep the mix from drying out completely.",
+          "basis": "estimated",
+          "sources": [
+            "umd-excesslight"
+          ],
+          "reasoning": "UMD names strong sun and dry soil as the cause but gives no remedy, so this is inferred from the cause."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State, Missouri Botanical Garden and the RHS list thrips and spider mites (the RHS says glasshouse red spider mite) among its pests, and the first two add aphids.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says it may be susceptible to honey fungus.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Weeping Fig (listed as Ficus sp., a genus-level entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin). The ASPCA has no entry naming Ficus pumila.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-weeping-fig"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-fig"
+      ]
+    },
+    "people": {
+      "text": "The RHS says the plant is a skin allergen and advises gloves and other protection when handling it.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "No ASPCA entry names Ficus pumila, creeping fig or climbing fig. The 'Weeping Fig' entry is filed under 'Ficus sp.' (the genus) and lists dogs, cats and horses as toxic; the 'Fig' entry (Ficus benjamina) lists the same three animals, and the 'Indian Rubber Plant' entry (Ficus benjamina) lists dogs and cats. NC State also tags creeping fig as a problem for cats, dogs and horses.",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber",
+        "ncsu"
+      ],
+      "resolution": "For safety the genus listing is applied: toxic to dogs, cats and horses. The app says that the ASPCA lists figs (Ficus) as toxic and has no entry for this species by name. A non-toxic finding would never carry over."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and Missouri Botanical Garden recommend bright, indirect light or part shade, shielded from the afternoon sun. NC State's attribute list also lists full sun and dappled sun, and the RHS says full sun (outdoors) and full or filtered light under glass.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The record follows the houseplant text (bright indirect light, no hot afternoon sun) and does not apply the outdoor or RHS position."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "No source gives an indoor size. NC State's climber size is 8 to 15 feet, Missouri Botanical Garden's 10 to 15 feet.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are reported as climber sizes."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "UMD's general night temperature for foliage houseplants starts at 60 F (16 C), the highest minimum given. NC State says severe cold kills it to the ground outdoors, Missouri Botanical Garden gives zones 9 to 11 and the RHS rates it H2 (about 1 to 5 C).",
+      "sources": [
+        "umd-temp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general range, not a survival limit; no species source gives an indoor minimum."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excesslight",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ficus pumila L. (wfo-0000689922): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20pumila",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ficus pumila, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5361930",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Ficus pumila, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5361930/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ficus pumila: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5361930/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Ficus pumila (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-pumila/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Ficus pumila (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282751&isprofile=1&basic=Ficus%20pumila",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus pumila, creeping fig (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/7210/ficus-pumila/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-weeping-fig",
+      "publisher": "ASPCA",
+      "title": "Weeping Fig (Ficus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-fig",
+      "publisher": "ASPCA",
+      "title": "Fig (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-indian-rubber",
+      "publisher": "ASPCA",
+      "title": "Indian Rubber Plant (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for the species, so the genus-level Weeping Fig (Ficus sp.) entry is applied for safety and the record has a genus match; its toxic findings carry over. NC State, Missouri Botanical Garden and the RHS are the species sources and agree on most identification and care points, but light is conflicting, no source gives an indoor temperature or size, and several fields rest on UMD's general houseplant pages. There is no UF or Penn State page."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

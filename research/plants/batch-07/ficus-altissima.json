@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0",
+  "id": "ficus-altissima",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Ficus altissima",
+    "authorship": "Blume",
+    "family": "Moraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000687266",
+    "gbif_key": 5361907,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Ficus laccifera",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Ficus latifolia",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Urostigma altissimum",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Council tree",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "False banyan",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Lofty fig",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "The RHS profile gives only a genus description: the genus Ficus covers trees, shrubs and climbers, both evergreen and deciduous, often with leathery leaves and tiny flowers inside a hollow structure that swells into the fruit.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "No cited page gives a species-level growth habit for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "leaves": {
+      "text": "No cited page gives a species-level leaf description for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "stems_and_roots": {
+      "text": "No cited page gives a species-level stem or root description for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": {
+      "text": "No cited page gives a species-level flower description for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "mature_size_indoors": {
+      "text": "No cited page gives a size for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "native_range": {
+      "text": "China and tropical Asia: Kew's checklist (via GBIF) lists the Andaman and Nicobar Islands, Assam, Bangladesh, Cambodia, southern China, Hainan, the East Himalaya, India, Java, Laos, Malaya, Myanmar, Nepal, the Philippines, Sri Lanka, Sulawesi, Sumatra, Thailand and Vietnam, and the RHS says China and tropical Asia.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "No cited page gives a light requirement for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "temperature": {
+      "summary": {
+        "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 16
+    },
+    "humidity": {
+      "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": {
+      "text": "No cited page gives a soil requirement for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "No cited page gives a species-specific watering approach for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page gives seasonal watering changes for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No cited page gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal care for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD's scale page names Ficus among the houseplants that brown soft scale attacks.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: tiny white moth-like adults that flutter up when disturbed, flat scale-like nymphs under the leaves, sticky honeydew with black sooty mould, and in heavy cases stunting and distorted or discoloured leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: check for parasitised (darker) whiteflies, spray leaf undersides with an insecticidal soap labelled for the plant if needed, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Fungal leaf spots (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: tan, reddish-brown or black roughly round spots that can merge into large patches, and in severe cases leaf drop and dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from excess water",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says poor drainage or overwatering starves roots of oxygen and can cause symptoms like those of root rot.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Sunburn or leaf scorch",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of the strong sun and keep the mix from drying out completely.",
+          "basis": "estimated",
+          "sources": [
+            "umd-excesslight"
+          ],
+          "reasoning": "UMD names strong sun and dry soil as the cause but gives no remedy, so this is inferred from the cause."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No cited page gives species-specific prevention advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Weeping Fig (listed as Ficus sp., a genus-level entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's genus-level Weeping Fig entry (Ficus sp.) names a protein-digesting enzyme (ficin) and a psoralen (ficusin). The ASPCA has no entry naming Ficus altissima.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-weeping-fig"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-fig"
+      ]
+    },
+    "people": {
+      "text": "The RHS profile for this species has no 'potentially harmful' note, and no other cited page says whether it affects people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "No ASPCA entry names Ficus altissima, council tree, false banyan or lofty fig. The 'Weeping Fig' entry is filed under 'Ficus sp.' (the genus) and lists dogs, cats and horses as toxic; the 'Fig' entry (Ficus benjamina) lists the same three animals, and the 'Indian Rubber Plant' entry (Ficus benjamina) lists dogs and cats.",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber"
+      ],
+      "resolution": "For safety the genus listing is applied: toxic to dogs, cats and horses. The app says that the ASPCA lists figs (Ficus) as toxic and has no entry for this species by name. A non-toxic finding would never carry over."
+    },
+    {
+      "field": "common_names",
+      "description": "'False banyan' and 'banyan' names overlap with Ficus benghalensis, which the RHS calls 'banyan'.",
+      "sources": [
+        "rhs",
+        "rhs-fbengh"
+      ],
+      "resolution": "Names containing 'banyan' are not used to pick a record; pet safety is looked up by scientific name only."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "No page about this species gives a temperature. UMD's general night temperature for foliage houseplants starts at 60 F (16 C). The RHS gives no hardiness rating for this profile.",
+      "sources": [
+        "umd-temp",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general range for houseplants, not a figure for this species."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excesslight",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungal",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ficus altissima Blume (wfo-0000687266): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20altissima",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ficus altissima, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5361907",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Ficus altissima, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5361907/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ficus altissima: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5361907/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus altissima, council tree (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/158823/ficus-altissima/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-weeping-fig",
+      "publisher": "ASPCA",
+      "title": "Weeping Fig (Ficus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-fig",
+      "publisher": "ASPCA",
+      "title": "Fig (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-indian-rubber",
+      "publisher": "ASPCA",
+      "title": "Indian Rubber Plant (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs-fbengh",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus benghalensis, banyan (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/7196/ficus-benghalensis/details",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF, but the only species-level pages found are a bare RHS profile (names, family, range and a genus description) and Kew's distribution rows. NC State had no page, and there is no Missouri Botanical Garden, UF or Penn State page. Light, soil, size, habit and every species-specific care and problem fact are unknown; the care claims shown are UMD's general houseplant advice. The ASPCA has no entry for the species, so the genus-level Weeping Fig (Ficus sp.) entry is applied for safety (genus match). Not for use in the app until improved."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,952 @@
+{
+  "schema_version": "1.0",
+  "id": "ficus-benghalensis",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Ficus benghalensis",
+    "authorship": "L.",
+    "family": "Moraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000687501",
+    "gbif_key": 5361919,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Ficus indica",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Ficus banyana",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Perula benghalensis",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Banyan",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Banyan tree",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Bengal fig",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Indian banyan tree",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "East Indian fig tree",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Ara banyan",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Strangler fig",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Audrey'",
+      "description": {
+        "text": "A popular, easy houseplant form about 1 to 2 feet (30 to 60 cm) tall with a white trunk and glossy green, deeply veined leaves; NC State says it does best in partial sun.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Chandelier Happiness",
+      "description": {
+        "text": "An upright form about 2 to 4 feet (60 to 120 cm) tall with medium green, oval leaves and pale veins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A very large evergreen tree with spreading horizontal branches, hanging aerial roots and a very wide, ridged trunk; NC State calls it the national tree of India.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "NC State says it can reach about 100 feet (30 m) with a wide crown, begins as an epiphyte on another tree and in time overwhelms it; it adds that it has become a serious weed since its introduction to Florida.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes a spreading, branched habit.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": {
+      "text": "Glossy, leathery, elliptical to ovate green leaves, about 4 to 10 inches (10 to 25 cm) long and 4 to 8 inches (10 to 20 cm) wide, with pale veins and smooth edges, clustered at the branch tips and finely hairy beneath.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Aerial roots descend from the branches and thicken into woody secondary trunks once they reach the soil; NC State says houseplants do not form them, and describes smooth brown trunk bark.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "Tiny flowers are enclosed in a ball-shaped structure (a fig) pollinated by fig wasps, and the red or orange hairy fruit is about 0.5 to 1 inch (1 to 2.5 cm) across; NC State says houseplants rarely flower.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives 1 to 2 feet for 'Audrey' and 2 to 4 feet for Chandelier Happiness as houseplants, but no general indoor size for the species.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "native_range": {
+      "text": "The Indian subcontinent: Kew's checklist (via GBIF) lists India, Pakistan, Nepal, Bangladesh, Sri Lanka, the Maldives, Assam, the East Himalaya, the Laccadive Islands and the Andaman Islands as native, and NC State gives the same area.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "NC State's text says bright, indirect light, but its attribute list includes full sun and partial shade and it says 'Audrey' likes partial sun. The RHS says full or filtered light under glass.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it prefers 65 to 80 F (18 to 27 C) and needs protection from cold drafts and sudden changes.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to grow it under glass at a minimum of 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: they grow best at about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night, away from drafts and from heating or air-conditioning outlets.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        18,
+        27
+      ],
+      "minimum_c": 18,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 10a to 12b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1A: grown under glass all year, above 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says humidity between 50 and 80 percent, with a humidifier nearby to help.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A good-quality, well-drained potting mix with added drainage material (perlite per NC State, bark chippings per the RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says neutral pH.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says a peat-free, loam-based compost.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says to make sure water drains well and to empty any excess standing in the tray.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+        "basis": "single-source",
+        "sources": [
+          "umd-repot",
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "NC State says to water thoroughly with good drainage; the RHS says to water moderately while it is growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "check_before_watering": [
+        {
+          "text": "Water when the top 2 or so inches (5 cm or more) of mix feel dry: NC State says 2 to 3 inches, and UMD's general finger test goes about 2 inches.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-watering"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: lifting the pot to feel how light it has become is a second check, and watering should follow the plant's needs, not the calendar.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        }
+      ],
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it moist over winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says root rot can follow overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": [
+        {
+          "text": "NC State links dry, pale brown spots on the leaves to underwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+          "basis": "single-source",
+          "sources": [
+            "umd-drought",
+            "umd-overwatered"
+          ]
+        }
+      ]
+    },
+    "fertilising": [
+      {
+        "text": "NC State says to use a liquid fertiliser in the growing season, spring through summer.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-fertilizer"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "The RHS places it in pruning group 1; the page does not spell out what that involves.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "NC State lists stem cuttings.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says to take semi-ripe cuttings in spring or summer, with bottom heat.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "air layering",
+        "how": {
+          "text": "NC State says a houseplant can be propagated by air layering; the page gives no steps.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "layering",
+        "how": {
+          "text": "NC State lists layering; the page gives no steps.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": [
+          {
+            "text": "Both NC State and the RHS list seed.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to soak the seed for 12 hours and sow it in spring at about 18 to 21 C.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal care beyond watering and feeding.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both list scale insects among its pests, and UMD's scale page names Ficus among the houseplants soft scale attacks.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs",
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both list mealybugs among its pests.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Fungus gnats",
+        "signs": {
+          "text": "UMD says they are tiny dark flies seen around lamps and windows whose larvae live in damp potting mix; UMD calls them annoying but harmless and not a significant source of plant damage.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists fungus gnats among its pests, and UMD says overwatering encourages the fungi the larvae feed on.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "umd-gnats"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: dry out the potting mix, since the larvae die as it dries, change how the plants are watered so the mix does not stay wet, and use yellow sticky traps to monitor. UMD also mentions Bti soil drenches labelled for indoor plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-gnats"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "NC State describes slowly spreading yellow and brown spotting on the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Poor air circulation and excess moisture (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: pick off and destroy spotted leaves, lower humidity and leaf wetness, increase air circulation, water early in the day so leaves dry, and space plants out. A houseplant-labelled fungicide is an option, though UMD says removal and drier conditions usually suffice.",
+          "basis": "single-source",
+          "sources": [
+            "umd-fungal"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from overwatering",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says it can occur from overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Cracked leaves",
+        "signs": {
+          "text": "Leaves crack (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Humidity that is too low (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Raise the humidity around the plant, for example with a humidifier, as NC State suggests for keeping humidity high.",
+          "basis": "estimated",
+          "sources": [
+            "ncsu"
+          ],
+          "reasoning": "Inferred from the cause; NC State recommends a humidifier to maintain humidity but does not give this as a remedy for cracking."
+        }
+      },
+      {
+        "name": "Sunburn or leaf scorch",
+        "signs": {
+          "text": "UMD's general signs: pale, bleached or faded patches that later turn brown and brittle, worse when the soil is also dry.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says shade-adapted plants exposed to full sun or strong heat scorch, including plants moved outdoors without a gradual introduction.",
+          "basis": "single-source",
+          "sources": [
+            "umd-excesslight"
+          ]
+        },
+        "action": {
+          "text": "Move the plant out of the strong sun and keep the mix from drying out completely.",
+          "basis": "estimated",
+          "sources": [
+            "umd-excesslight"
+          ],
+          "reasoning": "UMD names strong sun and dry soil as the cause but gives no remedy, so this is inferred from the cause."
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State says to protect it from cold drafts and sudden temperature changes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State and the RHS list spider mites (the RHS says glasshouse red spider mite), and the RHS adds thrips and honey fungus.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Weeping Fig (listed as Ficus sp., a genus-level entry)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber"
+      ]
+    },
+    "toxic_principles": {
+      "text": "A protein-digesting enzyme and a psoralen: the ASPCA's genus-level Weeping Fig entry (Ficus sp.) names ficin and ficusin, and NC State names a proteolytic enzyme and psoralen for this species. The ASPCA has no entry naming Ficus benghalensis.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-weeping-fig",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "No entry names this species. The ASPCA's Fig entry, which is for Ficus benjamina, lists stomach and skin irritation.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-fig"
+      ]
+    },
+    "people": [
+      {
+        "text": "Both NC State and the RHS say the sap or plant can irritate or sensitise the skin and advise protective gloves when handling it.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State rates the poison severity low, names the leaves and sap as the toxic parts, and lists decreased appetite, drooling, nausea, vomiting and diarrhoea if the plant is eaten.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "No ASPCA entry names Ficus benghalensis, banyan or Bengal fig. The 'Weeping Fig' entry is filed under 'Ficus sp.' (the genus) and lists dogs, cats and horses as toxic; the 'Fig' entry (Ficus benjamina) lists the same three animals, and the 'Indian Rubber Plant' entry (Ficus benjamina) lists dogs and cats. NC State tags this plant as a problem for cats, dogs, horses and children and says it is toxic if eaten, to be kept away from pets and children.",
+      "sources": [
+        "aspca-weeping-fig",
+        "aspca-fig",
+        "aspca-indian-rubber",
+        "ncsu"
+      ],
+      "resolution": "For safety the genus listing is applied: toxic to dogs, cats and horses. The app says that the ASPCA lists figs (Ficus) as toxic and has no entry for this species by name. The NC State remarks agree and change nothing."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright, indirect light; its attribute list includes full sun and partial shade, and it says 'Audrey' prefers partial sun. The RHS says full or filtered light under glass.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record follows the houseplant text (bright indirect light) and reports the attribute list."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State's recommended range starts at 65 F (18 C), the highest minimum given. The RHS says a minimum of 15 C under glass, and UMD's general night temperature for foliage plants starts at 60 F (16 C).",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 18, the low end of NC State's recommended range, not a survival limit."
+    },
+    {
+      "field": "care.watering.seasonal_adjustment",
+      "description": "The RHS says to keep it moist over winter. No other cited page gives a seasonal watering change for this plant, while UMD's general guidance ties watering to the plant's needs rather than the calendar.",
+      "sources": [
+        "rhs",
+        "umd-watering"
+      ],
+      "resolution": "Reported as the RHS's single-source advice; the app does not turn it into a schedule."
+    },
+    {
+      "field": "common_names",
+      "description": "'Banyan' is shared: NC State's Ficus microcarpa page calls that plant Chinese banyan and Malayan banyan, while this plant is 'banyan' (RHS) and 'banyan tree' (NC State). NC State also calls this plant 'strangler fig'.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "ncsu-fmicro"
+      ],
+      "resolution": "Names containing 'banyan' are not used to pick a record; pet safety is looked up by scientific name only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-excesslight",
+      "publisher": "University of Maryland Extension",
+      "title": "Excess Light on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/excess-light-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fungal",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-gnats",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungus Gnats",
+      "url": "https://extension.umd.edu/resource/fungus-gnats",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Ficus benghalensis L. (wfo-0000687501): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Ficus%20benghalensis",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Ficus benghalensis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5361919",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Ficus benghalensis, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/5361919/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Ficus benghalensis: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/5361919/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Ficus benghalensis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-benghalensis/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Ficus benghalensis, banyan (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/7196/ficus-benghalensis/details",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ncsu-fmicro",
+      "publisher": "NC State Extension",
+      "title": "Ficus microcarpa (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/ficus-microcarpa/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-weeping-fig",
+      "publisher": "ASPCA",
+      "title": "Weeping Fig (Ficus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-fig",
+      "publisher": "ASPCA",
+      "title": "Fig (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fig",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-indian-rubber",
+      "publisher": "ASPCA",
+      "title": "Indian Rubber Plant (given as Ficus benjamina) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/indian-rubber-plant",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for the species, so the genus-level Weeping Fig (Ficus sp.) entry is applied for safety and the record has a genus match; its toxic findings carry over. NC State is the only species page with houseplant advice and the RHS adds cultivation notes; there is no Missouri Botanical Garden, UF or Penn State page. Light conflicts, and the winter-watering advice is the RHS's alone. Many problem fields rest on UMD's general houseplant pages."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

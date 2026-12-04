@@ -1,0 +1,684 @@
+{
+  "schema_version": "1.0",
+  "id": "radermachera-sinica",
+  "group": "trees-large",
+  "taxonomy": {
+    "scientific_name": "Radermachera sinica",
+    "authorship": "(Hance) Hemsl.",
+    "family": "Bignoniaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000778741",
+    "gbif_key": 4092178,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Stereospermum sinicum",
+        "sources": [
+          "mbg",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Radermachera borii",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Radermachera tonkinensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Radermachia sinica",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "China doll",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Serpent tree",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Emerald tree",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Asian bell tree",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "China doll plant",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A broad-leaved evergreen tree with glossy, finely divided foliage, grown indoors as a bushy foliage plant.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A bushy, evergreen tree.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says it can reach about 90 feet (27 m) in the wild and 25 to 30 feet (7.5 to 9 m) in frost-free gardens; the RHS genus text says up to 30 m in nature.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": {
+      "text": "Bipinnate leaves, up to about 30 inches (75 cm) long in the wild, with glossy dark green leaflets up to about 2 inches (5 cm) long.",
+      "basis": "confirmed",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "No cited page describes the stems or roots of this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": [
+      {
+        "text": "Trumpet-shaped flowers; Missouri Botanical Garden describes them as fragrant, crinkly-petaled and white or yellow, in spring and summer, and adds that they rarely appear on indoor plants.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the flowers are followed by slender capsules.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Missouri Botanical Garden says indoor plants often top out at 4 to 6 feet (1.2 to 1.8 m). The RHS gives a maximum height of 1.5 to 2.5 metres and a spread of 1 to 1.5 metres, and says it is unlikely to exceed 2 m indoors.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Missouri Botanical Garden says the subtropical uplands of southern China and Taiwan (its summary says southern and eastern Asia); the RHS genus text says southern China and Taiwan. Kew's checklist (via GBIF) adds Assam, East Himalaya, Myanmar and Vietnam to China South-Central, China Southeast and Taiwan, and marks the Gulf States as introduced.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs",
+        "kew"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Missouri Botanical Garden says indoor plants like bright indirect light, avoiding direct full sun, with several hours of curtain-filtered sun from an east, west or south window; the RHS says bright indirect light in its cultivation text but lists full sun to partial shade as the position.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden says indoor plants do best at 70 to 75 F (21 to 24 C) by day and 60 to 65 F (16 to 18 C) at night; the RHS says a warm environment is needed.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B, grown outside only in summer, with a minimum temperature band of 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says it will not tolerate frost and must come indoors before the first fall frost.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        24
+      ],
+      "minimum_c": 21,
+      "hardiness": [
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 10 to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B (UK scale, grown outside only in summer).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "Missouri Botanical Garden says it tolerates the dry air of many homes but appreciates regular misting.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance for houseplants: most homes, especially in winter, are too dry for them, and every houseplant except cacti and succulents benefits from extra humidity. Options it names are a pebble-and-water tray, grouping plants and a humidifier; it doubts that misting does much.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Missouri Botanical Garden says a soil-based potting mix suits it, kept consistently moist but not wet.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS suggests a peat-free multipurpose compost with extra sand or grit for drainage, with a moist but well-drained, neutral, loamy soil.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "UMD's general guidance for houseplants: pots need drainage. Ceramic pots often lack drainage holes (a clay or plastic pot can sit inside one), water should drain freely from the bottom, and nothing should stand in water in the saucer.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Missouri Botanical Garden says to keep the mix consistently moist but not wet and never let it dry out; the RHS agrees on moist but well-drained, and warns of root rot if kept too moist.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general guidance for houseplants: push a finger about 2 inches (5 cm) into the mix, and if it is dry the plant probably needs water. Lifting the pot to feel how light it has become is a second check. UMD adds that watering should follow the plant's needs, not the calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page describes seasonal watering changes for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "The RHS warns that root rot is a risk when the mix stays too wet.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for houseplants: too much water leaves roots short of oxygen. The main sign is wilting or yellowing of the lower and inner leaves, and if it continues the plant can show scorch, leaf drop or die.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: a dry plant wilts and its leaves curl. A long dry spell brings yellowing, scorch, browning, leaf drop and stunted growth. UMD notes that overwatering produces similar symptoms, so check the mix before adding water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought",
+          "umd-overwatered"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: use a fertiliser labelled for houseplants at label strength, with a diluted liquid feed about monthly in summer. No feeding is needed in winter, and UMD gives March to September as the feeding season. Too much fertiliser builds up salts and causes leggy growth.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "Missouri Botanical Garden says to prune as needed to prevent legginess.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS advises pinching the growing tips of young plants for branching, and cutting old plants back when they outgrow their space.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general guidance for houseplants: a pot-bound plant (roots circling the pot, water running straight through, browning leaf tips) should move to a larger pot, with the tight root mass loosened or trimmed. Put a shard over the drainage hole, skip any layer of gravel, firm the mix gently around the roots, and wait until the top of the mix dries before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-repot",
+        "umd-potbound"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": [
+          {
+            "text": "Missouri Botanical Garden says to propagate by stem cuttings in summer.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS says to use semi-ripe cuttings.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says container plants may stand in semi-shade on a protected patio in summer but must come in before the first fall frost.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says to avoid moving the plant or making other changes to its environment, which can lead to leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs for soft scale on houseplants: honeydew on leaves or on surfaces under the plant, yellowing leaves, early leaf drop, stunting and sometimes dieback.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: quarantine plants with scale, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS lists scale insects among the pests it may be susceptible to.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs (UMD general advice)",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often the first sign, on leaf undersides, stems or the pot, with yellowing, stunting and sooty mould that grows on their honeydew.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol (keeping it off the leaves), use insecticidal soap for houseplants or a registered houseplant spray on heavy ones following the label, and check at every watering afterwards. UMD says heavily infested plants should be discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS lists mealybugs among the pests it may be susceptible to.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [
+      {
+        "name": "Root rot from wet soil",
+        "signs": {
+          "text": "UMD's general signs of root or crown rot: yellowing, browning and dieback of leaves, wilting, poor growth, and brown or black, soft roots or crown.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS warns that root rot is a risk when the mix stays too wet.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general management: avoid excess water, use clean or new pots and a sterile potting mix, separate infected plants from healthy ones, take cuttings only from healthy tissue, and discard severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rots"
+          ]
+        }
+      },
+      {
+        "name": "Low light",
+        "signs": {
+          "text": "UMD's general signs: thin, leggy growth that reaches toward the light, and few or no flowers.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "likely_causes": {
+          "text": "UMD says low light levels cause this.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        },
+        "action": {
+          "text": "UMD's general advice: bring the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-lowlight"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Both Missouri Botanical Garden and the RHS name aphids and spider mites as pests of indoor plants; Missouri Botanical Garden otherwise reports no serious insect or disease problems.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says leaf drop can follow moving the plant or other environmental changes.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Radermachera or this plant under any name searched, and no cited page names a toxic principle.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No cited page lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "Neither the RHS nor Missouri Botanical Garden page says whether the plant is harmful to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden says indoor plants often reach 4 to 6 feet (1.2 to 1.8 m). The RHS gives a maximum height of 1.5 to 2.5 metres and says it is unlikely to exceed 2 m.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both ranges are reported; they overlap at about 1.5 to 1.8 m."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Missouri Botanical Garden and the RHS say southern China and Taiwan (Missouri Botanical Garden's summary says southern and eastern Asia). Kew's checklist also lists Assam, East Himalaya, Myanmar and Vietnam as native rows.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "kew"
+      ],
+      "resolution": "Kew's longer list is reported alongside the garden pages."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Missouri Botanical Garden advises bright indirect light and avoiding direct full sun indoors. The RHS gives full sun to partial shade as the position, though its cultivation text also says bright indirect light.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both are reported; the app should lead with bright indirect light, which both texts state."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "Missouri Botanical Garden says indoor plants do best at 70 to 75 F (21 to 24 C) by day, whose low end is the highest minimum given. Its night range starts at 60 F (16 C), the RHS H1B band gives 10 to 15 C, and UMD's general night temperature for foliage plants also starts at 60 F (16 C).",
+      "sources": [
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 21, the low end of Missouri Botanical Garden's recommended daytime range under the safety-first rule, not a stated survival limit."
+    }
+  ],
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-root-rots",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-repot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-potbound",
+      "publisher": "University of Maryland Extension",
+      "title": "Pot-bound Indoor Plants",
+      "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "umd-lowlight",
+      "publisher": "University of Maryland Extension",
+      "title": "Low Light Impacts on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/low-light-impacts-indoor-plants",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Radermachera sinica (Hance) Hemsl. (wfo-0000778741): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Radermachera%20sinica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Radermachera sinica, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/4092178",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Radermachera sinica, synonyms (GBIF)",
+      "url": "https://api.gbif.org/v1/species/4092178/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Radermachera sinica: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/4092178/distributions?limit=300",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Radermachera sinica (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277931&isprofile=1&basic=Radermachera%20sinica",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Radermachera sinica, Asian bell tree (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/106221/radermachera-sinica/details",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and Missouri Botanical Garden and the RHS agree on most care points. NC State has no page for this plant and the ASPCA has no entry for it or its genus, so pet safety is not-listed, which is not a safety finding. Light, size and native range differ between sources, and humidity, container and fertiliser advice rest on UMD's general pages."
+  },
+  "last_verified": "2026-12-04",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
