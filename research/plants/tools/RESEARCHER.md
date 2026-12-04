@@ -138,6 +138,20 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   `safety.people`, never in `clinical_signs` for pets.
 - **Look-alike attributions:** say which source says what, and check the direction ("A is confused with B").
 
+## Lessons from the batch-4 re-check (apply every time)
+
+- **"Generally disease-free" is not a conflict.** The RHS line "Generally disease-free" agrees with NC State's or
+  MBG's "no serious disease problems". A source that also names root rot from wet soil doesn't contradict either of
+  them: that is a cultural problem, not a disease the plant is prone to. Don't record it as a conflict, and don't mark
+  the claim `conflicting` because of it.
+- **When you split a bundled claim, check the result.** The fact two publishers state goes in its own `confirmed`
+  claim. A fact from only one publisher (often UMD's general pages) goes in its own `single-source` claim. Re-read each
+  split claim before you report it as done.
+- **Don't drop a sourced fact while fixing something else.** If a fix removes a claim, keep every part of it that a
+  cited page supports. A single-source fact stays, marked `single-source`.
+- **Every part of a disorder claim needs a page.** A cause, symptom or remedy that no cited page names for this plant
+  comes out.
+
 ## What to report back
 
 For each plant, report:
