@@ -236,6 +236,21 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   claims below what the sources allow, and don't drop a cited page's facts.
 - **Cite every ASPCA entry for the plant,** including cultivar entries ("Fluffy Ruffles").
 
+## Lessons from the batch-10 check (apply every time)
+
+- **"No pruning required" is a fact.** A page that says a plant needs no pruning fills `care.pruning` as a sourced
+  claim, not `unknown`.
+- **A sibling species' page is not this plant's page.** MBG's C. elegans page said "Plants are dioecious"; its
+  C. seifrizii page didn't. Cite each fact only from the page about this plant.
+- **Read the context of a sentence.** NC State's "keep out of direct sun" for kentia palm was about heat outdoors,
+  and the same page says it can adapt to sunny spots. A stem-diameter line ("smaller as a house plant") is not a
+  height. How a plant spreads is not how to propagate it.
+- **Check every word of a common name for clashes,** not just the whole name: "bamboo" (Heavenly Bamboo), "cane"
+  (Dumb Cane), "paradise" (Bird of Paradise), "lacy" (Lacy Tree Philodendron), "fish tail". A clash note never says
+  "no toxic match" until each word has been looked up.
+- **A `hardiness` slot holds a hardiness rating**, not the reasoning for `minimum_c`. Put that reasoning in the
+  temperature summary.
+
 ## Ruling: spray remedies for ferns (from the batch-9 re-check)
 
 Every spray remedy for a fern (insecticidal soap, horticultural oil, a houseplant insecticide, "use soaps"),
