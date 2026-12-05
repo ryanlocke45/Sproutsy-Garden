@@ -1,12 +1,14 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpDown, LayoutGrid, List, Plus, Search, Sprout, X } from 'lucide-react';
+import { ArrowUpDown, LayoutGrid, List, Plus, RotateCw, Search, Sprout, TriangleAlert, X } from 'lucide-react';
 import { copy } from '@/copy';
 import { speciesById } from '@/data/species';
 import { useGarden } from '@/lib/garden';
 import {
-  GARDEN_SORTS, readGardenPrefs, saveGardenPref, viewPlants, type GardenLayout, type GardenPlace, type GardenSort,
+  GARDEN_SORTS, coverPhoto, readGardenPrefs, saveGardenPref, viewPlants, type GardenLayout, type GardenPlace, type GardenSort,
 } from '@/lib/gardenView';
+import { blobsMissing } from '@/lib/local/db';
 import { hrefFor } from '@/lib/route';
+import { logKind } from '@/lib/safeLog';
 import { useOnline } from '@/lib/useOnline';
 import { EmptyState } from '@/ui/EmptyState';
 import { PlantCard } from '@/ui/PlantCard';
@@ -16,17 +18,36 @@ import { PlantCard } from '@/ui/PlantCard';
 const FIRST_BATCH = 48;
 const BATCH = 48;
 
-/** How many of `list` to draw now: FIRST_BATCH, growing by BATCH after each paint until all are drawn. */
-function useDrawnCount(list: readonly unknown[]): number {
-  const [drawn, setDrawn] = useState<{ list: readonly unknown[]; n: number }>({ list, n: FIRST_BATCH });
-  const n = drawn.list === list ? drawn.n : FIRST_BATCH; // a new search, filter or sort starts from the top again
+/**
+ * How many of `length` cards to draw now: FIRST_BATCH, growing by BATCH after each paint until all are drawn. Only a
+ * new `view` (search, filter or sort) starts from the top again. A re-read of the same view (a sync, a partner's
+ * change, coming back to the app) keeps what is drawn, so the person keeps their place.
+ */
+function useDrawnCount(length: number, view: string): number {
+  const [drawn, setDrawn] = useState({ view, n: FIRST_BATCH });
+  const n = drawn.view === view ? drawn.n : FIRST_BATCH;
   useEffect(() => {
-    if (n >= list.length) return;
+    if (n >= length) return;
     let timer: ReturnType<typeof setTimeout> | undefined;
-    const frame = requestAnimationFrame(() => { timer = setTimeout(() => setDrawn({ list, n: n + BATCH }), 0); });
+    const frame = requestAnimationFrame(() => { timer = setTimeout(() => setDrawn({ view, n: n + BATCH }), 0); });
     return () => { cancelAnimationFrame(frame); clearTimeout(timer); };
-  }, [list, n]);
-  return Math.min(n, list.length);
+  }, [length, view, n]);
+  return Math.min(n, length);
+}
+
+/** Offline: whether a cover photo of a shown plant isn't on the phone yet (then the screen says it shows once online). */
+function useMissingOffline(online: boolean, paths: string[]): boolean {
+  const key = paths.join('\n'); // by content: a re-read of the same garden doesn't check (or flicker) again
+  const [missing, setMissing] = useState<{ key: string; missing: boolean } | null>(null);
+  useEffect(() => {
+    if (online) { setMissing(null); return; } // photos may be fetched meanwhile: ask again next time offline
+    if (key === '') return;
+    let alive = true;
+    blobsMissing(key.split('\n')).then((m) => { if (alive) setMissing({ key, missing: m }); })
+      .catch((e: unknown) => logKind('garden: check photos on phone', e));
+    return () => { alive = false; };
+  }, [online, key]);
+  return !online && missing !== null && missing.key === key && missing.missing;
 }
 
 const chip = (on: boolean) =>
@@ -35,7 +56,7 @@ const chip = (on: boolean) =>
 
 /** My Garden (spec §5.5): every plant in the household as a photo gallery, from the phone copy (works offline). */
 export default function Garden() {
-  const { plants, categories, eventsByPlant, photosByPlant, today, loaded } = useGarden();
+  const { plants, categories, eventsByPlant, photosByPlant, today, loaded, readFailed, retryRead } = useGarden();
   const online = useOnline();
   const [view, setView] = useState<GardenLayout>(() => readGardenPrefs().view);
   const [sort, setSort] = useState<GardenSort>(() => readGardenPrefs().sort);
@@ -53,19 +74,40 @@ export default function Garden() {
   );
   const activeCount = useMemo(() => plants.filter((p) => p.archivedAt === null).length, [plants]);
   const rooms = useMemo(() => categories.filter((c) => place === 'all' || c.isOutdoor === (place === 'outdoor')), [categories, place]);
-  const drawn = useDrawnCount(shown);
+  const drawn = useDrawnCount(shown.length, JSON.stringify([deferredQuery, sort, place, categoryId, archived]));
+  const covers = useMemo(() => shown.map((p) => coverPhoto(p, photosByPlant.get(p.id))), [shown, photosByPlant]);
+  const coverThumbs = useMemo(() => covers.flatMap((ph) => (ph ? [ph.thumbPath] : [])), [covers]);
+  const photosMissing = useMissingOffline(online, coverThumbs);
+
+  if (readFailed) {
+    return (
+      <section className="pt-4">
+        <h1 className="font-display text-title font-medium text-leaf-900">{copy.garden.title}</h1>
+        <div role="alert">
+          <EmptyState icon={<TriangleAlert size={28} />} title={copy.garden.readFailed} hint={copy.garden.readFailedHint}>
+            <button type="button" onClick={retryRead}
+              className="mt-5 inline-flex h-11 items-center gap-1.5 rounded-pill bg-leaf-700 px-[18px] text-small font-semibold text-paper hover:bg-leaf-800">
+              <RotateCw size={18} aria-hidden="true" />{copy.app.tryAgain}
+            </button>
+          </EmptyState>
+        </div>
+      </section>
+    );
+  }
 
   if (!loaded) return <p role="status" className="pt-10 text-center text-small text-muted">{copy.app.loading}</p>;
+
+  const addPlantLink = (
+    <a href={hrefFor('add')} className="mt-5 inline-flex h-11 items-center gap-1.5 rounded-pill bg-leaf-700 px-[18px] text-small font-semibold text-paper hover:bg-leaf-800">
+      <Plus size={18} aria-hidden="true" />{copy.garden.addPlant}
+    </a>
+  );
 
   if (plants.length === 0) {
     return (
       <section className="pt-4">
         <h1 className="font-display text-title font-medium text-leaf-900">{copy.garden.title}</h1>
-        <EmptyState icon={<Sprout size={28} />} title={copy.garden.empty} hint={copy.garden.emptyHint}>
-          <a href={hrefFor('add')} className="mt-5 inline-flex h-11 items-center gap-1.5 rounded-pill bg-leaf-700 px-[18px] text-small font-semibold text-paper hover:bg-leaf-800">
-            <Plus size={18} aria-hidden="true" />{copy.garden.addPlant}
-          </a>
-        </EmptyState>
+        <EmptyState icon={<Sprout size={28} />} title={copy.garden.empty} hint={copy.garden.emptyHint}>{addPlantLink}</EmptyState>
       </section>
     );
   }
@@ -82,7 +124,8 @@ export default function Garden() {
   const count = archived ? copy.garden.archivedCount(shown.length)
     : filtered ? copy.garden.shown(shown.length, activeCount)
     : copy.garden.count(activeCount);
-  const anyPhoto = shown.some((p) => p.coverPhotoId !== null);
+  // Every plant is archived: the garden is empty (with Add a plant), and the Archived chip still shows them.
+  const onlyArchived = activeCount === 0 && !archived;
 
   return (
     <section className="pt-4">
@@ -101,7 +144,7 @@ export default function Garden() {
         </div>
       </header>
 
-      {!online && anyPhoto && <p data-testid="garden-offline" className="mt-3 rounded-md bg-leaf-50 px-3.5 py-2.5 text-small text-leaf-900">{copy.garden.offlinePhotos}</p>}
+      {photosMissing && <p data-testid="garden-offline" className="mt-3 rounded-md bg-leaf-50 px-3.5 py-2.5 text-small text-leaf-900">{copy.garden.offlinePhotos}</p>}
 
       <div className="mt-4 flex h-12 items-center gap-2.5 rounded-pill bg-paper pl-4 shadow-[inset_0_0_0_1px_rgba(44,90,65,.09)] focus-within:shadow-[inset_0_0_0_2px_var(--leaf-600)]">
         <Search size={20} className="flex-none text-muted" aria-hidden="true" />
@@ -140,17 +183,18 @@ export default function Garden() {
         </label>
       </div>
 
-      {shown.length === 0 ? (
+      {onlyArchived ? (
+        <EmptyState icon={<Sprout size={28} />} title={copy.garden.empty} hint={copy.garden.emptyHint}>{addPlantLink}</EmptyState>
+      ) : shown.length === 0 ? (
         deferredQuery.trim() !== ''
           ? <EmptyState icon={<Search size={28} />} title={copy.garden.noMatch(deferredQuery.trim())} hint={copy.garden.noMatchHint} />
           : <EmptyState icon={<Sprout size={28} />} title={archived ? copy.garden.noArchived : copy.garden.noneHere} />
       ) : (
         <ul data-testid="garden-list" data-view={view} aria-label={copy.garden.listLabel}
           className={view === 'grid' ? 'mt-2 grid grid-cols-2 gap-x-3 gap-y-5 sm:grid-cols-3' : 'mt-2 divide-y divide-leaf-700/10 rounded-lg bg-paper'}>
-          {shown.slice(0, drawn).map((p) => (
+          {shown.slice(0, drawn).map((p, i) => (
             <li key={p.id} className="min-w-0">
-              <PlantCard plant={p} view={view} today={today} events={eventsByPlant.get(p.id) ?? NO_EVENTS}
-                photo={(p.coverPhotoId && photosByPlant.get(p.id)?.find((ph) => ph.id === p.coverPhotoId)) || null} />
+              <PlantCard plant={p} view={view} today={today} events={eventsByPlant.get(p.id) ?? NO_EVENTS} photo={covers[i]} />
             </li>
           ))}
         </ul>

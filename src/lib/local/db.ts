@@ -155,6 +155,14 @@ export async function blobPut(path: string, blob: Blob, expectedGeneration: numb
     tx.objectStore('photo_blobs').put(blob, path);
   });
 }
+/** Whether any of these photos is not kept on the phone. */
+export async function blobsMissing(paths: string[]): Promise<boolean> {
+  if (paths.length === 0) return false;
+  const db = await open();
+  const store = db.transaction('photo_blobs').objectStore('photo_blobs');
+  const keys = await Promise.all(paths.map((path) => done(store.getKey(path))));
+  return keys.some((k) => k === undefined);
+}
 export async function blobDelete(path: string): Promise<void> {
   await inTx(['photo_blobs'], (tx) => { tx.objectStore('photo_blobs').delete(path); });
 }

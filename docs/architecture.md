@@ -117,8 +117,10 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
     default picture.
   - **My Garden** (`src/screens/Garden.tsx`, `src/lib/gardenView.ts`, Task 10) reads only the phone copy. The view
     (grid or list) and the sort are remembered on the device (`localStorage`, `plant_garden_view` and
-    `plant_garden_sort`: those two values only, R38). A big garden is drawn in steps of 48 cards after the first screen
-    (R37).
+    `plant_garden_sort`: those two values only, R38). A big garden is drawn in steps of 48 cards after the first screen;
+    a re-read of the phone copy keeps what is drawn (R37). If the first read of the phone copy fails, the garden
+    context says so (`readFailed`) and My Garden offers Try again (`retryRead`, R40). Offline, it asks `photo_blobs`
+    whether a shown cover thumbnail is missing (`blobsMissing`) before saying photos will show once online (R36).
   - The species list (`src/data/species.ts`, R25) and the nine default pictures (R6, built in as `data:` URLs, R27) are
     part of the app. The room picked last is remembered on the device per household (`localStorage`,
     `plant_last_room_{householdId}`: a room id only).

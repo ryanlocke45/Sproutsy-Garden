@@ -103,6 +103,8 @@ export const copy = {
     archivedTag: 'Archived',
     needsCheck: 'Needs a check',
     offlinePhotos: "You're offline. Photos that aren't on this phone yet will show when you're back online.",
+    readFailed: "We couldn't open your garden on this phone.",
+    readFailedHint: 'Nothing has been lost. Try again, or close and reopen the app.',
   },
   add: {
     title: 'Add a plant',

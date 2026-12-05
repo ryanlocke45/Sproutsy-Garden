@@ -67,14 +67,14 @@ Each screen is checked at 360, 430, 640 and 1024 px wide, in portrait and landsc
 
 ## Performance targets
 
-These are checked with generated gardens. The garden sizes are tested in Task 10 (`tests/e2e/garden.spec.ts`, the
+These are checked with generated gardens. The garden sizes are tested in Task 10 (`tests/e2e/garden-perf.spec.ts`, the
 "a garden of N plants" tests, on `pixel` and `tablet`); the full set is part of the release checks. Task 10's brief asks
 for the first screen under 1.5 s and fewer than 40 image requests before scrolling, which the test asserts; the 1 s
 target below is reported from a run with Chromium's CPU slowed 4×, an emulation, not a real 2021 phone (KI-29).
 
 | Garden | Target |
 |---|---|
-| 50, 100, 250 and 500 plants, each with 3 photos | My Garden first paint under 1 s on a 2021 mid-range phone profile. Scrolling stays smooth. Only thumbnails load, lazily. Task 10, emulated: 0.07–0.13 s (dev server) and 0.04–0.05 s (production build) unthrottled, 0.18–0.34 s with the CPU slowed 4×; 8 (phone) or 12 (tablet) thumbnails before scrolling; never a full photo |
+| 50, 100, 250 and 500 plants, each with 3 photos | My Garden first paint under 1 s on a 2021 mid-range phone profile. Scrolling stays smooth. Only thumbnails load, lazily. Task 10, emulated: 0.07–0.13 s (dev server) and 0.04–0.05 s (production build) unthrottled, 0.18–0.34 s with the CPU slowed 4×; a cold open (reload on My Garden, dev server) 0.20–0.53 s, 0.63–0.90 s at 4×; 8 (phone) or 12 (tablet) thumbnails before scrolling; never a full photo |
 | A plant with 300 photos | The timeline opens in under 1 s and loads images lazily |
 | Start-up | Interactive within 2 s from the offline copy, before any network request |
 | Photo processing | A 48 MP photo with EXIF orientation 6 comes out upright and resized without crashing (Task 9) |
@@ -135,3 +135,6 @@ this form:
 | 2026-12-05 | Unit | 224/224 (24 files) | Pass | Task 10: `gardenView.test.ts` 28 (sort, filters, search, archived, card facts in Toronto and Auckland, remembered view and sort), `photoCache.test.ts` 5. RED: all 28 and all 5 failed against `not implemented` stubs |
 | 2026-12-05 | End-to-end (`garden`, `add-plant`, `photos`) | 48 passed, 47 skipped by design (garden 22/23, add-plant 11/24, photos 15/0) on pixel, iphone, small, tablet, pixel-landscape | Pass | Task 10. Chromium only (iphone is the iPhone 14 profile on Chromium, R12). Before the screen existed all 7 garden tests run on `pixel` failed. The big-garden numbers are in the Task 10 report and above (all emulation) |
 | 2026-12-05 | End-to-end (`auth`, `household`, `categories`) | 55 passed on `pixel` | Pass | Task 10 regression (App shell, garden context) |
+| 2026-12-05 | Unit | 227/227 (24 files) | Pass | Task 10 fix round 1: `coverPhoto` (2) and `blobsMissing` (1) new; all 3 failed against `not implemented` stubs first |
+| 2026-12-05 | End-to-end (`garden`, `garden-perf`, `add-plant`) | 27 passed, 11 skipped by design on `pixel` and `tablet`; then `garden` and `photos` 34 passed, 21 skipped on all five projects | Pass | Task 10 fix round 1. Before the fixes 6 of 8 `garden` tests on `pixel` failed (a sync cut a 250-plant garden to 48 cards; no read-failed state; all-archived dead end; offline note with every photo on the phone; heading read "Fernando Needs a check"). The perf block moved to `garden-perf.spec.ts` and now times a cold open too |
+| 2026-12-05 | End-to-end (`auth`, `household`, `categories`) | 55 passed on `pixel` | Pass | Task 10 fix round 1 regression (garden context) |

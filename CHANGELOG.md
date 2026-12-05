@@ -93,3 +93,12 @@ and a date.
   - A missing or impossible acquisition year (before 1900 or after this year) has its own message.
   - A plant can't be saved with no one signed in.
   - Camera and photo failures log their kind (for example NotAllowedError), never their text.
+- Task 10 review, fix round 1 (My Garden):
+  - A big garden no longer jumps back to its first 48 cards (losing the person's place) when a sync, a partner's change
+    or coming back to the app reads the garden again.
+  - If the garden can't be read from the phone, My Garden says so with Try again, instead of "Loading your garden"
+    forever.
+  - A garden whose plants are all archived offers Add a plant, and the archived plants are still one tap away.
+  - The offline note about photos shows only when a shown photo isn't on the phone yet.
+  - The Calendar shows each plant's cover photo, not only its default picture.
+  - In the list view, screen readers read the plant's name as the heading, without "Needs a check" in it.

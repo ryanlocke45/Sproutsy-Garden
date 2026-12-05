@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useAuth } from './auth';
 import { localAll } from './local/db';
 import { GARDEN_CHANGED, drainOutbox } from './local/sync';
@@ -18,6 +18,9 @@ export type Garden = {
   today: Day;
   /** False until the phone copy has been read for this household (so an empty list isn't shown as an empty garden). */
   loaded: boolean;
+  /** The first read of the phone copy for this household failed (nothing to show yet); `retryRead` tries again. */
+  readFailed: boolean;
+  retryRead: () => void;
   actions: GardenActions;
 };
 
@@ -59,6 +62,8 @@ export function GardenProvider({ children }: { children: ReactNode }) {
   const userId = user?.id ?? null;
   const [data, setData] = useState(EMPTY);
   const [loadedFor, setLoadedFor] = useState<string | null>(null);
+  const [failedFor, setFailedFor] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
   const today = useToday();
   // Offline, the send waits for the phone to come back online (sync listens for that).
   const actions = useMemo(() => createGardenActions(householdId, async () => {
@@ -75,13 +80,20 @@ export function GardenProvider({ children }: { children: ReactNode }) {
         if (!alive || mine !== latest) return;
         setData({ categories: snap.categories, plants: snap.plants, events: snap.events, photos: snap.photos, members: snap.members });
         setLoadedFor(householdId);
-      }).catch((e: unknown) => logKind('garden: read local copy', e));
+        setFailedFor(null);
+      }).catch((e: unknown) => {
+        logKind('garden: read local copy', e);
+        if (alive && mine === latest) setFailedFor(householdId); // shown only while nothing has been read (a later failure keeps what is shown)
+      });
     };
     read();
     window.addEventListener(GARDEN_CHANGED, read);
     window.addEventListener(OUTBOX_CHANGED, read);
     return () => { alive = false; window.removeEventListener(GARDEN_CHANGED, read); window.removeEventListener(OUTBOX_CHANGED, read); };
-  }, [householdId]);
+  }, [householdId, attempt]);
+
+  const retryRead = useCallback(() => { setFailedFor(null); setAttempt((n) => n + 1); }, []);
+  const loaded = householdId !== null && loadedFor === householdId;
 
   const value = useMemo<Garden>(() => ({
     categories: [...data.categories].sort(compareCategories),
@@ -90,9 +102,11 @@ export function GardenProvider({ children }: { children: ReactNode }) {
     photosByPlant: groupBy(data.photos),
     members: data.members,
     today,
-    loaded: householdId !== null && loadedFor === householdId,
+    loaded,
+    readFailed: !loaded && householdId !== null && failedFor === householdId,
+    retryRead,
     actions,
-  }), [data, today, actions, householdId, loadedFor]);
+  }), [data, today, actions, householdId, loaded, failedFor, retryRead]);
 
   return <GardenContext.Provider value={value}>{children}</GardenContext.Provider>;
 }

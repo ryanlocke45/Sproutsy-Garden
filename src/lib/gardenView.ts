@@ -3,7 +3,7 @@ import { addDays } from './dates';
 import { byCodePoint } from './order';
 import { checkStatus } from './schedule';
 import { checkDay } from './upcoming';
-import type { CareEvent, Category, Day, Plant } from './types';
+import type { CareEvent, Category, Day, Plant, PlantPhoto } from './types';
 
 // My Garden's list (spec §5.5): which plants show, in what order, and what each card says. Pure: the screen gives it
 // the plants, rooms and species, so it is the same on every device and testable without a browser.
@@ -53,6 +53,12 @@ export function viewPlants(plants: Plant[], opts: ViewOptions, ctx: ViewContext)
 }
 
 // ---- what a card says ----
+
+/** The plant's cover photo among its photos on the phone, or null (no cover, or its row isn't on the phone yet). */
+export function coverPhoto(plant: Plant, photos: PlantPhoto[] | undefined): PlantPhoto | null {
+  if (plant.coverPhotoId === null) return null;
+  return photos?.find((ph) => ph.id === plant.coverPhotoId) ?? null;
+}
 
 /** The day of the latest watering (a skip is not one), or null when it has never been watered. */
 export function lastWatered(events: CareEvent[]): Day | null {

@@ -1,13 +1,14 @@
-import { randomUUID } from 'node:crypto';
-import { fileURLToPath } from 'node:url';
-import { expect, test as base, type Page, type Request, type TestInfo } from '@playwright/test';
-import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import { expect, test as base } from '@playwright/test';
 import { copy } from '../../src/copy';
-import { TEST_EMAIL_DOMAIN, admin, createConfirmedUser, deleteTestUsers, stack } from './stack';
+import {
+  FIXTURE, allowOfflineNoise, allowProblems, card, cardNames, cards, checkFits, checkWatched, cleanUpSeeds, daysFromToday, getBytes,
+  localPlants, nav, only, outboxSize, photoRequests, photoShown, resetWatched, seedGarden, short, signIn, signUp,
+  signedInClient, uniqueEmail, watch, type SeedPlant,
+} from './gardenHelpers';
 
 // My Garden (Task 10): the gallery from the phone copy (grid and list, search, sort, filters, archived), only 480 px
-// thumbnails fetched and only near the screen, cached on the phone for offline, and a big garden (Review Focus 3).
-// Gardens are seeded on the local stack with dedicated test accounts (row security applies: the person's own client).
+// thumbnails fetched and only near the screen, cached on the phone for offline. The big-garden timings are in
+// garden-perf.spec.ts.
 
 // Chromium's fake camera, for the Pothos test (as in add-plant.spec.ts); other browsers take the photo from the library.
 const test = base.extend({
@@ -16,245 +17,12 @@ const test = base.extend({
   }, { scope: 'worker' }],
 });
 
-const PASSWORD = 'Sproutsy-2026';
-const FIXTURE = fileURLToPath(new URL('../fixtures/orientation-6.jpg', import.meta.url));
-const BUCKET = 'plant-photos';
-const created: string[] = [];
-const uploaded: string[] = [];
-let counter = 0;
-function uniqueEmail(tag: string): string {
-  const email = `garden-${tag}-${Date.now()}-${counter++}-${Math.random().toString(36).slice(2, 6)}@${TEST_EMAIL_DOMAIN}`;
-  created.push(email);
-  return email;
-}
-test.afterAll(async () => {
-  // The seeded files first (deleting a household doesn't remove its files), then the accounts and their households.
-  const db = admin();
-  while (uploaded.length) {
-    const { error } = await db.storage.from(BUCKET).remove(uploaded.splice(0, 500));
-    if (error) throw new Error(`seed file cleanup failed: ${error.message}`);
-  }
-  await deleteTestUsers(created);
-});
-
-// As in the other suites: a page error, console error or console warning the test did not expect fails it.
-const watched: { page: Page; name: string; problems: string[] }[] = [];
-function watch(page: Page, name: string) {
-  const problems: string[] = [];
-  watched.push({ page, name, problems });
-  page.on('pageerror', (e) => problems.push(`pageerror: ${e.name} @ -`));
-  page.on('console', (m) => {
-    if (m.type() === 'error' || m.type() === 'warning') problems.push(`${m.type()}: ${m.text()} @ ${m.location().url}`);
-  });
-}
-test.beforeEach(() => { watched.length = 0; });
-test.afterEach(() => { for (const w of watched) expect(w.problems, w.name).toEqual([]); });
-/** The browser logs requests that fail because the phone is offline (net::ERR_INTERNET_DISCONNECTED); nothing else is allowed. */
-function allowOfflineNoise(page: Page) {
-  const w = watched.find((x) => x.page === page);
-  if (w) w.problems.splice(0, w.problems.length, ...w.problems.filter((p) => !/net::ERR_INTERNET_DISCONNECTED/.test(p)));
-}
-const only = (info: TestInfo, projects: string[], why: string) => test.skip(!projects.includes(info.project.name), why);
-
-// ---- dates, as the phone counts them (local calendar days; the browser runs in this machine's time zone) ----
-
-const pad = (n: number) => String(n).padStart(2, '0');
-const dayOf = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
-const daysFromToday = (n: number) => { const d = new Date(); return dayOf(new Date(d.getFullYear(), d.getMonth(), d.getDate() + n)); };
-/** "Dec 4", with the year when it isn't this year. */
-function short(day: string): string {
-  const [y, m, d] = day.split('-').map(Number);
-  const opts: Intl.DateTimeFormatOptions = { month: 'short', day: 'numeric', ...(y !== new Date().getFullYear() ? { year: 'numeric' } : {}) };
-  return new Date(y, m - 1, d).toLocaleDateString('en-US', opts);
-}
-
-// ---- the local stack ----
-
-async function signedInClient(email: string): Promise<SupabaseClient> {
-  const s = stack();
-  const client = createClient(s.url, s.anonKey, { auth: { persistSession: false, autoRefreshToken: false } });
-  const { error } = await client.auth.signInWithPassword({ email, password: PASSWORD });
-  if (error) throw new Error(`test sign-in failed: ${error.message}`);
-  return client;
-}
-
-type SeedPlant = {
-  species?: string; custom?: string; nickname?: string; room: string; acquiredOn: string;
-  precision?: 'day' | 'month' | 'year'; every?: number; watered?: string[]; photos?: number; archived?: boolean;
-};
-type Seeded = { email: string; plantIds: string[]; thumbs: string[]; fulls: string[] };
-type PhotoBytes = { thumb: Buffer; full: Buffer };
-
-async function inChunks<T>(rows: T[], size: number, send: (chunk: T[]) => PromiseLike<{ error: { message: string } | null }>) {
-  for (let i = 0; i < rows.length; i += size) {
-    const { error } = await send(rows.slice(i, i + size));
-    if (error) throw new Error(`seed insert failed: ${error.message}`);
-  }
-}
-async function pool<T>(items: T[], width: number, run: (item: T) => Promise<void>) {
-  let next = 0;
-  await Promise.all(Array.from({ length: width }, async () => { while (next < items.length) await run(items[next++]); }));
-}
-
-/** A dedicated test account with a household and these plants, written as that person (row security applies). */
-async function seedGarden(tag: string, plants: SeedPlant[], bytes?: PhotoBytes): Promise<Seeded> {
-  const email = uniqueEmail(tag);
-  await createConfirmedUser(email, PASSWORD);
-  const client = await signedInClient(email);
-  const made = await client.rpc('ensure_household', { p_display_name: 'Gardener' });
-  if (made.error) throw new Error(`ensure_household failed: ${made.error.message}`);
-  const householdId = made.data as string;
-  const { data: cats, error } = await client.from('categories').select('id, name');
-  if (error || !cats) throw new Error(`categories read failed: ${error?.message}`);
-  const room = new Map(cats.map((c) => [c.name as string, c.id as string]));
-
-  const plantRows: object[] = [];
-  const photoRows: object[] = [];
-  const eventRows: object[] = [];
-  const files: { path: string; body: Buffer }[] = [];
-  const out: Seeded = { email, plantIds: [], thumbs: [], fulls: [] };
-  for (const p of plants) {
-    const id = randomUUID();
-    const photoIds = Array.from({ length: p.photos ?? 0 }, () => randomUUID());
-    out.plantIds.push(id);
-    plantRows.push({
-      id, household_id: householdId, category_id: room.get(p.room), species_id: p.species ?? null, custom_species: p.custom ?? null,
-      nickname: p.nickname ?? null, acquired_on: p.acquiredOn, acquired_precision: p.precision ?? 'day', water_every_days: p.every ?? 7,
-      cover_photo_id: photoIds[0] ?? null, archived_at: p.archived ? new Date().toISOString() : null,
-    });
-    for (const [i, photoId] of photoIds.entries()) {
-      const path = `${id}/${photoId}.jpg`;
-      const thumbPath = `${id}/${photoId}_thumb.jpg`;
-      photoRows.push({ id: photoId, household_id: householdId, plant_id: id, path, thumb_path: thumbPath, taken_at: new Date(Date.now() - i * 86_400_000).toISOString() });
-      if (!bytes) throw new Error('photos need bytes');
-      files.push({ path: thumbPath, body: bytes.thumb }, { path, body: bytes.full });
-      if (i === 0) { out.thumbs.push(thumbPath); out.fulls.push(path); }
-    }
-    for (const on of p.watered ?? []) eventRows.push({ household_id: householdId, plant_id: id, kind: 'watered', occurred_on: on });
-  }
-  await inChunks(plantRows, 250, (c) => client.from('plants').insert(c));
-  await pool(files, 16, async (f) => {
-    const { error: e } = await client.storage.from(BUCKET).upload(f.path, f.body, { contentType: 'image/jpeg' });
-    if (e) throw new Error(`seed upload failed: ${e.message}`);
-    uploaded.push(f.path);
-  });
-  await inChunks(photoRows, 500, (c) => client.from('plant_photos').insert(c));
-  await inChunks(eventRows, 500, (c) => client.from('care_events').insert(c));
-  return out;
-}
-
-/**
- * A 360×480 thumbnail and a 1500×2000 full photo as the app makes them (JPEG at 0.85), drawn in the browser with a
- * gradient and fine noise so they weigh about what a real photo does. Drawn here rather than by the app's own code so
- * the same test can run against a production build.
- */
-async function photoBytes(page: Page): Promise<PhotoBytes> {
-  const out = await page.evaluate(async () => {
-    const draw = async (w: number, h: number) => {
-      const canvas = new OffscreenCanvas(w, h);
-      const ctx = canvas.getContext('2d')!;
-      const g = ctx.createLinearGradient(0, 0, w, h);
-      g.addColorStop(0, '#2f6b45'); g.addColorStop(0.5, '#8bbf6a'); g.addColorStop(1, '#e8dcc0');
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, w, h);
-      const img = ctx.getImageData(0, 0, w, h);
-      let seed = 7;
-      for (let i = 0; i < img.data.length; i += 4) {
-        seed = (seed * 1103515245 + 12345) & 0x7fffffff;
-        const n = (seed % 41) - 20;
-        img.data[i] += n; img.data[i + 1] += n; img.data[i + 2] += n;
-      }
-      ctx.putImageData(img, 0, 0);
-      const blob = await canvas.convertToBlob({ type: 'image/jpeg', quality: 0.85 });
-      let s = '';
-      for (const x of new Uint8Array(await blob.arrayBuffer())) s += String.fromCharCode(x);
-      return btoa(s);
-    };
-    return { thumb: await draw(360, 480), full: await draw(1500, 2000) };
-  });
-  return { thumb: Buffer.from(out.thumb, 'base64'), full: Buffer.from(out.full, 'base64') };
-}
-
-// ---- the app ----
-
-async function signIn(page: Page, email: string) {
-  await page.goto('/');
-  await page.getByLabel(copy.auth.email).fill(email);
-  await page.getByLabel(copy.auth.password, { exact: true }).fill(PASSWORD);
-  const sync = page.waitForResponse((r) => /\/rpc\/my_household_id/.test(r.url()) && r.ok());
-  await page.getByRole('button', { name: copy.auth.signIn, exact: true }).click();
-  await sync;
-}
-
-async function signUp(page: Page, email: string, name: string) {
-  await page.goto('/');
-  await page.getByRole('button', { name: copy.auth.switchToSignUp }).click();
-  await page.getByLabel(copy.auth.displayName).fill(name);
-  await page.getByLabel(copy.auth.email).fill(email);
-  await page.getByLabel(copy.auth.password, { exact: true }).fill(PASSWORD);
-  const sync = page.waitForResponse((r) => /\/rpc\/my_household_id/.test(r.url()) && r.ok());
-  await page.getByRole('button', { name: copy.auth.createAccount, exact: true }).click();
-  await expect(page.getByText(copy.home.empty)).toBeVisible();
-  await sync;
-}
-
-/** The number of plants in the phone copy (IndexedDB), to know the first pull has landed. */
-const localPlants = (page: Page) => page.evaluate(() => new Promise<number>((resolve, reject) => {
-  const open = indexedDB.open('plant-app');
-  open.onerror = () => reject(open.error);
-  open.onsuccess = () => {
-    const db = open.result;
-    const req = db.transaction('plants').objectStore('plants').count();
-    req.onsuccess = () => { db.close(); resolve(req.result); };
-    req.onerror = () => { db.close(); reject(req.error); };
-  };
-}));
-
-const nav = (page: Page, name: string) => page.getByRole('navigation', { name: copy.nav.label }).getByRole('link', { name }).click();
-const cards = (page: Page) => page.getByTestId('plant-card');
-const card = (page: Page, name: string) => page.getByRole('article', { name, exact: true });
-const cardNames = (page: Page) => cards(page).evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')));
-const outboxSize = (page: Page) => page.evaluate(async () => {
-  const load = (path: string) => import(/* @vite-ignore */ path);
-  return (await (await load('/src/lib/local/outbox.ts')).allEntries()).length as number;
-});
-
-/**
- * Photo fetches from the storage API (GET; the outbox's uploads are POSTs), in order. Any other image fetched over the
- * network is put in the list too, whole, so it fails the "only _thumb.jpg" checks (default pictures are data: URLs and
- * photos from the phone blob: URLs: neither is a network request).
- */
-function photoRequests(page: Page): string[] {
-  const seen: string[] = [];
-  page.on('request', (r: Request) => {
-    if (r.method() !== 'GET') return;
-    const m = /\/storage\/v1\/object\/(?:authenticated\/|public\/|sign\/)?plant-photos\/([^?]+)/.exec(r.url());
-    if (m) seen.push(decodeURIComponent(m[1]));
-    else if (r.resourceType() === 'image' && /^https?:/.test(r.url())) seen.push(r.url());
-  });
-  return seen;
-}
-
-/** No sideways scrolling, and every button in the screen at least 44 px both ways. */
-async function checkFits(page: Page, label: string) {
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${label}: no sideways scrolling`).toBe(true);
-  for (const b of await page.locator('main').getByRole('button').all()) {
-    const box = await b.boundingBox();
-    if (!box) continue;
-    expect(box.height, `${label}: button height`).toBeGreaterThanOrEqual(44);
-    expect(box.width, `${label}: button width`).toBeGreaterThanOrEqual(44);
-  }
-}
-
-/** Whether the card's image is the loaded photo (from the phone or the server), decoded and not blank. */
-const photoShown = (page: Page, name: string) => card(page, name).getByTestId('plant-image').evaluate(async (el) => {
-  if (!(el instanceof HTMLImageElement) || el.dataset.photo !== 'yes') return false;
-  try { await el.decode(); } catch { return false; }
-  return el.naturalWidth > 0;
-});
+test.afterAll(cleanUpSeeds);
+test.beforeEach(resetWatched);
+test.afterEach(checkWatched);
 
 // The basic garden: one plant per case the card shows.
-function basicGarden(): SeedPlant[] {
+export function basicGarden(): SeedPlant[] {
   return [
     { species: 'epipremnum-aureum', room: 'Kitchen', acquiredOn: daysFromToday(-9), watered: [daysFromToday(-2)], photos: 1 }, // Pothos: Day 10, next in 5 days
     { species: 'monstera-deliciosa', nickname: 'Fernando', room: 'Living Room', acquiredOn: '2024-03-01', precision: 'month', watered: [daysFromToday(-10)] }, // late
@@ -263,13 +31,8 @@ function basicGarden(): SeedPlant[] {
     { species: 'ficus-lyrata', room: 'Living Room', acquiredOn: '2023-01-01', archived: true },
   ];
 }
-const AZ = ['Basil', 'Fernando', 'Grandma’s cutting', 'Pothos'];
+export const AZ = ['Basil', 'Fernando', 'Grandma’s cutting', 'Pothos'];
 
-let bytes: PhotoBytes | null = null;
-async function getBytes(page: Page): Promise<PhotoBytes> {
-  if (!bytes) { await page.goto('/'); bytes = await photoBytes(page); }
-  return bytes;
-}
 
 test('each plant is a card with its photo, name, age, last watered, next check and the dot; grid and list fit the screen; the view is remembered', async ({ page }) => {
   watch(page, 'page');
@@ -298,6 +61,7 @@ test('each plant is a card with its photo, name, age, last watered, next check a
   const fernando = card(page, 'Fernando');
   await expect(fernando.getByTestId('card-next')).toHaveText(copy.garden.wasDue(short(daysFromToday(-3))));
   await expect(fernando.getByTestId('attention-dot')).toHaveAccessibleName(copy.garden.needsCheck);
+  await expect(fernando.getByRole('heading', { level: 2 })).toHaveAccessibleName('Fernando'); // the dot isn't read as part of the name
   await expect(fernando.getByTestId('plant-image')).toHaveAttribute('data-photo', 'default');
 
   const cutting = card(page, 'Grandma’s cutting');
@@ -329,6 +93,8 @@ test('each plant is a card with its photo, name, age, last watered, next check a
   await expect(list).toHaveAttribute('data-view', 'list');
   await expect(page.getByRole('button', { name: copy.garden.list })).toHaveAttribute('aria-pressed', 'true');
   await expect(card(page, 'Fernando')).toContainText('Monstera deliciosa');
+  await expect(card(page, 'Fernando').getByRole('heading', { level: 2 })).toHaveAccessibleName('Fernando');
+  await expect(card(page, 'Fernando').getByTestId('attention-dot')).toHaveAccessibleName(copy.garden.needsCheck);
   await expect.poll(() => photoShown(page, 'Pothos')).toBe(true);
   await checkFits(page, 'list');
   await page.reload();
@@ -336,6 +102,13 @@ test('each plant is a card with its photo, name, age, last watered, next check a
   expect(await cardNames(page)).toEqual(AZ);
   await expect.poll(() => photoShown(page, 'Pothos')).toBe(true);
   // The thumbnail was kept on the phone: shown again without fetching it again.
+  expect(requested).toEqual([seeded.thumbs[0]]);
+
+  // The Calendar shows the same cover photo (from the phone), and the default picture for a plant without one.
+  await nav(page, copy.nav.calendar);
+  const main = page.getByRole('main');
+  await expect(main.getByRole('img', { name: 'Pothos', exact: true })).toHaveAttribute('data-photo', 'yes');
+  await expect(main.getByRole('img', { name: 'Fernando', exact: true })).toHaveAttribute('data-photo', 'default');
   expect(requested).toEqual([seeded.thumbs[0]]);
 });
 
@@ -452,6 +225,7 @@ test('Pothos added offline appears on My Garden with its photo', async ({ page, 
   await expect(pothos).toBeVisible();
   await expect(pothos.getByTestId('card-age')).toHaveText('Day 1');
   await expect.poll(() => photoShown(page, 'Pothos')).toBe(true);
+  await expect(page.getByTestId('garden-offline')).toHaveCount(0); // its photo is on the phone: nothing is missing
   expect(await pothos.getByTestId('plant-image').evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([360, 480]);
   expect(await outboxSize(page)).toBe(4);
 
@@ -478,6 +252,7 @@ test('offline: a photo not yet on the phone shows the soft leaf placeholder (not
   await context.setOffline(true);
   await nav(page, copy.nav.garden);
   await expect(cards(page)).toHaveCount(4); // browsing works offline
+  await expect(page.getByTestId('garden-offline')).toHaveText(copy.garden.offlinePhotos); // Pothos's photo isn't on the phone yet
   const image = card(page, 'Pothos').getByTestId('plant-image');
   await expect(image).toHaveAttribute('data-photo', 'pending');
   await expect(image).toHaveAccessibleName('Pothos');
@@ -495,107 +270,97 @@ test('offline: a photo not yet on the phone shows the soft leaf placeholder (not
   await page.getByRole('button', { name: copy.garden.list }).click();
   await expect.poll(() => photoShown(page, 'Pothos')).toBe(true);
   expect(requested.length).toBe(before);
+  await expect(page.getByTestId('garden-offline')).toHaveCount(0); // every shown photo is on the phone now
   await context.setOffline(false);
   allowOfflineNoise(page);
 });
 
 // ---- Review Focus 3: a big garden ----
 
-const SIZES = [50, 100, 250, 500];
-const FIRST_SCREEN_MS = 1500;
-const MAX_IMAGES_BEFORE_SCROLL = 40;
+test('a garden whose plants are all archived offers Add a plant, and the archived plants are one tap away', async ({ page }, info) => {
+  only(info, ['pixel', 'small'], 'one phone, and the narrowest');
+  watch(page, 'page');
+  const seeded = await seedGarden('all-archived', [{ species: 'ficus-lyrata', nickname: 'Old Fig', room: 'Living Room', acquiredOn: '2023-01-01', archived: true }]);
+  await signIn(page, seeded.email);
+  await expect.poll(() => localPlants(page)).toBe(1);
+  await nav(page, copy.nav.garden);
+  await expect(page.getByText(copy.garden.empty)).toBeVisible();
+  await expect(page.getByTestId('garden-count')).toHaveText(copy.garden.count(0));
+  await expect(page.getByRole('main').getByRole('link', { name: copy.garden.addPlant })).toBeVisible();
+  await checkFits(page, 'all archived');
+  await page.getByRole('group', { name: copy.garden.filterLabel }).getByRole('button', { name: copy.garden.archived }).click();
+  await expect(card(page, 'Old Fig')).toBeVisible();
+  await expect(page.getByTestId('garden-count')).toHaveText(copy.garden.archivedCount(1));
+});
 
-/** Waits until no new photo request has started for `quietMs`. */
-async function settle(page: Page, requested: string[], quietMs = 1000) {
-  let last = -1;
-  while (last !== requested.length) {
-    last = requested.length;
-    await page.waitForTimeout(quietMs);
-  }
-}
-
-/**
- * Clicks the My Garden tab and measures in the page: `first`, until the first frame with plant cards has been painted;
- * `all`, until every one of the `size` cards is drawn (the list is drawn in steps after the first screen).
- */
-const timeFirstScreen = (page: Page, size: number) => page.evaluate((expected) => new Promise<{ first: number; all: number }>((resolve) => {
-  const start = performance.now();
-  let first = Number.POSITIVE_INFINITY;
-  const painted = (then: (ms: number) => void) => requestAnimationFrame(() => setTimeout(() => then(performance.now() - start), 0));
-  const observer = new MutationObserver(() => {
-    const n = document.querySelectorAll('[data-testid="plant-card"]').length;
-    if (n > 0 && first === Number.POSITIVE_INFINITY) { first = 0; painted((ms) => { first = ms; }); }
-    if (n >= expected) { observer.disconnect(); painted((ms) => resolve({ first, all: ms })); }
+test('a background sync keeps a big garden drawn and the scroll position where it was', async ({ page }, info) => {
+  only(info, ['pixel', 'tablet'], 'a big garden on the phone and tablet profiles');
+  test.setTimeout(120_000);
+  watch(page, 'page');
+  const plants: SeedPlant[] = Array.from({ length: 250 }, (_, i) => ({
+    species: 'epipremnum-aureum', nickname: `Plant ${String(i + 1).padStart(3, '0')}`, room: 'Kitchen', acquiredOn: daysFromToday(-(i % 300)),
+  }));
+  const seeded = await seedGarden('keep-place', plants);
+  await signIn(page, seeded.email);
+  await expect.poll(() => localPlants(page), { timeout: 30_000 }).toBe(250);
+  await nav(page, copy.nav.garden);
+  await expect(cards(page)).toHaveCount(250);
+  const scrolledTo = await page.evaluate(async () => {
+    window.scrollTo(0, document.documentElement.scrollHeight * 0.75);
+    await new Promise((r) => requestAnimationFrame(() => setTimeout(r, 100)));
+    return window.scrollY;
   });
-  observer.observe(document.body, { childList: true, subtree: true });
-  setTimeout(() => { observer.disconnect(); resolve({ first, all: Number.POSITIVE_INFINITY }); }, 15_000); // a failure, not a hang
-  (document.querySelector('nav a[href="#/garden"]') as HTMLAnchorElement).click();
-}), size);
+  expect(scrolledTo).toBeGreaterThan(1000);
 
-for (const size of SIZES) {
-  test(`a garden of ${size} plants with 3 photos each: first screen under 1.5 s, only thumbnails, under 40 images before scrolling`, async ({ page }, info) => {
-    only(info, ['pixel', 'tablet'], 'Review Focus 3 runs on the phone and tablet profiles');
-    test.setTimeout(300_000);
-    watch(page, 'page');
-    const species = ['epipremnum-aureum', 'monstera-deliciosa', 'dracaena-trifasciata', 'zamioculcas-zamiifolia', 'chlorophytum-comosum', 'ficus-lyrata'];
-    const rooms = ['Living Room', 'Kitchen', 'Bedroom', 'Bathroom', 'Office', 'Outdoor Garden', 'Greenhouse'];
-    const plants: SeedPlant[] = Array.from({ length: size }, (_, i) => ({
-      species: species[i % species.length], nickname: `Plant ${String(i + 1).padStart(3, '0')}`, room: rooms[i % rooms.length],
-      acquiredOn: daysFromToday(-(i % 400)), watered: [daysFromToday(-(i % 9))], photos: 3,
-    }));
-    const t0 = Date.now();
-    const seeded = await seedGarden(`perf${size}`, plants, await getBytes(page));
-    const seedMs = Date.now() - t0;
+  // What a sync does when it has pulled the household (and on coming back to the app, online, or a partner's change):
+  // the phone copy is read again. The cards and the place on the page stay, at every moment.
+  const after = await page.evaluate(async () => {
+    const count = () => document.querySelectorAll('[data-testid="plant-card"]').length;
+    let fewest = count();
+    let lowest = window.scrollY;
+    const check = () => { fewest = Math.min(fewest, count()); lowest = Math.min(lowest, window.scrollY); };
+    const observer = new MutationObserver(check);
+    observer.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('scroll', check);
+    window.dispatchEvent(new Event('plant:garden-changed'));
+    await new Promise((r) => setTimeout(r, 1500));
+    check();
+    observer.disconnect();
+    window.removeEventListener('scroll', check);
+    return { fewest, lowest };
+  });
+  expect(after.fewest, 'cards drawn at any moment after the sync').toBe(250);
+  expect(after.lowest, 'scroll position at any moment after the sync').toBe(scrolledTo);
+});
 
-    const requested = photoRequests(page);
-    await signIn(page, seeded.email);
-    await expect.poll(() => localPlants(page), { timeout: 60_000 }).toBe(size);
-    await expect(page.getByText(copy.home.soon)).toBeVisible();
+test('if the phone copy cannot be read, My Garden says so and Try again reads it again', async ({ page }, info) => {
+  only(info, ['pixel'], 'a flow that only needs one phone size');
+  watch(page, 'page');
+  const seeded = await seedGarden('read-fails', basicGarden().map((p) => ({ ...p, photos: 0 })));
+  await signIn(page, seeded.email);
+  await expect.poll(() => localPlants(page)).toBe(5);
+  await nav(page, copy.nav.garden);
+  await expect(cards(page)).toHaveCount(4);
 
-    const firstScreen = await timeFirstScreen(page, size);
-    await expect(cards(page)).toHaveCount(size);
-    await settle(page, requested);
-    const beforeScroll = [...requested];
-
-    // Scroll to the end in screen-sized steps: still only thumbnails, never a full-size photo.
-    const steps = await page.evaluate(async () => {
-      let n = 0;
-      while (window.scrollY + window.innerHeight < document.documentElement.scrollHeight - 2 && n < 2000) {
-        window.scrollBy(0, window.innerHeight);
-        n++;
-        await new Promise((r) => setTimeout(r, 60));
+  // From the next load, reading the plants from the phone copy fails (while the test says so).
+  await page.addInitScript(() => {
+    const real = IDBIndex.prototype.getAll;
+    IDBIndex.prototype.getAll = function (this: IDBIndex, ...args: Parameters<IDBIndex['getAll']>) {
+      if (sessionStorage.getItem('test_fail_garden_read') === '1' && this.objectStore.name === 'plants' && this.objectStore.transaction.mode === 'readonly') {
+        throw new DOMException('test', 'UnknownError');
       }
-      return n;
-    });
-    await settle(page, requested);
-
-    // The same first screen on a slower phone: the CPU 4× slower (Chromium's throttling, an emulation).
-    await nav(page, copy.nav.home);
-    await expect(page.getByText(copy.home.soon)).toBeVisible();
-    const cdp = await page.context().newCDPSession(page);
-    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
-    const throttled = await timeFirstScreen(page, size);
-    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
-
-    const fulls = new Set(seeded.fulls);
-    const result = {
-      project: info.project.name, size, seedMs, thumbKB: Math.round(bytes!.thumb.length / 1024), fullKB: Math.round(bytes!.full.length / 1024), firstScreenMs: Math.round(firstScreen.first), allCardsMs: Math.round(firstScreen.all),
-      firstScreenMs4xCpu: Math.round(throttled.first), allCardsMs4xCpu: Math.round(throttled.all),
-      imagesBeforeScroll: beforeScroll.length, imagesAfterScroll: requested.length, scrollSteps: steps,
-      nonThumbRequests: requested.filter((p) => !p.endsWith('_thumb.jpg')).length,
-      fullRequests: requested.filter((p) => fulls.has(p)).length,
-      nonCoverRequests: requested.filter((p) => !seeded.thumbs.includes(p)).length,
+      return real.apply(this, args);
     };
-    console.log(`PERF ${JSON.stringify(result)}`);
-    await info.attach('perf', { body: JSON.stringify(result), contentType: 'application/json' });
-
-    expect(result.firstScreenMs, 'first screen (ms)').toBeLessThan(FIRST_SCREEN_MS);
-    expect(beforeScroll.length, 'image requests before scrolling').toBeGreaterThan(0);
-    expect(beforeScroll.length, 'image requests before scrolling').toBeLessThan(MAX_IMAGES_BEFORE_SCROLL);
-    expect(result.nonThumbRequests, 'only _thumb.jpg paths').toBe(0);
-    expect(result.nonCoverRequests, 'only cover thumbnails').toBe(0);
-    // Each thumbnail at most once (kept on the phone after the first fetch), and all of them by the end.
-    expect(new Set(requested).size).toBe(requested.length);
-    expect(requested.length).toBe(size);
   });
-}
+  await page.evaluate(() => { sessionStorage.setItem('test_fail_garden_read', '1'); });
+  await page.reload();
+  await expect(page.getByText(copy.garden.readFailed)).toBeVisible();
+  await expect(page.getByText(copy.app.loading)).toHaveCount(0);
+  await checkFits(page, 'read failed');
+
+  await page.evaluate(() => { sessionStorage.removeItem('test_fail_garden_read'); });
+  await page.getByRole('button', { name: copy.app.tryAgain }).click();
+  await expect(cards(page)).toHaveCount(4);
+  await expect(page.getByText(copy.garden.readFailed)).toHaveCount(0);
+  allowProblems(page, /^warning: garden: read local copy: UnknownError /);
+});

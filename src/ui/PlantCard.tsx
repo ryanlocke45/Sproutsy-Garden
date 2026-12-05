@@ -61,9 +61,9 @@ export const PlantCard = memo(function PlantCard({ plant, photo, events, today, 
     <article data-testid="plant-card" aria-label={name} className="flex items-center gap-3.5 px-3.5 py-3">
       <PlantImage photo={photo} plant={plant} size="thumb" className="h-[76px] w-[68px] rounded-md" />
       <div className="min-w-0 flex-1">
-        <h2 className="flex items-center break-words font-display text-name font-medium text-leaf-900">
-          <span className="min-w-0 break-words">{name}</span>{dot}
-        </h2>
+        <div className="flex items-center">
+          <h2 className="min-w-0 break-words font-display text-name font-medium text-leaf-900">{name}</h2>{dot}
+        </div>
         {scientific && <p className="break-words text-small italic text-muted">{scientific}</p>}
         <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-caption text-muted">
           <span data-testid="card-age" className="font-bold text-leaf-800">{age}</span>

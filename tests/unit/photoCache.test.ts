@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { blobGet, blobPut, forgetAll } from '../../src/lib/local/db';
+import { blobGet, blobPut, blobsMissing, forgetAll } from '../../src/lib/local/db';
 import { cachedPhoto } from '../../src/lib/local/photoCache';
 import { FakeRemote } from './fakeRemote';
 
@@ -57,5 +57,15 @@ describe('cachedPhoto', () => {
     release();
     await pending;
     expect(await blobGet(PATH)).toBeUndefined();
+  });
+});
+
+describe('blobsMissing', () => {
+  it('says whether any of the photos is not on the phone', async () => {
+    await blobPut('a_thumb.jpg', new Blob(['a']));
+    await blobPut('b_thumb.jpg', new Blob(['b']));
+    expect(await blobsMissing(['a_thumb.jpg', 'b_thumb.jpg'])).toBe(false);
+    expect(await blobsMissing(['a_thumb.jpg', 'c_thumb.jpg'])).toBe(true);
+    expect(await blobsMissing([])).toBe(false);
   });
 });

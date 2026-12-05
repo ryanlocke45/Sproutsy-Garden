@@ -3,6 +3,7 @@ import { CalendarDays } from 'lucide-react';
 import { copy } from '@/copy';
 import { displayName } from '@/data/species';
 import { useGarden } from '@/lib/garden';
+import { coverPhoto } from '@/lib/gardenView';
 import { addDays } from '@/lib/dates';
 import { upcomingChecks } from '@/lib/upcoming';
 import type { Day } from '@/lib/types';
@@ -18,7 +19,7 @@ function heading(day: Day, today: Day): string {
 }
 
 export default function Calendar() {
-  const { plants, categories, eventsByPlant, today } = useGarden();
+  const { plants, categories, eventsByPlant, photosByPlant, today } = useGarden();
   const days = useMemo(() => upcomingChecks(plants, eventsByPlant, today, 14), [plants, eventsByPlant, today]);
   const byId = useMemo(() => new Map(plants.map((p) => [p.id, p])), [plants]);
   const roomOf = useMemo(() => new Map(categories.map((c) => [c.id, c.name])), [categories]);
@@ -39,7 +40,7 @@ export default function Calendar() {
               if (!p) return null;
               return (
                 <div key={id} className="flex items-center gap-3.5 p-3.5">
-                  <PlantImage photo={null} plant={p} size="thumb" className="h-[52px] w-[52px] rounded-md" />
+                  <PlantImage photo={coverPhoto(p, photosByPlant.get(p.id))} plant={p} size="thumb" className="h-[52px] w-[52px] rounded-md" />
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-display text-name font-medium">{displayName(p)}</p>
                     <p className="truncate text-small text-muted">{roomOf.get(p.categoryId) ?? ''}</p>

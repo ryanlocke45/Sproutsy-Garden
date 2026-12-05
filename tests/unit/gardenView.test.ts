@@ -1,9 +1,9 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { speciesById } from '../../src/data/species';
 import {
-  GARDEN_SORT_KEY, GARDEN_VIEW_KEY, cardCheck, lastWatered, readGardenPrefs, saveGardenPref, shortDate, viewPlants, type ViewOptions,
+  GARDEN_SORT_KEY, GARDEN_VIEW_KEY, cardCheck, coverPhoto, lastWatered, readGardenPrefs, saveGardenPref, shortDate, viewPlants, type ViewOptions,
 } from '../../src/lib/gardenView';
-import type { Category } from '../../src/lib/types';
+import type { Category, PlantPhoto } from '../../src/lib/types';
 import { ZONES, ev, plant, useZone } from './factories';
 
 const cat = (id: string, name: string, isOutdoor: boolean, position: number): Category => ({ id, householdId: 'h1', name, isOutdoor, position });
@@ -192,5 +192,23 @@ describe.each(ZONES)('what a card says, in %s', (zone) => {
     expect(shortDate('2025-12-04', '2026-01-03')).toBe('Dec 4, 2025');
     // Around the spring-forward night the day is still the day (no Date arithmetic across the change).
     expect(shortDate('2027-03-14', '2027-03-14')).toBe('Mar 14');
+  });
+});
+
+describe('coverPhoto', () => {
+  const photo = (id: string, plantId = 'pothos'): PlantPhoto => ({
+    id, householdId: 'h1', plantId, path: `${plantId}/${id}.jpg`, thumbPath: `${plantId}/${id}_thumb.jpg`,
+    takenAt: '2026-12-01T10:00:00Z', caption: null, createdBy: 'u1', createdAt: '2026-12-01T10:00:00Z',
+  });
+
+  it('is the photo the plant names as its cover, not just its first photo', () => {
+    const withCover = { ...pothos, coverPhotoId: 'b' };
+    expect(coverPhoto(withCover, [photo('a'), photo('b')])?.id).toBe('b');
+  });
+
+  it('is null with no cover, a cover that is not on the phone yet, or no photos at all', () => {
+    expect(coverPhoto({ ...pothos, coverPhotoId: null }, [photo('a')])).toBeNull();
+    expect(coverPhoto({ ...pothos, coverPhotoId: 'gone' }, [photo('a')])).toBeNull();
+    expect(coverPhoto({ ...pothos, coverPhotoId: 'a' }, undefined)).toBeNull();
   });
 });
