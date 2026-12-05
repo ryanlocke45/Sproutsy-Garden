@@ -236,6 +236,20 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   claims below what the sources allow, and don't drop a cited page's facts.
 - **Cite every ASPCA entry for the plant,** including cultivar entries ("Fluffy Ruffles").
 
+## Ruling: spray remedies for ferns (from the batch-9 re-check)
+
+Every spray remedy for a fern (insecticidal soap, horticultural oil, a houseplant insecticide, "use soaps"),
+whichever page it comes from and whichever pest it is for, carries UMD's warning that ferns are sensitive to many
+spray ingredients, though horticultural oil can be tolerated.
+
+- When the remedy is a UMD claim, put the warning in the same claim and cite the UMD scale page alongside the page
+  the remedy comes from (one publisher, so the basis is unchanged).
+- When the remedy comes from another publisher, make the field a list. The UMD warning comes first as its own
+  `single-source` claim citing the UMD scale page, and the other publisher's remedy follows as its own claim. Never
+  merge two publishers' facts into one claim.
+
+A spray remedy for a fern without that warning is a Critical finding: the advice could kill the plant.
+
 ## What to report back
 
 For each plant, report:
