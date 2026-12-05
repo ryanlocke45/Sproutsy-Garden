@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "id": "gasteria-carinata",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Gasteria carinata",
+    "authorship": "(Mill.) Duval",
+    "family": "Asphodelaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000768946",
+    "gbif_key": 2778567,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aloe carinata Mill.",
+        "sources": [
+          "wfo-aloe",
+          "gbif-aloe"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Keeled ox tongue",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": [
+      {
+        "text": "The RHS describes the genus as stemless, succulent perennials that grow as clusters of rosettes made of fleshy leaves, frequently two-ranked, with hanging tubular flowers in racemes; its page for this species adds no description of its own.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": {
+      "text": "The RHS says the genus forms clumps of rosettes.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "The RHS says the genus has fleshy leaves, often arranged in two ranks.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "The RHS describes the genus as stemless.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "The RHS says the genus bears racemes of pendulous, tubular flowers.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "No cited page gives a size for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "native_range": [
+      {
+        "text": "The Cape Provinces of South Africa: Kew's only native row and the RHS (South Africa, Cape) agree.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "No cited page gives light advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "temperature": {
+      "summary": {
+        "text": "No cited page gives a temperature range for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "ideal_c": null,
+      "minimum_c": null,
+      "hardiness": {
+        "text": "No cited page gives a hardiness rating for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "humidity": {
+      "text": "No cited page gives humidity advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "No cited page gives soil advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "container_and_drainage": {
+      "text": "No cited page gives container advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "No cited page gives watering advice for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "check_before_watering": {
+        "text": "No cited page gives a way to check the mix for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "No cited page gives seasonal watering advice for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "No cited page gives signs of overwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_underwatering": {
+        "text": "No cited page gives signs of underwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "No cited page gives feeding advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "No cited page gives pruning advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No cited page gives repotting advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [],
+    "seasonal_care": {
+      "text": "No cited page gives seasonal advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides, stems or the pot, with yellowing, stunting and honeydew that supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "No cited page gives a pest list for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "UMD's advice: isolate the plant; dab individual mealybugs with an alcohol-soaked cotton swab, keeping the alcohol off the leaves, which it can damage; for heavy infestations use a houseplant spray or soap whose label names the plant and pest, repeating as needed; badly infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [],
+    "prevention": {
+      "text": "No cited page gives prevention advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "listed_as": [],
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for this plant, so there is no toxic principle.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this plant, so there are no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No cited page says whether this plant is safe for people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Gasteria, Gasteria carinata or its synonym Aloe carinata, so pet safety is unknown and 'not listed' does not mean safe. Name clashes, toxic first: the word 'tongue' in 'keeled ox tongue' also appears in the ASPCA's Mother-in-Law's Tongue (Sansevieria trifasciata, toxic to dogs and cats), Bird's Tongue Flower (Strelitzia reginae, toxic to dogs, cats and horses) and Hound's Tongue (Cynoglossum amabile, toxic to horses); and the synonym name 'Aloe carinata' shares 'Aloe' with the ASPCA's Aloe entries (Aloe vera, toxic to dogs, cats and horses), though this plant is not an Aloe. No ASPCA plant matches 'ox' or 'keeled'.",
+      "sources": [
+        "aspca-mother-laws-tongue",
+        "aspca-birds-tongue-flower",
+        "aspca-hounds-tongue",
+        "aspca-aloe",
+        "aspca-barbados-aloe"
+      ],
+      "resolution": "Show 'not listed by the ASPCA; safety unknown'. Do not infer anything from the toxic plants that share a word."
+    },
+    {
+      "field": "sources",
+      "description": "NC State has no Plant Toolbox page for Gasteria carinata (404), and its search lists only Gasteria gracilis, a different species that is not used here. MBG's plant finder returned no result for gasteria. UF and UMD have no page for this plant, and UMD's general pages do not apply to succulents.",
+      "sources": [
+        "rhs"
+      ],
+      "resolution": "Care fields are unknown rather than borrowed from another species."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "Name verified in WFO and GBIF. The only page about the plant is a thin RHS profile that gives the genus description and range. No light, watering, temperature, soil, pet-safety or feeding source was found."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Gasteria carinata: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Gasteria%20carinata",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Gasteria carinata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2778567",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Gasteria carinata: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2778567/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Gasteria carinata, keeled ox tongue (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/107975/gasteria-carinata/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-aloe",
+      "publisher": "World Flora Online",
+      "title": "Aloe carinata Mill.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20carinata%20Mill.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-aloe",
+      "publisher": "GBIF",
+      "title": "Aloe carinata Mill., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Aloe%20carinata%20Mill.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-birds-tongue-flower",
+      "publisher": "ASPCA",
+      "title": "Bird's Tongue Flower (Strelitzia reginae) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/birds-tongue-flower",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-laws-tongue",
+      "publisher": "ASPCA",
+      "title": "Mother-in-Law's Tongue (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-laws-tongue",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-hounds-tongue",
+      "publisher": "ASPCA",
+      "title": "Hound's Tongue (Cynoglossum amabile) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hounds-tongue",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-aloe",
+      "publisher": "ASPCA",
+      "title": "Aloe (Aloe vera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-barbados-aloe",
+      "publisher": "ASPCA",
+      "title": "Barbados Aloe (Aloe barbadensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-aloe",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

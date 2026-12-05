@@ -1,0 +1,638 @@
+{
+  "schema_version": "1.0",
+  "id": "haworthia-cooperi",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Haworthia cooperi",
+    "authorship": "Baker",
+    "family": "Asphodelaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000649920",
+    "gbif_key": 2780103,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Catevala cooperi (Baker) Kuntze",
+        "sources": [
+          "wfo-cat",
+          "gbif-cat"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Cooper's haworthia",
+      "sources": [
+        "rhs",
+        "ncsu-genus"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": [
+      {
+        "text": "A small, clump-forming, stemless succulent with a rosette of fleshy leaves that have translucent tips.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Clump-forming.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      },
+      {
+        "text": "The RHS calls it slow-growing, taking 5 to 10 years to reach maturity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Leaf colour differs: the RHS says pale green leaves, triangular or rounded, to 5 cm, whose tips are transparent and whose margins and keels are bristly, while NC State's genus page describes plump blue-green leaves with deep green lengthwise veins and a translucent look.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "The RHS describes the genus as stemless.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "White to pink tubular flowers on long stems in spring or summer.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "The RHS gives up to 10 cm tall and up to 10 cm wide.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's genus page gives 2 to 12 inches tall and as wide for the genus as a whole.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Kew's only native row is the Cape Provinces of South Africa.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      },
+      {
+        "text": "NC State's genus page says the genus is native to South Africa.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Haworthiopsis (former Haworthia species)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State's genus page says Haworthia has translucent leaf windows at the tips, while Haworthiopsis has opaque linear leaves with raised white calluses in spots or bands underneath.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Light advice differs slightly: the RHS says full sun (full light under glass), while NC State's genus page prefers full sun or bright indirect light, tolerates some low light, and its attribute lists full sun and partial shade.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "The RHS rates it H2: tolerates low temperatures but not freezing, about 1 to 5 °C minimum.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State's genus page says average home temperatures suit the genus and that it is sensitive to frost.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 5,
+      "hardiness": [
+        {
+          "text": "The RHS rating is H2 (about 1 to 5 °C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State's genus page puts the genus in USDA zones 9 through 11.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "The RHS says to provide low humidity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's genus page says average home humidity is adequate.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A well-drained mix: the RHS says standard cactus compost and loam or sand, and NC State's genus page says well-drained potting medium.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      },
+      {
+        "text": "UMD says cactus and succulent mixes need less humus and a high proportion of sand.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "No cited page gives container advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State's genus page says it is best to let the potting medium dry out between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No cited page gives a method of checking the mix.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep the mix just moist at other times of year.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State's genus page says root rot can follow excessive watering.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No cited page describes the signs of underwatering.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to feed a dilute, low-nitrogen fertiliser every two weeks in late spring and summer.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No cited page gives repotting advice.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Offsets or division.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "ncsu-genus"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "Grow from seed.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "ncsu-genus"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "NC State's genus page lists leaf cuttings for the genus.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "The RHS says to stand it outside in summer.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides, stems or the pot, with yellowing, stunting and honeydew that supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible, and NC State's genus page says the genus is generally free of pests except mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "rhs",
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: isolate the plant; dab individual mealybugs with an alcohol-soaked cotton swab, keeping the alcohol off the leaves, which it can damage; for heavy infestations use a houseplant spray or soap whose label names the plant and pest, repeating as needed; badly infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD names haworthia among the houseplants brown soft scale attacks; look for sticky honeydew on the leaves or whatever sits beneath them, plus yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "No page about this plant names scale.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "UMD's scale advice: quarantine the plant, flake scale off by hand, and use oil, soap or a systemic product only if labelled for indoor plants (the systemic works on soft scale only); read the label because not all houseplants tolerate every pesticide; heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "General disease",
+        "signs": {
+          "text": "Not applicable.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it is generally disease-free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from overwatering",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State's genus page says excessive watering can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Frost damage",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State's genus page says the genus is sensitive to frost.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No cited page gives general prevention advice.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "listed_as": [
+        "Haworthia (listed as Haworthia species, the plant's genus)"
+      ],
+      "sources": [
+        "aspca-haworthia"
+      ]
+    },
+    "toxic_principles": {
+      "text": "No cited page gives a toxic principle for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No cited page lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No cited page says whether this plant is safe for people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Haworthia cooperi itself. Its 'Haworthia species' entry covers the genus and says non-toxic to dogs and cats; because that is a genus entry, the non-toxic result is not carried over and values stay 'not-stated'. Other Haworthia entries name different species and are not this plant: Zebra Haworthia (Haworthia fasciata), Little Zebra Plant (Haworthia subfasciata) and Pearl Plant (Haworthia margaritifera), all non-toxic to dogs, cats and horses. Common-name word clash: NC State's genus page calls Haworthia the 'Star Window Plant', and the ASPCA's Mexican Breadfruit (Monstera deliciosa), also called Window Leaf Plant, is toxic to dogs and cats (insoluble calcium oxalates). The word 'Cooper' matches no ASPCA plant.",
+      "sources": [
+        "aspca-mexican-breadfruit",
+        "aspca-haworthia",
+        "aspca-zebra-haworthia",
+        "aspca-little-zebra-plant",
+        "aspca-pearl-plant"
+      ],
+      "resolution": "Show 'not listed by the ASPCA as this species; the genus Haworthia is listed non-toxic'. Never show as confirmed safe. Window Leaf Plant (toxic) is a different plant."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Pale green (RHS) against blue-green (NC State genus page).",
+      "sources": [
+        "rhs",
+        "ncsu-genus"
+      ],
+      "resolution": "Both recorded."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "RHS: full sun. NC State genus page: full sun or bright indirect light, partial shade accepted.",
+      "sources": [
+        "rhs",
+        "ncsu-genus"
+      ],
+      "resolution": "Both recorded."
+    },
+    {
+      "field": "sources",
+      "description": "NC State has no Plant Toolbox page for Haworthia cooperi (the address returned 404), so its genus page is cited and each claim says so. No MBG page was found.",
+      "sources": [
+        "ncsu-genus"
+      ],
+      "resolution": "Genus-level statements are worded as genus statements."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "Name verified in WFO and GBIF. The only page about this species is the RHS profile; NC State's page is for the whole genus and the ASPCA lists only the genus (no species result). No temperature range, pet safety result, container, repotting or underwatering advice has a source."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Haworthia cooperi: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Haworthia%20cooperi",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Haworthia cooperi, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2780103",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Haworthia cooperi: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2780103/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu-genus",
+      "publisher": "NC State Extension",
+      "title": "Haworthia, genus page (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/haworthia/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Haworthia cooperi, Cooper's haworthia (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/155369/haworthia-cooperi/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-cat",
+      "publisher": "World Flora Online",
+      "title": "Catevala cooperi (Baker) Kuntze: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Catevala%20cooperi%20%28Baker%29%20Kuntze",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-cat",
+      "publisher": "GBIF",
+      "title": "Catevala cooperi (Baker) Kuntze, GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Catevala%20cooperi%20%28Baker%29%20Kuntze&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-haworthia",
+      "publisher": "ASPCA",
+      "title": "Haworthia (Haworthia species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/haworthia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-zebra-haworthia",
+      "publisher": "ASPCA",
+      "title": "Zebra Haworthia (Haworthia fasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zebra-haworthia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-little-zebra-plant",
+      "publisher": "ASPCA",
+      "title": "Little Zebra Plant (Haworthia subfasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/little-zebra-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pearl-plant",
+      "publisher": "ASPCA",
+      "title": "Pearl Plant (Haworthia margaritifera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pearl-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mexican-breadfruit",
+      "publisher": "ASPCA",
+      "title": "Mexican Breadfruit (Monstera deliciosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mexican-breadfruit",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

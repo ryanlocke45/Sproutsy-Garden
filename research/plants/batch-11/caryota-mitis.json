@@ -1,0 +1,891 @@
+{
+  "schema_version": "1.0",
+  "id": "caryota-mitis",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Caryota mitis",
+    "authorship": "Lour.",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000809552",
+    "gbif_key": 2738902,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Caryota furfuracea Blume",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-furf",
+          "gbif-furf"
+        ]
+      },
+      {
+        "name": "Caryota griffithii Becc.",
+        "sources": [
+          "rhs",
+          "wfo-grif",
+          "gbif-grif"
+        ]
+      },
+      {
+        "name": "Caryota sobolifera Wall. ex Mart.",
+        "sources": [
+          "rhs",
+          "wfo-sobo",
+          "gbif-sobo"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Fishtail palm",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Burmese fishtail palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Clustering fishtail palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Clustered fishtail palm",
+      "sources": [
+        "rhs",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Tufted fishtail palm",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A clumping palm with bipinnate leaves whose wedge-shaped, ragged-edged leaflets give the fishtail look; it has no spines.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Clump-forming: new stems rise from the base. Each stem flowers from the top downward and dies after the last flower cluster, while the clump carries on.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes an evergreen palm with clustered stems.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Large, arching, twice-divided leaves; the leaflets are wedge-shaped and irregularly toothed at the tip, and the leaf bases and stalks carry shaggy fibres.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Leaf length differs between pages: NC State gives about 6.5 to 13 feet (2 to 4 m), MBG 4 to 9 feet (1.2 to 2.7 m) and the RHS up to 4 m.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Smooth grey to grey-brown, ringed stems up to about 6 inches (15 cm) across, covered by leaf sheaths; NC State says the roots are shallow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG describes slender, ringed trunks with rings, 4 to 6 inches (10 to 15 cm) across.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Flower colour differs: NC State and MBG say pale purple or mauve, the RHS says creamy-white; flowers appear in summer. Houseplants rarely flower (NC State).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "No cited page gives a size for indoor plants.",
+        "basis": "unknown",
+        "sources": []
+      },
+      {
+        "text": "Outdoor size: NC State and MBG give 15 to 25 feet (4.6 to 7.6 m) tall and 8 to 12 feet (2.4 to 3.7 m) wide; NC State's text says up to 40 feet (12 m); the RHS gives 4 to 8 m by 2.5 to 4 m.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "South-east China through Indo-China to Malesia (mainland South-east Asia and its islands).",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "rhs",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State's origin line adds India and the Philippines. Kew's rows list the Philippines as native but treat India as introduced.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "kew"
+        ]
+      }
+    ],
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "NC State's text suggests medium light indoors, though its light attributes list dappled shade, partial shade and full sun; MBG says part shade and tolerates full sun to dappled shade; the RHS lists full sun and, for glasshouse growing, bright filtered light.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it does best in warm climates, tolerates a light frost and is not cold hardy.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "MBG says it is hardy in USDA zones 9b (25 °F, about -4 °C) to 12.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C (about 5 to 10 °C minimum).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: 70 to 80 °F (21 to 27 °C) by day and 60 to 68 °F (16 to 20 °C) at night; this palm's own pages give no indoor figure.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rating is H1C: can be grown outside in summer, with a minimum of about 5 to 10 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "USDA zones differ: NC State lists 9b to 10b, MBG says 9 to 10 in its summary and zones 9b to 12 in its culture note.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State prefers low to medium humidity and lists humidity under resistance; the RHS wants high humidity under glass.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "soil": {
+      "text": "A rich, well-drained soil: NC State says rich soil, MBG says evenly moist, rich and well-draining, and the RHS says loam-based compost that is moist but well drained.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": [
+      {
+        "text": "NC State says it is grown in a container with rich soil indoors, and has shallow roots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for houseplants: put a shard over the drainage hole, don't fill the pot's base with gravel, and empty saucers after watering.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State says to water only when the soil is dry, while MBG says to keep it evenly moist.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of using a calendar.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting, or yellowing of the lower and inner leaves, which can progress to scorch, leaf drop and plant death.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with long dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to give a balanced liquid fertiliser monthly while the plant is in growth.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is needed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says that after a stem has finished flowering it dies and should be removed.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general steps for houseplants: loosen circling roots, cut away dead brown roots, set the plant in the new pot, water thoroughly and then wait until the top of the mix dries.",
+      "basis": "single-source",
+      "sources": [
+        "umd-potting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "Sown seed: the RHS says to sow in spring at 27 °C, and NC State lists seed as a propagation strategy.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division as a propagation strategy.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "No cited page gives other seasonal care.",
+        "basis": "unknown",
+        "sources": []
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "NC State and MBG say spider mites can be a serious problem for plants grown indoors.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS says it may be susceptible to glasshouse red spider mite.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No cited page gives a treatment.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below, with yellowing, early leaf drop and stunting; its fern scale (an armoured scale) shows white flecking and yellow spotting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all say scale can affect this palm.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's scale advice: quarantine the plant, flake off scale gently with a fingernail or soft brush, and, if needed, use oil, soap or a systemic product only if labelled for indoor plants (the systemic is for soft scale only); read the label because not all houseplants tolerate every pesticide; heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Banded greenhouse thrips, greenhouse thrips, root mealybugs and fern scale",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists these four as common insect problems for the plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a treatment.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Lethal yellowing",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both say the palm is susceptible to lethal yellowing disease.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": {
+      "text": "No cited page gives general prevention advice for this palm.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "listed_as": [],
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "Calcium oxalate crystals in the fruit.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this plant, so no ASPCA clinical signs are recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": [
+      {
+        "text": "NC State rates the poison severity low and names the fruit as the toxic part. Its poison section says the berries are toxic: eating them can cause severe mouth pain, and handling or eating them can cause a mild skin irritation lasting a few minutes. It also lists a burning, swollen feeling in the lips, mouth, tongue and throat, trouble speaking, and red, swollen skin and eyes after handling berries. Its description says skin irritation can be severe if the fruit is eaten or handled. It lists contact dermatitis.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says the fruit holds calcium oxalate crystals, which can severely irritate the skin when the fruit is eaten, or handled bare-handed.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says the plant is harmful if eaten and a skin irritant, and advises wearing gloves and protective gear for handling.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Caryota mitis, the genus Caryota or the fishtail palm names. Other publishers do flag pets: NC State tags the plant as a problem for cats, dogs and horses, says the fruit is harmful to children and pets and tells people not to let pets eat it; the RHS says it is harmful to pets (dogs, cats) if eaten and a skin irritant; MBG says not to plant it where pets or children could reach the fruit. The word 'palm' is shared with toxic ASPCA entries for other plants, listed first: Sago Palm (Cycas revoluta; also Cardboard, Coontie and Fern Palm, all Zamia or cycads) is toxic to dogs, cats and horses; Grass Palm and Palm Lily (Cordyline australis) are toxic to dogs and cats, and Giant Dracaena (the same plant) also to horses; Australian Ivy Palm (Brassaia actinophylla) is toxic to dogs, cats and horses. 'Fishtail' is also part of non-toxic ASPCA names: Miniature Fish Tail and Bamboo Palm (Chamaedorea elegans; non-toxic to dogs and cats, and to horses in the Bamboo Palm entry) and Holly Fern (Cyrtomium falcatum, also called Fishtail Fern; non-toxic to dogs and cats). None of those is this palm. The words 'Burmese', 'clustering', 'clustered' and 'tufted' match no ASPCA entry.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg",
+        "aspca-sago-palm",
+        "aspca-cardboard-palm",
+        "aspca-coontie-palm",
+        "aspca-fern-palm",
+        "aspca-grass-palm",
+        "aspca-palm-lily",
+        "aspca-giant-dracaena",
+        "aspca-australian-ivy-palm",
+        "aspca-miniature-fish-tail",
+        "aspca-bamboo-palm",
+        "aspca-holly-fern"
+      ],
+      "resolution": "Every animal is not-listed, which is not the same as safe. The app should say the ASPCA does not list this plant and that NC State, the RHS and MBG warn about the fruit; it must never show the Chamaedorea or Cyrtomium results under this plant. Palm entries that are non-toxic never carry over."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says medium light but its attributes list dappled shade, partial shade and full sun; MBG says part shade tolerating full sun to dappled shade; the RHS lists full sun and bright filtered light under glass.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three are recorded and the claim is marked conflicting."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "Minimum figures differ: the RHS H1C band implies 5 to 10 °C, MBG gives hardiness to 25 °F (-4 °C) outdoors, and UMD's general night range for foliage houseplants starts at 16 °C.",
+      "sources": [
+        "rhs",
+        "mbg",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the highest minimum, taken from the low end of UMD's night range, with the others recorded."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State prefers low to medium humidity; the RHS says high humidity under glass.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "care.watering.approach",
+      "description": "NC State says water only when the soil is dry; MBG says keep it evenly moist.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Leaf length: NC State about 6.5 to 13 feet, MBG 4 to 9 feet, the RHS up to 4 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three are recorded."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Flower colour: pale purple or mauve (NC State, MBG) against creamy-white (RHS).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both colours are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Outdoor height: NC State's attribute and MBG say 15 to 25 feet, NC State's text says up to 40 feet, the RHS says 4 to 8 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State's origin line includes India; Kew's rows list India as introduced.",
+      "sources": [
+        "ncsu",
+        "kew"
+      ],
+      "resolution": "The range both agree on is confirmed; the India difference is its own conflicting claim."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "USDA zones: NC State 9b to 10b; MBG zones 9 to 10 in its summary and 9b to 12 in its culture note.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are recorded."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry, so every animal is not-listed (not the same as safe), and NC State, the RHS and MBG warn about the fruit. Soil, spider mites, scale and lethal yellowing have two or more publishers. Weak points: light, humidity, watering, flower colour and sizes conflict between pages, no source gives an indoor size or a spider-mite or thrips remedy, and the watering checks and signs come from UMD's general houseplant pages."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Caryota mitis: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Caryota%20mitis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Caryota mitis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2738902",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Caryota mitis: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2738902/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Caryota mitis (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/caryota-mitis/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Caryota mitis, Burmese fishtail palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/75193/caryota-mitis/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Caryota mitis (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276698&isprofile=1&basic=Caryota%20mitis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-furf",
+      "publisher": "World Flora Online",
+      "title": "Caryota furfuracea Blume: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Caryota%20furfuracea%20Blume",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-furf",
+      "publisher": "GBIF",
+      "title": "Caryota furfuracea Blume, GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Caryota%20furfuracea%20Blume&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-grif",
+      "publisher": "World Flora Online",
+      "title": "Caryota griffithii Becc.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Caryota%20griffithii%20Becc.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-grif",
+      "publisher": "GBIF",
+      "title": "Caryota griffithii Becc., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Caryota%20griffithii%20Becc.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-sobo",
+      "publisher": "World Flora Online",
+      "title": "Caryota sobolifera Wall. ex Mart.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Caryota%20sobolifera%20Wall.%20ex%20Mart.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-sobo",
+      "publisher": "GBIF",
+      "title": "Caryota sobolifera Wall. ex Mart., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Caryota%20sobolifera%20Wall.%20ex%20Mart.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-miniature-fish-tail",
+      "publisher": "ASPCA",
+      "title": "Miniature Fish Tail (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/miniature-fish-tail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bamboo-palm",
+      "publisher": "ASPCA",
+      "title": "Bamboo Palm (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-holly-fern",
+      "publisher": "ASPCA",
+      "title": "Holly Fern (Cyrtomium falcatum, also called Fishtail Fern) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/holly-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, zamia species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cardboard-palm",
+      "publisher": "ASPCA",
+      "title": "Cardboard Palm (Zamia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cardboard-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fern-palm",
+      "publisher": "ASPCA",
+      "title": "Fern Palm (Zamia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fern-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-coontie-palm",
+      "publisher": "ASPCA",
+      "title": "Coontie Palm (Zamia pumila) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coontie-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-grass-palm",
+      "publisher": "ASPCA",
+      "title": "Grass Palm (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grass-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-palm-lily",
+      "publisher": "ASPCA",
+      "title": "Palm Lily (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/palm-lily",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-giant-dracaena",
+      "publisher": "ASPCA",
+      "title": "Giant Dracaena (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-dracaena",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

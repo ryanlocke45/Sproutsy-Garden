@@ -1,0 +1,862 @@
+{
+  "schema_version": "1.0",
+  "id": "haworthiopsis-attenuata",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Haworthiopsis attenuata",
+    "authorship": "(Haw.) G.D.Rowley",
+    "family": "Asphodelaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001338832",
+    "gbif_key": 9388529,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aloe attenuata Haw.",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-aloe",
+          "gbif-aloe"
+        ]
+      },
+      {
+        "name": "Haworthia attenuata (Haw.) Haw.",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-haw",
+          "gbif-haw"
+        ]
+      },
+      {
+        "name": "Haworthia attenuata var. argyrostigma (Baker) A.Berger",
+        "sources": [
+          "rhs",
+          "wfo-argy",
+          "gbif-argy"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Zebra plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Zebra haworthia",
+      "sources": [
+        "ncsu",
+        "aspca-zebra-haworthia"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "f. caespitosa",
+      "description": {
+        "text": "NC State says its leaves carry bands made up of white spots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "f. Enon",
+      "description": {
+        "text": "NC State calls it a miniature succulent with lime-green leaves dotted with raised white spots.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Super Clone'",
+      "description": {
+        "text": "NC State describes a small succulent with green leaves, scattered white tubercles and horizontal white bands beneath.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "A small, stemless, clumping succulent forming star-shaped rosettes of stiff, pointed, dark green leaves marked with white bumpy bands.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Clump-forming, spreading by offsets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it is slow growing and can live up to 50 years.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Stiff, narrowly pointed, dark green leaves carrying white warty tubercles in bands.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the tubercles cover the leaf all round, and that the leaves narrow gradually to thread-like tips.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the tubercles also scatter over the upper surface and the leaves are thick and fleshy.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State calls the plant stemless.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Flower colour differs: NC State says pale to dark pink, the RHS says white; both describe tubular flowers on long, slender stems, in summer according to the RHS.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "NC State gives a height of 4 to 12 inches (10 to 30 cm) and a width from 6 inches up to 2 feet; the RHS says to 12 cm tall and gives a spread band of 0.1 to 0.5 m.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "The Cape Provinces of South Africa: Kew's only native row is the Cape Provinces, NC State says the Cape Provinces and the RHS says South Africa (Cape).",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Haworthiopsis fasciata",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says H. attenuata is bumpy all round the leaf, while the upper face of H. fasciata is smooth; the rarer H. fasciata is sometimes sold under this plant's name.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Aloe",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but no cited page describes the difference.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Haworthia",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but no cited page says how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Light needs differ: NC State's text prefers bright indirect light (best leaf colour) and tolerates some low light, while its light attribute reads partial shade (2 to 6 hours of direct sun); the RHS says full sun but with protection from hot sun.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says direct sunlight can scorch the leaves and weak light fades the leaf pattern.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it thrives at 60 to 80 °F (16 to 27 °C), tolerates brief cold but not frost, and to avoid cold drafts and anything below 50 °F (10 °C).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2 (about 1 to 5 °C minimum).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        27
+      ],
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "The RHS rating is H2, with a minimum of about 1 to 5 °C: it copes with cool temperatures but dies if frozen.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State gives USDA zones 9 to 11.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says it tolerates the humidity usually found in homes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to provide low humidity and good ventilation.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A well-drained cactus or succulent mix: NC State says well-draining cactus or succulent mix, and the RHS says cactus compost.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD says cactus and succulent mixes need less humus and a high proportion of sand.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "No cited page gives container or drainage-hole advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "NC State says to let the soil dry out between waterings and to avoid overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No cited page gives a method of checking the mix for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it almost dry in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says too much water can cause root rot, and that wet soil or water left on the leaves can bring leaf spot and fungal disease.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No cited page describes the signs of underwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to feed once or twice while it grows, using a low-nitrogen fertiliser at half strength.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No cited page gives repotting advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Separate the pups or offsets from the parent plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Leaf cuttings work; the RHS says to take them in spring and summer.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow at 21 to 24 °C in spring; NC State says seed is rarely used.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "The RHS says to keep it almost dry in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides, stems or the pot, with yellowing, stunting and honeydew that supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for mealybugs, and the RHS says it may be susceptible.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: isolate the plant; dab individual mealybugs with an alcohol-soaked cotton swab, keeping the alcohol off the leaves, which it can damage; for heavy infestations use a houseplant spray or soap whose label names the plant and pest, repeating as needed; badly infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD names haworthia among the houseplants brown soft scale attacks; look for sticky honeydew on the leaves or whatever sits beneath them, plus yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for scale.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's scale advice: quarantine the plant, flake scale off by hand, and use oil, soap or a systemic product only if labelled for indoor plants (the systemic works on soft scale only); read the label because not all houseplants tolerate every pesticide; heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot and fungal diseases",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State ties them to soil that stays too wet or to water left sitting on the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "General disease",
+        "signs": {
+          "text": "Not applicable.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it is generally disease-free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from overwatering",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says excessive watering can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Fading leaf pattern",
+        "signs": {
+          "text": "NC State says the leaf patterns fade.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says inadequate light.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says direct sunlight can scorch the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No cited page gives general prevention advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "listed_as": [
+        "Haworthia (listed as Haworthia species, the genus this plant was formerly placed in)"
+      ],
+      "sources": [
+        "aspca-haworthia"
+      ]
+    },
+    "toxic_principles": {
+      "text": "No ASPCA entry gives a toxic principle for this plant; the Haworthia entry says non-toxic.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "No cited page lists clinical signs for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": [
+      {
+        "text": "NC State says the plant is non-toxic to humans, and it carries a non-toxic tag for cats, dogs and horses.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Haworthiopsis attenuata, Aloe attenuata or Haworthia attenuata. It lists the genus 'Haworthia species' as non-toxic to dogs and cats, but this plant now sits in a different genus (Haworthiopsis), so that entry cannot be carried over and the values stay 'not-stated'. The ASPCA also lists 'Zebra Haworthia' as Haworthia fasciata (non-toxic to dogs, cats and horses); WFO treats Haworthiopsis fasciata as a separate species, so it is not this plant's entry, though NC State says the two are confused in trade. 'Little Zebra Plant' (Haworthia subfasciata) is non-toxic to dogs, cats and horses. Clashes with the common name 'zebra plant', all non-toxic to dogs, cats and horses: Saffron Spike Zebra (Aphelandra squarrosa), Caeroba and Prayer Plant (listed as Calathea insignis), and Pheasant Plant (Cryptanthus zonatus). A toxic name clash: the old synonym 'Aloe attenuata' shares its genus word with the ASPCA's Aloe and Barbados Aloe entries (Aloe vera), which are toxic to dogs, cats and horses; this plant is not an Aloe now and NC State lists Aloe among the plants it is often confused with, so a person could mix them up. NC State calls this plant safe for pets and people, but the app should say the ASPCA does not list this plant itself.",
+      "sources": [
+        "aspca-aloe",
+        "aspca-barbados-aloe",
+        "aspca-haworthia",
+        "aspca-zebra-haworthia",
+        "aspca-little-zebra-plant",
+        "aspca-saffron-spike-zebra",
+        "aspca-caeroba",
+        "aspca-prayer-plant",
+        "aspca-pheasant-plant",
+        "ncsu",
+        "wfo-fasc"
+      ],
+      "resolution": "Show 'not listed by the ASPCA as this plant; the old genus Haworthia is listed non-toxic; Aloe (toxic) is a different plant'. Never show it as confirmed safe."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text prefers bright indirect light but its attribute says partial shade (2 to 6 hours of direct sun); the RHS says full sun with protection from hot sun.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both recorded; claim marked conflicting."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Pale to dark pink (NC State) against white (RHS).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both recorded."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: height 4 to 12 inches, width up to 2 feet; the RHS: to 12 cm tall, spread 0.1 to 0.5 m.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State says avoid temperatures below 50 °F (10 °C); the RHS H2 band is 1 to 5 °C.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 10, the highest. ideal_c 16 to 27 comes from NC State's 60 to 80 °F; UMD's general pages are not applied to this succulent."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State also lists Haworthia pumila subsp. attenuata. WFO's placement of it is not under this species, so it is not recorded as a synonym. WFO lists two homonyms for the name, '(Haw.) Breuer' and '(Haw.) G.D.Rowley'; the second is used.",
+      "sources": [
+        "ncsu",
+        "wfo"
+      ],
+      "resolution": "Only names that WFO and GBIF both place here are kept."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the native range is confirmed. Light is a conflict, watering rests on NC State and the RHS separately (not confirmed together), and the ASPCA lists only the old genus Haworthia, so pet safety is not stated for this plant. Underwatering, repotting and containers have no source."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Haworthiopsis attenuata: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Haworthiopsis%20attenuata",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Haworthiopsis attenuata, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/9388529",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Haworthiopsis attenuata: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/9388529/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Haworthiopsis attenuata (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/haworthiopsis-attenuata/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Haworthiopsis attenuata, zebra plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/504241/haworthiopsis-attenuata/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-aloe",
+      "publisher": "World Flora Online",
+      "title": "Aloe attenuata Haw.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20attenuata%20Haw.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-aloe",
+      "publisher": "GBIF",
+      "title": "Aloe attenuata Haw., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Aloe%20attenuata%20Haw.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-haw",
+      "publisher": "World Flora Online",
+      "title": "Haworthia attenuata (Haw.) Haw.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Haworthia%20attenuata%20%28Haw.%29%20Haw.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-haw",
+      "publisher": "GBIF",
+      "title": "Haworthia attenuata (Haw.) Haw., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Haworthia%20attenuata%20%28Haw.%29%20Haw.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-argy",
+      "publisher": "World Flora Online",
+      "title": "Haworthia attenuata var. argyrostigma (Baker) A.Berger: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Haworthia%20attenuata%20var.%20argyrostigma%20%28Baker%29%20A.Berger",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-argy",
+      "publisher": "GBIF",
+      "title": "Haworthia attenuata var. argyrostigma (Baker) A.Berger, GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Haworthia%20attenuata%20var.%20argyrostigma%20%28Baker%29%20A.Berger&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-fasc",
+      "publisher": "World Flora Online",
+      "title": "Haworthiopsis fasciata: WFO name matching service (a separate accepted species)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Haworthiopsis%20fasciata",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-haworthia",
+      "publisher": "ASPCA",
+      "title": "Haworthia (Haworthia species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/haworthia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-zebra-haworthia",
+      "publisher": "ASPCA",
+      "title": "Zebra Haworthia (Haworthia fasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zebra-haworthia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-little-zebra-plant",
+      "publisher": "ASPCA",
+      "title": "Little Zebra Plant (Haworthia subfasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/little-zebra-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-saffron-spike-zebra",
+      "publisher": "ASPCA",
+      "title": "Saffron Spike Zebra (Aphelandra squarrosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/saffron-spike-zebra",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-caeroba",
+      "publisher": "ASPCA",
+      "title": "Caeroba (Calathea insignis, also called Zebra Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caeroba",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pheasant-plant",
+      "publisher": "ASPCA",
+      "title": "Pheasant Plant (Cryptanthus zonatus, also called Zebra Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pheasant-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-prayer-plant",
+      "publisher": "ASPCA",
+      "title": "Prayer Plant (Calathea insignis, also called Zebra Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-aloe",
+      "publisher": "ASPCA",
+      "title": "Aloe (Aloe vera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-barbados-aloe",
+      "publisher": "ASPCA",
+      "title": "Barbados Aloe (Aloe barbadensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-aloe",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

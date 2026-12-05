@@ -1,0 +1,1022 @@
+{
+  "schema_version": "1.0",
+  "id": "aloe-vera",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Aloe vera",
+    "authorship": "(L.) Burm.f.",
+    "family": "Asphodelaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000758976",
+    "gbif_key": 2777724,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Aloe barbadensis Mill.",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "mbg",
+          "wfo-barb",
+          "gbif-barb"
+        ]
+      },
+      {
+        "name": "Aloe vulgaris Lam.",
+        "sources": [
+          "rhs",
+          "wfo-vulg",
+          "gbif-vulg"
+        ]
+      },
+      {
+        "name": "Aloe perfoliata var. barbadensis (Mill.) Aiton",
+        "sources": [
+          "ncsu",
+          "wfo-pbar",
+          "gbif-pbar"
+        ]
+      },
+      {
+        "name": "Aloe perfoliata var. vera L.",
+        "sources": [
+          "ncsu",
+          "wfo-pver",
+          "gbif-pver"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Aloe",
+      "sources": [
+        "ncsu",
+        "uf",
+        "aspca-aloe"
+      ]
+    },
+    {
+      "name": "Aloe vera",
+      "sources": [
+        "ncsu",
+        "uf",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Barbados aloe",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-barbados-aloe"
+      ]
+    },
+    {
+      "name": "Medicinal aloe",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Medicine plant",
+      "sources": [
+        "ncsu",
+        "aspca-medicine-plant"
+      ]
+    },
+    {
+      "name": "True aloe",
+      "sources": [
+        "ncsu",
+        "aspca-true-aloe"
+      ]
+    },
+    {
+      "name": "Bitter aloes",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Curaçao aloe",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Yellow-flowered aloe",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Burn plant",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Burn aloe",
+      "sources": [
+        "mbg"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": [
+      {
+        "text": "A stemless, clumping succulent forming a rosette of thick, pointed leaves with small white teeth along the edges and a gel-like sap inside.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State notes it holds the RHS Award of Garden Merit.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Spreads by offsets to form clumps.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG calls it stoloniferous and upright.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Thick, fleshy, lance-shaped leaves with small whitish marginal teeth, growing in a rosette, up to about 18 inches (45 cm) long.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG says young leaves are spotted white and mature to grey-green; NC State calls the leaves blue, grey-silver or green and easy to break.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says the stem is short and stout.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Flower colour differs: NC State says orange to yellowish, MBG says yellow, the RHS says greenish-yellow and UF says yellow or red; all describe tubular flowers on tall racemes.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs",
+          "uf"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "Roughly 1 to 2 feet (30 to 60 cm) tall.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf"
+        ]
+      },
+      {
+        "text": "Taller figures also appear: NC State's text says 2 to 3 feet, MBG says up to 3 feet and the RHS gives 0.5 to 1 m; flower stalks reach nearly 3 feet (NC State, MBG).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "The Arabian Peninsula: Kew's only native row is Oman, NC State says the Arabian Peninsula and the RHS says the south-west Arabian Peninsula.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG gives the Mediterranean and UF says Africa, which disagrees with the Arabian origin.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "uf",
+          "kew"
+        ]
+      }
+    ],
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Full sun: NC State says full sun to partial shade, MBG says best in full sun with some part shade accepted, and the RHS lists full sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says it needs bright light to flower.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UF says to introduce it to outdoor sun gradually, since a rapid jump from dim to intense light can burn it, and a plant taken from sun into dimmer rooms may sulk.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "MBG says it tolerates summer nights of 50 to 60 °F (10 to 16 °C) and a winter minimum of 40 °F (4 °C); plants put outside for summer should come in before nights fall below 50 °F (10 °C).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C (about 5 to 10 °C minimum).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UF says it can stay outdoors all year in zones 8 to 11.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "The RHS rating is H1C: can be grown outside in summer, with a minimum of about 5 to 10 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "USDA zones differ: NC State and MBG say zones 10 to 12 outdoors, UF says zones 8 to 11.",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "uf"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "MBG says the plant tolerates dry indoor air.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "soil": [
+      {
+        "text": "Very well-drained: NC State says succulent mix, MBG says sandy commercial potting loam, UF says any good well-drained potting mix and the RHS says cactus compost or loam-based compost with grit.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "uf",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD says cactus and succulent mixes need less humus and a high proportion of sand.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says to use a pot with several drainage holes, and that clay is best.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UF says pot size sets plant size: a smaller pot keeps it small, and a bigger one lets it grow, but never more than two pot sizes up because too large a pot holds too much moisture and invites root rot; never let it sit in water.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Let the mix dry out between waterings: NC State says to let the soil dry completely and UF says to water only when the top inch is dry.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf"
+          ]
+        },
+        {
+          "text": "UF says to water well when you do, but never leave the pot standing in water.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is in growth.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UF says to water only when the top inch (2.5 cm) of the mix is dry to the touch.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter: NC State says less often, MBG says the minimum, and the RHS says very sparingly while dormant.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Persistent excess moisture can rot the roots: NC State says overwatering can lead to root rot, and UF says a pot that holds too much moisture can cause root rot.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "uf"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No page cited for this plant describes the signs of underwatering.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises a general liquid fertiliser once a month from May to August.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "UF says to repot as needed, to refresh the mix or to give the roots room, going up no more than two pot sizes.",
+      "basis": "single-source",
+      "sources": [
+        "uf"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "offsets",
+        "how": [
+          {
+            "text": "Separate the offsets that form around the base of mature plants.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to do this in spring or early summer and root them in cactus compost.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division as the propagation method.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed as soon as it is ripe.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "MBG says plants moved outdoors for summer should be kept out of rain and brought in early in autumn, before nights drop below 50 °F (10 °C).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State and the RHS both say it can be put outdoors in summer.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UF says the move outdoors should be gradual.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides, stems or the pot, with yellowing, stunting and honeydew that supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: isolate the plant; dab individual mealybugs with an alcohol-soaked cotton swab, keeping the alcohol off the leaves, which it can damage; for heavy infestations use a houseplant spray or soap whose label names the plant and pest, repeating as needed; badly infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says aloe is among the houseplants brown soft scale attacks; look for sticky honeydew on the leaves or on whatever sits beneath them, plus yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists scale (under its disease line), MBG says to watch for scale and the RHS says it may be susceptible.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's scale advice: quarantine the plant, flake scale off by hand, and use oil, soap or a systemic product only if labelled for indoor plants (the systemic works on soft scale only); read the label because not all houseplants tolerate every pesticide; heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says aphids may affect the plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a treatment.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot, aloe rust and sooty mould",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists these as diseases that can occur.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Root rot from overwatering",
+        "signs": {
+          "text": "No cited page describes the signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and UF link too much water, or an oversized pot, to root rot; MBG says to avoid overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "uf",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UF says never to let the plant sit in water, to pot it in well-drained mix and to avoid an oversized pot.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      },
+      {
+        "name": "Sunburn after a sudden move to bright light",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "UF says the plant can sunburn when it moves from low light to bright light too quickly.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        },
+        "action": {
+          "text": "UF says to make the move gradual.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No cited page gives general prevention advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "listed_as": [
+        "Aloe (listed as Aloe vera)",
+        "Barbados Aloe (listed as Aloe barbadensis, a synonym)",
+        "True Aloe (listed as Aloe barbadensis)",
+        "Medicine Plant (no scientific name given; its other names are Aloe, True Aloe and Barbados Aloe)"
+      ],
+      "sources": [
+        "aspca-aloe",
+        "aspca-barbados-aloe",
+        "aspca-true-aloe",
+        "aspca-medicine-plant"
+      ]
+    },
+    "toxic_principles": [
+      {
+        "text": "ASPCA Aloe and Barbados Aloe entries: saponins and anthraquinones.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-aloe"
+        ]
+      },
+      {
+        "text": "ASPCA True Aloe and Medicine Plant entries: anthraquinones, anthracene and glycosides (aloin).",
+        "basis": "single-source",
+        "sources": [
+          "aspca-true-aloe"
+        ]
+      },
+      {
+        "text": "NC State's poison section names the toxic principle as anthraquinone glycoside.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "clinical_signs": [
+      {
+        "text": "ASPCA Aloe entry (toxic to dogs, cats and horses): lethargy, diarrhea and vomiting; vomiting does not apply to horses.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-aloe"
+        ]
+      },
+      {
+        "text": "ASPCA Barbados Aloe entry (toxic to dogs, cats and horses): lethargy, diarrhea and vomiting; vomiting does not apply to horses.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-barbados-aloe"
+        ]
+      },
+      {
+        "text": "ASPCA True Aloe entry (toxic to dogs and cats): vomiting and red-coloured urine.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-true-aloe"
+        ]
+      },
+      {
+        "text": "ASPCA Medicine Plant entry (toxic to dogs and cats): vomiting and red-coloured urine.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-medicine-plant"
+        ]
+      }
+    ],
+    "people": [
+      {
+        "text": "NC State rates the poison severity low and names the leaves. Its poison section says the plant is poisonous through ingestion or skin contact, and effects can be red urine, diarrhea, cramping in the abdomen, and latex-related skin irritation. It lists contact dermatitis. Elsewhere it says the gel from a broken stem is safe for most people on the skin, and advises testing a small patch first.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says the sap should not be eaten and reportedly has strong laxative properties.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says the plant is harmful if eaten (listed for people and for dogs, cats and rabbits) and advises wearing gloves and protective gear when handling it.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists Aloe vera (as 'Aloe') and Aloe barbadensis (a synonym; 'Barbados Aloe', 'True Aloe') as toxic: the Aloe and Barbados Aloe entries cover dogs, cats and horses (saponins, anthraquinones; the ASPCA adds 'the gel is considered edible' to its clinical-signs line), while the True Aloe and Medicine Plant entries cover dogs and cats only (aloin; vomiting, red urine). Toxic to dogs, cats and horses stands because any entry counts. Name clashes: 'Aloe' is also the ASPCA's word for Cushion Aloe (Aloe retusa, non-toxic to dogs, cats and horses), a different plant. Toxic ones for the word 'Barbados': Barbados Lily (Hippeastrum, toxic to dogs and cats) and Barbados Pride (Caesalpinia pulcherrima, toxic to dogs and cats; Dwarf Poinciana also horses) are unrelated plants. 'Medicine plant', 'true aloe', 'bitter', 'yellow-flowered', 'burn' and 'Curaçao' match no other ASPCA plant. NC State and the RHS also flag pets or people, which agrees.",
+      "sources": [
+        "aspca-aloe",
+        "aspca-barbados-aloe",
+        "aspca-true-aloe",
+        "aspca-medicine-plant",
+        "aspca-barbados-lily",
+        "aspca-barbados-pride",
+        "aspca-cushion-aloe",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Dogs, cats and horses are all toxic. The app should show the ASPCA's signs per entry; a lookup by 'aloe' must go to this record by scientific name."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's native row is Oman and NC State and the RHS say the Arabian Peninsula; MBG says Mediterranean and UF says Africa.",
+      "sources": [
+        "kew",
+        "ncsu",
+        "rhs",
+        "mbg",
+        "uf"
+      ],
+      "resolution": "The Arabian range is confirmed; the other two are a separate conflicting claim."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Flower colour: orange to yellowish (NC State), yellow (MBG), greenish-yellow (RHS), yellow or red (UF).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "uf"
+      ],
+      "resolution": "All are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State's attribute, MBG and UF say about 1 to 2 feet; NC State's text says 2 to 3 feet, MBG's text says up to 3 feet and the RHS says 0.5 to 1 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf",
+        "rhs"
+      ],
+      "resolution": "The common 1 to 2 feet is confirmed; the taller figures are a separate conflicting claim."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "MBG would bring plants indoors before nights fall below 50 °F (10 °C) and gives a winter minimum of 40 °F (4 °C); the RHS H1C band is about 5 to 10 °C.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 10, the highest of these. No cited page gives a day range, so ideal_c is null. UMD's general foliage-plant temperatures are not applied to this succulent."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "USDA zones: NC State and MBG zones 10 to 12 outdoors; UF zones 8 to 11.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "uf"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "MBG says Aloe barbadensis is the same plant and the RHS lists it and Aloe vulgaris as synonyms; NC State's page puts scale under 'diseases', although scale is an insect.",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ],
+      "resolution": "Both names are kept as synonyms; scale is recorded as a pest."
+    }
+  ],
+  "research_confidence": {
+    "level": "high",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA names the species: toxic to dogs, cats and horses (some entries dogs and cats only), and NC State and the RHS flag it too. Light, watering method, winter reduction, soil, offsets, mealybugs and scale each have two or more publishers. Weak points: the origin differs (MBG says Mediterranean, UF says Africa), flower colours and sizes differ, no page describes underwatering, feeding rests on the RHS alone, NC State lists scale under diseases, and UMD supplies the pest signs and remedies."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Aloe vera: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20vera",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Aloe vera, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2777724",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Aloe vera: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2777724/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Aloe vera (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/aloe-vera/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Aloe vera, Barbados aloe (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/981/aloe-vera/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Aloe vera (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282195&isprofile=1&basic=Aloe%20vera",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "uf",
+      "publisher": "University of Florida IFAS",
+      "title": "Aloe Vera (UF/IFAS Gardening Solutions)",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/aloe-vera/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-barb",
+      "publisher": "World Flora Online",
+      "title": "Aloe barbadensis Mill.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20barbadensis%20Mill.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-barb",
+      "publisher": "GBIF",
+      "title": "Aloe barbadensis Mill., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Aloe%20barbadensis%20Mill.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-vulg",
+      "publisher": "World Flora Online",
+      "title": "Aloe vulgaris Lam.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20vulgaris%20Lam.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-vulg",
+      "publisher": "GBIF",
+      "title": "Aloe vulgaris Lam., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Aloe%20vulgaris%20Lam.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-pbar",
+      "publisher": "World Flora Online",
+      "title": "Aloe perfoliata var. barbadensis (Mill.) Aiton: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20perfoliata%20var.%20barbadensis%20%28Mill.%29%20Aiton",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-pbar",
+      "publisher": "GBIF",
+      "title": "Aloe perfoliata var. barbadensis (Mill.) Aiton, GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Aloe%20perfoliata%20var.%20barbadensis%20%28Mill.%29%20Aiton&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-pver",
+      "publisher": "World Flora Online",
+      "title": "Aloe perfoliata var. vera L.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20perfoliata%20var.%20vera%20L.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-pver",
+      "publisher": "GBIF",
+      "title": "Aloe perfoliata var. vera L., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Aloe%20perfoliata%20var.%20vera%20L.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-aloe",
+      "publisher": "ASPCA",
+      "title": "Aloe (Aloe vera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-barbados-aloe",
+      "publisher": "ASPCA",
+      "title": "Barbados Aloe (Aloe barbadensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-true-aloe",
+      "publisher": "ASPCA",
+      "title": "True Aloe (Aloe barbadensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/true-aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-medicine-plant",
+      "publisher": "ASPCA",
+      "title": "Medicine Plant (no scientific name given) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/medicine-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cushion-aloe",
+      "publisher": "ASPCA",
+      "title": "Cushion Aloe (Aloe retusa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cushion-aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-barbados-lily",
+      "publisher": "ASPCA",
+      "title": "Barbados Lily (Hippeastrum spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-lily",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-barbados-pride",
+      "publisher": "ASPCA",
+      "title": "Barbados Pride (Caesalpinia pulcherrima) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-pride",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

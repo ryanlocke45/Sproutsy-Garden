@@ -1,0 +1,964 @@
+{
+  "schema_version": "1.0",
+  "id": "cycas-revoluta",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Cycas revoluta",
+    "authorship": "Thunb.",
+    "family": "Cycadaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000631639",
+    "gbif_key": 2683217,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Cycas miquelii Warb.",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-miqu",
+          "gbif-miqu"
+        ]
+      },
+      {
+        "name": "Cycas inermis Oudem.",
+        "sources": [
+          "ncsu",
+          "wfo-iner",
+          "gbif-iner"
+        ]
+      },
+      {
+        "name": "Epicycas miquelii (Warb.) de Laub.",
+        "sources": [
+          "ncsu",
+          "wfo-epic",
+          "gbif-epic"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Sago palm",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "aspca-sago-palm"
+      ]
+    },
+    {
+      "name": "Japanese sago palm",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "King sago palm",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Cycad",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "Not a true palm: it is a cycad, a cone-bearing plant (a gymnosperm) more closely related to conifers, with a shaggy trunk topped by a rosette of stiff, glossy, palm-like fronds.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Very slow growing; reaching about 10 feet (3 m) can take 50 years or more, and suckers form at the base.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes a slow-growing, palm-like evergreen with a tufted habit.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Pinnate, arching, glossy leaves of roughly 3 to 7 feet (0.9 to 2.1 m) in a rosette; the narrow, leathery, spine-tipped leaflets have edges rolled downward.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Leaf length differs: NC State gives 3 to 7 feet in one passage and 20 to 60 inches (0.5 to 1.5 m) in another, and the RHS gives up to 1.5 m.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "A thick, shaggy, upright trunk that is slow to form; NC State says the stems are dark brown.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Described as non-flowering: the plant bears separate male and female cones.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the male plant makes an erect golden cone and the female a golden, feathery head that becomes a packed seed head with orange to red seeds; indoors it rarely cones.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS calls the golden-brown, ovoid cones inflorescences and says only mature plants show them, and seldom.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "NC State says indoor plants stay smaller than its 3 to 10 foot (0.9 to 3 m) range but gives no indoor figure.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Outdoor size is 3 to 10 feet (0.9 to 3 m) tall and wide.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives 1 to 1.5 m for both height and spread (text: to 2 m).",
+        "basis": "conflicting",
+        "sources": [
+          "rhs",
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "Southern Japan (Kyushu) and the Ryukyu (Nansei-shoto) islands, with southern China; Kew's rows also list Taiwan.",
+      "basis": "confirmed",
+      "sources": [
+        "kew",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Pygmy date palm (Phoenix roebelenii)",
+        "id": "phoenix-roebelenii",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but no cited page describes the difference.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Zamia integrifolia",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but no cited page describes the difference.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Indoors, give filtered sun for about 4 to 6 hours a day.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State's text says bright, indirect light and warns that harsh sun can damage leaves, yet its attribute lists 2 to 6 hours of direct sun; MBG says full sun to part shade; the RHS lists partial shade and, under glass, full light shaded from hot sun.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State and MBG say the plant may not survive below 15 °F (-9 °C); it takes brief cold, but frost damages the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H3 (about -5 to 1 °C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: 70 to 80 °F (21 to 27 °C) by day and 60 to 68 °F (16 to 20 °C) at night. The plant's own pages give no indoor range, so minimum_c takes the low end of UMD's night range as the safest figure.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rating is H3, which it describes as suiting mild or coastal areas of the UK, with a minimum of about -5 to 1 °C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "USDA zones differ: NC State lists 9a to 12b, MBG says 9 to 10 (possibly 8 where protected).",
+          "basis": "conflicting",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "The RHS asks for moderate humidity under glass; MBG notes that spider mites can be a problem in dry air.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "soil": [
+      {
+        "text": "Sandy or loamy, well-drained soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "A mildly acid to neutral mix: NC State says acid to neutral and the RHS says acid or neutral.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says indoor plants want a potting mix based on soil, with sand and peat added.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "MBG says superior drainage is needed and indoor plants belong in containers.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general advice for houseplants: put a shard over the drainage hole, avoid a gravel layer, and empty saucers after watering.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix moist but well drained: NC State and the RHS say moist and well-drained, and MBG asks for superior drainage; NC State adds that overwatering and poor drainage are not tolerated.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs",
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says established plants tolerate drought.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": [
+        {
+          "text": "MBG says to let the surface of the mix nearly dry between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        }
+      ],
+      "seasonal_adjustment": {
+        "text": "The RHS says to water moderately in the growing season and sparingly the rest of the year.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says root rot can follow overwatering or poor drainage.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general signs: wilting, or yellow lower and inner leaves, progressing to scorch, leaf drop and death.",
+          "basis": "single-source",
+          "sources": [
+            "umd-overwatered"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with long dryness yellowing, scorch, browning, leaf drop and stunting.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No cited page gives feeding advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is needed.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says dead fronds can be cut off.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "UMD's general steps for houseplants: loosen circling roots, cut away dead brown roots, settle the plant in fresh mix, water thoroughly and let the top dry before watering again.",
+      "basis": "single-source",
+      "sources": [
+        "umd-potting"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "Raised from seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Suckers (offsets) that form at the base can be separated.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says to water sparingly outside the growing season.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD's general sign for soft scale is honeydew on leaves or on surfaces below, with leaf yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "NC State and MBG both say scale can occur; NC State singles out cycad aulacaspis scale as capable of serious damage.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          }
+        ],
+        "action": {
+          "text": "UMD's scale advice: quarantine the plant, flake scale off by hand, and use oil, soap or a systemic product only if labelled for indoor plants (the systemic works on soft scale only); read the label because not all houseplants tolerate every pesticide; heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides, stems or the pot, with yellowing, stunting and honeydew that supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both say mealybugs can occur.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: isolate the plant; dab individual mealybugs with an alcohol-soaked cotton swab, keeping the alcohol off the leaves, which it can damage; for heavy infestations use a houseplant spray or soap whose label names the plant and pest, repeating as needed; badly infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "NC State says spider mites can occur and MBG says they can be a problem in dry air.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS says glasshouse red spider mite may attack it under glass.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No cited page gives a treatment.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "No cited page describes the signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says an overwatered or poorly drained plant can get root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No cited page gives general prevention advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "listed_as": [
+        "Sago Palm (listed as Cycas revoluta, zamia species)",
+        "Cycads (listed as Cycas and Zamia species, which covers the genus)"
+      ],
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads"
+      ]
+    },
+    "toxic_principles": [
+      {
+        "text": "Cycasin: the ASPCA's Sago Palm entry lists it and NC State says all parts contain it, with the highest amount in the seeds.",
+        "basis": "confirmed",
+        "sources": [
+          "aspca-sago-palm",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The ASPCA's Cycads entry (Cycas and Zamia species) lists cycasin, B-methylamino-L-alanine and an unidentified neurotoxin (given for cattle).",
+        "basis": "single-source",
+        "sources": [
+          "aspca-cycads"
+        ]
+      }
+    ],
+    "clinical_signs": [
+      {
+        "text": "ASPCA Sago Palm entry (toxic to dogs, cats and horses): death, liver failure and liver damage, with coagulopathy, bruising, hemorrhagic gastroenteritis, increased thirst, icterus, melena and vomiting.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-sago-palm"
+        ]
+      },
+      {
+        "text": "ASPCA Cycads entry (toxic to dogs, cats and horses): death and liver failure, with bruising, bloody diarrhea, increased thirst, jaundice, dark stools and vomiting (which may be bloody); 1-2 seeds can be fatal.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-cycads"
+        ]
+      }
+    ],
+    "people": [
+      {
+        "text": "NC State rates the poison severity high. Its poison section says swallowing any part of it risks lasting internal damage or death; symptoms can be seizures, liver failure, weakness, diarrhea and vomiting. It adds that pets are drawn to the plant and that pet symptoms include nosebleeds, bruising and blood in the stool. It lists the poisonous parts as the bark, flowers, fruits, leaves, roots, sap or juice, and seeds, and says the plant does not cause contact dermatitis.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the plant is harmful if eaten and a skin irritant, and advises gloves and protective gear when handling it.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Cycas revoluta is named in the ASPCA's Sago Palm entry (toxic to dogs, cats and horses) and its genus is covered by the Cycads entry (Cycas and Zamia species, toxic to all three). The ASPCA also files other cycads under the same name: Coontie Palm (Zamia pumila, with 'Sago Palm' as another name), Cardboard Palm and Fern Palm (Zamia spp., Fern Palm also with 'Sago Palm' as another name) and Cardboard Cycad (Zamia furfuracea), all toxic to dogs, cats and horses with the same principles and signs as the Cycads entry. 'Sago palm' is therefore never a safe name to look up on its own, but every entry is toxic. The word 'palm' is also in toxic ASPCA entries for unrelated plants: Grass Palm and Palm Lily (Cordyline australis, dogs and cats), Giant Dracaena (the same plant, dogs, cats and horses) and Australian Ivy Palm (Brassaia actinophylla, dogs, cats and horses); 'Japanese' is in Japanese Yew (Taxus, toxic to dogs, cats and horses). None of these is this plant. NC State tags the plant a problem for cats and dogs, and the RHS says it is toxic to pets (dogs, cats), which agrees with the ASPCA.",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-coontie-palm",
+        "aspca-cardboard-palm",
+        "aspca-fern-palm",
+        "aspca-cardboard-cycad",
+        "aspca-grass-palm",
+        "aspca-palm-lily",
+        "aspca-giant-dracaena",
+        "aspca-australian-ivy-palm",
+        "aspca-japanese-yew",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Toxic to dogs, cats and horses stands, from the species entry. Show it as a serious toxicity (the ASPCA names liver failure and death; one or two seeds can be fatal) and say all parts are poisonous."
+    },
+    {
+      "field": "identification.summary",
+      "description": "Everyday names call this plant a palm, but NC State says it is not a true palm and MBG says it is closer, botanically, to the conifers. The palm records in this database (such as the fishtail palm) list the sago palm as a name clash.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both sources are cited for the statement that it is a cycad, not a palm."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright, indirect light while its light attribute lists 2 to 6 hours of direct sun; MBG says full sun to part shade; the RHS lists partial shade and full light shaded from hot sun under glass.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are recorded; the broad claim is marked conflicting. The 4 to 6 hours of filtered sun that NC State and MBG both give is confirmed."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State and MBG say the plant may not survive below 15 °F (-9 °C); the RHS H3 band is about -5 to 1 °C; UMD's general night range for foliage houseplants starts at 16 °C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the highest minimum, taken from the low end of UMD's night range, with the lower survival figures recorded. The plant itself tolerates much colder spells."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "USDA zones: NC State 9a to 12b; MBG 9 to 10, possibly 8 where protected.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State gives leaf length as 3 to 7 feet in one passage and 20 to 60 inches in another; the RHS gives up to 1.5 m.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "All are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State and MBG give 3 to 10 feet; the RHS gives 1 to 1.5 m (text: to 2 m).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State lists Cycas taitungensis as a former name and the RHS lists Cycas sexseminifera as a synonym, but WFO accepts both as separate species. NC State's 'Cycas inermis' is Cycas inermis Oudem. in WFO and GBIF; Cycas inermis Lour. is a different accepted species.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "wfo-tait",
+        "wfo-sexs",
+        "wfo-iner"
+      ],
+      "resolution": "The two separate species are not recorded as synonyms. Only Cycas inermis Oudem. is kept."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA names the species (and the genus): toxic to dogs, cats and horses, and NC State and the RHS agree. The not-a-palm point, size and range, soil, propagation and the scale and mealybug pests have two or more publishers. Weak points: light conflicts, sizes and leaf lengths differ between pages, watering has no plant-specific check beyond MBG, fertilising has no source, and the signs of over- and underwatering and the repotting steps come from UMD's general houseplant pages."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Cycas revoluta: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cycas%20revoluta",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Cycas revoluta, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2683217",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Cycas revoluta: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2683217/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Cycas revoluta (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/cycas-revoluta/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cycas revoluta, Japanese sago palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/5127/cycas-revoluta/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Cycas revoluta (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279640&isprofile=1&basic=Cycas%20revoluta",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-miqu",
+      "publisher": "World Flora Online",
+      "title": "Cycas miquelii Warb.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cycas%20miquelii%20Warb.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-miqu",
+      "publisher": "GBIF",
+      "title": "Cycas miquelii Warb., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Cycas%20miquelii%20Warb.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-iner",
+      "publisher": "World Flora Online",
+      "title": "Cycas inermis Oudem.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cycas%20inermis%20Oudem.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-iner",
+      "publisher": "GBIF",
+      "title": "Cycas inermis Oudem., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Cycas%20inermis%20Oudem.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-epic",
+      "publisher": "World Flora Online",
+      "title": "Epicycas miquelii (Warb.) de Laub.: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Epicycas%20miquelii%20%28Warb.%29%20de%20Laub.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-epic",
+      "publisher": "GBIF",
+      "title": "Epicycas miquelii (Warb.) de Laub., GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Epicycas%20miquelii%20%28Warb.%29%20de%20Laub.&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-tait",
+      "publisher": "World Flora Online",
+      "title": "Cycas taitungensis C.F.Shen, K.D.Hill, C.H.Tsou & C.J.Chen: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cycas%20taitungensis%20C.F.Shen%2C%20K.D.Hill%2C%20C.H.Tsou%20%26%20C.J.Chen",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-sexs",
+      "publisher": "World Flora Online",
+      "title": "Cycas sexseminifera F.N.Wei: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cycas%20sexseminifera%20F.N.Wei",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, zamia species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-coontie-palm",
+      "publisher": "ASPCA",
+      "title": "Coontie Palm (Zamia pumila) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coontie-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cardboard-palm",
+      "publisher": "ASPCA",
+      "title": "Cardboard Palm (Zamia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cardboard-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fern-palm",
+      "publisher": "ASPCA",
+      "title": "Fern Palm (Zamia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fern-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cardboard-cycad",
+      "publisher": "ASPCA",
+      "title": "Cardboard Cycad (Zamia furfuracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cardboard-cycad",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-grass-palm",
+      "publisher": "ASPCA",
+      "title": "Grass Palm (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grass-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-palm-lily",
+      "publisher": "ASPCA",
+      "title": "Palm Lily (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/palm-lily",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-giant-dracaena",
+      "publisher": "ASPCA",
+      "title": "Giant Dracaena (Cordyline australis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-dracaena",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-australian-ivy-palm",
+      "publisher": "ASPCA",
+      "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-japanese-yew",
+      "publisher": "ASPCA",
+      "title": "Japanese Yew (Taxus sp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-yew",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

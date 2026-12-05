@@ -1,0 +1,1044 @@
+{
+  "schema_version": "1.0",
+  "id": "kalanchoe-blossfeldiana",
+  "group": "flowering",
+  "taxonomy": {
+    "scientific_name": "Kalanchoe blossfeldiana",
+    "authorship": "Poelln.",
+    "family": "Crassulaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001299371",
+    "gbif_key": 2985944,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Kalanchoe globulifera var. coccinea H.Perrier",
+        "sources": [
+          "ncsu",
+          "wfo-glo",
+          "gbif-glo"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Christmas kalanchoe",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Florist kalanchoe",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Madagascar widow's thrill",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Kalanchoe",
+      "sources": [
+        "mbg",
+        "aspca-kalanchoe"
+      ]
+    },
+    {
+      "name": "Panda plant",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Flaming Katy",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Flaming Katy'",
+      "description": {
+        "text": "NC State says it has bright red flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "Kalanchoe blossfeldiana f. variegata",
+      "description": {
+        "text": "NC State says it has dark green leaves bordered pink and cream, with red or orange flowers in spring or summer.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Kerinci'",
+      "description": {
+        "text": "NC State says it bears clusters of pink flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Lanin'",
+      "description": {
+        "text": "NC State says it reaches about 12 inches with dark green leaves and bright orange flower clusters.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Queen Jodie'",
+      "description": {
+        "text": "NC State says it reaches about 12 inches with double, rose-like, salmon-pink flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Queen Lindsay'",
+      "description": {
+        "text": "NC State says it reaches about 12 inches with double flowers in golden yellow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Simone'",
+      "description": {
+        "text": "NC State says it reaches about 12 inches with clusters of pure white flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": [
+      {
+        "text": "A compact, upright, bushy succulent with glossy, fleshy, scallop-edged green leaves and long-lasting clusters of small, bright flowers.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "growth_habit": [
+      {
+        "text": "Upright and multi-branched or bushy.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State calls it slow growing; the RHS gives 2 to 5 years to mature.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Dark green, thick, fleshy, oval leaves with scalloped edges.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State puts each leaf at 2 to 4 inches (5 to 10 cm) in length and roughly 1.5 inches across.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says the stem is thick and green.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Tiny flowers in large clusters (umbels or panicles) above the foliage, lasting weeks, in spring.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Colour differs: NC State says red, orange, yellow, pink or white; MBG says scarlet, pink, salmon or yellow; the RHS says red, with double-layered petals like tiny roses.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says flowers last about 4 weeks, and single and double-flowered forms exist.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "About 0.5 to 1.5 feet (15 to 45 cm) tall and 0.5 to 1 foot wide.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": [
+      {
+        "text": "Madagascar: Kew's only native row is Madagascar; NC State says north-east Madagascar, MBG says Madagascar and the RHS says north-east Madagascar.",
+        "basis": "confirmed",
+        "sources": [
+          "kew",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Panda plant (Kalanchoe tomentosa)",
+        "id": "kalanchoe-tomentosa",
+        "how_to_tell_apart": {
+          "text": "The RHS lists 'panda plant' as a common name for this plant, but no cited page describes how it differs from Kalanchoe tomentosa, which is also called panda plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect or filtered light: NC State says bright indirect sun or partial shade, MBG says full sun or bright indirect light indoors, and the RHS says bright filtered light.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Direct sun differs: MBG says full sun to moderate shade outdoors; NC State warns prolonged direct sun scorches the leaves, advising afternoon shade; the RHS position is partial shade.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says blooming depends on daily bright light for 6 to 8 hours.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "For flowering, 60 °F (16 °C) at night and 70 °F (21 °C) by day; MBG adds that temperatures that are too low or too high can inhibit flowering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it does not tolerate frost and should come indoors before temperatures reach 45 °F (7 °C).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: can be grown outside in summer, about 10 to 15 °C minimum.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        21
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rating is H1B (about 10 to 15 °C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "USDA zones 10 to 12 outdoors.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No cited page gives humidity advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": [
+      {
+        "text": "Very well-drained: NC State says a cactus or succulent mix, MBG says very well-drained soil, and the RHS says a peat-free loam-based compost with extra grit.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD says cactus and succulent mixes need less humus and a high proportion of sand.",
+        "basis": "single-source",
+        "sources": [
+          "umd-potting"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "NC State says it is an excellent container plant.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Water deeply, then let the soil dry out before watering again: NC State and MBG agree.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No cited page gives a method of checking the mix for this plant.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "Give less in slow winter growth: MBG says to water and feed less while flowering is being started and in slow winter growth; the RHS says to water sparingly when dormant.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "rhs"
+          ]
+        }
+      ],
+      "signs_of_overwatering": {
+        "text": "Rot at the stem: NC State says overwatering can cause root or stem rot, and MBG says it is prone to stem rot if overwatered.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No cited page gives signs of underwatering for this plant.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": [
+      {
+        "text": "The RHS says to apply a balanced liquid fertiliser two or three times in the growing season.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says that outdoors in zones 10 to 12 it needs only one light feeding a year.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG says growing plants can have a balanced fertiliser, or a phosphorus-rich one to help flowering, with less feeding in slow winter growth.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says to pinch the stems back, which encourages flowers and keeps the shape tidy.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to deadhead spent flowers to encourage more blooms.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No cited page gives repotting advice for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State lists stem cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "NC State lists leaf cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "plantlets",
+        "how": {
+          "text": "MBG says new plantlets sometimes form on the leaf edges and can be potted up separately.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "The RHS says to propagate by offsets in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "To bloom it needs about six weeks of long nights: NC State says it needs total darkness through a 14-hour period every day for a minimum of six weeks in fall and winter, and MBG says six weeks of 14-hour nights, with blooms within four months.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to bring it indoors before temperatures fall to 45 °F (7 °C).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG says to keep it away from gusty wind, since the heavy leaves make it easy to blow over.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD's general signs: cottony white wax, often on leaf undersides, stems or the pot, with yellowing, stunting and honeydew that supports sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all name mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's advice: isolate the plant; dab individual mealybugs with an alcohol-soaked cotton swab, keeping the alcohol off the leaves, which it can damage; for heavy infestations use a houseplant spray or soap whose label names the plant and pest, repeating as needed; badly infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says the main sign of soft scale is sticky honeydew on the leaves or the surfaces beneath, with yellowing, early leaf drop and stunting.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "MBG says scale can be a problem.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's scale advice: quarantine the plant, flake scale off by hand, and use oil, soap or a systemic product only if labelled for indoor plants (the systemic works on soft scale only); read the label because not all houseplants tolerate every pesticide; heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both name mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a treatment for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State names aphids.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a treatment for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Vine weevils",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a treatment for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Powdery mildew",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "No cited page gives a cause for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "action": {
+          "text": "NC State says good air circulation around the plant helps prevent it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "General disease",
+        "signs": {
+          "text": "Not applicable.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says it is generally disease-free.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Stem or root rot from overwatering",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG say overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Failure to bloom",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says the plant did not get the dark period that resets the bloom cycle.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State says to give it the long dark nights it needs in fall and winter.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Scorched leaves",
+        "signs": {
+          "text": "No cited page gives signs for this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says prolonged direct sun can scorch them.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State recommends afternoon shade.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "NC State says good air circulation around the plant helps prevent powdery mildew.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "listed_as": [
+        "Kalanchoe (listed as Kalanchoe spp, covering the genus)"
+      ],
+      "sources": [
+        "aspca-kalanchoe",
+        "aspca-chandelier-plant"
+      ]
+    },
+    "toxic_principles": {
+      "text": "ASPCA Kalanchoe entry: bufodienolides.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-kalanchoe"
+      ]
+    },
+    "clinical_signs": [
+      {
+        "text": "ASPCA Kalanchoe genus entry (toxic to dogs and cats): vomiting, diarrhea and, rarely, an abnormal heart rhythm.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-kalanchoe"
+        ]
+      },
+      {
+        "text": "ASPCA Chandelier Plant entry (Kalanchoe tubiflora, a related species; toxic to dogs, cats and horses): the same three signs, with irregular heartbeat rare.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-chandelier-plant"
+        ]
+      }
+    ],
+    "people": [
+      {
+        "text": "NC State rates the poison severity medium. Its poison section says that in people or pets, swallowing it can bring nausea, vomiting, diarrhea, lethargy and heart-rhythm disturbances, and that in pets it can be fatal, with a fast or irregular heart rate and seizures. The toxic principle it names is bufadienolides, and it says there is no contact dermatitis. It also says to keep the plant away from children.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says it is potentially harmful to pets (dogs, cats, rabbits, rodents and caged birds) if eaten.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists the genus 'Kalanchoe spp' as toxic to dogs and cats (bufodienolides; vomiting, diarrhea, rare abnormal heart rhythm), and its Chandelier Plant entry (Kalanchoe tubiflora, also Devil's Backbone, Mother of Millions, Mother-in-Law Plant) as toxic to dogs, cats and horses. There is no entry for Kalanchoe blossfeldiana itself, so these results carry over from the genus (safety first): the app must say the ASPCA lists Kalanchoe as toxic, not this species by name. NC State and the RHS also flag it as harmful. Name clashes, toxic first. 'Panda plant', a name the RHS gives this plant: the ASPCA's Panda Plant is Philodendron bipennifolium (toxic to dogs and cats), and the catalogue's Kalanchoe tomentosa is also called panda plant. 'Christmas': Christmas Rose (Helleborus niger) is toxic to dogs, cats and horses. 'Florist': Florist's Calla (Zantedeschia aethiopica) is toxic to dogs and cats. 'Madagascar': Madagascar Dragon Tree (Dracaena marginata) is toxic to dogs, cats and horses. 'Flaming Katy', 'widow' and 'thrill' match no ASPCA plant.",
+      "sources": [
+        "aspca-kalanchoe",
+        "aspca-chandelier-plant",
+        "aspca-devils-backbone",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant",
+        "aspca-panda-plant",
+        "aspca-christmas-rose",
+        "aspca-florists-calla",
+        "aspca-madagascar-dragon-tree",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Toxic to dogs, cats and horses. The app should show the ASPCA's genus-level wording."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "MBG allows full sun; NC State warns prolonged direct sun scorches the leaves and the RHS says partial shade.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Bright indirect light is confirmed; the sun difference is a separate conflicting claim."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "Flower colour: red, orange, yellow, pink or white (NC State), scarlet, pink, salmon or yellow (MBG), red (RHS).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All recorded."
+    },
+    {
+      "field": "growing_conditions.temperature.summary",
+      "description": "NC State and MBG give 60 °F (16 °C) night and 70 °F (21 °C) day for flowering; NC State says to bring it in before 45 °F (7 °C); the RHS H1B band is 10 to 15 °C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 16, the night low end of the day/night range, the highest of the minimums; ideal_c 16 to 21 covers the night and day figures. UMD's general pages are not applied to this succulent."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "NC State also lists Kalanchoe coccinea and K. coccinea var. blossfeldiana. WFO keeps Kalanchoe coccinea Welw. ex Oliv. as a separate species and leaves the variety unplaced, so only Kalanchoe globulifera var. coccinea, placed here by both WFO and GBIF, is kept.",
+      "sources": [
+        "ncsu",
+        "wfo-coc"
+      ],
+      "resolution": "Follows WFO."
+    }
+  ],
+  "research_confidence": {
+    "level": "high",
+    "reason": "Name verified in WFO and GBIF. Light (bright indirect), watering method, soil, seasonal reduction, flowering darkness, range and the pest list each have two or more publishers. The ASPCA lists the genus only, so pet toxicity is carried over from the genus and a related species and NC State and the RHS flag it too. Weak points: sun tolerance and flower colour differ, and no page gives humidity, repotting or underwatering signs."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-potting",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Kalanchoe blossfeldiana: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kalanchoe%20blossfeldiana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Kalanchoe blossfeldiana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2985944",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Kalanchoe blossfeldiana: distribution rows from the World Checklist of Vascular Plants (Kew), via GBIF",
+      "url": "https://api.gbif.org/v1/species/2985944/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Kalanchoe blossfeldiana (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/kalanchoe-blossfeldiana/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Kalanchoe blossfeldiana (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/78810/kalanchoe-blossfeldiana/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Kalanchoe blossfeldiana (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279373&isprofile=1&basic=Kalanchoe%20blossfeldiana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-glo",
+      "publisher": "World Flora Online",
+      "title": "Kalanchoe globulifera var. coccinea H.Perrier: WFO name matching service, placed under the accepted name",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kalanchoe%20globulifera%20var.%20coccinea%20H.Perrier",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-glo",
+      "publisher": "GBIF",
+      "title": "Kalanchoe globulifera var. coccinea H.Perrier, GBIF name match (synonym of the accepted name)",
+      "url": "https://api.gbif.org/v1/species/match?name=Kalanchoe%20globulifera%20var.%20coccinea%20H.Perrier&verbose=true",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-coc",
+      "publisher": "World Flora Online",
+      "title": "Kalanchoe coccinea: WFO name matching service (a separate accepted species)",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kalanchoe%20coccinea",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-kalanchoe",
+      "publisher": "ASPCA",
+      "title": "Kalanchoe (Kalanchoe spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chandelier-plant",
+      "publisher": "ASPCA",
+      "title": "Chandelier Plant (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chandelier-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-devils-backbone",
+      "publisher": "ASPCA",
+      "title": "Devil's Backbone (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-backbone",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-millions",
+      "publisher": "ASPCA",
+      "title": "Mother of Millions (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-millions",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-law-plant",
+      "publisher": "ASPCA",
+      "title": "Mother-In-Law Plant (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-law-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-panda-plant",
+      "publisher": "ASPCA",
+      "title": "Panda Plant (Philodendron bipennifolium) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/panda-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-christmas-rose",
+      "publisher": "ASPCA",
+      "title": "Christmas Rose (Helleborus niger) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-florists-calla",
+      "publisher": "ASPCA",
+      "title": "Florist's Calla (Zantedeschia aethiopica) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/florists-calla",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-madagascar-dragon-tree",
+      "publisher": "ASPCA",
+      "title": "Madagascar Dragon Tree (Dracaena marginata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree",
+      "accessed": "2026-12-05"
+    }
+  ]
+}
