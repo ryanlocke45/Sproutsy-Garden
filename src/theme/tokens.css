@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --leaf-50: #F0F5EE;
+  --leaf-100: #E0ECE0;
+  --leaf-200: #C4DAC8;
+  --leaf-300: #9DBFA6;
+  --leaf-400: #74A383;
+  --leaf-500: #4F8763;
+  --leaf-600: #3A7051;
+  --leaf-700: #2C5A41;
+  --leaf-800: #214532;
+  --leaf-900: #183326;
+  --cream: #F7F5EE;
+  --paper: #FFFEFA;
+  --earth: #6B5443;
+  --clay: #C08A68;
+  --ink: #1C2620;
+  --muted: #59665C;
+  --attention: #A14D12;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+
+  --text-display: 34px;  --leading-display: 40px;
+  --text-title: 28px;    --leading-title: 34px;
+  --text-heading: 21px;  --leading-heading: 28px;
+  --text-name: 19px;     --leading-name: 24px;
+  --text-body: 17px;     --leading-body: 24px;
+  --text-small: 15px;    --leading-small: 21px;
+  --text-caption: 13px;  --leading-caption: 18px;
+  --text-tab: 12px;      --leading-tab: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+}

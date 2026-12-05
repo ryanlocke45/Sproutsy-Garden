@@ -1,8 +1,8 @@
-# Plant App — Design
+# Sproutsy Garden — Design
 
 Date: 2026-12-04
 Status: approved by the owner, 2026-12-04
-App name: to be chosen before the store launch (working title "Plant App")
+App name: **Sproutsy Garden** (chosen by the owner, 2026-12-04)
 
 ## 1. Intent and why
 
@@ -136,6 +136,7 @@ A bottom tab bar, kept simple:
 - Each **plant card** shows the main photo, name, age in the collection ("Day 94", "1 yr 3 mo"), last watered date, next check date, and a small dot when something needs attention (a check is due or late).
 - **Search** by name or species. **Sort** A–Z, oldest first or newest first. **Filter** indoor / outdoor / all, and by category.
 - **Categories:** suggested ones are Living Room, Kitchen, Bedroom, Bathroom, Office, Outdoor Garden and Greenhouse. People add, rename, reorder and delete their own. Each category is marked indoor or outdoor, which is how the indoor/outdoor filter works. Each plant has one category. Deleting a category asks where its plants go.
+- **Default pictures (owner request, 2026-12-04):** a plant without a photo of its own shows a default picture, an illustration for its type of plant (trailing, succulents & cacti, ferns, palms, flowering…, or a general one for custom names), never a blank. Wherever the default shows, people can **replace it with their own photo** (camera or library). Their photo becomes the plant's main picture and the first photo in its timeline.
 - **Archived plants** (gave it away, it died) leave the gallery and Home but keep their history. They're reachable from a filter.
 
 ### 5.6 Adding a plant

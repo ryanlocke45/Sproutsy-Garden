@@ -15,7 +15,8 @@
 ## Global Constraints
 
 - **The repository is `/home/user/plant-app`.** Work on branch `stage-1`. Nothing is deployed to a hosted Supabase project, and nothing is uploaded to a store, without the owner's explicit go-ahead.
-- **Platforms:** Android (Pixel) and iOS (iPhone) from one codebase. Every screen must work at 360 px and 430 px widths, with safe areas respected.
+- **Platforms:** Android (Pixel) and iOS (iPhone) from one codebase, plus tablets and the web (owner standards, 2026-12-04, ruling R13). Every screen must work at 360 px and 430 px (phones) and 640–1024 px (tablets) widths, in portrait and landscape, with safe areas respected on all sides; wide screens use a centred content column. E2E projects: `pixel`, `iphone`, `tablet` (Galaxy Tab S9), `pixel-landscape`.
+- **Project standards:** `CLAUDE.md` and `docs/` (testing, security, architecture, release checklist, known issues, decisions) bind every task; each task's report uses the ten milestone headings in `CLAUDE.md`.
 - **Offline:** browsing, adding and editing plants, logging waterings, snoozing, skipping and taking photos all work with no connection. Anything that can't work offline says so on screen.
 - **Never lose data:** no change is silently dropped. A change refused 5 times is **held** on the device with a visible notice and Try again / Discard. Deleting anything asks for confirmation first.
 - **Privacy:** no analytics or tracking code. No personal data (names, emails, plant notes) in `console` logs.
@@ -27,14 +28,15 @@
 - **Default reminder time:** 09:00. At most one notification per person per day.
 - **Default categories:** Living Room, Kitchen, Bedroom, Bathroom, Office (indoor); Outdoor Garden, Greenhouse (outdoor).
 - **Copy:** calm and friendly, English only. All strings live in `src/copy.ts` so other languages can be added later.
+- **Camera and security match SpendFolio** (owner request, 2026-12-04). See Tasks 6, 9 and 14; the reference files are named there.
 - **New dependencies:** only those listed in Tech Stack. Anything else must be raised with the owner first.
-- **App id:** `com.plantapp.journal`. It's a placeholder until the app is named (spec §6, stage 6), and must be changed before the first store upload.
+- **App name and id:** the owner named the app **Sproutsy Garden** (2026-12-04). App id `com.sproutsygarden.app`.
 
 ## Review Focus
 
 1. **Midnight and daylight-saving changes.** The due/late state, "Day N" and reminder days must not move by a day around DST (America/Toronto, 2027-03-14 and 2027-11-07) or just after midnight. → tests in Task 3.
 2. **Two people acting on the same plant while offline** (both water, or one waters and the other skips). Both entries are kept, the latest date decides the next check, and a retried send never duplicates an entry. → tests in Task 5.
-3. **A big garden** (300 plants, with photos). My Garden and Home must stay smooth: only thumbnails in lists, images loaded lazily, no full-size downloads while scrolling. → test in Task 10.
+3. **A big garden** (50, 100, 250 and 500 plants, with photos; owner standards 2026-12-04). My Garden and Home must stay smooth: only thumbnails in lists, images loaded lazily, no full-size downloads while scrolling. → test in Task 10.
 4. **Deleting while uploads are pending.** Deleting a plant whose photo upload is still queued must drop the queued upload and its row, remove the cached image, and leave no stray file in storage. Deleting a category must move its plants, never delete them. → tests in Task 5 and Task 8.
 5. **iPhone photos:** very large images (48 MP) and photos with a rotation flag (EXIF orientation 6) must come out upright and resized without crashing. → test in Task 9.
 
@@ -101,9 +103,9 @@ git add design/mockups.html && git commit -m "design: stage 1 mockups approved b
 **Interfaces:**
 - Produces: the `@/` → `src/` import alias. npm scripts `dev`, `build`, `typecheck`, `lint`, `test` (unit: `tests/unit`), `test:db` (`tests/db`, serial, needs `QA_DB_URL`), `test:e2e` (Playwright). Tailwind colours mapped to the CSS tokens (`bg-paper`, `text-ink`, `bg-leaf-700`, …).
 
-- [ ] **Step 1: Write the failing test** `tests/unit/smoke.test.ts`: `import { copy } from '@/copy'` and assert `copy.app.name === 'Plant App'`.
+- [ ] **Step 1: Write the failing test** `tests/unit/smoke.test.ts`: `import { copy } from '@/copy'` and assert `copy.app.name === 'Sproutsy Garden'`.
 - [ ] **Step 2:** Run `npm test`. Expected: FAIL (no project yet).
-- [ ] **Step 3:** Scaffold with SpendFolio's versions (React 18.3, Vite 6.4, Tailwind 3.4, TypeScript 5.9, Vitest 4.1, ESLint 10). Copy the shape of SpendFolio's `vite.config.ts` aliases and `vitest.config.ts` (env `VITE_SUPABASE_URL=http://localhost:54321`, `VITE_SUPABASE_ANON_KEY=test-anon-key`), without its PWA plugin. Turn on `strict` TypeScript. Fill `tokens.css` from the approved mockups. `src/copy.ts` exports `copy` as a nested `as const` object, starting with `app.name: 'Plant App'`.
+- [ ] **Step 3:** Scaffold with SpendFolio's versions (React 18.3, Vite 6.4, Tailwind 3.4, TypeScript 5.9, Vitest 4.1, ESLint 10). Copy the shape of SpendFolio's `vite.config.ts` aliases and `vitest.config.ts` (env `VITE_SUPABASE_URL=http://localhost:54321`, `VITE_SUPABASE_ANON_KEY=test-anon-key`), without its PWA plugin. Turn on `strict` TypeScript. Fill `tokens.css` from the approved mockups. `src/copy.ts` exports `copy` as a nested `as const` object, starting with `app.name: 'Sproutsy Garden'`.
 - [ ] **Step 4:** Run `npm test && npm run typecheck && npm run lint && npm run build`. Expected: all pass.
 - [ ] **Step 5: Commit** `chore: scaffold app (React, Vite, Tailwind, Vitest)`
 
@@ -282,6 +284,7 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - Produces: `GardenActions` (each one writes locally, enqueues and triggers a drain):
   ```ts
   addPlant(input: NewPlantInput): Promise<string>
+  addPhoto(plantId: string, file: Blob): Promise<string>                // returns photo id; sets coverPhotoId when the plant had none
   updatePlant(id: string, patch: Partial<Pick<Plant,'nickname'|'categoryId'|'speciesId'|'customSpecies'|'acquiredOn'|'acquiredPrecision'|'waterEveryDays'|'notes'|'coverPhotoId'>>): Promise<void>
   setArchived(id: string, archived: boolean): Promise<void>
   deletePlant(id: string): Promise<void>
@@ -295,8 +298,15 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - Tab bar (spec §5.3): **Home · My Garden · Add (raised, centre) · Calendar · Profile**. In stage 1 the centre button is **Add**. It becomes Identify in stage 4. Calendar shows upcoming checks for the next 14 days, grouped by day.
 - A notice at the top of every screen shows the number of held changes and links to `HeldChanges` (Try again for all, Discard for each).
 
-- [ ] **Step 1: Write the failing e2e test** `auth.spec.ts`: sign up with an email and password and a display name → Home shows the empty state `copy.home.empty`. Sign out and sign in again → Home again. A wrong password shows `copy.auth.wrongPassword`.
+- [ ] **Step 1: Write the failing tests.** Unit `tests/unit/passwordRules.test.ts`: `Garden2026` fails the special-character rule, `short1!` fails length, and `Sproutsy-2026` passes. E2E `auth.spec.ts`: a weak password shows the unmet rules and can't be submitted; sign up with an email and password and a display name → Home shows the empty state `copy.home.empty`; change the password in Profile → sign out → sign in with the new one works. Sign out and sign in again → Home again. A wrong password shows `copy.auth.wrongPassword`.
 - [ ] **Step 2:** Run `npm run test:e2e -- auth`. Expected: FAIL.
+- **Security, as in SpendFolio** (read-only references in `/home/user/spendfolio`):
+  - **Password rules:** `src/lib/passwordRules.ts` (at least 10 characters, a letter and a digit, a special character), shown as a live checklist on sign-up and change-password.
+  - **Remember me** (default on) and **sign out of this device**: `src/lib/supabase.ts` `setRememberMe` / `signOutThisDevice`.
+  - **Profile → Account → Change password:** current, new and confirm, with the same errors as `src/components/settings/AccountSecuritySection.tsx`.
+  - **Ask the browser to keep the offline copy:** `src/lib/keepStorage.ts`, called after sign-in.
+  - **Logs:** `src/lib/safeLog.ts`. Log error kinds, never personal data.
+  - Not copied: the biometric lock (SpendFolio offers it only on the website); delete account and download my data (stage 6).
 - [ ] **Step 3:** Implement. Sign-in uses email and password, plus "Forgot password" through `resetPasswordForEmail`. Sign-out calls `forgetAll()`. Build the UI components to the approved mockups. The tab bar respects `env(safe-area-inset-bottom)`.
 - [ ] **Step 4:** Run the same command (both projects). Expected: PASS.
 - [ ] **Step 5: Commit** `feat: sign-in, app shell, tab bar, held-changes notice`
@@ -345,11 +355,13 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 
 **Interfaces:**
 - Produces (`species.ts`): `type Species = { id: string; common: string; scientific: string; otherNames: string[]; group: SpeciesGroup }`, where `SpeciesGroup = 'trailing' | 'upright-foliage' | 'succulents-cacti' | 'ferns' | 'palms' | 'flowering' | 'herbs-edibles' | 'trees-large'`. Also `SPECIES: Species[]` (the 150–200 most common houseplants; `id` = scientific name, lowercase, hyphenated, e.g. `epipremnum-aureum`), `searchSpecies(q: string): Species[]` (case- and accent-insensitive across common, scientific and other names; prefix matches first; at most 30 results) and `speciesById(id)`. This list becomes the stage 3/4 species list.
+- Produces (default pictures, owner request 2026-12-04): `src/assets/plants/{trailing,upright-foliage,succulents-cacti,ferns,palms,flowering,herbs-edibles,trees-large,custom}.svg`. These are illustrations in the approved mockups' style (`design/mockups.html` has the drawing style), each under 8 KB. `defaultPictureFor(plant: Plant): string` in `src/data/species.ts` returns the asset URL for the plant's species group, or `custom` when there is no species.
 - Produces (`photos.ts`): `preparePhoto(file: Blob): Promise<{ full: Blob; thumb: Blob; width: number; height: number }>`. It uses `createImageBitmap(file, { imageOrientation: 'from-image' })`, scales the long edge to 2000 (thumb 480) without upscaling, and encodes JPEG 0.85 through `OffscreenCanvas` (falling back to a `<canvas>`).
 - `addPlant` (spec §5.6): it writes the plant (`acquiredOn` defaults to today with precision `day`; `waterEveryDays` defaults to 7). With a photo, it calls `preparePhoto`, stores both blobs in `photo_blobs`, and sets `coverPhotoId`. With `lastWateredOn`, it adds a `watered` event. It enqueues, in this order: plant upsert, upload thumb, upload full, photo row upsert, event upsert.
-- Screen: a search field with results, then browse groups, then "Use '{typed text}' as a custom name". Then a photo picker (`<input type="file" accept="image/*">`, which offers both camera and library on iOS and Android), a category picker preselecting the last-used one (kept in `localStorage`), and Save. A "More details" disclosure holds nickname, acquisition date (day / month / year precision), last watered and watering frequency (1–365) plus notes. Save works offline. Aim for about 15 seconds per plant.
+- Produces (`src/ui/CameraCapture.tsx`, as in SpendFolio's `src/components/Scanner.tsx` and `src/lib/torch.ts`): `CameraCapture({ onPhoto(blob: Blob): void; onCancel(): void })`. It's a full-screen live camera using `getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1920 }, height: { ideal: 1080 } } })`, with a shutter button, a **flash** toggle shown only when the track supports `torch`, and **Choose from library** (`<input type="file" accept="image/*">`). If the camera is denied (`NotAllowedError`, `SecurityError`, `PermissionDeniedError`) or missing, it shows `copy.camera.denied` / `copy.camera.none`, with library still available. The stream stops on close and when the app goes to the background. Add plant, `addPhoto` (Task 11) and stage 4 scanning all use this component.
+- Screen: a search field with results, then browse groups, then "Use '{typed text}' as a custom name". Then the photo step (`CameraCapture`), a category picker preselecting the last-used one (kept in `localStorage`), and Save. A "More details" disclosure holds nickname, acquisition date (day / month / year precision), last watered and watering frequency (1–365) plus notes. Save works offline. Aim for about 15 seconds per plant.
 
-- [ ] **Step 1: Write the failing tests:** `searchSpecies('pothos')` returns `epipremnum-aureum` first; `searchSpecies('MONSTERA')` finds `monstera-deliciosa`; every `SPECIES` id is unique and every species has a group. **(Review Focus 5)** In `tests/e2e/photos.spec.ts` (Playwright against the dev server: `page.evaluate` runs `await import('/src/lib/photos.ts')` on the fixture bytes): `orientation-6.jpg` (4000×3000 stored, rotated) gives full 1500×2000 and thumb 360×480, and `large-8000x6000.jpg` gives 2000×1500 without crashing. Unit: `addPlant with photo and lastWateredOn enqueues plant, 2 uploads, photo row, event in that order`. E2E: add "Pothos" in Kitchen with a photo, **offline** → it appears on My Garden with its photo; back online → the outbox empties and the row exists remotely.
+- [ ] **Step 1: Write the failing tests:** `searchSpecies('pothos')` returns `epipremnum-aureum` first; `searchSpecies('MONSTERA')` finds `monstera-deliciosa`; every `SPECIES` id is unique and every species has a group. **(Review Focus 5)** In `tests/e2e/photos.spec.ts` (Playwright against the dev server: `page.evaluate` runs `await import('/src/lib/photos.ts')` on the fixture bytes): `orientation-6.jpg` (4000×3000 stored, rotated) gives full 1500×2000 and thumb 360×480, and `large-8000x6000.jpg` gives 2000×1500 without crashing. Unit: `addPlant with photo and lastWateredOn enqueues plant, 2 uploads, photo row, event in that order`. E2E (Playwright with `--use-fake-device-for-media-stream`): the shutter returns a JPEG blob; with camera permission denied, the denied message and **Choose from library** appear. E2E: add "Pothos" in Kitchen with a photo, **offline** → it appears on My Garden with its photo; back online → the outbox empties and the row exists remotely.
 - [ ] **Step 2:** Run the commands. Expected: FAIL.
 - [ ] **Step 3:** Implement. Write the species list from reputable sources (common houseplant lists from university extension services and botanical gardens), with the scientific names checked against Plants of the World Online.
 - [ ] **Step 4:** Run the commands. Expected: PASS.
@@ -364,10 +376,10 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 
 **Interfaces:**
 - Produces (`gardenView.ts`): `viewPlants(plants: Plant[], opts: { query: string; sort: 'az' | 'oldest' | 'newest'; place: 'all' | 'indoor' | 'outdoor'; categoryId: string | null; archived: boolean }, ctx: { categories: Category[]; species: (id: string) => Species | undefined }): Plant[]`. "Oldest" and "newest" sort by `acquiredOn`, with ties broken by name. Search matches nickname, common name, scientific name and custom species.
-- `PlantImage({ photo, size: 'thumb' | 'full' })` reads `photo_blobs` first, otherwise downloads through `Remote.download` and caches. It renders `loading="lazy"` and shows a soft leaf placeholder when there's no photo, or when offline and not cached.
+- `PlantImage({ photo, plant, size: 'thumb' | 'full' })` shows `defaultPictureFor(plant)` when `photo` is null (the default picture, never a blank). Otherwise it reads `photo_blobs` first, otherwise downloads through `Remote.download` and caches. It renders `loading="lazy"` and shows a soft leaf placeholder when there's no photo, or when offline and not cached.
 - `PlantCard` (spec §5.5): photo, display name (`nickname ?? common ?? customSpecies`), `ageLabel(...)`, last watered (`Dec 4` or "Not yet"), next check, and an attention dot when the state is `due` or `late`. There are grid and list variants, and the chosen view and sort are remembered in `localStorage`.
 
-- [ ] **Step 1: Write the failing tests.** Unit: the sort, filter and search cases above; archived plants appear only with `archived: true`. **(Review Focus 3)** E2E: seed 300 plants with photos into the local stack, open My Garden on `pixel` → the first screen renders in under 1.5 s, only `_thumb.jpg` paths are requested, and fewer than 40 image requests happen before scrolling.
+- [ ] **Step 1: Write the failing tests.** Unit: the sort, filter and search cases above; archived plants appear only with `archived: true`. **(Review Focus 3)** E2E: seed 500 plants with photos into the local stack (also run at 50, 100 and 250), open My Garden on `pixel` and `tablet` → the first screen renders in under 1.5 s, only `_thumb.jpg` paths are requested, and fewer than 40 image requests happen before scrolling.
 - [ ] **Step 2:** Run the commands. Expected: FAIL.
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** Run the commands. Expected: PASS.
@@ -385,11 +397,12 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - Screen (spec §5.7 and §5.9), stage 1 scope:
   - **Header:** a large cover photo; the name and scientific name; "Added to garden" with the acquisition date (`December 4, 2026`, or `December 2026` / `2026` when approximate); "Age in collection"; "Last watered"; "Next check".
   - **Watering section:** a **Watered** button (today; long-press or "Other day…" picks an earlier date, plus an optional note); a **Later** button opening `LaterSheet` (Snooze to tomorrow / Skip this watering); a frequency stepper (1–365) with the line `Watering frequency is a guide: soil, light, pot size and season all change what your plant needs.`; and the history (newest first): `Watered by Sam · Dec 3` / `Skipped by Sam · Dec 3`, with notes.
+  - **Your own photo (owner request):** while the plant shows its default picture, the header carries a **Use your own photo** button (camera or library). It adds the photo with `addPhoto(plantId, file)` (a new `GardenActions` method: it prepares the photo, stores the blobs, enqueues the two uploads and then the photo row, and sets `coverPhotoId`), and the default is replaced straight away. Once the plant has a photo, the button reads **Change photo**: pick one of the plant's photos or add a new one. The same **Use your own photo** action appears on a My Garden card's default picture (long-press menu) and on the Add plant screen's species preview.
   - **Edit:** nickname, species, category, acquisition date and precision, notes, and cover photo (choose from the plant's photos or add a new one).
   - **Archive / Unarchive.** **Delete** uses `ConfirmHold`: the text `This removes {name}, its photos and all its history from your household's garden.` plus a 1.5 s hold. `deletePlant` calls `dropOpsFor`, deletes blobs, and enqueues `remove_object` for all photo paths and then the plant delete.
 - Timeline, propagation, notes and care guide sections arrive in stages 2–3. Don't show placeholders for them.
 
-- [ ] **Step 1: Write the failing tests.** Unit: `water clears snoozedUntil and adds one event per plant`, `skip on Dec 8 with frequency 7 gives nextCheck Dec 15`, `snooze twice on the same day stays at tomorrow`, and **(Review Focus 4)** `deletePlant with a queued upload leaves no upload in the outbox and enqueues remove_object for every photo path`. E2E: water with a note → history shows `Watered by {displayName} · {date}` and the note; Later → Skip → Next check moves; delete after a hold → the plant disappears from My Garden on both projects.
+- [ ] **Step 1: Write the failing tests.** Unit: `addPhoto on a plant with no photo sets coverPhotoId and enqueues thumb upload, full upload, photo row in that order`, `water clears snoozedUntil and adds one event per plant`, `skip on Dec 8 with frequency 7 gives nextCheck Dec 15`, `snooze twice on the same day stays at tomorrow`, and **(Review Focus 4)** `deletePlant with a queued upload leaves no upload in the outbox and enqueues remove_object for every photo path`. E2E: water with a note → history shows `Watered by {displayName} · {date}` and the note; Later → Skip → Next check moves; delete after a hold → the plant disappears from My Garden on both projects.
 - [ ] **Step 2:** Run the commands. Expected: FAIL.
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** Run the commands. Expected: PASS.
@@ -440,17 +453,43 @@ Rules: entries are sent in order. An offline result stops the drain without coun
 - [ ] **Step 4:** Run the same command. Expected: PASS.
 - [ ] **Step 5: Commit** `feat: one daily "check your plants" reminder per phone`
 
+### Task 13A: Dark theme (owner decision 2026-12-04)
+
+**Files:**
+- Modify: `src/theme/tokens.css` (a dark token set), `tailwind.config.js` if needed, `src/screens/Profile.tsx` (Appearance), `src/copy.ts`, `design/mockups.html` (dark frames)
+- Create: `src/lib/theme.ts`
+- Test: `tests/unit/theme.test.ts`, `tests/e2e/theme.spec.ts`
+
+**Interfaces:**
+- Produces: `type ThemeChoice = 'system' | 'light' | 'dark'`; `getTheme(): ThemeChoice` and `setTheme(choice: ThemeChoice): void`, saved on the device (`localStorage`, key `sproutsy:theme`, default `system`); `applyTheme()` sets `data-theme="dark"|"light"` on `<html>` and follows `prefers-color-scheme` while the choice is `system`.
+
+- [ ] **Step 0: The owner approves the look first.** Add dark versions of the Home, My Garden, plant profile and sign-in frames to `design/mockups.html` (same layout, dark tokens: deep green-black backgrounds, warm off-white text, the leaf greens lifted for contrast), publish privately, and wait for the owner's approval. No dark screens are built before that.
+- [ ] **Step 1: Write the failing tests.** Unit: `getTheme()` defaults to `system`; `setTheme('dark')` persists and `applyTheme()` sets `data-theme="dark"`; with `system`, a `prefers-color-scheme: dark` media change switches it. E2E (`pixel` and `tablet`, `colorScheme: 'dark'`): every stage 1 screen renders with dark tokens and no element has text contrast under 4.5:1 (computed from the rendered colours); Profile → Appearance → Light overrides the system setting and survives a reload; plant photos are never filtered or dimmed.
+- [ ] **Step 2:** Run `npm test -- theme` and `npm run test:e2e -- theme`. Expected: FAIL.
+- [ ] **Step 3:** Implement. Every colour comes from a token (no hard-coded colours in components; add a lint or unit check that `src/` has no hex colours outside `tokens.css`). Default pictures (SVGs) get dark-friendly fills through `currentColor`/tokens. The phone status bar and splash follow the theme (Task 14 uses `applyTheme` output).
+- [ ] **Step 4:** Run the same commands. Expected: PASS.
+- [ ] **Step 5: Commit** `feat: dark theme with system, light and dark choices`
+
 ### Task 14: Android and iOS apps
 
 **Files:**
-- Create: `capacitor.config.ts` (`appId: 'com.plantapp.journal'`, `appName: 'Plant App'`, `webDir: 'dist'`, background colour from tokens, iOS `contentInset: 'never'`), `android/`, `ios/` (via `npx cap add`), app icon and splash placeholders from the design tokens, and `docs/phones.md` (how to build, install on the Pixel, and send to TestFlight)
+- Create: `capacitor.config.ts` (`appId: 'com.sproutsygarden.app'`, `appName: 'Sproutsy Garden'`, `webDir: 'dist'`, background colour from tokens, iOS `contentInset: 'never'`), `android/`, `ios/` (via `npx cap add`), app icon and splash placeholders from the design tokens, and `docs/phones.md` (how to build, install on the Pixel, and send to TestFlight)
 - Modify: `package.json` scripts `android:sync`, `ios:sync` (as in SpendFolio)
 - Test: `tests/e2e/offline.spec.ts`
 
 **Interfaces:**
-- Android: the `POST_NOTIFICATIONS` permission; `SCHEDULE_EXACT_ALARM` is **not** requested (`allowWhileIdle` is enough). iOS: the camera and photo-library usage strings, `Your plant photos are saved to your garden.`
+- **Android**, as in SpendFolio's `android/app/src/main/AndroidManifest.xml`:
+  - `CAMERA` and `POST_NOTIFICATIONS` permissions.
+  - `android.hardware.camera` and `android.hardware.camera.autofocus` with `required="false"`.
+  - `android:allowBackup="false"` and `res/xml/data_extraction_rules.xml` (no cloud or device-transfer backup of the app's data).
+  - `SCHEDULE_EXACT_ALARM` is **not** requested (`allowWhileIdle` is enough).
+- **iOS:**
+  - `NSCameraUsageDescription`: `Sproutsy Garden uses the camera to take photos of your plants.`
+  - `NSPhotoLibraryUsageDescription`: `Sproutsy Garden lets you choose plant photos from your library.`
+  - The web view's storage is kept out of iCloud and computer backups (as SpendFolio did for its P2-5).
+- **Web build:** `public/_headers` with SpendFolio's security headers and Content-Security-Policy (`src/lib/securityHeaders.ts` fills in the Supabase origin; `connect-src` allows only that origin). A CSP `<meta>` with the same policy applies in the phone apps.
 
-- [ ] **Step 1: Write the failing e2e test** `offline.spec.ts` (both projects): go offline → add a plant, water two plants, snooze one → reload the page while offline → everything is still there → go online → the outbox empties within 10 s, and a second signed-in context in the same household sees the changes.
+- [ ] **Step 1: Write the failing tests:** `tests/unit/securityHeaders.test.ts` (the rendered headers name only the build's Supabase origin, and include `frame-ancestors 'none'` and `object-src 'none'`); `tests/unit/nativeConfig.test.ts` reads `AndroidManifest.xml` and `Info.plist` and asserts the permissions, `allowBackup="false"` and the two usage strings above. Then the e2e test `offline.spec.ts` (both projects): go offline → add a plant, water two plants, snooze one → reload the page while offline → everything is still there → go online → the outbox empties within 10 s, and a second signed-in context in the same household sees the changes.
 - [ ] **Step 2:** Run `npm run test:e2e -- offline`. Expected: FAIL until the app shell caches its files. Add a minimal service worker for the web build *only if* the reload step fails; the phone apps load from the bundle and don't need one.
 - [ ] **Step 3:** Run `npx cap add android && npx cap add ios`, and set the permissions and strings. Build the Android debug APK with `npm run android:sync && cd android && ./gradlew assembleDebug`.
 - [ ] **Step 4:** Run the full suite: `npm test && npm run test:db && npm run test:e2e && npm run build`. Expected: all pass, with counts reported. The APK builds. Report as **Unverified** anything that needs a real device (notification delivery, camera, the iPhone build, which needs a Mac or a cloud Mac build and the owner's Apple Developer account).
