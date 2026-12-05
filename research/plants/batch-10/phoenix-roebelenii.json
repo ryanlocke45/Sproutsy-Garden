@@ -106,7 +106,7 @@
         ]
       },
       {
-        "text": "NC State gives leaves 24 to 45 inches (60 to 115 cm) long with about 100 leaflets, the lowest reduced to spines.",
+        "text": "NC State gives leaves 24 to 45 inches (60 to 115 cm) long with about 100 leaflets.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -638,7 +638,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF (GBIF lists no synonyms). The ASPCA's only entry spells the name 'Phoenix robellinii', which is not in WFO or GBIF; treating it as a species match for roebelenii is a judgment call (its common names are this palm's), so the non-toxic finding rests on one misspelled entry and NC State's tags. Only NC State and the RHS describe the plant (no MBG page); light, watering, humidity, soil and feeding are mostly single-source, with fruit colour and size recorded as conflicts. The sharp spines are recorded in safety.people. Overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+    "reason": "The name is verified in WFO and GBIF (GBIF lists no synonyms). The ASPCA's only entry spells the name 'Phoenix robellinii', which is not an accepted name in WFO or GBIF (GBIF's species match resolves it to Phoenix roebelenii at confidence 92); treating it as a species match for roebelenii is a judgment call (its common names are this palm's), so the non-toxic finding rests on one misspelled entry and NC State's tags. Only NC State and the RHS describe the plant (no MBG page); light is confirmed as bright with shade from hot sun but NC State's and the RHS's sun attributes are recorded as a light conflict, soil is confirmed, watering, humidity and feeding are mostly single-source, pruning is the RHS's 'no pruning required', and fruit colour and size are recorded as conflicts alongside a temperature conflict. The sharp spines are recorded in safety.people. Overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
   },
   "last_verified": "2026-12-05",
   "provenance": {

@@ -152,10 +152,17 @@
         ]
       },
       {
-        "text": "Each leaf has about 3 to 10 segments (NC State, usually 5 to 7; MBG 5 to 8), on leaf stalks up to 18 inches (45 cm) long.",
+        "text": "Each leaf has about 3 to 10 segments (NC State, usually 5 to 7; MBG 5 to 8).",
         "basis": "confirmed",
         "sources": [
           "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG gives the leaf stalks as up to 18 inches (45 cm) long.",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       },
@@ -762,7 +769,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA files this palm under Rhapis flabelliformis, which WFO, GBIF and NC State treat as a synonym of Rhapis excelsa. The Fan Tufted Palm entry lists dogs, cats and horses as non-toxic (and gives the family wrongly as Araceae); the Lady Palm entry, whose scientific name is misspelled 'Rhapis flabelliformus', lists dogs and cats. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death); 'bamboo palm' also with Heavenly Bamboo, also called Nandina and Sacred Bamboo (Nandina domestica; cyanogenic glycosides; toxic to dogs, cats and horses); 'cane' in 'ground rattan cane' with the Dieffenbachia, Dumbcane and Giant Dumb Cane entries (Dumb Cane; toxic to dogs and cats); 'fern' in 'fern rhapis' with the Fern Palm entry (Zamia spp.; toxic to dogs, cats and horses); 'peace' in 'Japanese peace palm' with the Peace Lily (Spathiphyllum; insoluble calcium oxalates; toxic to dogs and cats; signs oral irritation, drooling, vomiting). 'Bamboo palm', which NC State and MBG give for this palm, is the ASPCA's name for Chamaedorea elegans, a different non-toxic palm, so that finding is not carried over.",
+      "description": "The ASPCA files this palm under Rhapis flabelliformis, which WFO, GBIF and NC State treat as a synonym of Rhapis excelsa. The Fan Tufted Palm entry lists dogs, cats and horses as non-toxic (and gives the family wrongly as Araceae); the Lady Palm entry, whose scientific name is misspelled 'Rhapis flabelliformus', lists dogs and cats. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death); 'bamboo palm' also with Heavenly Bamboo, also called Nandina and Sacred Bamboo (Nandina domestica; cyanogenic glycosides; toxic to dogs, cats and horses); 'cane' in 'ground rattan cane' with the Dieffenbachia, Dumbcane and Giant Dumb Cane entries (Dumb Cane; toxic to dogs and cats); 'fern' in 'fern rhapis' with the Fern Palm entry (Zamia spp.; toxic to dogs, cats and horses); 'peace' in 'Japanese peace palm' with the Peace Lily (Spathiphyllum; insoluble calcium oxalates; toxic to dogs and cats; signs oral irritation, drooling, vomiting), the Mauna Loa Peace Lily entry (Spathiphyllum; toxic to dogs, cats and horses) and the Peace Begonia (Begonia rex 'Peace'; toxic to dogs, cats and horses). 'Bamboo palm', which NC State and MBG give for this palm, is the ASPCA's name for Chamaedorea elegans, a different non-toxic palm, so that finding is not carried over.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
@@ -772,6 +779,8 @@
         "aspca-dumbcane",
         "aspca-giant-dumb-cane",
         "aspca-peace-lily",
+        "aspca-mauna-loa",
+        "aspca-peace-begonia",
         "aspca-bamboo-palm-e",
         "aspca-fan-tufted-palm",
         "aspca-lady-palm",
@@ -823,7 +832,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. The ASPCA entries are filed under the synonym Rhapis flabelliformis (one misspelled), non-toxic for dogs and cats, with horses on one entry, matching NC State's tags. NC State, MBG and the RHS confirm indirect light, regular watering with less in winter, a well-drained mix, low humidity needs and native range; the RHS's full-light advice, leaf and flowering details, temperature minima and size are recorded as conflicts, which keeps confidence at medium. Pruning and repotting are not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+    "reason": "The name is verified in WFO and GBIF. The ASPCA entries are filed under the synonym Rhapis flabelliformis (one misspelled), non-toxic for dogs and cats, with horses on one entry, matching NC State's tags. NC State, MBG and the RHS confirm indirect light, regular watering with less in winter, a well-drained mix, low humidity needs and native range; the RHS's full-light advice, flowering season, temperature minima and size are recorded as conflicts, which keeps confidence at medium. Pruning is the RHS's 'no pruning required', repotting is not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
   },
   "last_verified": "2026-12-05",
   "provenance": {
@@ -943,6 +952,20 @@
       "publisher": "ASPCA",
       "title": "Fern Palm (Zamia spp.) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fern-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-peace-begonia",
+      "publisher": "ASPCA",
+      "title": "Peace Begonia (Begonia rex 'Peace') (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peace-begonia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mauna-loa",
+      "publisher": "ASPCA",
+      "title": "Mauna Loa Peace Lily (Spathiphyllum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mauna-loa-peace-lily",
       "accessed": "2026-12-05"
     },
     {

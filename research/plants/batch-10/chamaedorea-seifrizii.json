@@ -328,7 +328,7 @@
     ],
     "container_and_drainage": [
       {
-        "text": "Missouri Botanical Garden says large containers work in colder climates if the plant spends winter inside or in a heated greenhouse.",
+        "text": "Missouri Botanical Garden says it can be grown in large containers.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -443,9 +443,11 @@
       }
     ],
     "seasonal_care": {
-      "text": "No source used gives seasonal care beyond the frost note and the winter watering advice recorded elsewhere in this record.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Missouri Botanical Garden says that in colder climates container plants can spend winter indoors or in a heated greenhouse.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
     }
   },
   "health": {
@@ -752,7 +754,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for this palm, only for Chamaedorea elegans, so the match is related-species and all animals are 'not-stated'; the shared 'bamboo palm', 'parlor palm' and 'reed palm' names are a hazard of confusion with that species and with toxic plants. NC State, Missouri Botanical Garden and the RHS agree on part shade, moist well-drained mix and the main pests, but size, native range and the RHS's full-light advice are recorded as conflicts; fertilising, seasonal watering, pruning and repotting each have little or no support, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for this palm, only for Chamaedorea elegans, so the match is related-species and all animals are 'not-stated'; the shared 'bamboo palm', 'parlor palm' and 'reed palm' names are a hazard of confusion with that species and with toxic plants. NC State, Missouri Botanical Garden and the RHS agree on part shade, moist well-drained mix and the main pests, but size, native range and the RHS's full-light advice are recorded as conflicts; fertilising and seasonal watering are single-source (the RHS), pruning is the RHS's 'no pruning required', repotting is not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
   },
   "last_verified": "2026-12-05",
   "provenance": {

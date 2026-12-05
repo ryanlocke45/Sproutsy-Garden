@@ -116,7 +116,7 @@
         ]
       },
       {
-        "text": "NC State gives its growth rate as slow, calls it a tough houseplant and describes arching fronds.",
+        "text": "NC State gives its growth rate as slow and calls it a tough houseplant.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -144,6 +144,20 @@
         "basis": "single-source",
         "sources": [
           "ncsu"
+        ]
+      },
+      {
+        "text": "NC State lists the leaf texture as leathery.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the leaves are divided into several narrow segments.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
         ]
       },
       {
@@ -201,14 +215,23 @@
         ]
       }
     ],
-    "native_range": {
-      "text": "Endemic to Lord Howe Island, Australia.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    },
+    "native_range": [
+      {
+        "text": "Endemic to Lord Howe Island, Australia.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Kew's checklist (via GBIF) files the native row under its region label 'Norfolk Is.' (TDWG NFK).",
+        "basis": "single-source",
+        "sources": [
+          "kew-wcvp"
+        ]
+      }
+    ],
     "look_alikes": [
       {
         "name": "Belmore sentry palm (Howea belmoreana)",
@@ -230,13 +253,6 @@
         "basis": "conflicting",
         "sources": [
           "ncsu",
-          "rhs"
-        ]
-      },
-      {
-        "text": "The RHS says to protect it from the sun.",
-        "basis": "single-source",
-        "sources": [
           "rhs"
         ]
       }
@@ -697,11 +713,12 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Three ASPCA entries (titled Kentia Palm, Paradise Palm and Forster Sentry Palm) are for Howea forsteriana and list dogs and cats as non-toxic; only the Forster Sentry Palm entry also lists horses. NC State's tags agree. The ASPCA's separate Belmore Sentry Palm entry (Howea belmoreana, a different species that NC State says is often confused with this one) is also non-toxic, but its finding is not used here. The name 'palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death). 'Paradise palm' also contains the word 'paradise', which clashes with TOXIC ASPCA plants: Bird of Paradise (Caesalpinia gilliesii, also filed as Poinciana gilliesii; toxic to dogs and cats), Bird of Paradise Flower (Strelitzia reginae; toxic to dogs, cats and horses) and the Bead Tree and Chinaberry Tree entries, which list 'Paradise Tree' (Melia azedarach; toxic to dogs, cats and horses). They are different plants and their findings do not apply to this palm.",
+      "description": "Three ASPCA entries (titled Kentia Palm, Paradise Palm and Forster Sentry Palm) are for Howea forsteriana and list dogs and cats as non-toxic; only the Forster Sentry Palm entry also lists horses. NC State's tags agree. The ASPCA's separate Belmore Sentry Palm entry (Howea belmoreana, a different species that NC State says is often confused with this one) is also non-toxic, but its finding is not used here. The name 'palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death). 'Paradise palm' also contains the word 'paradise', which clashes with TOXIC ASPCA plants: Bird of Paradise (Caesalpinia gilliesii, also filed as Poinciana gilliesii; toxic to dogs and cats), the Poinciana entry (which also lists Bird of Paradise; toxic to dogs, cats and horses), Bird of Paradise Flower (Strelitzia reginae; toxic to dogs, cats and horses) and the Bead Tree and Chinaberry Tree entries, which list 'Paradise Tree' (Melia azedarach; toxic to dogs, cats and horses). They are different plants and their findings do not apply to this palm.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
         "aspca-bird-paradise",
+        "aspca-poinciana",
         "aspca-bird-paradise-flower",
         "aspca-bead-tree",
         "aspca-chinaberry",
@@ -721,16 +738,6 @@
         "rhs"
       ],
       "resolution": "Both are reported."
-    },
-    {
-      "field": "identification.native_range",
-      "description": "NC State and the RHS say Lord Howe Island. Kew's checklist (via GBIF) lists the native range under 'Norfolk Is.', which is the label of the region in Kew's scheme (TDWG NFK), not a claim that the palm is native to Norfolk Island itself.",
-      "sources": [
-        "ncsu",
-        "rhs",
-        "kew-wcvp"
-      ],
-      "resolution": "No publisher disagrees: the record says Lord Howe Island, the place the two plant pages name."
     },
     {
       "field": "growing_conditions.light",
@@ -763,7 +770,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and the ASPCA has three species entries (non-toxic for dogs and cats; horses on one entry) matching NC State's tags. Only NC State and the RHS describe the plant (no MBG page), and they differ on light, feeding and frond size, so those carry conflicts; watering, soil and humidity are partly confirmed or single-source; pruning and repotting are not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA has three species entries (non-toxic for dogs and cats; horses on one entry) matching NC State's tags. Only NC State and the RHS describe the plant (no MBG page), and they differ on light, feeding and frond size, so those carry conflicts; watering, soil and humidity are partly confirmed or single-source; pruning is the RHS's 'no pruning required', repotting is not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
   },
   "last_verified": "2026-12-05",
   "provenance": {
@@ -869,6 +876,13 @@
       "publisher": "ASPCA",
       "title": "Chinaberry Tree (Melia azedarach; also called Paradise Tree) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinaberry-tree",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-poinciana",
+      "publisher": "ASPCA",
+      "title": "Poinciana (Caesalpinia gilliesii; also called Bird of Paradise) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinciana",
       "accessed": "2026-12-05"
     },
     {

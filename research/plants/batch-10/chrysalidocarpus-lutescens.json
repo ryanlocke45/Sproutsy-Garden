@@ -294,7 +294,7 @@
         ]
       },
       {
-        "text": "MBG says houseplants prefer mostly sunny exposures but that unfiltered midday sun inside can burn the leaves; NC State says outdoors it tolerates full sun and prefers partial shade, and its light attributes list dappled sun, full sun and partial shade; the RHS gives partial shade as its position.",
+        "text": "MBG says houseplants prefer mostly sunny exposures but that in a room, strong direct sun can singe the leaves; NC State says outdoors it tolerates full sun and prefers partial shade, and its light attributes list dappled sun, full sun and partial shade; the RHS gives partial shade as its position.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -747,7 +747,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "Four ASPCA entries (Areca Palm, Cane Palm, Golden Butterfly Palm, Yellow Palm) are filed under Dypsis lutescens, which WFO treats as this plant; the Cane Palm entry also names Chrysalidocarpus lutescens. All list dogs and cats as non-toxic; only the Areca Palm entry lists horses. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (same animals; liver failure, death). 'Bamboo palm', which NC State, MBG and the RHS give for this plant, is the ASPCA's name for Chamaedorea elegans (a different, non-toxic palm) and must not be carried over. Other words in its names clash too, with different plants: 'cane palm' and 'golden cane palm' (the word 'cane') with the Dieffenbachia and Dumbcane entries (Dumb Cane; toxic to dogs and cats); 'butterfly palm' with Butterfly Iris (Iris spuria; toxic to dogs, cats and horses); 'bamboo palm' also with Heavenly Bamboo (Nandina domestica; toxic to dogs, cats and horses); and 'golden feather palm' with the non-toxic Feather Palm and Dwarf Feather Palm entries (Nephrolepis exaltata, a fern). No ASPCA entry matches 'Madagascar palm'. None of these findings applies to this palm.",
+      "description": "Four ASPCA entries (Areca Palm, Cane Palm, Golden Butterfly Palm, Yellow Palm) are filed under Dypsis lutescens, which WFO treats as this plant; the Cane Palm entry also names Chrysalidocarpus lutescens. All list dogs and cats as non-toxic; only the Areca Palm entry lists horses. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (same animals; liver failure, death). 'Bamboo palm', which NC State, MBG and the RHS give for this plant, is the ASPCA's name for Chamaedorea elegans (a different, non-toxic palm) and must not be carried over. Other words in its names clash too, with different plants: 'cane palm' and 'golden cane palm' (the word 'cane') with the Dieffenbachia and Dumbcane entries (Dumb Cane; toxic to dogs and cats); 'butterfly palm' with Butterfly Iris (Iris spuria; toxic to dogs, cats and horses); 'bamboo palm' also with Heavenly Bamboo (Nandina domestica; toxic to dogs, cats and horses); and 'golden feather palm' (the word 'feather') with the TOXIC Asparagus densiflorus entries (Emerald Feather, Asparagus Fern, Plumosa Fern, Lace Fern, Sprengeri Fern; toxic to dogs and cats, and to horses on most) and Feather Geranium (Ambrosia mexicana; toxic to dogs and cats), and with the non-toxic Feather Palm and Dwarf Feather Palm entries (Nephrolepis exaltata, a fern). No ASPCA entry is named 'Madagascar palm'. This list covers the words checked and may not be complete. None of these findings applies to this palm.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
@@ -755,6 +755,9 @@
         "aspca-dieffenbachia",
         "aspca-dumbcane",
         "aspca-butterfly-iris",
+        "aspca-emerald-feather",
+        "aspca-asparagus-fern",
+        "aspca-feather-geranium",
         "aspca-bamboo-palm-e",
         "aspca-feather-palm",
         "aspca-dwarf-feather-palm",
@@ -797,7 +800,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "Provisional name ruling: WFO accepts Chrysalidocarpus lutescens while GBIF accepts Dypsis lutescens, so the record uses the WFO name and lists Dypsis lutescens as a synonym. The ASPCA files its four entries under Dypsis lutescens (non-toxic for dogs and cats; horses on one entry), matching NC State's tags. NC State, MBG and the RHS agree on moist soil, humidity, native range and the main pests, but MBG's sun advice differs from the others; fertilising, seasonal watering and the RHS's soil advice are single-source, pruning is not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+    "reason": "Provisional name ruling: WFO accepts Chrysalidocarpus lutescens while GBIF accepts Dypsis lutescens, so the record uses the WFO name and lists Dypsis lutescens as a synonym. The ASPCA files its four entries under Dypsis lutescens (non-toxic for dogs and cats; horses on one entry), matching NC State's tags. NC State, MBG and the RHS agree on moist soil, humidity, native range and the main pests, but MBG's sun advice differs from the others; fertilising, seasonal watering and the RHS's soil advice are single-source, pruning is the RHS's 'no pruning required', and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
   },
   "last_verified": "2026-12-05",
   "provenance": {
@@ -917,6 +920,27 @@
       "publisher": "ASPCA",
       "title": "Dwarf Feather Palm (Nephrolepis exaltata) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-feather-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-asparagus-fern",
+      "publisher": "ASPCA",
+      "title": "Asparagus Fern (Asparagus densiflorus) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-emerald-feather",
+      "publisher": "ASPCA",
+      "title": "Emerald Feather (Asparagus densiflorus) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-feather",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-feather-geranium",
+      "publisher": "ASPCA",
+      "title": "Feather Geranium (Ambrosia mexicana) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/feather-geranium",
       "accessed": "2026-12-05"
     },
     {

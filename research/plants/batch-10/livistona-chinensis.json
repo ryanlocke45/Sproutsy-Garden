@@ -124,7 +124,7 @@
     "temperature": {
       "summary": [
         {
-          "text": "The RHS says to grow it under glass or in containers that spend summer outdoors.",
+          "text": "The RHS says to grow it under glass.",
           "basis": "single-source",
           "sources": [
             "rhs"
@@ -167,7 +167,7 @@
     },
     "container_and_drainage": [
       {
-        "text": "The RHS says it can be grown in containers that spend the summer outdoors.",
+        "text": "The RHS says it can be grown in containers.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -252,9 +252,11 @@
       }
     ],
     "seasonal_care": {
-      "text": "No source used gives seasonal care beyond the points recorded under temperature, containers and watering.",
-      "basis": "unknown",
-      "sources": []
+      "text": "The RHS says a container plant can spend the summer outdoors.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     }
   },
   "health": {
@@ -342,11 +344,10 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Livistona, Latania or Saribus, nor for 'Chinese fan palm' or 'fountain palm'. 'Fan palm' matches only the ASPCA's Fan Tufted Palm (Rhapis flabelliformis, lady palm), which is non-toxic but a different plant and is not carried over. 'Palm' matches the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death). 'Chinese' matches the TOXIC Chinese Evergreen (Aglaonema modestum; insoluble calcium oxalates; toxic to dogs, cats and horses; signs oral irritation, drooling, vomiting), an unrelated plant.",
+      "description": "The ASPCA has no entry for Livistona, Latania or Saribus, nor for 'Chinese fan palm' or 'fountain palm'. 'Fan palm' matches only the ASPCA's Fan Tufted Palm (Rhapis flabelliformis, lady palm), which is non-toxic but a different plant and is not carried over. 'Palm' matches the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death).",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
-        "aspca-chinese-evergreen",
         "aspca-fan-tufted-palm"
       ],
       "resolution": "All three animals are 'not-listed', which is not the same as safe. The app must say the ASPCA does not list this palm, look it up by scientific name, and not carry over any finding from another palm."
@@ -501,13 +502,6 @@
       "publisher": "Royal Horticultural Society",
       "title": "Livistona chinensis, Chinese fan palm (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/10385/livistona-chinensis/details",
-      "accessed": "2026-12-05"
-    },
-    {
-      "id": "aspca-chinese-evergreen",
-      "publisher": "ASPCA",
-      "title": "Chinese Evergreen (Aglaonema modestum) (ASPCA Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen",
       "accessed": "2026-12-05"
     }
   ]

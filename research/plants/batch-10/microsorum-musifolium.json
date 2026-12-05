@@ -202,8 +202,8 @@
         }
       ],
       "ideal_c": [
-        21,
-        27
+        16,
+        24
       ],
       "minimum_c": 16,
       "hardiness": {
@@ -413,7 +413,7 @@
           ]
         },
         "action": {
-          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that ferns are sensitive to many spray ingredients, though horticultural oil is tolerated if the plant stays in shade until the spray has dried.",
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that many spray products upset ferns, but horticultural oil can be tolerated when the plant is shaded until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs",
@@ -439,7 +439,7 @@
           ]
         },
         "action": {
-          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil can be tolerated provided the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -601,8 +601,9 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA list has no entry under Microsorum musifolium, Polypodium musifolium, Drynaria, 'crocodile fern' or 'alligator fern'; 'alligator' alone matches only the ASPCA's Avocado entry (Alligator Pear, Persea americana), which is toxic to horses and is a different plant. NC State tags this fern non-toxic for cats and dogs, but that is not an ASPCA finding.",
+      "description": "The ASPCA list has no entry under Microsorum musifolium, Polypodium musifolium, Drynaria, 'crocodile fern' or 'alligator fern'; 'alligator' alone matches only the ASPCA's Avocado entry (Alligator Pear, Persea americana), which is toxic to horses and is a different plant. 'Fern' is also the head noun of the ASPCA's Asparagus Fern entry (Asparagus densiflorus, an asparagus and not a true fern), which is TOXIC to dogs and cats. NC State tags this fern non-toxic for cats and dogs, but that is not an ASPCA finding.",
       "sources": [
+        "aspca-asparagus-fern",
         "aspca-avocado",
         "ncsu"
       ],
@@ -654,7 +655,7 @@
         "mbg",
         "umd-temp"
       ],
-      "resolution": "minimum_c is 16 (safety first: the low end of NC State's preferred range and UMD's night range); ideal_c is UMD's general 21 to 27 C day range, in place of NC State's preferred 16 to 24 C, which is reported in the summary; the 10 C cold limit is reported in the summary too."
+      "resolution": "minimum_c is 16 (safety first: the low end of NC State's preferred range and UMD's night range). ideal_c is NC State's 16 to 24 C species range (60 to 75 F); UMD's general 21 to 27 C day range is recorded in the temperature summary. The 10 C cold limit is reported in the summary too."
     },
     {
       "field": "taxonomy.name_status",
@@ -740,6 +741,13 @@
       "publisher": "ASPCA",
       "title": "Avocado (Persea americana; also called Alligator Pear) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/avocado",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-asparagus-fern",
+      "publisher": "ASPCA",
+      "title": "Asparagus Fern (Asparagus densiflorus) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
       "accessed": "2026-12-05"
     },
     {

@@ -348,16 +348,18 @@
     },
     "humidity": [
       {
-        "text": "NC State says it needs low to medium humidity and thrives in the dry air of interiors.",
-        "basis": "single-source",
+        "text": "NC State says it needs low to medium humidity and thrives in the dry air of interiors (see conflicts).",
+        "basis": "conflicting",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "mbg"
         ]
       },
       {
-        "text": "Missouri Botanical Garden says to protect indoor plants from dry air.",
-        "basis": "single-source",
+        "text": "Missouri Botanical Garden says to protect indoor plants from dry air (see conflicts).",
+        "basis": "conflicting",
         "sources": [
+          "ncsu",
           "mbg"
         ]
       },
@@ -457,10 +459,17 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden and the RHS both say to feed monthly while growing; the RHS says a balanced liquid fertiliser.",
+        "text": "Feed monthly while growing.",
         "basis": "confirmed",
         "sources": [
           "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS specifies a balanced liquid fertiliser.",
+        "basis": "single-source",
+        "sources": [
           "rhs"
         ]
       }
@@ -715,18 +724,16 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Nine ASPCA entries (titled Parlor Palm, Reed Palm, Bamboo Palm, Collinia elegans, Miniature Fish Tail, Neanthe Bella Palm, Chamaedorea, Dwarf Palm and Good Luck Palm) all name Chamaedorea elegans and list dogs and cats as non-toxic; only the Bamboo Palm entry also lists horses. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, bloody stools, liver failure and death) and Cycads (Cycas and Zamia; cycasin, BMAA; same animals; signs include vomiting, jaundice, liver failure, death); 'good luck palm' with the ASPCA's Good Luck Plant (Oxalis spp., soluble calcium oxalates, toxic to dogs, cats and horses) and with the Snake Plant, also called Good Luck Plant (Sansevieria trifasciata, saponins, toxic to dogs and cats; signs nausea, vomiting, diarrhea); 'bamboo palm' with Heavenly Bamboo (Nandina domestica, cyanogenic glycosides, toxic to dogs, cats and horses; signs weakness, seizures, coma, death). The ASPCA's Bamboo (Phyllostachys aurea) is non-toxic but a different plant. Other palms may also carry some of these names.",
+      "description": "Nine ASPCA entries (titled Parlor Palm, Reed Palm, Bamboo Palm, Collinia elegans, Miniature Fish Tail, Neanthe Bella Palm, Chamaedorea, Dwarf Palm and Good Luck Palm) all name Chamaedorea elegans and list dogs and cats as non-toxic; only the Bamboo Palm entry also lists horses. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, bloody stools, liver failure and death) and Cycads (Cycas and Zamia; cycasin, BMAA; same animals; signs include vomiting, jaundice, liver failure, death); 'bamboo palm' with Heavenly Bamboo (Nandina domestica, cyanogenic glycosides, toxic to dogs, cats and horses; signs weakness, seizures, coma, death). The ASPCA's Bamboo (Phyllostachys aurea) is non-toxic but a different plant. Other palms may also carry some of these names.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
-        "aspca-snake-plant",
-        "aspca-good-luck-plant",
         "aspca-heavenly-bamboo",
         "aspca-bamboo",
         "aspca-bamboo-palm-e",
         "ncsu"
       ],
-      "resolution": "The non-toxic finding rests on the nine species entries for Chamaedorea elegans. The app must look pet safety up by scientific name, and must warn that 'palm' and 'good luck' names also belong to toxic plants (sago palm, oxalis, snake plant) and that 'bamboo palm' and 'reed palm' may also be used for other species."
+      "resolution": "The non-toxic finding rests on the nine species entries for Chamaedorea elegans. The app must look pet safety up by scientific name, and must warn that 'palm' names also belong to toxic plants (sago palm, cycads) and that 'bamboo palm' and 'reed palm' may also be used for other species."
     },
     {
       "field": "common_names",
@@ -821,7 +828,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and the ASPCA has nine species entries (non-toxic for dogs and cats; horses on one entry) matching NC State's tags. NC State, Missouri Botanical Garden and the RHS all describe it, but they disagree on light, watering approach, soil, humidity, size, leaf detail and native range, so those carry recorded conflicts; high confidence needs confirmed light and watering. Overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA has nine species entries (non-toxic for dogs and cats; horses on one entry) matching NC State's tags. NC State, Missouri Botanical Garden and the RHS all describe it, but they disagree on light, watering approach, soil, humidity, size, leaf detail and native range, so those carry recorded conflicts, and NC State's and MBG's humidity advice differ; pruning (no routine pruning) is confirmed by MBG and the RHS; the RHS's H1A rating and the USDA zones are recorded in a temperature conflict. High confidence needs confirmed light and watering. Overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
   },
   "last_verified": "2026-12-05",
   "provenance": {
@@ -892,20 +899,6 @@
       "publisher": "ASPCA",
       "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
-      "accessed": "2026-12-05"
-    },
-    {
-      "id": "aspca-snake-plant",
-      "publisher": "ASPCA",
-      "title": "Snake Plant (Sansevieria trifasciata; also called Good Luck Plant) (ASPCA Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
-      "accessed": "2026-12-05"
-    },
-    {
-      "id": "aspca-good-luck-plant",
-      "publisher": "ASPCA",
-      "title": "Good Luck Plant (Oxalis spp.) (ASPCA Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/good-luck-plant",
       "accessed": "2026-12-05"
     },
     {

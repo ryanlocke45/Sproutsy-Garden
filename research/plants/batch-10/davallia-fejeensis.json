@@ -360,7 +360,6 @@
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg",
             "rhs"
           ]
         },
@@ -489,7 +488,7 @@
           ]
         },
         "action": {
-          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil can be tolerated provided the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -513,7 +512,7 @@
           ]
         },
         "action": {
-          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that ferns are sensitive to many spray ingredients, though horticultural oil is tolerated if the plant stays in shade until the spray has dried.",
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that many spray products upset ferns, but horticultural oil can be tolerated when the plant is shaded until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs",
@@ -625,8 +624,9 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA's species entry (Dainty Rabbits-Foot Fern, Davallia fejeensis) lists dogs, cats and horses as non-toxic. Three genus entries (Ball Fern, Hare Fern, Rabbits Foot Fern, all Davallia spp.) agree; the Hare Fern and Rabbits Foot Fern entries list only dogs and cats. NC State's tags also say non-toxic for cats, dogs and horses. Of the common names searched (rabbit's foot, hare's foot, ball fern, squirrel foot, deer foot, lacy paw), all matched only Davallia entries except 'lacy': the ASPCA's Lacy Tree Philodendron (Philodendron selloum) entry is TOXIC to dogs, cats and horses, and its Horsehead Philodendron entry, which also lists 'Lacy Tree Philodendron' as a name, is toxic to dogs and cats. These are different plants and their findings must not be applied to this fern. 'Rabbit's foot fern' is also a common name of Phlebodium aureum (catalogue id phlebodium-aureum), which the ASPCA does not list under that name, so this record's non-toxic finding must not be applied to it.",
+      "description": "The ASPCA's species entry (Dainty Rabbits-Foot Fern, Davallia fejeensis) lists dogs, cats and horses as non-toxic. Three genus entries (Ball Fern, Hare Fern, Rabbits Foot Fern, all Davallia spp.) agree; the Hare Fern and Rabbits Foot Fern entries list only dogs and cats. NC State's tags also say non-toxic for cats, dogs and horses. 'Fern' is also the head noun of the ASPCA's Asparagus Fern entry (Asparagus densiflorus, an asparagus and not a true fern), which is TOXIC to dogs and cats; it is a different plant. Of the common names searched (rabbit's foot, hare's foot, ball fern, squirrel foot, deer foot, lacy paw), all matched only Davallia entries except 'lacy': the ASPCA's Lacy Tree Philodendron (Philodendron selloum) entry is TOXIC to dogs, cats and horses, and its Horsehead Philodendron entry (Philodendron bipennifolium), which also lists 'Lacy Tree Philodendron' as a name, is toxic to dogs and cats. These are different plants and their findings must not be applied to this fern. 'Rabbit's foot fern' is also a common name of Phlebodium aureum (catalogue id phlebodium-aureum), which the ASPCA does not list under that name, so this record's non-toxic finding must not be applied to it.",
       "sources": [
+        "aspca-asparagus-fern",
         "aspca-lacy-tree-philodendron",
         "aspca-horsehead",
         "aspca-dainty",
@@ -690,15 +690,6 @@
         "mbg"
       ],
       "resolution": "minimum_c is 16 (the low end of UMD's night range, safety first) and ideal_c is UMD's 21 to 27 day range; the lower figures are reported."
-    },
-    {
-      "field": "identification.mature_size_indoors",
-      "description": "Missouri Botanical Garden: 1 to 3 ft tall, 1 to 4 ft wide. RHS: up to 0.5 to 1 m in both directions, much more compact as a houseplant.",
-      "sources": [
-        "mbg",
-        "rhs"
-      ],
-      "resolution": "Both ranges are given; neither says what size a potted plant reaches."
     }
   ],
   "research_confidence": {
@@ -786,8 +777,15 @@
     {
       "id": "aspca-horsehead",
       "publisher": "ASPCA",
-      "title": "Horsehead Philodendron (Lacy Tree Philodendron) (ASPCA Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/horsehead",
+      "title": "Horsehead Philodendron (Philodendron bipennifolium; also lists Lacy Tree Philodendron) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/horsehead-philodendron",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-asparagus-fern",
+      "publisher": "ASPCA",
+      "title": "Asparagus Fern (Asparagus densiflorus) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
       "accessed": "2026-12-05"
     },
     {
