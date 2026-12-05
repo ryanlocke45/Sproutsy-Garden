@@ -181,6 +181,9 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
 - **Day and night ranges.** When a page gives separate day and night temperatures (UMD's general pages: about 70–80 °F
   by day, 60–68 °F at night), `minimum_c` comes from the night range's low end (16 °C) and `ideal_c` from the day range.
   The preferred-range rule above is for pages that give one range only.
+- **RHS hardiness bands are read at the top (ruling, batch 12).** The RHS gives each band as a temperature range:
+  H1A ">15C", H1B "10 - 15", H1C "5 - 10", H2 "1 to 5". Safety first, a band sets `minimum_c` to its top: H1A 15,
+  H1B 15, H1C 10, H2 5, H3 1. A higher figure from any other cited page still wins.
 - **Which page sets `ideal_c` (ruling, batch 10).** `ideal_c` comes from the plant's own page when one gives a
   range (NC State, MBG, the RHS or Penn State on this species). UMD's general day range fills `ideal_c` only when no
   page about this plant gives one. Record the other ranges as their own claims in the temperature summary, with a
@@ -267,7 +270,8 @@ when the shared word could make someone think it is the same plant:
 
 Don't record matches on modifiers alone: colours and sizes ("golden", "yellow", "dwarf", "miniature"), places and
 nationalities ("Japanese", "Chinese", "Madagascar", "mountain"), and generic words ("lady", "ground", "ball", "foot",
-"tail", "good luck"). A modifier counts only together with the same head noun ("Madagascar palm" matters for a palm;
+"good luck"). Generic words for a plant ("plant", "tree", "bush", "shrub", "flower", "vine") never count, even as the
+head noun. Other head nouns do, "tail" included when it is the head noun ("burro's tail", "donkey's tail"). A modifier counts only together with the same head noun ("Madagascar palm" matters for a palm;
 "Madagascar dragon tree" doesn't). Toxic clashes come first.
 
 ## Ruling: spray remedies for ferns (from the batch-9 re-check)

@@ -146,4 +146,8 @@ as `epipremnum-aureum`). The import step, not built yet, will:
   touched or at the botanist's review.
 - Batches 1-9 were written before the `ideal_c` ruling (tools/RESEARCHER.md, "Which page sets `ideal_c`"). Check each
   record whose `ideal_c` is UMD's general 21-27 °C against its species pages when the batch is next touched.
+- Nine records in batches 1, 2, 6 and 8 set `minimum_c` below the top of their RHS hardiness band, against the
+  band ruling (tools/RESEARCHER.md): ficus-elastica, ficus-lyrata, spathiphyllum-wallisii, dracaena-fragrans,
+  dracaena-reflexa-var-angustifolia, peperomia-argyraea, peperomia-obtusifolia, codiaeum-variegatum and
+  strelitzia-reginae. Being corrected (5 Dec 2026).
 - A botanist's review of the name rulings and of each record.
