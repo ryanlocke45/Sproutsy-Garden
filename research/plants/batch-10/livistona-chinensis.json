@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "id": "livistona-chinensis",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Livistona chinensis",
+    "authorship": "(Jacq.) R.Br. ex Mart.",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000230388",
+    "gbif_key": 2733469,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Latania chinensis",
+        "sources": [
+          "wfo-lat",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Saribus chinensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Livistona sinensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Chinese fan palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Chinese fountain palm",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A tall, single-trunked fan palm with long-stalked, fan-shaped leaves whose segments droop.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "The RHS describes a single-stemmed, evergreen palm with a stout trunk and a bushy habit.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "The RHS describes fan-shaped leaves to 2 m long on long stalks, made up of drooping, linear segments.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "The RHS describes a stout trunk.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "The RHS says cream flowers in panicles appear among the leaves in summer.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says the fruits that follow are glossy and blue-green or pinkish.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "The RHS gives 8 to 12 m tall and 2.5 to 4 m wide for a mature plant; no cited page gives an indoor size.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) lists south-eastern China, Hainan, Taiwan, Japan and the Nansei-shoto islands as native, with Vietnam and many other places as introductions. The RHS says south China to Vietnam and temperate East Asia.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "The RHS says full sun or partial shade for its position, and full or bright indirect light in its cultivation advice under glass or in containers.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "The RHS says to grow it under glass or in containers that spend summer outdoors.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rates it H2, meaning it survives low temperatures short of freezing (about 1 to 5 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "minimum_c is 16: this is the low end of the night range given for foliage houseplants, the highest minimum among the cited pages (safety first).",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+      "basis": "single-source",
+      "sources": [
+        "umd-temp"
+      ]
+    },
+    "soil": {
+      "text": "The RHS recommends a loam-based potting compost without peat, and lists loam and sand as suitable soil types, moist but well drained.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "container_and_drainage": [
+      {
+        "text": "The RHS says it can be grown in containers that spend the summer outdoors.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "The RHS says to be generous with water while the plant grows and to ease off in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water more sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to feed monthly with a balanced liquid fertiliser through its growth period.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says pruning is generally unnecessary.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No source used describes repotting this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed in containers at 23 C (73 F) in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS describes growing it in containers that spend summer outdoors, with less water in winter.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS says glasshouse red spider mite may be a problem.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says scale insect may be a problem.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [],
+    "prevention": [
+      {
+        "text": "The RHS describes it as generally disease-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for this palm, so no principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this palm, so no clinical signs are recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used describes any risk to people: the RHS page states no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Livistona, Latania or Saribus, nor for 'Chinese fan palm' or 'fountain palm'. 'Fan palm' matches only the ASPCA's Fan Tufted Palm (Rhapis flabelliformis, lady palm), which is non-toxic but a different plant and is not carried over. 'Palm' matches the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death). 'Chinese' matches the TOXIC Chinese Evergreen (Aglaonema modestum; insoluble calcium oxalates; toxic to dogs, cats and horses; signs oral irritation, drooling, vomiting), an unrelated plant.",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-chinese-evergreen",
+        "aspca-fan-tufted-palm"
+      ],
+      "resolution": "All three animals are 'not-listed', which is not the same as safe. The app must say the ASPCA does not list this palm, look it up by scientific name, and not carry over any finding from another palm."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) treats Vietnam as an introduction and lists south-eastern China, Hainan, Taiwan, Japan and the Nansei-shoto islands as native; the RHS says the plant range is south China to Vietnam and temperate East Asia.",
+      "sources": [
+        "kew-wcvp",
+        "rhs"
+      ],
+      "resolution": "The record follows Kew's checklist and reports the RHS's range."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "GBIF lists the trade name Latania borbonica hort. as a synonym of this palm, but WFO places Latania borbonica Lam. under Latania lontaroides, a different palm.",
+      "sources": [
+        "gbif-syn",
+        "wfo-lb"
+      ],
+      "resolution": "'Latania borbonica' is not listed as a synonym; the trade name is a possible source of confusion."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF, but the only plant-care source is the RHS: NC State's page for this palm returned a 404, Missouri Botanical Garden has no page, and there is no Penn State or UF page. Every care fact is single-source (from the RHS or UMD's general houseplant pages), nothing is confirmed, and the RHS describes a 12 m tree rather than a houseplant. The ASPCA has no entry, so pet safety is not-listed for all three animals, which is not the same as safe; no other palm's finding is carried over."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, Zamia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fan-tufted-palm",
+      "publisher": "ASPCA",
+      "title": "Fan Tufted Palm (Rhapis flabelliformis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fan-tufted-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Livistona chinensis (Jacq.) R.Br. ex Mart. (wfo-0000230388): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Livistona%20chinensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-lat",
+      "publisher": "World Flora Online",
+      "title": "Latania chinensis Jacq. (wfo-0000224057): WFO name matching service, placed under Livistona chinensis",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Latania%20chinensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-lb",
+      "publisher": "World Flora Online",
+      "title": "Latania borbonica Lam. (wfo-0000224056): WFO name matching service, placed under Latania lontaroides",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Latania%20borbonica",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Livistona chinensis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2733469",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Livistona chinensis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2733469/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2733469",
+      "url": "https://api.gbif.org/v1/species/2733469/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Livistona chinensis, Chinese fan palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/10385/livistona-chinensis/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chinese-evergreen",
+      "publisher": "ASPCA",
+      "title": "Chinese Evergreen (Aglaonema modestum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

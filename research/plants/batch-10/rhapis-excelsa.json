@@ -1,0 +1,992 @@
+{
+  "schema_version": "1.0",
+  "id": "rhapis-excelsa",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Rhapis excelsa",
+    "authorship": "(Thunb.) A.Henry",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000296167",
+    "gbif_key": 2736747,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Rhapis flabelliformis",
+        "sources": [
+          "ncsu",
+          "wfo-flab",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Chamaerops excelsa",
+        "sources": [
+          "rhs",
+          "wfo-cham",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Lady palm",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-fan-tufted-palm"
+      ]
+    },
+    {
+      "name": "Bamboo palm",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Fan tufted palm",
+      "sources": [
+        "ncsu",
+        "aspca-fan-tufted-palm"
+      ]
+    },
+    {
+      "name": "Broadleaf lady palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Slender lady palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Miniature fan palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Japanese peace palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Fern rhapis",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Ground rattan cane",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Green and variegated forms",
+      "description": {
+        "text": "MBG says there are many varieties in green and variegated forms.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clumping fan palm with slender, upright, bamboo-like canes covered in coarse dark fibre and glossy, deeply divided, fan-shaped leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Clustering palm that makes new stems along underground rhizomes and spreads by offshoots.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says plants in the ground do not form a tight cluster, giving the look of a copse of small palms.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Palmate (fan-shaped), glossy, dark green leaves divided into narrow segments.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The sources count the segments differently: NC State gives 3 to 10 (usually 5 to 7), MBG 5 to 8, with leaf stalks to 18 inches.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the segment tips are blunt and look shredded, and each segment has several folds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Slender, clumped, reed-like canes covered with coarse dark brown fibre.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Tiny yellow, bowl-shaped flowers in panicles; interior plants rarely flower.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says spring and the RHS says summer for the flowers.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says the sexes are on different plants (dioecious).",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes the ripe fruit as white, oval and fleshy.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "MBG says it tops out at about 6 ft (1.8 m) as an indoor container plant; NC State gives 4 to 12 ft tall and 6 to 15 ft wide, and the RHS 2.5 to 4 m tall and wide, for open-ground plants.",
+      "basis": "conflicting",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": [
+      {
+        "text": "Southern China and Vietnam: Kew's checklist (via GBIF) lists south-eastern China, Hainan and Vietnam; NC State, MBG and the RHS agree.",
+        "basis": "confirmed",
+        "sources": [
+          "kew-wcvp",
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG adds that wild populations may have disappeared.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Rhapidophyllum hystrix",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Trachycarpus fortunei",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Indirect or dappled light, and it tolerates deep shade or poor light (NC State and MBG); MBG adds that the leaves may burn in full sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS cultivation text says full light with protection from strong sun, although its position field says partial shade.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it tolerates periodic winter drafts but must come indoors when temperatures threaten to fall below 50 F (10 C).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "MBG says it thrives at 70 F (21 C) in summer and prefers somewhat cooler temperatures, above 55 F (13 C), in winter.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9a to 11b; MBG gives zones 9 to 11.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: can be grown outside in summer, minimum about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages, above the 10 C and 13 C figures the plant pages give.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "Low humidity requirements.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": {
+      "text": "A well-drained potting mix.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "container_and_drainage": [
+      {
+        "text": "MBG says its low light and humidity needs make it an excellent container plant for homes and offices.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "Regular, consistent watering while growing, with a well-drained mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "Use a balanced fertiliser in the growing season.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State specifies a slow-release product.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS specifies a liquid fertiliser, monthly.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "No source used describes pruning this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No source used describes repotting this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "Divide the rhizome (NC State); MBG says it spreads by rhizome offshoots.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": [
+          {
+            "text": "It can be grown from seed.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to sow at not less than 27 C.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says potted plants can spend summer outdoors in shade but must come inside before temperatures threaten to fall below 50 F (10 C).",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name mites (the RHS: glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all name scale; NC State lists fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names mealybugs and root mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No cited page describes thrips damage on this palm.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips and greenhouse thrips.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives thrips control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No cited page describes aphid damage on this palm.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG says to watch for aphids.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives aphid control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Nematodes",
+        "signs": {
+          "text": "No cited page describes nematode damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG says to watch for nematodes.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives nematode control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: many tan, reddish-brown or black roughly circular spots that can run together, with leaf drop and dieback in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says mild leaf spot diseases sometimes appear; MBG says leaf spot can be troublesome.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: pick off and destroy spotted leaves, lower humidity or leaf wetness, water early in the day and space plants so air can circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Fireblight",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG says the palm is susceptible to fireblight.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Burnt leaves",
+        "signs": {
+          "text": "MBG says the leaves may burn.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Full sun (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it out of full sun into bright, indirect light.",
+          "basis": "estimated",
+          "sources": [],
+          "reasoning": "Inferred from the cause MBG gives and the indirect light NC State and MBG recommend; no cited page states this remedy."
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "NC State calls lady palms relatively disease resistant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS calls it generally disease-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Fan Tufted Palm (Rhapis flabelliformis, a synonym of this species)",
+        "Lady Palm (listed as 'Rhapis flabelliformus', a misspelling of the same synonym)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-fan-tufted-palm",
+        "aspca-lady-palm"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entries give 'Non-toxic' where a toxic principle would be listed, so there is no principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this palm as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used describes any risk to people: NC State's page has no poison section and the MBG and RHS pages state no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA files this palm under Rhapis flabelliformis, which WFO, GBIF and NC State treat as a synonym of Rhapis excelsa. The Fan Tufted Palm entry lists dogs, cats and horses as non-toxic (and gives the family wrongly as Araceae); the Lady Palm entry, whose scientific name is misspelled 'Rhapis flabelliformus', lists dogs and cats. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death); 'peace' in 'Japanese peace palm' with the Peace Lily (Spathiphyllum; insoluble calcium oxalates; toxic to dogs and cats; signs oral irritation, drooling, vomiting). 'Bamboo palm', which NC State and MBG give for this palm, is the ASPCA's name for Chamaedorea elegans, a different non-toxic palm, so that finding is not carried over.",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-peace-lily",
+        "aspca-bamboo-palm-e",
+        "aspca-fan-tufted-palm",
+        "aspca-lady-palm",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding rests on the two entries filed under the synonym. The app must look pet safety up by scientific name, and must not treat 'palm' or 'peace' names as safe."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State gives 3 to 10 leaf segments (and 5 to 7 in its quick ID hints); MBG gives 5 to 8.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are reported."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State says the flowers appear in spring; the RHS says summer; MBG says only 'seasonally'.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "Both dates are reported."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "MBG: about 6 ft indoors as a container plant, up to 15 ft outdoors. NC State: 4 to 12 ft tall, 6 to 15 ft wide. RHS: 2.5 to 4 m tall and wide.",
+      "sources": [
+        "mbg",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app uses MBG's indoor figure and reports the others."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and MBG say indirect light or part shade and tolerance of deep shade; the RHS position field says partial shade but its cultivation text says full light with protection from strong sun.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app advises bright, indirect light and no strong direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State says to bring it in below 50 F (10 C); MBG prefers above 55 F (13 C) in winter; the RHS rating H1B implies a minimum of about 10 to 15 C; UMD's general night low is 16 C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 (safety first); the lower figures are reported in the summary."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA entries are filed under the synonym Rhapis flabelliformis (one misspelled), non-toxic for dogs and cats, with horses on one entry, matching NC State's tags. NC State, MBG and the RHS confirm indirect light, regular watering with less in winter, a well-drained mix, low humidity needs and native range; the RHS's full-light advice, leaf and flowering details, temperature minima and size are recorded as conflicts, which keeps confidence at medium. Pruning and repotting are not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, Zamia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fan-tufted-palm",
+      "publisher": "ASPCA",
+      "title": "Fan Tufted Palm (Rhapis flabelliformis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fan-tufted-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Rhapis excelsa (Thunb.) A.Henry (wfo-0000296167): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Rhapis%20excelsa",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-flab",
+      "publisher": "World Flora Online",
+      "title": "Rhapis flabelliformis L'Hér. (wfo-0000296170): WFO name matching service, placed under Rhapis excelsa",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Rhapis%20flabelliformis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-cham",
+      "publisher": "World Flora Online",
+      "title": "Chamaerops excelsa Thunb. (wfo-0000839934): WFO name matching service, placed under Rhapis excelsa",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Chamaerops%20excelsa",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Rhapis excelsa, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2736747",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Rhapis excelsa, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2736747/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2736747",
+      "url": "https://api.gbif.org/v1/species/2736747/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Rhapis excelsa (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/rhapis-excelsa/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Rhapis excelsa (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276756&isprofile=1&basic=Rhapis%20excelsa",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Rhapis excelsa, bamboo palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/14466/rhapis-excelsa/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-lady-palm",
+      "publisher": "ASPCA",
+      "title": "Lady Palm (Rhapis 'flabelliformus') (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lady-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bamboo-palm-e",
+      "publisher": "ASPCA",
+      "title": "Bamboo Palm (entry for Chamaedorea elegans, not this species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-peace-lily",
+      "publisher": "ASPCA",
+      "title": "Peace Lily (Spathiphyllum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peace-lily",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

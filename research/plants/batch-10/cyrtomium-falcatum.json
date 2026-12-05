@@ -1,0 +1,972 @@
+{
+  "schema_version": "1.0",
+  "id": "cyrtomium-falcatum",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Cyrtomium falcatum",
+    "authorship": "(L.f.) C.Presl",
+    "family": "Dryopteridaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001109555",
+    "gbif_key": 2650829,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Polystichum falcatum",
+        "sources": [
+          "rhs",
+          "ncsu",
+          "wfo-poly"
+        ]
+      },
+      {
+        "name": "Aspidium falcatum",
+        "sources": [
+          "ncsu",
+          "wfo-asp"
+        ]
+      },
+      {
+        "name": "Phanerophlebia falcata",
+        "sources": [
+          "rhs",
+          "wfo-phan"
+        ]
+      },
+      {
+        "name": "Cyrtomium falcatum (L.f.) Copel",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Japanese holly fern",
+      "sources": [
+        "mbg",
+        "rhs",
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Holly fern",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Fishtail fern",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "House holly fern",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Fern holly",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Japanese holly",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Rochfordianum'",
+      "description": {
+        "text": "NC State describes a vase-shaped fern with arching fronds and glossy, holly-like leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "var. maritimum",
+      "description": {
+        "text": "NC State describes a small fern with arching, shiny green fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen (in cold places deciduous) fern that forms a tuft of leathery, glossy, dark green fronds whose sickle-shaped leaflets look like holly leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A clumping, arching, vase-shaped fern.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it can self-spread from spores and has naturalised in parts of the south-eastern United States; Missouri Botanical Garden says the same.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Pinnate, leathery, glossy dark green fronds with sickle-shaped (falcate) leaflets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives fronds about 2 ft (60 cm) long with 3 to 11 pairs of leaflets 3 to 4 inches long.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden gives fronds 1 to 2.5 ft (30 to 75 cm) long, and the RHS gives fronds to 70 cm.",
+        "basis": "conflicting",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State describes short, ascending to erect, densely scaly rhizomes at the base.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "A fern: it has no flowers or fruit and reproduces by spores.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the round spore clusters (sori) are scattered over the underside of the fronds, light green when young and darker as they mature.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "NC State gives 1.4 to 2 ft (about 43 to 60 cm) tall and 2 to 3 ft (60 to 90 cm) wide; Missouri Botanical Garden gives 1 to 2 ft tall and 2 to 3 ft wide; the RHS gives 0.5 to 1 m tall and wide. These figures are for garden plants; no source gives an indoor size.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Native to eastern Asia: Kew's checklist (via GBIF) lists China, Japan, Korea, Manchuria, Taiwan, Vietnam and the Japanese island groups (Nansei-shoto, Kazan-retto, Ogasawara-shoto). NC State and the RHS (East Asia) agree in general; Missouri Botanical Garden's text also names India, southern Africa and Hawaii, which contradicts its own summary line.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Adiantum capillus-veneris",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Adiantum pedatum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Adiantum raddianum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Polystichum acrostichoides",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Part to full shade (NC State: dappled sun, deep shade or partial shade; Missouri Botanical Garden: part to full shade; the RHS: full or partial shade).",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this fern.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says it may be grown as a houseplant; no cited page gives an indoor temperature range for this fern.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 7a to 10b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 6 to 10.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H3 (frost-tolerant only in mild or coastal UK gardens, about -5 to 1 C) and says it needs protection from frost.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State lists it as humidity tolerant and drought intolerant; no cited page gives a humidity range for it.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "Moist, humus-rich, well-drained soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says good drainage is essential to protect the roots from rot in winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State lists it as suitable for containers and hanging baskets.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the soil moist but well drained; it does not tolerate drought.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says drought-weakened plants are the ones mealybugs and mites go for.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "No source used describes how watering changes with the season for this fern.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "No source used gives fertiliser advice for this fern.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": [
+      {
+        "text": "It needs no pruning.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Frost-damaged fronds may be cut off to tidy the plant; the RHS says to do this in spring.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No source used describes repotting this fern.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division as a recommended method.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "spores",
+        "how": [
+          {
+            "text": "It can be raised from spores.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to sow spores at 16 C in late summer.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says it will need protection from frosts if grown outdoors.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts and adds that a heavy infestation on a fern may show few symptoms.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name scale on this fern.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says mealybugs target plants weakened by drought.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says mites target plants weakened by drought.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Florida fern caterpillar",
+        "signs": {
+          "text": "No cited page describes the damage.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists it as a common insect problem and says to watch for it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives control for it.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general description of root and crown rots: leaves yellow, brown and die back, the crown or roots darken or turn black, growth is poor and plants may wilt.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name root rot; Missouri Botanical Garden links it to poor drainage in winter.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: avoid excess water, use clean or new pots, avoid garden soil, use a sterile potting mix, separate infected plants from healthy ones and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Fungal leaf spots",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: many tan, reddish-brown or black roughly circular spots that can run together, with leaf drop and dieback in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name fungal spots on this fern.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: pick off and destroy spotted leaves, lower humidity or leaf wetness, water early in the day and space plants so air can circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Frost-damaged fronds",
+        "signs": {
+          "text": "Fronds damaged by frost (NC State, RHS).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "likely_causes": {
+          "text": "Frost; the RHS says the plant needs protection from frosts.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Cut the damaged fronds off to tidy the plant (NC State); the RHS says to do it in spring.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The RHS describes it as generally pest-free and disease-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Aspidium falcatum (Cyrtomium falcatum)",
+        "Fish Tail Fern (Cyrtomium falcatum)",
+        "Holly Fern (Cyrtomium falcatum)",
+        "Japanese Holly Fern (Cyrtomium falcatum)",
+        "Polystichum Falcatum (Cyrtomium falcatum)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-aspidium",
+        "aspca-fish-tail",
+        "aspca-holly-fern",
+        "aspca-jhf",
+        "aspca-polystichum"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entries for this species give 'Non-toxic' where a toxic principle would be listed, so there is no principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this fern as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used describes any risk to people: NC State has no poison section and the RHS and Missouri Botanical Garden pages state no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Five ASPCA entries (Aspidium falcatum, Fish Tail Fern, Holly Fern, Japanese Holly Fern, Polystichum Falcatum) are all Cyrtomium falcatum and list dogs and cats as non-toxic; only the Aspidium falcatum entry also lists horses (non-toxic). NC State's tags agree. The common names 'holly', 'fern holly' and 'Japanese holly' clash with real hollies: the ASPCA's American Holly (Ilex opaca) and English Holly (Ilex aquifolium) entries are TOXIC to dogs, cats and horses (principle saponins; signs vomiting, diarrhea and depression), and the same entries are listed under 'Oregon holly'. The ASPCA's Giant Holly Fern (Polystichum munitum) is a different fern, non-toxic, and its finding must not be carried over.",
+      "sources": [
+        "aspca-american-holly",
+        "aspca-english-holly",
+        "aspca-giant-holly-fern",
+        "aspca-aspidium",
+        "aspca-holly-fern",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding rests on the five species entries for Cyrtomium falcatum. The app must look pet safety up by scientific name and must not treat 'holly fern' as an Ilex holly or as the Polystichum munitum fern."
+    },
+    {
+      "field": "taxonomy.family",
+      "description": "WFO, GBIF, Missouri Botanical Garden and the RHS place the genus in Dryopteridaceae. NC State and the ASPCA give Polypodiaceae (the ASPCA spells it 'Polypodaceae' on some entries).",
+      "sources": [
+        "wfo",
+        "gbif",
+        "mbg",
+        "rhs",
+        "ncsu",
+        "aspca-aspidium"
+      ],
+      "resolution": "The record follows WFO and GBIF: Dryopteridaceae."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) lists eastern Asia only. Missouri Botanical Garden's summary line lists China, Japan, Korea, Taiwan and Vietnam, but its text adds India, southern Africa and Hawaii. NC State says China to temperate eastern Asia and Vietnam; the RHS says East Asia.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The record follows Kew's checklist; the extra regions in Missouri Botanical Garden's text are not repeated as native range."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Missouri Botanical Garden gives fronds 1 to 2.5 ft long, NC State about 2 ft, and the RHS up to 70 cm (about 2.3 ft).",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both ranges are given."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: 1.4 to 2 ft tall, 2 to 3 ft wide. Missouri Botanical Garden: 1 to 2 ft tall, 2 to 3 ft wide. RHS: 0.5 to 1 m tall and wide.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three ranges are given; they describe garden plants."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "The three pages rate it hardy outdoors (NC State zones 7 to 10, Missouri Botanical Garden zones 6 to 10, RHS H3, down to about -5 C), while UMD's general houseplant night range starts at 16 C. No page gives an indoor temperature for this fern.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 (safety first, from UMD's night range); the hardiness ratings are reported separately."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF and the ASPCA has five species entries (non-toxic for dogs and cats; horses on one entry), backed by NC State's tags. Light, soil, pruning and the watering approach are confirmed by NC State, Missouri Botanical Garden and the RHS, which describe it mainly as a garden fern; indoor temperature, humidity, fertilising and repotting are not given for it, and the overwatering and underwatering signs come from UMD's general pages. Conflicts are recorded for the family, native range, frond length and size. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-american-holly",
+      "publisher": "ASPCA",
+      "title": "American Holly (Ilex opaca) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-holly",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-english-holly",
+      "publisher": "ASPCA",
+      "title": "English Holly (Ilex aquifolium) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-holly",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-giant-holly-fern",
+      "publisher": "ASPCA",
+      "title": "Giant Holly Fern (Polystichum munitum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-holly-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Cyrtomium falcatum (L.f.) C.Presl (wfo-0001109555): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cyrtomium%20falcatum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-poly",
+      "publisher": "World Flora Online",
+      "title": "Polystichum falcatum (L.f.) Diels (wfo-0001110447): WFO name matching service, placed under Cyrtomium falcatum",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Polystichum%20falcatum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-asp",
+      "publisher": "World Flora Online",
+      "title": "Aspidium falcatum (L.f.) Sw. (wfo-0001110445): WFO name matching service, placed under Cyrtomium falcatum",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aspidium%20falcatum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-phan",
+      "publisher": "World Flora Online",
+      "title": "Phanerophlebia falcata (L.f.) Copel.: WFO name matching service, placed under Cyrtomium falcatum",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Phanerophlebia%20falcata",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Cyrtomium falcatum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650829",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Cyrtomium falcatum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2650829/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650829",
+      "url": "https://api.gbif.org/v1/species/2650829/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Cyrtomium falcatum (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/cyrtomium-falcatum/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Cyrtomium falcatum (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285815&isprofile=1&basic=Cyrtomium%20falcatum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Cyrtomium falcatum, Japanese holly fern (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/5235/cyrtomium-falcatum/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-aspidium",
+      "publisher": "ASPCA",
+      "title": "Aspidium falcatum (Cyrtomium falcatum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aspidium-falcatum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fish-tail",
+      "publisher": "ASPCA",
+      "title": "Fish Tail Fern (Cyrtomium falcatum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fish-tail-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-holly-fern",
+      "publisher": "ASPCA",
+      "title": "Holly Fern (Cyrtomium falcatum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/holly-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-jhf",
+      "publisher": "ASPCA",
+      "title": "Japanese Holly Fern (Cyrtomium falcatum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-holly-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-polystichum",
+      "publisher": "ASPCA",
+      "title": "Polystichum Falcatum (Cyrtomium falcatum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/polystichum-falcatum",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

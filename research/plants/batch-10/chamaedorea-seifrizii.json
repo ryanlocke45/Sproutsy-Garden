@@ -1,0 +1,934 @@
+{
+  "schema_version": "1.0",
+  "id": "chamaedorea-seifrizii",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Chamaedorea seifrizii",
+    "authorship": "Burret",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000839226",
+    "gbif_key": 2734708,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Chamaedorea erumpens",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-eru",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Chamaedorea donnell-smithii",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Meiota campechana",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Bamboo palm",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Parlor palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Reed palm",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A small, clumping palm with slender, cane-like green stems that have bamboo-like nodes, topped by arching pinnate fronds.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Clumping, upright palm whose outer stems lean outward.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says new stems come from the base and the clump spreads slowly, giving an inverted-cone shape.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Evenly pinnate fronds with narrow lance-shaped leaflets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the end leaflets are fused at the base and sometimes larger.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden gives fronds 1.5 to 2 ft (45 to 60 cm) long with leaflets about 8 inches long.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives leaves to 60 cm with up to 28 leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State describes slender, clumped, erect, cane-like green stems under an inch (2.5 cm) across.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Small yellow flowers, with the sexes on different plants (dioecious).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden say the female flower stalks turn orange and the fruit ripens to black; NC State calls the fruit bluish-black.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "NC State gives up to about 7 ft (2.1 m) tall; Missouri Botanical Garden gives 7 to 10 ft (2.1 to 3 m) tall and 3 to 6 ft wide; the RHS gives up to 2 m. None of these is an indoor figure.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Kew's checklist (via GBIF) lists Belize, Guatemala, Honduras and south-eastern Mexico, with Florida as an introduction. NC State matches that; the RHS says south-eastern Mexico to Honduras; Missouri Botanical Garden says Central America, Florida and southern Mexico and calls the habitat rainforest understorey, while NC State says seasonally dry forest.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Chamaedorea elegans",
+        "id": "chamaedorea-elegans",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Chrysalidocarpus lutescens",
+        "id": "chrysalidocarpus-lutescens",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Phoenix roebelenii",
+        "id": "phoenix-roebelenii",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Bamboo (true bamboos)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "Missouri Botanical Garden says 'bamboo palm' comes from stems that only superficially look like bamboo, and that the palm and bamboo are unrelated.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Part shade or filtered light: NC State says medium light, Missouri Botanical Garden part shade and the RHS partial shade; avoid direct afternoon sun (Missouri Botanical Garden).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it survives in low light; Missouri Botanical Garden says it tolerates shadier conditions. The RHS cultivation text instead says full light with protection from strong sun.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "Missouri Botanical Garden says the roots are hardy into USDA zone 9 but frost can damage the fronds.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rates it H1C (can be grown outside in summer, minimum about 5 to 10 C).",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State gives USDA zones 10a to 12b; Missouri Botanical Garden gives zones 10 to 11.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages (safety first).",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says it prefers medium relative humidity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A well-drained, rich, moist mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says a peat-free, loam-free compost.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Missouri Botanical Garden says large containers work in colder climates if the plant spends winter inside or in a heated greenhouse.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix slightly to evenly moist but well drained.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely during the growing season.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State links too much water to root rot and stem rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to apply a balanced liquid fertiliser monthly during the growing season.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "No source used describes pruning this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No source used describes repotting this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": [
+          {
+            "text": "It can be grown from seed.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to sow at no less than 25 C.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division as a propagation method.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Missouri Botanical Garden says frost can damage the fronds, so in cold climates container plants are brought inside or into a heated greenhouse for winter.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all name spider mites (the RHS: glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name mealybugs; NC State also lists root mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, Missouri Botanical Garden and the RHS all name scale; NC State lists fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No cited page describes thrips damage on this palm.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State (greenhouse thrips, banded greenhouse thrips) and the RHS name thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives thrips control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general description of root and crown rots: leaves yellow, brown and die back, the crown or roots darken or turn black, growth is poor and plants may wilt.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause root rot; Missouri Botanical Garden also names root rot.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: avoid excess water, use clean or new pots, avoid garden soil, use a sterile potting mix, separate infected plants from healthy ones and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Stem rot",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause it; Missouri Botanical Garden also names it.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Gliocladium stem blight",
+        "signs": {
+          "text": "No cited page describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says the palm is susceptible to it.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Frost-damaged fronds",
+        "signs": {
+          "text": "Missouri Botanical Garden says fronds can be damaged by frost.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Frost (Missouri Botanical Garden).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The RHS describes it as generally disease-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Bamboo Palm (entry for Chamaedorea elegans, not this species)",
+        "Chamaedorea (entry for Chamaedorea elegans, not this species)",
+        "Parlor Palm (entry for Chamaedorea elegans, not this species)",
+        "Reed Palm (entry for Chamaedorea elegans, not this species)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-bamboo-palm-e",
+        "aspca-chamaedorea",
+        "aspca-parlor",
+        "aspca-reed"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for Chamaedorea seifrizii, and the entries for Chamaedorea elegans give no toxic principle.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for Chamaedorea seifrizii; its Chamaedorea elegans entries list no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State rates it low severity: the flesh of the fruit is irritating to the skin of sensitive people who handle it (contact dermatitis); the principle it gives is oxalic acid.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Chamaedorea seifrizii or C. erumpens. The only Chamaedorea entries are for C. elegans (parlor palm), which are non-toxic for dogs and cats (horses on the Bamboo Palm entry), but a finding for a related species is not a finding for this one, so no animal is marked non-toxic. NC State tags this palm's pages with 'bamboo palm', 'parlor palm' and 'reed palm', and the RHS and Missouri Botanical Garden use 'bamboo palm'; the ASPCA's entries with those names are for C. elegans. The names also clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (same animals; liver failure, death); 'bamboo' with Heavenly Bamboo (Nandina domestica, cyanogenic glycosides, toxic to dogs, cats and horses; signs weakness, seizures, coma); 'good luck' names with Oxalis (soluble calcium oxalates, toxic to dogs, cats and horses) and the Snake Plant (saponins, toxic to dogs and cats). The ASPCA's Bamboo (Phyllostachys aurea) is non-toxic but is a true bamboo.",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-snake-plant",
+        "aspca-good-luck-plant",
+        "aspca-heavenly-bamboo",
+        "aspca-bamboo",
+        "aspca-bamboo-palm-e"
+      ],
+      "resolution": "All three animals are 'not-stated': the ASPCA does not say whether this palm is safe. The related-species entries are cited for transparency only and are not carried over. The app must say the ASPCA does not list Chamaedorea seifrizii and must warn about the toxic look-alike names."
+    },
+    {
+      "field": "common_names",
+      "description": "NC State gives 'bamboo palm', 'parlor palm' and 'reed palm' for this species, but the ASPCA's entries under those names are for Chamaedorea elegans.",
+      "sources": [
+        "ncsu",
+        "aspca-bamboo-palm-e",
+        "aspca-parlor",
+        "aspca-reed"
+      ],
+      "resolution": "The names are recorded because NC State gives them, but no page about C. elegans is cited for a fact about this species."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: up to about 7 ft. Missouri Botanical Garden: 7 to 10 ft tall. RHS: up to 2 m.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All three are reported."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist and NC State: Belize, Guatemala, Honduras and south-eastern Mexico. RHS: south-eastern Mexico to Honduras. Missouri Botanical Garden: Central America, Florida and southern Mexico. NC State describes seasonally dry forest; Missouri Botanical Garden describes rainforest understorey.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The record follows Kew's checklist; Florida is an introduction there."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State, Missouri Botanical Garden and the RHS's position field say part shade or filtered light, and NC State and Missouri Botanical Garden say it tolerates low light or shade. The RHS cultivation text says full light with protection from strong sun.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app advises bright, filtered light and no strong direct sun."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for this palm, only for Chamaedorea elegans, so the match is related-species and all animals are 'not-stated'; the shared 'bamboo palm', 'parlor palm' and 'reed palm' names are a hazard of confusion with that species and with toxic plants. NC State, Missouri Botanical Garden and the RHS agree on part shade, moist well-drained mix and the main pests, but size, native range and the RHS's full-light advice are recorded as conflicts; fertilising, seasonal watering, pruning and repotting each have little or no support, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, Zamia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-snake-plant",
+      "publisher": "ASPCA",
+      "title": "Snake Plant (Sansevieria trifasciata; also called Good Luck Plant) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-good-luck-plant",
+      "publisher": "ASPCA",
+      "title": "Good Luck Plant (Oxalis spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/good-luck-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-heavenly-bamboo",
+      "publisher": "ASPCA",
+      "title": "Heavenly Bamboo (Nandina domestica) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heavenly-bamboo",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bamboo",
+      "publisher": "ASPCA",
+      "title": "Bamboo (Phyllostachys aurea) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Chamaedorea seifrizii Burret (wfo-0000839226): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Chamaedorea%20seifrizii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-eru",
+      "publisher": "World Flora Online",
+      "title": "Chamaedorea erumpens H.E.Moore (wfo-0000838020): WFO name matching service, placed under Chamaedorea seifrizii",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Chamaedorea%20erumpens",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Chamaedorea seifrizii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2734708",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Chamaedorea seifrizii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2734708/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2734708",
+      "url": "https://api.gbif.org/v1/species/2734708/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Chamaedorea seifrizii (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/chamaedorea-seifrizii/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Chamaedorea seifrizii (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276717&isprofile=1&basic=Chamaedorea%20seifrizii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Chamaedorea seifrizii, bamboo palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/46437/chamaedorea-seifrizii/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bamboo-palm-e",
+      "publisher": "ASPCA",
+      "title": "Bamboo Palm (entry for Chamaedorea elegans, not this species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chamaedorea",
+      "publisher": "ASPCA",
+      "title": "Chamaedorea (entry for Chamaedorea elegans, not this species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chamaedorea",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-parlor",
+      "publisher": "ASPCA",
+      "title": "Parlor Palm (entry for Chamaedorea elegans, not this species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-reed",
+      "publisher": "ASPCA",
+      "title": "Reed Palm (entry for Chamaedorea elegans, not this species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/reed-palm",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

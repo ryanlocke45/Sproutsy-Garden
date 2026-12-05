@@ -1,0 +1,985 @@
+{
+  "schema_version": "1.0",
+  "id": "chrysalidocarpus-lutescens",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Chrysalidocarpus lutescens",
+    "authorship": "H.Wendl.",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000853077",
+    "gbif_key": 2735936,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Dypsis lutescens",
+        "sources": [
+          "wfo-dyp",
+          "gbif-acc",
+          "ncsu",
+          "rhs",
+          "mbg"
+        ]
+      },
+      {
+        "name": "Chrysalidocarpus glaucescens",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Areca flavescens",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif",
+      "gbif-acc"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Areca palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg",
+        "aspca-areca"
+      ]
+    },
+    {
+      "name": "Butterfly palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Golden butterfly palm",
+      "sources": [
+        "ncsu",
+        "aspca-gbp"
+      ]
+    },
+    {
+      "name": "Golden cane palm",
+      "sources": [
+        "mbg"
+      ]
+    },
+    {
+      "name": "Cane palm",
+      "sources": [
+        "rhs",
+        "aspca-cane"
+      ]
+    },
+    {
+      "name": "Golden feather palm",
+      "sources": [
+        "ncsu",
+        "aspca-areca"
+      ]
+    },
+    {
+      "name": "Yellow palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-yellow"
+      ]
+    },
+    {
+      "name": "Bamboo palm",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Golden yellow palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Yellow butterfly palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Madagascar palm",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "Dwarf and fastigiate cultivars",
+      "description": {
+        "text": "NC State mentions dwarf and upright (fastigiate) forms bred in Thailand that are seldom sold in the US.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clump-forming palm with several cane-like, ringed, yellowish-green stems and arching pinnate fronds with yellow midribs, among the most popular palms sold as houseplants.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Clustering, multi-stemmed palm that sends up stems from a common base.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says the stems can resemble bamboo when suckers are removed, which is where the name 'bamboo palm' comes from.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Arching, upward-curving pinnate fronds 3 to 6 ft (about 1 to 2 m) long with yellow midribs and 40 to 60 leaflets per side.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives leaves to 2 m with linear leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the leaflets form a distinct V along the rachis.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": [
+      {
+        "text": "Ringed, cane-like, yellow stems.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the stems reach 2 to 3 inches (5 to 8 cm) across outdoors and are smaller on houseplants.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "flowers": [
+      {
+        "text": "Small, not very showy yellow flowers in panicles in summer; houseplants rarely bloom or fruit (NC State).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "At maturity NC State describes the fruit as a deep golden yellow-orange, while MBG says the small yellow-orange fruits end up nearly black.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "NC State says houseplant stems are smaller than the 10 to 30 ft (3 to 9 m) of outdoor plants; no cited page gives an indoor height.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "MBG gives 12 to 30 ft tall and 8 to 15 ft wide outdoors.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives 4 to 8 m tall and 2.5 to 4 m wide.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "Madagascar (moist forest, per MBG); it is endangered there and widely planted elsewhere.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Chamaedorea elegans",
+        "id": "chamaedorea-elegans",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Chamaedorea seifrizii",
+        "id": "chamaedorea-seifrizii",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright, indirect light indoors (NC State and the RHS).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says houseplants prefer mostly sunny exposures but that unfiltered midday sun inside can burn the leaves; NC State says outdoors it tolerates full sun and prefers partial shade.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "MBG says indoor plants do not like it when temperatures fall under 60 F (16 C).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State says it prefers a warm to average room.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "The RHS rates it H1A: grown under glass all year, minimum above about 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State gives USDA zones 10a to 11b; MBG gives zones 10 to 11.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "minimum_c is 16: the 60 F (about 15.6 C) floor and the night low for foliage houseplants agree, and no cited page gives a higher minimum.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "umd-temp"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "It likes high humidity.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says to use a humidifier if needed.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A rich, moist, well-drained mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS recommends a loam-based compost without peat.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep it consistently moist but not soggy while it is growing.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS says to water freely when in growth.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS suggests feeding with a balanced liquid fertiliser a couple of times, or three, over the growing season.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "No source used describes pruning this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "NC State says to repot every 2 or 3 years.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": [
+          {
+            "text": "It can be grown from seed.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to sow at not less than 25 C.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division as a propagation method.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used gives seasonal care beyond the advice to water sparingly in winter.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all name scale; NC State also lists soft scale and fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "UMD: adults look like tiny white moths and flutter away when disturbed; they suck sap and leave sticky honeydew with black sooty mould, and heavy infestations cause stunting and distorted, discoloured leaves.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both name whiteflies.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: look for parasitised whiteflies (they turn dark), spray leaf undersides with an insecticidal soap labelled for the plant if needed, and discard heavily infested plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-whiteflies"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State, MBG and the RHS all name spider mites.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS names mealybugs and NC State lists root mealybugs.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No cited page describes thrips damage on this palm.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State (greenhouse and banded greenhouse thrips) and the RHS name thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives thrips control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Lethal yellowing",
+        "signs": {
+          "text": "No cited page describes the signs beyond calling it a deadly disease.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "MBG describes a serious, fatal phytoplasma infection of palms carried by planthoppers, which can strike outdoor plantings.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched foliage",
+        "signs": {
+          "text": "MBG says the foliage may scorch.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "Unfiltered full sun indoors (MBG).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun into bright, indirect light.",
+          "basis": "estimated",
+          "sources": [],
+          "reasoning": "Inferred from the cause MBG gives and the bright indirect light that NC State and the RHS recommend; no cited page states this remedy."
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "MBG reports no serious insect or disease problems.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS calls it generally disease-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Areca Palm (Dypsis lutescens)",
+        "Cane Palm (Dypsis lutescens; also 'chrysalidocarpus lutescens')",
+        "Golden Butterfly Palm (Dypsis lutescens)",
+        "Yellow Palm (Dypsis lutescens)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-areca",
+        "aspca-cane",
+        "aspca-gbp",
+        "aspca-yellow"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entries give no toxic principle (all list the palm as non-toxic).",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this palm as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State rates it low severity: the heart-of-palm (the growing tip and young leaf buds) contains cyanogenic glycosides and should not be eaten; symptoms are nausea and vomiting.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO accepts Chrysalidocarpus lutescens H.Wendl. and treats Dypsis lutescens as its synonym. GBIF accepts Dypsis lutescens and treats Chrysalidocarpus lutescens as a synonym (so the distribution rows from Kew's checklist sit under GBIF key 2735936, the Chrysalidocarpus name). NC State and the RHS use Chrysalidocarpus; MBG and the ASPCA use Dypsis.",
+      "sources": [
+        "wfo",
+        "wfo-dyp",
+        "gbif",
+        "gbif-acc",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "Provisional ruling (tools/name-decisions.tsv): use Chrysalidocarpus lutescens, as WFO does, and list Dypsis lutescens as a synonym so searches for either name find the plant."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "The RHS lists Areca lutescens as a synonym, but WFO places Areca lutescens Bory under Hyophorbe indica, a different palm.",
+      "sources": [
+        "rhs",
+        "wfo-areca"
+      ],
+      "resolution": "'Areca lutescens' is not listed as a synonym; the app should not search it as one."
+    },
+    {
+      "field": "safety.aspca",
+      "description": "Four ASPCA entries (Areca Palm, Cane Palm, Golden Butterfly Palm, Yellow Palm) are filed under Dypsis lutescens, which WFO treats as this plant; the Cane Palm entry also names Chrysalidocarpus lutescens. All list dogs and cats as non-toxic; only the Areca Palm entry lists horses. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (same animals; liver failure, death). 'Bamboo palm', which NC State, MBG and the RHS give for this plant, is the ASPCA's name for Chamaedorea elegans (a different, non-toxic palm) and must not be carried over. No ASPCA entry matches 'Madagascar palm' or 'butterfly palm' beyond these Dypsis entries.",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-bamboo-palm-e",
+        "aspca-areca",
+        "aspca-cane",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding rests on the four Dypsis lutescens entries. The app must look pet safety up by scientific name, and must warn that 'palm' names also belong to toxic cycads (sago palm)."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and the RHS say bright, indirect light; MBG says houseplants prefer mostly sunny exposures but direct full sun indoors may scorch them.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The app advises bright, indirect light and no hot direct sun."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State describes ripe fruit as deep golden yellow-orange; MBG says it ends up nearly black.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both are reported."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "Provisional name ruling: WFO accepts Chrysalidocarpus lutescens while GBIF accepts Dypsis lutescens, so the record uses the WFO name and lists Dypsis lutescens as a synonym. The ASPCA files its four entries under Dypsis lutescens (non-toxic for dogs and cats; horses on one entry), matching NC State's tags. NC State, MBG and the RHS agree on moist soil, humidity, native range and the main pests, but MBG's sun advice differs from the others; fertilising, seasonal watering and the RHS's soil advice are single-source, pruning is not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-whiteflies",
+      "publisher": "University of Maryland Extension",
+      "title": "Whiteflies on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/whiteflies-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, Zamia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Chrysalidocarpus lutescens H.Wendl. (wfo-0000853077): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Chrysalidocarpus%20lutescens",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-dyp",
+      "publisher": "World Flora Online",
+      "title": "Dypsis lutescens (H.Wendl.) Beentje & J.Dransf. (wfo-0000947094): WFO name matching service, placed under Chrysalidocarpus lutescens",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Dypsis%20lutescens",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-areca",
+      "publisher": "World Flora Online",
+      "title": "Areca lutescens Bory (wfo-0000262695): WFO name matching service, placed under Hyophorbe indica",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Areca%20lutescens",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Chrysalidocarpus lutescens H.Wendl., GBIF Backbone Taxonomy (a synonym of Dypsis lutescens)",
+      "url": "https://api.gbif.org/v1/species/2735936",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-acc",
+      "publisher": "GBIF",
+      "title": "Dypsis lutescens (H.Wendl.) Beentje & J.Dransf., GBIF Backbone Taxonomy (accepted name)",
+      "url": "https://api.gbif.org/v1/species/2735935",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Dypsis lutescens, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2735935/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2735936",
+      "url": "https://api.gbif.org/v1/species/2735936/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Chrysalidocarpus lutescens (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/chrysalidocarpus-lutescens/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Dypsis lutescens (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291457&isprofile=1&basic=Dypsis%20lutescens",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Chrysalidocarpus lutescens, bamboo palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/59390/chrysalidocarpus-lutescens/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-areca",
+      "publisher": "ASPCA",
+      "title": "Areca Palm (Dypsis lutescens) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cane",
+      "publisher": "ASPCA",
+      "title": "Cane Palm (Dypsis lutescens, Chrysalidocarpus lutescens) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cane-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-gbp",
+      "publisher": "ASPCA",
+      "title": "Golden Butterfly Palm (Dypsis lutescens) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-butterfly-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-yellow",
+      "publisher": "ASPCA",
+      "title": "Yellow Palm (Dypsis lutescens) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yellow-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bamboo-palm-e",
+      "publisher": "ASPCA",
+      "title": "Bamboo Palm (entry for Chamaedorea elegans, not this species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

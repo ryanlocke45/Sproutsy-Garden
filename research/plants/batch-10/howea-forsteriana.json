@@ -1,0 +1,912 @@
+{
+  "schema_version": "1.0",
+  "id": "howea-forsteriana",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Howea forsteriana",
+    "authorship": "(F.Muell.) Becc.",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000215287",
+    "gbif_key": 7857942,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Kentia forsteriana",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-kentia",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Grisebachia forsteriana",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Denea forsteriana",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Howeia forsteriana",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Kentia palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-kentia",
+        "aspca-forster"
+      ]
+    },
+    {
+      "name": "Forster sentry palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-forster"
+      ]
+    },
+    {
+      "name": "Paradise palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-paradise"
+      ]
+    },
+    {
+      "name": "Sentry palm",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Thatch palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Thatch-leaf palm",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Flat palm",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A slow-growing, single-stemmed palm with arching, dark green pinnate fronds, grown for generations as a tough houseplant.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Single-stemmed palm.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it does not sucker: pots holding several plants grow more slowly than single plants.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Arching, dark green, leathery pinnate fronds with narrow, drooping leaflets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives fronds up to 10 to 12 ft (3 to 3.7 m) long with up to 90 leaflets; the RHS gives leaves to 1.5 m.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says the stem is green on young plants and turns brown with age.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "NC State describes small white flowers in spikes below the leaves, with both sexes in the same flower cluster.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says flowers are seldom produced under glass.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the oval, pointed fruits turn reddish-brown and appear only after about 15 years.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": [
+      {
+        "text": "NC State describes a large plant with a spread of 12 to 24 ft (3.7 to 7.3 m) outdoors; no cited page gives an indoor size.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS gives an eventual 8 to 12 m height and 4 to 8 m spread.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "Endemic to Lord Howe Island, Australia (NC State, RHS). Kew's checklist (via GBIF) files the native rows under the region it labels 'Norfolk Is.'.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "kew-wcvp"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Belmore sentry palm (Howea belmoreana)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says the two are often confused; the kentia palm grows faster and more easily and its leaves do not curve back, and it prefers coastal sites while the Belmore palm lives at higher elevations.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "NC State says it needs little light and suits moderate light indoors; the RHS says bright light with protection from the sun.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Keep it out of direct sun (NC State: heat is tolerated only if direct sunlight is avoided; RHS: protection from the sun).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says it wants indoor temperatures comfortable for people, and outdoors tolerates heat up to 100 F (38 C) if direct sun is avoided.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9b to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1A: grown under glass all year, minimum above about 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "The RHS says to give moderate humidity while it is growing.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State lists it as humidity tolerant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A well-drained, humus-rich mix that does not dry out (NC State).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says a loam-based compost without peat, with equal parts of composted bark and leaf mould added.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says the palm suits containers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Water moderately while growing, keeping the mix moist (RHS); NC State says the mix should not be allowed to dry out.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State also describes moderate tolerance of drought.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "NC State says to fertilise infrequently, ideally with an encapsulated slow-release product.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says to apply liquid fertiliser monthly during the summer.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "No source used describes pruning this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No source used describes repotting this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": [
+          {
+            "text": "It is propagated by seed.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to sow at not less than 19 C.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      }
+    ],
+    "seasonal_care": {
+      "text": "No source used gives seasonal care beyond the advice to water sparingly in winter.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name spider mites (the RHS: glasshouse red spider mite).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name scale; NC State also lists fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names mealybugs and root mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No cited page describes thrips damage on this palm.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State (banded greenhouse thrips, greenhouse thrips) and the RHS name thrips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives thrips control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Fungal leaf spot",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: many tan, reddish-brown or black roughly circular spots that can run together, with leaf drop and dieback in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State names fungal leaf spot as a common problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: pick off and destroy spotted leaves, lower humidity or leaf wetness, water early in the day and space plants so air can circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      },
+      {
+        "name": "Sooty mould",
+        "signs": {
+          "text": "UMD's mealybug page says the honeydew insects excrete supports black sooty mould on plant parts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State lists sooty moulds as a common disease problem on this palm.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives control for sooty mould itself.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Potassium deficiency",
+        "signs": {
+          "text": "NC State says dead tissue appears on the leaflet tips of older leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State ranks potassium deficiency as the worst problem the palm has.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Manganese deficiency",
+        "signs": {
+          "text": "NC State says it shows as dead tips on the basal leaflets of younger leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Manganese deficiency (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Boron deficiency",
+        "signs": {
+          "text": "NC State says new leaves are stunted or distorted.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Boron deficiency (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The RHS describes it as generally disease-free.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Forster Sentry Palm (Howea forsteriana)",
+        "Kentia Palm (Howea forsteriana)",
+        "Paradise Palm (Howea forsteriana)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-forster",
+        "aspca-kentia",
+        "aspca-paradise"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entries give 'Non-toxic' where a toxic principle would be listed, so there is no principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this palm as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used describes any risk to people: NC State's page has no poison section and the RHS page states no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "Three ASPCA entries (titled Kentia Palm, Paradise Palm and Forster Sentry Palm) are for Howea forsteriana and list dogs and cats as non-toxic; only the Forster Sentry Palm entry also lists horses. NC State's tags agree. The ASPCA's separate Belmore Sentry Palm entry (Howea belmoreana, a different species that NC State says is often confused with this one) is also non-toxic, but its finding is not used here. The name 'palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death).",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-belmore",
+        "aspca-forster",
+        "aspca-kentia",
+        "aspca-paradise",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding rests on the three Howea forsteriana entries. The app must look pet safety up by scientific name, not by 'palm'."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State gives fronds up to 10 to 12 ft long; the RHS gives leaves to 1.5 m (about 5 ft).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are reported."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State and the RHS say Lord Howe Island. Kew's checklist (via GBIF) lists the native range under 'Norfolk Is.', its label for the region.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "kew-wcvp"
+      ],
+      "resolution": "The record says Lord Howe Island, the place the two plant pages name."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State says it requires little light and suits moderate light indoors; the RHS says bright light with protection from the sun.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app advises moderate to bright, indirect light and no hot direct sun."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "NC State says to fertilise infrequently, preferably with slow-release granules; the RHS says to apply a liquid fertiliser monthly in summer.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are reported."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA has three species entries (non-toxic for dogs and cats; horses on one entry) matching NC State's tags. Only NC State and the RHS describe the plant (no MBG page), and they differ on light, feeding and frond size, so those carry conflicts; watering, soil and humidity are partly confirmed or single-source; pruning and repotting are not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, Zamia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-belmore",
+      "publisher": "ASPCA",
+      "title": "Belmore Sentry Palm (Howea belmoreana) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/belmore-sentry-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Howea forsteriana (F.Muell.) Becc. (wfo-0000215287): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Howea%20forsteriana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-kentia",
+      "publisher": "World Flora Online",
+      "title": "Kentia forsteriana F.Muell. (wfo-0000220866): WFO name matching service, placed under Howea forsteriana",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kentia%20forsteriana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Howea forsteriana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7857942",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Howea forsteriana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7857942/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 7857942",
+      "url": "https://api.gbif.org/v1/species/7857942/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Howea forsteriana (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/howea-forsteriana/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Howea forsteriana, sentry palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/8845/howea-forsteriana/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-forster",
+      "publisher": "ASPCA",
+      "title": "Forster Sentry Palm (Howea forsteriana) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/forster-sentry-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-kentia",
+      "publisher": "ASPCA",
+      "title": "Kentia Palm (Howea forsteriana) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kentia-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-paradise",
+      "publisher": "ASPCA",
+      "title": "Paradise Palm (Howea forsteriana) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/paradise-palm",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

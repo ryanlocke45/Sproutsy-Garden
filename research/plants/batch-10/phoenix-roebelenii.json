@@ -1,0 +1,745 @@
+{
+  "schema_version": "1.0",
+  "id": "phoenix-roebelenii",
+  "group": "palms",
+  "taxonomy": {
+    "scientific_name": "Phoenix roebelenii",
+    "authorship": "O'Brien",
+    "family": "Arecaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000269803",
+    "gbif_key": 5293153,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif",
+      "gbif-syn"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Pygmy date palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-miniature"
+      ]
+    },
+    {
+      "name": "Miniature date palm",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-miniature"
+      ]
+    },
+    {
+      "name": "Dwarf date palm",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Roebelin palm",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Robellini palm",
+      "sources": [
+        "ncsu",
+        "aspca-miniature"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A small, slow-growing date palm with a slender trunk and soft, arching, drooping, grey-green pinnate leaves whose lowest leaflets are modified into sharp spines.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "A slender-trunked palm, sometimes clustered.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says wild plants cluster and sucker at the base, but most cultivated ones do not; growers often pot three or five together, and the trunks arch away from one another.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Pinnate leaves with linear, drooping leaflets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives leaves 24 to 45 inches (60 to 115 cm) long with about 100 leaflets, the lowest reduced to spines.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS gives leaves to 1 m.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says the bark is grey and rough and covered in distinctive peg-like leaf bases.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Small yellow or cream flowers in panicles among the leaves.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says male and female flowers are on separate plants (dioecious), open in spring on panicles about 1 ft long, and that only female plants bear fruit.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The fruit is small, edible and date-like; NC State says it ripens red-brown to dark purple, while the RHS says black.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "NC State says an indoor plant typically reaches only 5 to 6 ft (1.5 to 1.8 m); it gives 6 to 6.5 ft tall and 3 to 5 ft wide for outdoor plants. The RHS gives 1.5 to 2.5 m tall and wide.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Native to China (south-central), Laos, Myanmar, Thailand and Vietnam, where NC State says it grows along fast-moving rivers; the RHS says China to Indo-China.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Butia odorata",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Chamaedorea elegans",
+        "id": "chamaedorea-elegans",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Chamaedorea seifrizii",
+        "id": "chamaedorea-seifrizii",
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this plant, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Sago palm (Cycas revoluta)",
+        "id": null,
+        "how_to_tell_apart": [
+          {
+            "text": "NC State lists the sago palm as often confused with this palm, but none of the sources used describes how to tell them apart.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The ASPCA lists the sago palm as toxic to dogs, cats and horses, which makes the confusion a safety matter.",
+            "basis": "single-source",
+            "sources": [
+              "aspca-sago-palm"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Medium to high light, bright and indirect, with shade from hot afternoon sun.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says to keep it away from cold drafts in winter, and that potted plants can spend summer on a shady patio if brought inside when cold weather approaches.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this plant.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 10a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: can be grown outside in summer, minimum about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ]
+    },
+    "humidity": [
+      {
+        "text": "NC State says it prefers medium to high humidity.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A moist, well-drained potting mix.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says a loam-based compost without peat.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "NC State says it prefers to be slightly root-bound.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this plant.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep it slightly moist while it grows, without overwatering.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while it is in growth.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to water sparingly in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to give a balanced feed monthly during growth.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "No source used describes pruning this palm.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "NC State says it does not need frequent repotting.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed in spring, keeping it between 19 and 24 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says to bring potted plants inside as cold weather approaches.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name scale; NC State also lists fern scale.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No cited page used describes spider mite damage on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS names glasshouse red spider mite.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No cited page used gives mite control for this plant.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Thrips",
+        "signs": {
+          "text": "No cited page describes thrips damage on this palm.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State lists banded greenhouse thrips as a common problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No cited page gives thrips control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general description of root and crown rots: leaves yellow, brown and die back, the crown or roots darken or turn black, growth is poor and plants may wilt.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: avoid excess water, use clean or new pots, avoid garden soil, use a sterile potting mix, separate infected plants from healthy ones and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Leaf spot",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: many tan, reddish-brown or black roughly circular spots that can run together, with leaf drop and dieback in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says the palm is susceptible to leaf spot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: pick off and destroy spotted leaves, lower humidity or leaf wetness, water early in the day and space plants so air can circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": [
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Miniature Date Palm (Pygmy Date Palm, Robellini Palm), listed under the misspelled name 'Phoenix robellinii'"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-miniature"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entry gives 'Non-toxic' where a toxic principle would be listed, so there is no principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this palm as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "Sharp spines: NC State says that, as in every date palm, the bottom leaflets have turned into very sharp spines, and advises caution when handling the leaves. It also says the fruits are edible.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The only ASPCA entry is titled Miniature Date Palm and gives Pygmy Date Palm and Robellini Palm as other names; its scientific name is spelled 'Phoenix robellinii'. That is not a name in WFO or GBIF; it is a misspelling of Phoenix roebelenii (WFO lists roebelenii among its closest candidates), and the entry's common names are this palm's. It lists dogs, cats and horses as non-toxic; NC State's tags agree. This is a judgment call: the record treats it as a species match. Other names clash: the ASPCA's 'Dwarf Date Palm' is Phoenix acaulis, a different non-toxic date palm, and its Canary Date Palm (Phoenix canariensis) is also non-toxic and different. 'Palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death), and NC State lists the sago palm among the plants this palm is confused with.",
+      "sources": [
+        "aspca-sago-palm",
+        "aspca-cycads",
+        "aspca-dwarf-date-palm",
+        "aspca-canary-date-palm",
+        "aspca-miniature",
+        "wfo-rob",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding rests on the one entry for this palm under the misspelled name. The app must look pet safety up by scientific name, must not apply the Dwarf Date Palm or Canary Date Palm findings to this palm, and must warn that sago palm (toxic) is a look-alike."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State says the fruit ripens red-brown to dark purple; the RHS says black.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are reported."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: typically 5 to 6 ft indoors; 6 to 6.5 ft tall outdoors. RHS: 1.5 to 2.5 m tall and wide.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are reported; NC State's indoor figure is used for houseplants."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF (GBIF lists no synonyms). The ASPCA's only entry spells the name 'Phoenix robellinii', which is not in WFO or GBIF; treating it as a species match for roebelenii is a judgment call (its common names are this palm's), so the non-toxic finding rests on one misspelled entry and NC State's tags. Only NC State and the RHS describe the plant (no MBG page); light, watering, humidity, soil and feeding are mostly single-source, with fruit colour and size recorded as conflicts. The sharp spines are recorded in safety.people. Overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sago-palm",
+      "publisher": "ASPCA",
+      "title": "Sago Palm (Cycas revoluta, Zamia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-canary-date-palm",
+      "publisher": "ASPCA",
+      "title": "Canary Date Palm (Phoenix canariensis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/canary-date-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dwarf-date-palm",
+      "publisher": "ASPCA",
+      "title": "Dwarf Date Palm (Phoenix acaulis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-date-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Phoenix roebelenii O'Brien (wfo-0000269803): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Phoenix%20roebelenii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-rob",
+      "publisher": "World Flora Online",
+      "title": "'Phoenix robellinii' (no exact match; Phoenix roebelenii is among the candidates): WFO name matching service",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Phoenix%20robellinii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Phoenix roebelenii, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5293153",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Phoenix roebelenii, GBIF Backbone Taxonomy (none listed)",
+      "url": "https://api.gbif.org/v1/species/5293153/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 5293153",
+      "url": "https://api.gbif.org/v1/species/5293153/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Phoenix roebelenii (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/phoenix-roebelenii/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Phoenix roebelenii, miniature date palm (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/12771/phoenix-roebelenii/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-miniature",
+      "publisher": "ASPCA",
+      "title": "Miniature Date Palm (listed as 'Phoenix robellinii') (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/miniature-date-palm",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "schema_version": "1.0",
+  "id": "davallia-fejeensis",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Davallia fejeensis",
+    "authorship": "Hook.",
+    "family": "Davalliaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000140514",
+    "gbif_key": 4204670,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Davallia solida var. fejeensis",
+        "sources": [
+          "ncsu",
+          "rhs-solida",
+          "wfo-var",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Davallia fijiensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Odontoloma fejeensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Stenolobus fejeensis",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Rabbit's foot fern",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "aspca-rabbits-foot"
+      ]
+    },
+    {
+      "name": "Dainty rabbit's-foot fern",
+      "sources": [
+        "ncsu",
+        "aspca-dainty"
+      ]
+    },
+    {
+      "name": "Fijian hare's foot fern",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Lacy hare's foot",
+      "sources": [
+        "ncsu",
+        "aspca-dainty"
+      ]
+    },
+    {
+      "name": "Lacy paw",
+      "sources": [
+        "ncsu",
+        "aspca-dainty"
+      ]
+    },
+    {
+      "name": "Hare fern",
+      "sources": [
+        "aspca-hare-fern"
+      ]
+    },
+    {
+      "name": "Ball fern",
+      "sources": [
+        "aspca-ball-fern"
+      ]
+    },
+    {
+      "name": "Squirrel foot fern",
+      "sources": [
+        "aspca-ball-fern"
+      ]
+    },
+    {
+      "name": "Deer foot fern",
+      "sources": [
+        "aspca-ball-fern"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Dwarf Ripple'",
+      "description": {
+        "text": "A miniature rabbit's foot fern with finely cut fronds, reaching about 6 to 18 inches (15 to 45 cm) tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Plumosa'",
+      "description": {
+        "text": "A widely grown cultivar whose segments are slim and feathery.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, tree-perching (epiphytic) fern grown for its finely divided fronds and the furry rhizomes that creep over the pot and hang down like rabbits' feet.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "The rhizomes creep over the surface of the mix and spill over the pot rim; this is normal. Fronds arise along them at intervals.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Suited to hanging baskets and containers.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Highly divided fronds: NC State calls them multi-pinnate and Missouri Botanical Garden 3- or 4-pinnate.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes firm, leathery fronds about 18 to 24 inches (45 to 60 cm) long on stalks up to about 10 inches (25 cm), with narrow pointed leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes bright green, glossy fronds that can reach about 1 m in ideal conditions but are much more compact as a houseplant.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Long, branching, creeping rhizomes densely covered in hairy scales; the fuzz gives the plant its name.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "A fern: it does not flower and reproduces by spores.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "mature_size_indoors": [
+      {
+        "text": "Missouri Botanical Garden gives 1 to 3 feet (30 to 90 cm) tall and 1 to 4 feet (30 to 120 cm) wide.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives a maximum of 0.5 to 1 m tall and wide, and says houseplants are much more compact.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "native_range": {
+      "text": "Native to Fiji and the Caroline Islands (Kew's checklist also lists Tubuai); introduced in Hawaii. Missouri Botanical Garden's summary line adds Colombia, which neither Kew nor NC State gives.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Southern lady fern (Athyrium asplenioides)",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this fern, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "name": "Diplazium expansum",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State lists it as often confused with this fern, but none of the sources used describes how to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light in part shade. Missouri Botanical Garden says to avoid direct sun, while NC State's light attributes allow partial shade with 2 to 6 hours of direct sun (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says to keep it above about 55 F (13 C) and calls it intolerant of cold, so it is a houseplant below USDA zone 10.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night. This is general advice, not specific to this fern.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden gives USDA zones 10 to 12 for outdoor hardiness.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "The RHS rates it H1C (can be grown outside in summer, minimum about 5 to 10 C).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": [
+      {
+        "text": "It looks best in high humidity.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it copes with dry air better than most ferns, whereas Missouri Botanical Garden warns that it can struggle in dry rooms (see conflicts).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants, or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A moist, well-drained, organic-rich mix.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State recommends a peat-based potting mix.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS suggests an open, gritty blend of leaf mould or moss with bark, pine needles, charcoal and sharp sand in equal shares, at acid to neutral pH.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "container_and_drainage": [
+      {
+        "text": "Grows well in pots or hanging baskets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this fern.",
+        "basis": "single-source",
+        "sources": [
+          "umd-watering"
+        ]
+      }
+    ]
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Keep the mix moist but well drained, and water regularly while the plant is growing.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State lets the top half inch (about 1 cm) of mix dry out between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": [
+        {
+          "text": "Check whether the top half inch (about 1 cm) of the mix has dried.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        }
+      ],
+      "seasonal_adjustment": {
+        "text": "Reduce watering slightly from autumn to late winter.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop if the excess continues.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and leaf curl, and over a long dry spell yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": {
+      "text": "UMD's general guidance for houseplants: feed with a diluted houseplant fertiliser through the growing months and not in winter.",
+      "basis": "single-source",
+      "sources": [
+        "umd-fertilizer"
+      ]
+    },
+    "pruning": {
+      "text": "No pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "Missouri Botanical Garden says the creeping rhizomes are meant to grow over the pot and the plant should be divided only infrequently.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    },
+    "propagation": [
+      {
+        "method": "rhizome division",
+        "how": [
+          {
+            "text": "Dividing the rhizomes is a recognised way to propagate it.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says to divide in spring, making sure each piece has roots.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "root cuttings",
+        "how": {
+          "text": "NC State describes taking rhizome-tip cuttings about 2 to 3 inches (5 to 8 cm) long with one or two fronds, pinning them onto moist mix, bagging the container in clear plastic in bright light until new fronds show.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says the fern cannot take cold weather, which is why it is kept as a houseplant below USDA zone 10.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts and adds that a heavy infestation on a fern may show few symptoms.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name scale as a pest of this fern.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for mealybugs on this fern.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used describes spider mite damage on this fern.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for spider mites on this fern.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives mite control for this fern.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Botrytis (gray mould) and aerial blights",
+        "signs": {
+          "text": "UMD's general description of gray mould: grey to tan patches on older leaves with dusty grey spores that can spread quickly and collapse the tissue.",
+          "basis": "single-source",
+          "sources": [
+            "umd-botrytis"
+          ]
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says botrytis and aerial blights may occur on this fern. UMD says gray mould thrives with wet leaves, high humidity and cool, cloudy conditions.",
+          "basis": "confirmed",
+          "sources": [
+            "mbg",
+            "umd-botrytis"
+          ]
+        },
+        "action": {
+          "text": "UMD: lower humidity, keep leaves from staying wet, water early in the day, space plants for airflow and remove infected parts.",
+          "basis": "single-source",
+          "sources": [
+            "umd-botrytis"
+          ]
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": [
+      {
+        "text": "The RHS calls the plant generally pest-free and disease-free, and NC State reports no significant problems beyond common houseplant pests.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's root-rot guidance: avoid excess water, use clean pots and sterile mix, and inspect new plants before placing them near others.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Dainty Rabbits-Foot Fern (Davallia fejeensis)",
+        "Ball Fern (Davallia spp.)",
+        "Hare Fern (Davallia spp.)",
+        "Rabbits Foot Fern (Davallia spp.)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-dainty",
+        "aspca-ball-fern",
+        "aspca-hare-fern",
+        "aspca-rabbits-foot"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entry for this species gives 'Non-toxic' where a toxic principle would be listed, so there is no principle to record.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this fern as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used describes any risk to people: NC State has no poison section and the RHS and Missouri Botanical Garden pages state no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA's species entry (Dainty Rabbits-Foot Fern, Davallia fejeensis) lists dogs, cats and horses as non-toxic. Three genus entries (Ball Fern, Hare Fern, Rabbits Foot Fern, all Davallia spp.) agree; the Hare Fern and Rabbits Foot Fern entries list only dogs and cats. NC State's tags also say non-toxic for cats, dogs and horses. Every common name searched (rabbit's foot, hare's foot, lacy paw, ball fern, squirrel foot, deer foot) matched only Davallia entries and no toxic ASPCA plant.",
+      "sources": [
+        "aspca-dainty",
+        "aspca-ball-fern",
+        "aspca-hare-fern",
+        "aspca-rabbits-foot",
+        "ncsu"
+      ],
+      "resolution": "The non-toxic finding rests on the species entry. The app must look pet safety up by scientific name, not by a name such as 'ball fern' or 'fern'."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO and GBIF accept Davallia fejeensis (WFO places Davallia solida var. fejeensis under it). The RHS accepts Davallia solida var. fejeensis and files D. fejeensis as the synonym. NC State uses D. fejeensis and lists the variety as a former name, though NC State's attributes put the genus in Polypodiaceae where WFO and GBIF say Davalliaceae.",
+      "sources": [
+        "wfo",
+        "wfo-var",
+        "gbif",
+        "rhs",
+        "rhs-solida",
+        "ncsu"
+      ],
+      "resolution": "The record follows WFO and GBIF (name verified) and keeps Davallia solida var. fejeensis as a synonym. Family is Davalliaceae, as in WFO, GBIF, Missouri Botanical Garden and the RHS."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) gives Caroline Is., Fiji and Tubuai Is. as native and Hawaii as introduced. NC State says Fiji and the Caroline Islands. Missouri Botanical Garden's summary line says Fiji, Micronesia and Colombia, and its text says native to Fiji. The RHS gives no range.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record follows Kew's checklist and reports Missouri Botanical Garden's Colombia as an unsupported extra."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "Missouri Botanical Garden: bright shade, avoid direct sun. NC State: good indirect light in the text, but its light attributes list dappled sun or partial shade (2 to 6 hours of direct sun). The RHS: bright, indirect light, partial shade, east-, north- or west-facing.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, indirect light and says some direct sun for part of the day may be tolerated, while direct sun is best avoided."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "NC State: handles dry air better than most ferns, though it looks better in humid air. Missouri Botanical Garden: it can struggle in dry rooms. The RHS: needs high humidity.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends high humidity and notes that NC State thinks it copes with drier air better than most ferns."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State: keep above about 13 C (55 F). RHS rating H1C implies about 5 to 10 C. UMD's general night range of 16 to 20 C. Missouri Botanical Garden: USDA zones 10 to 12.",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-temp",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 16 (the low end of UMD's night range, safety first) and ideal_c is UMD's 21 to 27 day range; the lower figures are reported."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "Missouri Botanical Garden: 1 to 3 ft tall, 1 to 4 ft wide. RHS: up to 0.5 to 1 m in both directions, much more compact as a houseplant.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both ranges are given; neither says what size a potted plant reaches."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA has a species entry for Davallia fejeensis (non-toxic for dogs, cats and horses) backed by three genus entries and NC State's tags. Light, humidity, temperature, native range and size carry recorded conflicts. Watering is confirmed only as 'moist but well drained'; fertilising, overwatering and underwatering signs come from UMD's general pages, not from a page about this fern. Missouri Botanical Garden's page lists problems only briefly, spider mite damage is not described, and there is no Penn State or UF page for this plant. The RHS accepts a different name (Davallia solida var. fejeensis)."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-botrytis",
+      "publisher": "University of Maryland Extension",
+      "title": "Gray Mold or Botrytis Blight on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/gray-mold-or-botrytis-blight-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-fertilizer",
+      "publisher": "University of Maryland Extension",
+      "title": "Fertilizer for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Davallia fejeensis Hook. (wfo-0000140514): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Davallia%20fejeensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-var",
+      "publisher": "World Flora Online",
+      "title": "Davallia solida var. fejeensis (Hook.) Noot. (wfo-0001375393): WFO name matching service, placed under Davallia fejeensis",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Davallia%20solida%20var.%20fejeensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Davallia fejeensis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/4204670",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Davallia fejeensis, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/4204670/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 4204670",
+      "url": "https://api.gbif.org/v1/species/4204670/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Davallia fejeensis (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/davallia-fejeensis/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Davallia fejeensis (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=263602&isprofile=1&basic=Davallia%20fejeensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Davallia fejeensis, rabbit's foot fern (RHS Plant Profile; the RHS files it as a synonym)",
+      "url": "https://www.rhs.org.uk/plants/5360/davallia-fejeensis/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs-solida",
+      "publisher": "Royal Horticultural Society",
+      "title": "Davallia solida var. fejeensis, rabbit's foot fern (RHS Plant Profile; the RHS's accepted entry)",
+      "url": "https://www.rhs.org.uk/plants/131210/davallia-solida-var-fejeensis/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dainty",
+      "publisher": "ASPCA",
+      "title": "Dainty Rabbits-Foot Fern (Davallia fejeensis) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dainty-rabbits-foot-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-ball-fern",
+      "publisher": "ASPCA",
+      "title": "Ball Fern (Davallia spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ball-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-hare-fern",
+      "publisher": "ASPCA",
+      "title": "Hare Fern (Davallia spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hare-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rabbits-foot",
+      "publisher": "ASPCA",
+      "title": "Rabbits Foot Fern (Davallia spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rabbits-foot-fern",
+      "accessed": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "schema_version": "1.0",
+  "id": "microsorum-musifolium",
+  "group": "ferns",
+  "taxonomy": {
+    "scientific_name": "Microsorum musifolium",
+    "authorship": "(Blume) Copel.",
+    "family": "Polypodiaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000148665",
+    "gbif_key": 4025019,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Polypodium musifolium",
+        "sources": [
+          "mbg",
+          "wfo-poly",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Drynaria musifolia",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      },
+      {
+        "name": "Pleopeltis musifolia",
+        "sources": [
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Crocodile fern",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "Alligator fern",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Crocodyllus'",
+      "description": [
+        {
+          "text": "NC State describes leathery, pale green fronds with a rippled outline and a textured surface, the emerald veins evoking crocodile skin.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says the plant may be sold under the cultivar name 'Crocodylus' (spelled with one l).",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ]
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A tropical, tree-perching (epiphytic) fern with long, glossy, leathery, strap-shaped fronds whose texture reminds people of crocodile skin.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Epiphytic: in the wild it grows on trees rather than in the ground.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State describes an erect, arching, clumping habit.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Entire, strap-like fronds that reach about 2 feet (60 cm) long in pots and up to about 4 feet (1.2 m) in the wild.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State gives the fronds as about 3 to 5.5 inches (8 to 14 cm) wide with wavy edges, glossy, thick and waxy.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The croc-skin look is attributed to different things: NC State says it comes from the prominent netted, dark green veins, while Missouri Botanical Garden says it comes from the scaly (clathrate) frond texture.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "No source used describes the rhizome or roots of this fern.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": [
+      {
+        "text": "A fern: it does not flower. Its spore clusters (sori) sit along the veins on the underside of the fronds.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says the round spore clusters are cream at first and turn brown as they ripen.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "NC State gives 1 to 3 feet (30 to 90 cm) tall and as wide; Missouri Botanical Garden gives 1 to 2 feet (30 to 60 cm) tall and wide.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "native_range": {
+      "text": "Native from Myanmar and Thailand through Sumatra, Borneo and the Lesser Sunda Islands to New Guinea (Kew's checklist, via GBIF). NC State's range matches Kew's; the RHS says Malaysia to New Guinea; Missouri Botanical Garden's summary line adds the Philippines and Polynesia.",
+      "basis": "conflicting",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright, indirect light to part or full shade; direct sun scorches the fronds. NC State's light attributes also list partial shade with 2 to 6 hours of direct sun, which sits uneasily with its scorch warning (see conflicts).",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State prefers 60 to 75 F (16 to 24 C) and says to avoid sudden changes and cold drafts.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "NC State and Missouri Botanical Garden both advise keeping it above about 50 F (10 C).",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "UMD's general guidance for foliage houseplants: about 70 to 80 F (21 to 27 C) by day and 60 to 68 F (16 to 20 C) at night; not specific to this fern.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
+        }
+      ],
+      "ideal_c": [
+        16,
+        24
+      ],
+      "minimum_c": 16,
+      "hardiness": {
+        "text": "Both NC State and Missouri Botanical Garden give USDA zones 10 to 11 (NC State 10a to 11b); elsewhere it is grown indoors or in greenhouses.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    },
+    "humidity": [
+      {
+        "text": "Thrives in high humidity.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says brown leaf edges point to dry air or to tap water.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
+        "basis": "single-source",
+        "sources": [
+          "umd-temp"
+        ]
+      }
+    ],
+    "soil": [
+      {
+        "text": "A rich, moisture-retentive mix that still drains well.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden prefers a coarse mix.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "UMD's general guidance: top-water until liquid runs out through the base of the pot. No source used gives pot advice specific to this fern.",
+      "basis": "single-source",
+      "sources": [
+        "umd-watering"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Avoid overwatering: keep the mix moist but well drained. NC State says overwatering can cause root rot, and Missouri Botanical Garden says not to put too much water on the roots.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        {
+          "text": "NC State waters when the soil surface starts to feel dry, and prefers rainwater or distilled water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": [
+        {
+          "text": "Water once the top of the soil starts to feel dry.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
+          "basis": "single-source",
+          "sources": [
+            "umd-watering"
+          ]
+        }
+      ],
+      "seasonal_adjustment": {
+        "text": "No source used describes how watering changes with the season for this fern.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "UMD's general guidance for houseplants: wilting, or yellowing that starts on the lowest and innermost leaves, possibly followed by scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "UMD's general guidance for houseplants: wilting and curling leaves, and after a long dry spell yellowing, scorch, browning and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
+    },
+    "fertilising": [
+      {
+        "text": "Feed about monthly while growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State gives a half-strength balanced liquid fertiliser once a month in spring and summer.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says a slow-release formula can be used instead.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "No source used describes pruning this fern.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No source used describes repotting this fern.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "division",
+        "how": [
+          {
+            "text": "Division is the recommended method.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "NC State says to divide in spring or early summer.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ]
+      },
+      {
+        "method": "spores",
+        "how": {
+          "text": "Missouri Botanical Garden says it can also be grown from spores.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says to protect it from sudden temperature swings and cold drafts.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "UMD: the first thing usually seen is cottony white wax; sap-feeding leads to yellow leaves, stunted growth or dieback, and the honeydew they excrete feeds black sooty mould.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name mealybugs on this fern.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealybugs"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts and adds that a heavy infestation on a fern may show few symptoms.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and Missouri Botanical Garden both name scale on this fern.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used describes spider mite damage on this fern.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for spider mites.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives mite control for this fern.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "UMD's general description of root and crown rots: leaves yellow, brown and die back, the crown or roots darken or turn black, growth is poor and plants may wilt.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause it.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: avoid excess water, use clean or new pots, avoid garden soil, use a sterile potting mix, separate infected plants from healthy ones and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root-rot"
+          ]
+        }
+      },
+      {
+        "name": "Fungal leaf spot",
+        "signs": {
+          "text": "UMD's general description of fungal leaf spots: many tan, reddish-brown or black roughly circular spots that can run together, with leaf drop and dieback in severe cases.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State links it to poor air circulation or to wetting the leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD: pick off and destroy spotted leaves, lower humidity or leaf wetness, water early in the day and space plants so air can circulate.",
+          "basis": "single-source",
+          "sources": [
+            "umd-leaf-spot"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Scorched fronds",
+        "signs": {
+          "text": "NC State says the fronds scorch.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Direct sunlight (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Move it out of direct sun, into bright indirect light.",
+          "basis": "estimated",
+          "sources": [],
+          "reasoning": "Inferred from the cause NC State gives; no cited page states this remedy."
+        }
+      },
+      {
+        "name": "Brown leaf edges",
+        "signs": {
+          "text": "NC State describes brown edges on the fronds.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Dry air or tap water (NC State).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Raise humidity and switch to rainwater or distilled water.",
+          "basis": "estimated",
+          "sources": [],
+          "reasoning": "Inferred from the causes NC State gives and its preference for rainwater or distilled water; no cited page states this remedy."
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "Missouri Botanical Garden reports no serious insect or disease problems.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+        "basis": "single-source",
+        "sources": [
+          "umd-root-rot"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for this fern, so no principle is recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this fern, so no clinical signs are recorded.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used describes any risk to people: NC State has no poison section and the RHS and Missouri Botanical Garden pages state no hazard.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA list has no entry under Microsorum musifolium, Polypodium musifolium, Drynaria, 'crocodile fern' or 'alligator fern'; 'alligator' alone matches only the ASPCA's Avocado entry (Alligator Pear, Persea americana), which is toxic to horses and is a different plant. NC State tags this fern non-toxic for cats and dogs, but that is not an ASPCA finding.",
+      "sources": [
+        "aspca-avocado",
+        "ncsu"
+      ],
+      "resolution": "All three animals are 'not-listed', which is not the same as safe. NC State's tag is reported here only and changes no ASPCA value. The app must look pet safety up by scientific name, and must say the ASPCA does not list this fern."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "Kew's checklist (via GBIF) lists Borneo, the Lesser Sunda Islands, Myanmar, New Guinea, Sumatra and Thailand. NC State lists the same places. The RHS says Malaysia to New Guinea. Missouri Botanical Garden's summary line says Malaysia, Indonesia, the Philippines to New Guinea and Polynesia, while its text says the Malaysian Archipelago.",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "resolution": "The record follows Kew's checklist and reports the others as differences."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State says the crocodile-skin look is really the prominent netted, dark green veins. Missouri Botanical Garden says the scaly (clathrate) texture of the fronds resembles crocodile skin.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both statements are reported; no source settles it."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: 1 to 3 ft tall and wide. Missouri Botanical Garden: 1 to 2 ft tall and wide. Both give about 2 ft fronds in pots.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "Both ranges are given."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says it likes bright indirect light through to partial or full shade, and that direct sun scorches the fronds, but its light attributes list partial shade (2 to 6 hours of direct sun) as well as deep shade. Missouri Botanical Garden: part shade to full shade.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The app recommends bright, indirect light or shade and advises against direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "NC State prefers 60 to 75 F (16 to 24 C) and says to avoid below 50 F (10 C); Missouri Botanical Garden says plants dislike dipping below 50 F. UMD's general night range is 16 to 20 C.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16 (safety first: the low end of NC State's preferred range and UMD's night range); the 10 C cold limit is reported in the summary."
+    },
+    {
+      "field": "taxonomy.name_status",
+      "description": "The RHS lists the name as 'Unresolved' on its page. WFO and GBIF both accept Microsorum musifolium and Kew's checklist gives distribution rows for it.",
+      "sources": [
+        "rhs",
+        "wfo",
+        "gbif"
+      ],
+      "resolution": "The record follows WFO and GBIF."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry at all (not-listed for all three animals, which is not the same as safe), so there is no ASPCA confirmation; NC State's non-toxic tag is noted in a conflicts entry only. Light, temperature, native range, size and the origin of the frond texture are recorded as conflicts; the RHS page is nearly bare (family, range, 'unresolved' name status). Humidity, soil, the watering approach, feeding and division are confirmed by NC State and Missouri Botanical Garden, but seasonal watering, pruning and repotting are not described, and overwatering and underwatering signs come from UMD's general pages. There is no Penn State or UF page."
+  },
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "sources": [
+    {
+      "id": "umd-watering",
+      "publisher": "University of Maryland Extension",
+      "title": "Watering Indoor Plants",
+      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-overwatered",
+      "publisher": "University of Maryland Extension",
+      "title": "Overwatered Indoor Plants",
+      "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-drought",
+      "publisher": "University of Maryland Extension",
+      "title": "Drought Stress to Indoor Plants",
+      "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root-rot",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-temp",
+      "publisher": "University of Maryland Extension",
+      "title": "Temperature and Humidity for Indoor Plants",
+      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealybugs",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-leaf-spot",
+      "publisher": "University of Maryland Extension",
+      "title": "Fungal Leaf Spots on Indoor Plants",
+      "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-avocado",
+      "publisher": "ASPCA",
+      "title": "Avocado (Persea americana; also called Alligator Pear) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/avocado",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Microsorum musifolium (Blume) Copel. (wfo-0000148665): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Microsorum%20musifolium",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-poly",
+      "publisher": "World Flora Online",
+      "title": "Polypodium musifolium Blume (wfo-0001043086): WFO name matching service, placed under Microsorum musifolium",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Polypodium%20musifolium",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Microsorum musifolium, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/4025019",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Microsorum musifolium, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/4025019/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 4025019",
+      "url": "https://api.gbif.org/v1/species/4025019/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Microsorum musifolium (NC State Extension Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/microsorum-musifolium/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Microsorum musifolium (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=250940&isprofile=1&basic=Microsorum%20musifolium",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Microsorum musifolium (RHS Plant Profile; a bare page)",
+      "url": "https://www.rhs.org.uk/plants/336941/microsorum-musifolium/details",
+      "accessed": "2026-12-05"
+    }
+  ]
+}
