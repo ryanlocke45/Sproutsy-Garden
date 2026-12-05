@@ -16,6 +16,8 @@ export type Garden = {
   photosByPlant: Map<string, PlantPhoto[]>;
   members: Member[];
   today: Day;
+  /** False until the phone copy has been read for this household (so an empty list isn't shown as an empty garden). */
+  loaded: boolean;
   actions: GardenActions;
 };
 
@@ -56,6 +58,7 @@ export function GardenProvider({ children }: { children: ReactNode }) {
   const { householdId, user } = useAuth();
   const userId = user?.id ?? null;
   const [data, setData] = useState(EMPTY);
+  const [loadedFor, setLoadedFor] = useState<string | null>(null);
   const today = useToday();
   // Offline, the send waits for the phone to come back online (sync listens for that).
   const actions = useMemo(() => createGardenActions(householdId, async () => {
@@ -69,7 +72,9 @@ export function GardenProvider({ children }: { children: ReactNode }) {
     const read = () => {
       const mine = ++latest;
       localAll(householdId).then((snap) => {
-        if (alive && mine === latest) setData({ categories: snap.categories, plants: snap.plants, events: snap.events, photos: snap.photos, members: snap.members });
+        if (!alive || mine !== latest) return;
+        setData({ categories: snap.categories, plants: snap.plants, events: snap.events, photos: snap.photos, members: snap.members });
+        setLoadedFor(householdId);
       }).catch((e: unknown) => logKind('garden: read local copy', e));
     };
     read();
@@ -85,8 +90,9 @@ export function GardenProvider({ children }: { children: ReactNode }) {
     photosByPlant: groupBy(data.photos),
     members: data.members,
     today,
+    loaded: householdId !== null && loadedFor === householdId,
     actions,
-  }), [data, today, actions]);
+  }), [data, today, actions, householdId, loadedFor]);
 
   return <GardenContext.Provider value={value}>{children}</GardenContext.Provider>;
 }

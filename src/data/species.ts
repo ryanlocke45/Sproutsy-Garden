@@ -221,7 +221,7 @@ export function speciesById(id: string | null | undefined): Species | undefined 
 }
 
 /** Lower case, accents and apostrophes gone, any other mark (hyphen, ×, brackets) a single space. */
-function fold(s: string): string {
+export function fold(s: string): string {
   return s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/['’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 

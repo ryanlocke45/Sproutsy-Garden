@@ -13,7 +13,7 @@ profile or a target changes.
 
 | Suite | Command | What it covers | Needs |
 |---|---|---|---|
-| Unit | `npm test` | Dates, schedule and age (including daylight-saving changes and midnight in Toronto and Auckland), the outbox and sync rules, paging, error classification, password rules, the room actions (delete order, held plant moves, two phones, household switch) | Nothing (uses `fake-indexeddb`) |
+| Unit | `npm test` | Dates, schedule and age (including daylight-saving changes and midnight in Toronto and Auckland), My Garden's search, sort, filters and card facts, the photo cache, the outbox and sync rules, paging, error classification, password rules, the room actions (delete order, held plant moves, two phones, household switch) | Nothing (uses `fake-indexeddb`) |
 | Types and lint | `npm run typecheck && npm run lint` | TypeScript strictness, React hooks rules | Nothing |
 | Database | `npm run test:db` | Row-level security for every table, household functions, join races (two real sessions), realtime isolation, storage policies | The local stack, plus `QA_DB_URL` |
 | End-to-end | `npm run test:e2e` | Real user flows in a browser on phone and tablet profiles, offline and back online | The local stack, `VITE_SUPABASE_*` read at runtime |
@@ -67,11 +67,14 @@ Each screen is checked at 360, 430, 640 and 1024 px wide, in portrait and landsc
 
 ## Performance targets
 
-These are checked with generated gardens. The 300-plant test is in Task 10; the full set is part of the release checks.
+These are checked with generated gardens. The garden sizes are tested in Task 10 (`tests/e2e/garden.spec.ts`, the
+"a garden of N plants" tests, on `pixel` and `tablet`); the full set is part of the release checks. Task 10's brief asks
+for the first screen under 1.5 s and fewer than 40 image requests before scrolling, which the test asserts; the 1 s
+target below is reported from a run with Chromium's CPU slowed 4×, an emulation, not a real 2021 phone (KI-29).
 
 | Garden | Target |
 |---|---|
-| 50, 100, 250 and 500 plants, each with 3 photos | My Garden first paint under 1 s on a 2021 mid-range phone profile. Scrolling stays smooth. Only thumbnails load, lazily. |
+| 50, 100, 250 and 500 plants, each with 3 photos | My Garden first paint under 1 s on a 2021 mid-range phone profile. Scrolling stays smooth. Only thumbnails load, lazily. Task 10, emulated: 0.07–0.13 s (dev server) and 0.04–0.05 s (production build) unthrottled, 0.18–0.34 s with the CPU slowed 4×; 8 (phone) or 12 (tablet) thumbnails before scrolling; never a full photo |
 | A plant with 300 photos | The timeline opens in under 1 s and loads images lazily |
 | Start-up | Interactive within 2 s from the offline copy, before any network request |
 | Photo processing | A 48 MP photo with EXIF orientation 6 comes out upright and resized without crashing (Task 9) |
@@ -129,3 +132,6 @@ this form:
 | 2026-12-04 | Unit | 191/191 | Pass | Task 9 fix round 1: `joinStop.test.ts` 5 (KI-24), `addPlant.test.ts` +5 (year, photo kinds, signed out, narrower waits), `dates.test.ts` +2 (`isDay`, `periodStart` moved there), `safeLog.test.ts` +1 (DOMException name). RED before each fix (`stopWritesAround is not a function`; the year accepted; the photo kind lost; a plant saved with no author; `isDay` missing; the watering held back; '0' for NotAllowedError). Mutation checks: without the stop before the call, 2 fail; without the generation check on resume, the sign-out overlap test fails; without blocking a waiting upload's file, 1 fails; with the old watering wait, 2 fail; without a photo row's file waits, 2 fail |
 | 2026-12-04 | End-to-end (`add-plant`, `photos`) | 14 passed, 6 skipped by design (pixel, iphone) | Pass | Task 9 fix round 1: the camera's focus trap and its logged kinds failed before the fix; with the old capture code the "frame that cannot be drawn" test fails. The fake camera flag is now added to each project's own launch options, on Chromium only |
 | 2026-12-04 | End-to-end (`household`, `auth`, `categories`) | 28, 18 and 9 passed on `pixel` | Pass | Task 9 fix round 1. New KI-24 test failed before the fix (the plant was saved during the join call). Two flaky tests found and fixed (test races, explained): `auth` "garden can't be found" failed 2 of 6 sequence runs (Try again and back-online merged into one retry; the test now waits for the second call), 0 of 4 after; `household` "removed with a change still waiting" failed once on the realtime pagehide warning (its reloads now use `pageGoesAway`), 0 of 2 full runs after |
+| 2026-12-05 | Unit | 224/224 (24 files) | Pass | Task 10: `gardenView.test.ts` 28 (sort, filters, search, archived, card facts in Toronto and Auckland, remembered view and sort), `photoCache.test.ts` 5. RED: all 28 and all 5 failed against `not implemented` stubs |
+| 2026-12-05 | End-to-end (`garden`, `add-plant`, `photos`) | 48 passed, 47 skipped by design (garden 22/23, add-plant 11/24, photos 15/0) on pixel, iphone, small, tablet, pixel-landscape | Pass | Task 10. Chromium only (iphone is the iPhone 14 profile on Chromium, R12). Before the screen existed all 7 garden tests run on `pixel` failed. The big-garden numbers are in the Task 10 report and above (all emulation) |
+| 2026-12-05 | End-to-end (`auth`, `household`, `categories`) | 55 passed on `pixel` | Pass | Task 10 regression (App shell, garden context) |

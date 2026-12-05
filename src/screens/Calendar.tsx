@@ -39,7 +39,7 @@ export default function Calendar() {
               if (!p) return null;
               return (
                 <div key={id} className="flex items-center gap-3.5 p-3.5">
-                  <PlantImage photo={null} plant={p} size={52} />
+                  <PlantImage photo={null} plant={p} size="thumb" className="h-[52px] w-[52px] rounded-md" />
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-display text-name font-medium">{displayName(p)}</p>
                     <p className="truncate text-small text-muted">{roomOf.get(p.categoryId) ?? ''}</p>

@@ -108,6 +108,17 @@ Such changes need the owner's approval first (`CLAUDE.md`, Rules).
     author). A watering waits, using no attempts, while its plant's insert is held or was just refused; a photo row
     waits for its plant's insert and its own two files (`waitsFor` and `blocks`, R31), so neither runs ahead of what
     the database or the storage rule needs (KI-5). Uploads are keyed by the plant's folder.
+  - **Showing photos** (`photoCache.ts`, `src/ui/PlantImage.tsx`, Task 10, R36): a screen asks for a stored photo by
+    its path only when the image comes near the screen (one shared IntersectionObserver, 400 px ahead). The photo is
+    read from `photo_blobs`; if it isn't there it is fetched once with `Remote.download` (lists ask only for the 480 px
+    `_thumb.jpg`) and kept in `photo_blobs`, unless the phone copy was wiped meanwhile (the wipe generation, so no other
+    garden's photo is left behind). Two requests for one path share one fetch. Offline and not on the phone, a leaf
+    placeholder shows and the fetch is tried again when the phone is back online. A plant with no photo shows its
+    default picture.
+  - **My Garden** (`src/screens/Garden.tsx`, `src/lib/gardenView.ts`, Task 10) reads only the phone copy. The view
+    (grid or list) and the sort are remembered on the device (`localStorage`, `plant_garden_view` and
+    `plant_garden_sort`: those two values only, R38). A big garden is drawn in steps of 48 cards after the first screen
+    (R37).
   - The species list (`src/data/species.ts`, R25) and the nine default pictures (R6, built in as `data:` URLs, R27) are
     part of the app. The room picked last is remembered on the device per household (`localStorage`,
     `plant_last_room_{householdId}`: a room id only).

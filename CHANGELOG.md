@@ -48,6 +48,14 @@ and a date.
   including any location, isn't kept.
 - Default pictures for each kind of plant (awaiting the owner's approval, Q6), shown offline.
 - Plants are shown by nickname, else species, else custom name (the Calendar too).
+- My Garden: every plant in the household as a photo gallery, from the phone copy (works offline). Grid (the default)
+  or list; each card shows the photo (or the plant's default picture), name, age in the garden, last watered, next
+  check and a dot when a check is due or late. Search by nickname, common, scientific or custom name; sort A to Z,
+  oldest or newest first; filter All, Indoor, Outdoor, by room, and Archived. The view and sort are remembered on the
+  device. Only 480 px thumbnails are fetched, only as they come near the screen, and they are kept on the phone for
+  offline; offline, a photo not on the phone yet shows a leaf placeholder and a note. Gardens of 50 to 500 plants open
+  their first screen in under 0.15 s on the phone and tablet profiles (emulated). An empty garden offers Add a plant.
+  The Calendar shows each plant's default picture in place of a plain leaf.
 - Permanent project standards and documentation:
   - `CLAUDE.md`;
   - `docs/architecture.md`, `security.md`, `testing.md`, `api-integrations.md`;

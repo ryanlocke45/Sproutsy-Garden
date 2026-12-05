@@ -1,4 +1,4 @@
-import { CloudOff, Droplets, Sprout } from 'lucide-react';
+import { CloudOff, Droplets } from 'lucide-react';
 import { copy } from '@/copy';
 import { AuthProvider, useAuth } from '@/lib/auth';
 import { GardenProvider, useGarden } from '@/lib/garden';
@@ -9,6 +9,7 @@ import { TabBar } from '@/ui/TabBar';
 import AddPlant from '@/screens/AddPlant';
 import Calendar from '@/screens/Calendar';
 import CategoriesScreen from '@/screens/CategoriesScreen';
+import Garden from '@/screens/Garden';
 import HeldChanges, { HeldNotice } from '@/screens/HeldChanges';
 import HouseholdScreen, { HouseholdChangeNotice } from '@/screens/HouseholdScreen';
 import { RoomNotices } from '@/screens/categories/RoomNotices';
@@ -16,7 +17,7 @@ import Profile from '@/screens/Profile';
 import SetNewPassword from '@/screens/SetNewPassword';
 import SignIn from '@/screens/SignIn';
 
-// Home and My Garden are built in later tasks; until then they say so on screen.
+// Home is built in a later task; until then it says so on screen.
 function Home() {
   const { plants } = useGarden();
   return plants.length === 0
@@ -38,7 +39,7 @@ function Shell() {
         <RoomNotices />
         <main>
           {route === 'home' && <Home />}
-          {route === 'garden' && <EmptyState icon={<Sprout size={28} />} title={copy.garden.soon} />}
+          {route === 'garden' && <Garden />}
           {route === 'add' && <AddPlant />}
           {route === 'calendar' && <Calendar />}
           {route === 'profile' && <Profile />}

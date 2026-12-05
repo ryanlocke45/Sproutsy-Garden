@@ -145,8 +145,15 @@ export async function blobGet(path: string): Promise<Blob | undefined> {
   const db = await open();
   return done(db.transaction('photo_blobs').objectStore('photo_blobs').get(path));
 }
-export async function blobPut(path: string, blob: Blob): Promise<void> {
-  await inTx(['photo_blobs'], (tx) => { tx.objectStore('photo_blobs').put(blob, path); });
+/**
+ * Keeps a photo on the phone. With `expectedGeneration`, nothing is written if the phone copy was wiped (sign-out,
+ * household switch) since then: a photo fetched for the old garden isn't left behind.
+ */
+export async function blobPut(path: string, blob: Blob, expectedGeneration: number = generation): Promise<void> {
+  await inTx(['photo_blobs'], (tx) => {
+    if (expectedGeneration !== generation) return;
+    tx.objectStore('photo_blobs').put(blob, path);
+  });
 }
 export async function blobDelete(path: string): Promise<void> {
   await inTx(['photo_blobs'], (tx) => { tx.objectStore('photo_blobs').delete(path); });
