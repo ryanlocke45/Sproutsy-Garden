@@ -201,6 +201,24 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   fact.
 - **Say where clinical signs come from** when they come from a genus or related-species ASPCA entry.
 
+## Lessons from the batch-8 check (apply every time)
+
+- **The ASPCA misspells scientific names, and lists plants under old genera.** Its four "Coleus" entries name
+  "Coleus ampoinicus" (Coleus amboinicus, formerly Plectranthus amboinicus), toxic to all three animals. Search the
+  genus under every name it has had (Coleus and Plectranthus; Dypsis and Chrysalidocarpus), read each entry's
+  scientific name, and check a near-miss spelling against GBIF before ruling an entry out. A toxic entry for a plant
+  that is, or was, in the same genus carries over as `related-species`.
+- **A general page that names exceptions doesn't apply to them.** UMD's humidity and finger-test advice excludes
+  succulents, so it can't be cited for a plant a source calls succulent. Read the whole general page for its
+  exceptions before citing it.
+- **Check GBIF's synonym records before writing "GBIF has no record".** Use `species/match` with the authorship and
+  `verbose=true`, and read the alternatives. Pilea involucrata (Sims) C.H.Wright & Dewar is GBIF 7698424, a synonym
+  of Pilea ovalis. Treat synonyms the same way across the record: follow WFO (rule 7).
+- **The batch 1-7 lessons were broken again here**: bundled `confirmed` claims, "generally pest-free" recorded as a
+  conflict, NC State's poisonous-to-humans text in a pet field, inferred remedies not marked `estimated`, the same
+  fact twice, and `listed_as` entries for another species left unmarked. Re-read those sections before writing each
+  record, not once per batch.
+
 ## What to report back
 
 For each plant, report:
