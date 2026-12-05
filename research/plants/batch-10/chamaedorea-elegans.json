@@ -127,7 +127,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "A small, slow-growing palm with a slender, bamboo-like green stem and arching, finely divided, pinnate fronds, widely grown as a houseplant.",
+      "text": "A small palm with a slender green stem and arching, finely divided, pinnate fronds, widely grown as a houseplant.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -155,6 +155,13 @@
         "basis": "single-source",
         "sources": [
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives its growth rate as slow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       }
     ],
@@ -195,14 +202,23 @@
         ]
       },
       {
-        "text": "NC State says fruit is rare indoors; the round, fleshy fruit is black.",
+        "text": "Black fruit may appear.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says fruit is rare indoors and describes it as round and fleshy.",
         "basis": "single-source",
         "sources": [
           "ncsu"
         ]
       },
       {
-        "text": "The RHS says tiny yellow flowers are borne in panicles, only on mature plants, and shows black fruit in autumn.",
+        "text": "The RHS says tiny yellow flowers are borne in panicles, only on mature plants, and gives autumn as the fruiting season.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -327,13 +343,6 @@
             "ncsu",
             "mbg"
           ]
-        },
-        {
-          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages.",
-          "basis": "single-source",
-          "sources": [
-            "umd-temp"
-          ]
         }
       ]
     },
@@ -406,13 +415,6 @@
             "mbg",
             "rhs"
           ]
-        },
-        {
-          "text": "NC State warns that overwatering can be a problem.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
         }
       ],
       "check_before_watering": {
@@ -463,13 +465,23 @@
         ]
       }
     ],
-    "pruning": {
-      "text": "Missouri Botanical Garden says not to prune except to remove a whole frond or stem.",
-      "basis": "single-source",
-      "sources": [
-        "mbg"
-      ]
-    },
+    "pruning": [
+      {
+        "text": "No routine pruning is needed.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to remove only a whole frond or stem when pruning.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "repotting": {
       "text": "NC State says to repot only when needed, generally about every other year.",
       "basis": "single-source",
@@ -490,11 +502,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "Missouri Botanical Garden says to reduce watering and stop fertilising in winter.",
-      "basis": "single-source",
-      "sources": [
-        "mbg"
-      ]
+      "text": "No source used gives winter care beyond the reduced watering and feeding recorded under watering and fertilising.",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -549,7 +559,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -565,7 +575,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -787,6 +797,17 @@
         "rhs"
       ],
       "resolution": "All are reported; the common ground is moist but well drained, with less water in winter."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "RHS rates it H1A (minimum above about 15 C); NC State gives USDA zones 10a to 12b and Missouri Botanical Garden zones 10 to 12; UMD's general night range is 16 to 20 C. No cited page gives an indoor temperature range for this palm.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range for foliage houseplants and the highest minimum among the cited pages; ideal_c is UMD's 21 to 27 C day range. The hardiness ratings are reported separately and are not indoor limits."
     },
     {
       "field": "growing_conditions.humidity",

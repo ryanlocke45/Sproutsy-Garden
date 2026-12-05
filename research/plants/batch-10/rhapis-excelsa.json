@@ -131,6 +131,14 @@
         "sources": [
           "ncsu"
         ]
+      },
+      {
+        "text": "It is slow-growing.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
       }
     ],
     "leaves": [
@@ -144,8 +152,8 @@
         ]
       },
       {
-        "text": "The sources count the segments differently: NC State gives 3 to 10 (usually 5 to 7), MBG 5 to 8, with leaf stalks to 18 inches.",
-        "basis": "conflicting",
+        "text": "Each leaf has about 3 to 10 segments (NC State, usually 5 to 7; MBG 5 to 8), on leaf stalks up to 18 inches (45 cm) long.",
+        "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg"
@@ -169,12 +177,19 @@
     },
     "flowers": [
       {
-        "text": "Tiny yellow, bowl-shaped flowers in panicles; interior plants rarely flower.",
+        "text": "Tiny yellow, bowl-shaped flowers in panicles.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State says interior plants rarely flower.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -256,10 +271,17 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "Indirect or dappled light, and it tolerates deep shade or poor light (NC State and MBG); MBG adds that the leaves may burn in full sun.",
+        "text": "Indirect light, and it tolerates deep shade or poor light.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG says it does best in dappled sun or part shade and that the leaves may burn in full sun.",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       },
@@ -317,13 +339,6 @@
           "sources": [
             "rhs"
           ]
-        },
-        {
-          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages, above the 10 C and 13 C figures the plant pages give.",
-          "basis": "single-source",
-          "sources": [
-            "umd-temp"
-          ]
         }
       ]
     },
@@ -372,15 +387,25 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Regular, consistent watering while growing, with a well-drained mix.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Regular, consistent watering while growing, with a well-drained mix.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "Established plants have some tolerance of drought.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
         "basis": "single-source",
@@ -437,9 +462,11 @@
       }
     ],
     "pruning": {
-      "text": "No source used describes pruning this palm.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "No source used describes repotting this palm.",
@@ -450,11 +477,10 @@
       {
         "method": "division",
         "how": {
-          "text": "Divide the rhizome (NC State); MBG says it spreads by rhizome offshoots.",
-          "basis": "confirmed",
+          "text": "NC State says plants can be propagated by dividing the rhizome.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "mbg"
+            "ncsu"
           ]
         }
       },
@@ -480,7 +506,7 @@
       }
     ],
     "seasonal_care": {
-      "text": "NC State says potted plants can spend summer outdoors in shade but must come inside before temperatures threaten to fall below 50 F (10 C).",
+      "text": "NC State says potted plants can spend the summer outdoors in shade.",
       "basis": "single-source",
       "sources": [
         "ncsu"
@@ -513,7 +539,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -529,7 +555,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -693,29 +719,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State calls lady palms relatively disease resistant.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "The RHS calls it generally disease-free.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -752,10 +762,15 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA files this palm under Rhapis flabelliformis, which WFO, GBIF and NC State treat as a synonym of Rhapis excelsa. The Fan Tufted Palm entry lists dogs, cats and horses as non-toxic (and gives the family wrongly as Araceae); the Lady Palm entry, whose scientific name is misspelled 'Rhapis flabelliformus', lists dogs and cats. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death); 'peace' in 'Japanese peace palm' with the Peace Lily (Spathiphyllum; insoluble calcium oxalates; toxic to dogs and cats; signs oral irritation, drooling, vomiting). 'Bamboo palm', which NC State and MBG give for this palm, is the ASPCA's name for Chamaedorea elegans, a different non-toxic palm, so that finding is not carried over.",
+      "description": "The ASPCA files this palm under Rhapis flabelliformis, which WFO, GBIF and NC State treat as a synonym of Rhapis excelsa. The Fan Tufted Palm entry lists dogs, cats and horses as non-toxic (and gives the family wrongly as Araceae); the Lady Palm entry, whose scientific name is misspelled 'Rhapis flabelliformus', lists dogs and cats. NC State's tags agree. The common names clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death); 'bamboo palm' also with Heavenly Bamboo, also called Nandina and Sacred Bamboo (Nandina domestica; cyanogenic glycosides; toxic to dogs, cats and horses); 'cane' in 'ground rattan cane' with the Dieffenbachia, Dumbcane and Giant Dumb Cane entries (Dumb Cane; toxic to dogs and cats); 'fern' in 'fern rhapis' with the Fern Palm entry (Zamia spp.; toxic to dogs, cats and horses); 'peace' in 'Japanese peace palm' with the Peace Lily (Spathiphyllum; insoluble calcium oxalates; toxic to dogs and cats; signs oral irritation, drooling, vomiting). 'Bamboo palm', which NC State and MBG give for this palm, is the ASPCA's name for Chamaedorea elegans, a different non-toxic palm, so that finding is not carried over.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
+        "aspca-heavenly-bamboo",
+        "aspca-fern-palm",
+        "aspca-dieffenbachia",
+        "aspca-dumbcane",
+        "aspca-giant-dumb-cane",
         "aspca-peace-lily",
         "aspca-bamboo-palm-e",
         "aspca-fan-tufted-palm",
@@ -763,15 +778,6 @@
         "ncsu"
       ],
       "resolution": "The non-toxic finding rests on the two entries filed under the synonym. The app must look pet safety up by scientific name, and must not treat 'palm' or 'peace' names as safe."
-    },
-    {
-      "field": "identification.leaves",
-      "description": "NC State gives 3 to 10 leaf segments (and 5 to 7 in its quick ID hints); MBG gives 5 to 8.",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ],
-      "resolution": "Both are reported."
     },
     {
       "field": "identification.flowers",
@@ -898,10 +904,45 @@
       "accessed": "2026-12-05"
     },
     {
+      "id": "aspca-heavenly-bamboo",
+      "publisher": "ASPCA",
+      "title": "Heavenly Bamboo (Nandina domestica) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heavenly-bamboo",
+      "accessed": "2026-12-05"
+    },
+    {
       "id": "aspca-fan-tufted-palm",
       "publisher": "ASPCA",
       "title": "Fan Tufted Palm (Rhapis flabelliformis) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fan-tufted-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dieffenbachia",
+      "publisher": "ASPCA",
+      "title": "Dieffenbachia (Dumb Cane) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dieffenbachia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dumbcane",
+      "publisher": "ASPCA",
+      "title": "Dumbcane (Dieffenbachia) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dumbcane",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-giant-dumb-cane",
+      "publisher": "ASPCA",
+      "title": "Giant Dumb Cane (Dieffenbachia amoena) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-dumb-cane",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fern-palm",
+      "publisher": "ASPCA",
+      "title": "Fern Palm (Zamia spp.) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fern-palm",
       "accessed": "2026-12-05"
     },
     {

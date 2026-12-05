@@ -58,7 +58,7 @@
   "cultivars": [],
   "identification": {
     "summary": {
-      "text": "A small, slow-growing date palm with a slender trunk and soft, arching, drooping, grey-green pinnate leaves whose lowest leaflets are modified into sharp spines.",
+      "text": "A small date palm with a slender trunk and pinnate leaves.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -72,6 +72,13 @@
         "sources": [
           "ncsu",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives its growth rate as slow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -89,6 +96,13 @@
         "sources": [
           "ncsu",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes soft, arching, grey-green leaves whose lowest leaflets are modified into sharp spines.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -212,14 +226,24 @@
     ]
   },
   "growing_conditions": {
-    "light": {
-      "text": "Medium to high light, bright and indirect, with shade from hot afternoon sun.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    },
+    "light": [
+      {
+        "text": "Medium to high light, bright and indirect, with shade from hot afternoon sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's light attributes list full sun (over 6 hours of direct sun) and partial shade (2 to 6 hours), and the RHS gives full sun or partial shade as its position.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
     "temperature": {
       "summary": [
         {
@@ -256,13 +280,6 @@
           "sources": [
             "rhs"
           ]
-        },
-        {
-          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages.",
-          "basis": "single-source",
-          "sources": [
-            "umd-temp"
-          ]
         }
       ]
     },
@@ -284,10 +301,11 @@
     ],
     "soil": [
       {
-        "text": "A moist, well-drained potting mix.",
-        "basis": "single-source",
+        "text": "A moist, well-drained mix.",
+        "basis": "confirmed",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "rhs"
         ]
       },
       {
@@ -370,9 +388,11 @@
       ]
     },
     "pruning": {
-      "text": "No source used describes pruning this palm.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "NC State says it does not need frequent repotting.",
@@ -406,7 +426,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -421,7 +441,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -565,17 +585,37 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The only ASPCA entry is titled Miniature Date Palm and gives Pygmy Date Palm and Robellini Palm as other names; its scientific name is spelled 'Phoenix robellinii'. That is not a name in WFO or GBIF; it is a misspelling of Phoenix roebelenii (WFO lists roebelenii among its closest candidates), and the entry's common names are this palm's. It lists dogs, cats and horses as non-toxic; NC State's tags agree. This is a judgment call: the record treats it as a species match. Other names clash: the ASPCA's 'Dwarf Date Palm' is Phoenix acaulis, a different non-toxic date palm, and its Canary Date Palm (Phoenix canariensis) is also non-toxic and different. 'Palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death), and NC State lists the sago palm among the plants this palm is confused with.",
+      "description": "The only ASPCA entry is titled Miniature Date Palm and gives Pygmy Date Palm and Robellini Palm as other names; its scientific name is spelled 'Phoenix robellinii'. That is not an accepted name in WFO or GBIF; it is a misspelling of Phoenix roebelenii. GBIF's species match resolves 'Phoenix robellinii' to Phoenix roebelenii (key 5293153, match type FUZZY, confidence 92), and WFO's matching service lists roebelenii among its candidates. The entry's common names are this palm's. It lists dogs, cats and horses as non-toxic; NC State's tags agree. This is a judgment call: the record treats it as a species match. Other names clash: the ASPCA's 'Dwarf Date Palm' is Phoenix acaulis, a different non-toxic date palm, and its Canary Date Palm (Phoenix canariensis) is also non-toxic and different. 'Palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death), and NC State lists the sago palm among the plants this palm is confused with.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
         "aspca-dwarf-date-palm",
         "aspca-canary-date-palm",
         "aspca-miniature",
+        "gbif-match",
         "wfo-rob",
         "ncsu"
       ],
       "resolution": "The non-toxic finding rests on the one entry for this palm under the misspelled name. The app must look pet safety up by scientific name, must not apply the Dwarf Date Palm or Canary Date Palm findings to this palm, and must warn that sago palm (toxic) is a look-alike."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State and the RHS both advise a bright position out of hot afternoon sun, but NC State's light attributes list full sun (over 6 hours of direct sun) and partial shade (2 to 6 hours) and the RHS gives full sun or partial shade as its position.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app advises bright light with shade from hot afternoon sun and notes that both pages say it can take some direct sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "RHS rates it H1B (minimum about 10 to 15 C); NC State gives USDA zones 10a to 11b; UMD's general night range is 16 to 20 C.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range for foliage houseplants and the highest minimum among the cited pages; ideal_c is UMD's 21 to 27 C day range. The hardiness ratings are reported separately and are not indoor limits."
     },
     {
       "field": "identification.flowers",
@@ -718,6 +758,13 @@
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 5293153",
       "url": "https://api.gbif.org/v1/species/5293153/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-match",
+      "publisher": "GBIF",
+      "title": "GBIF species match for the ASPCA's spelling 'Phoenix robellinii': fuzzy match to Phoenix roebelenii (5293153), confidence 92",
+      "url": "https://api.gbif.org/v1/species/match?name=Phoenix%20robellinii&verbose=true",
       "accessed": "2026-12-05"
     },
     {

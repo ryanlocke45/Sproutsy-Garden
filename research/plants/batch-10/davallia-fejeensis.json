@@ -138,24 +138,14 @@
         "rhs"
       ]
     },
-    "growth_habit": [
-      {
-        "text": "The rhizomes creep over the surface of the mix and spill over the pot rim; this is normal. Fronds arise along them at intervals.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      },
-      {
-        "text": "Suited to hanging baskets and containers.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      }
-    ],
+    "growth_habit": {
+      "text": "The rhizomes creep over the surface of the mix and spill over the pot rim; this is normal. Fronds arise along them at intervals.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
     "leaves": [
       {
         "text": "Highly divided fronds: NC State calls them multi-pinnate and Missouri Botanical Garden 3- or 4-pinnate.",
@@ -337,7 +327,7 @@
         ]
       },
       {
-        "text": "The RHS suggests an open, gritty blend of leaf mould or moss with bark, pine needles, charcoal and sharp sand in equal shares, at acid to neutral pH.",
+        "text": "The RHS suggests equal parts of leaf mould, moss, bark, charcoal, pine needles and sharp sand, at acid to neutral pH.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -366,7 +356,7 @@
     "watering": {
       "approach": [
         {
-          "text": "Keep the mix moist but well drained, and water regularly while the plant is growing.",
+          "text": "Keep the mix moist but well drained.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -375,10 +365,10 @@
           ]
         },
         {
-          "text": "NC State lets the top half inch (about 1 cm) of mix dry out between waterings.",
+          "text": "Missouri Botanical Garden says to water regularly in the growing season.",
           "basis": "single-source",
           "sources": [
-            "ncsu"
+            "mbg"
           ]
         }
       ],
@@ -474,11 +464,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "NC State says the fern cannot take cold weather, which is why it is kept as a houseplant below USDA zone 10.",
-      "basis": "single-source",
-      "sources": [
-        "ncsu"
-      ]
+      "text": "No source used gives seasonal care beyond the temperature limits and the winter watering note recorded elsewhere in this record.",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -486,7 +474,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts and adds that a heavy infestation on a fern may show few symptoms.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed. UMD adds that ferns sometimes tolerate large populations with few symptoms.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -501,7 +489,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -525,10 +513,11 @@
           ]
         },
         "action": {
-          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that ferns are sensitive to many spray ingredients, though horticultural oil is tolerated if the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
-            "umd-mealybugs"
+            "umd-mealybugs",
+            "umd-scale"
           ]
         }
       },
@@ -563,14 +552,22 @@
             "umd-botrytis"
           ]
         },
-        "likely_causes": {
-          "text": "Missouri Botanical Garden says botrytis and aerial blights may occur on this fern. UMD says gray mould thrives with wet leaves, high humidity and cool, cloudy conditions.",
-          "basis": "confirmed",
-          "sources": [
-            "mbg",
-            "umd-botrytis"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "Missouri Botanical Garden says botrytis and aerial blights may occur on this fern.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          },
+          {
+            "text": "UMD says gray mould thrives with wet leaves, high humidity and cool, cloudy conditions.",
+            "basis": "single-source",
+            "sources": [
+              "umd-botrytis"
+            ]
+          }
+        ],
         "action": {
           "text": "UMD: lower humidity, keep leaves from staying wet, water early in the day, space plants for airflow and remove infected parts.",
           "basis": "single-source",
@@ -581,23 +578,13 @@
       }
     ],
     "disorders": [],
-    "prevention": [
-      {
-        "text": "The RHS calls the plant generally pest-free and disease-free, and NC State reports no significant problems beyond common houseplant pests.",
-        "basis": "confirmed",
-        "sources": [
-          "rhs",
-          "ncsu"
-        ]
-      },
-      {
-        "text": "UMD's root-rot guidance: avoid excess water, use clean pots and sterile mix, and inspect new plants before placing them near others.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's root-rot guidance: avoid excess water, use clean pots and sterile mix, and inspect new plants before placing them near others.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -638,8 +625,10 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA's species entry (Dainty Rabbits-Foot Fern, Davallia fejeensis) lists dogs, cats and horses as non-toxic. Three genus entries (Ball Fern, Hare Fern, Rabbits Foot Fern, all Davallia spp.) agree; the Hare Fern and Rabbits Foot Fern entries list only dogs and cats. NC State's tags also say non-toxic for cats, dogs and horses. Every common name searched (rabbit's foot, hare's foot, lacy paw, ball fern, squirrel foot, deer foot) matched only Davallia entries and no toxic ASPCA plant.",
+      "description": "The ASPCA's species entry (Dainty Rabbits-Foot Fern, Davallia fejeensis) lists dogs, cats and horses as non-toxic. Three genus entries (Ball Fern, Hare Fern, Rabbits Foot Fern, all Davallia spp.) agree; the Hare Fern and Rabbits Foot Fern entries list only dogs and cats. NC State's tags also say non-toxic for cats, dogs and horses. Of the common names searched (rabbit's foot, hare's foot, ball fern, squirrel foot, deer foot, lacy paw), all matched only Davallia entries except 'lacy': the ASPCA's Lacy Tree Philodendron (Philodendron selloum) entry is TOXIC to dogs, cats and horses, and its Horsehead Philodendron entry, which also lists 'Lacy Tree Philodendron' as a name, is toxic to dogs and cats. These are different plants and their findings must not be applied to this fern. 'Rabbit's foot fern' is also a common name of Phlebodium aureum (catalogue id phlebodium-aureum), which the ASPCA does not list under that name, so this record's non-toxic finding must not be applied to it.",
       "sources": [
+        "aspca-lacy-tree-philodendron",
+        "aspca-horsehead",
         "aspca-dainty",
         "aspca-ball-fern",
         "aspca-hare-fern",
@@ -785,6 +774,20 @@
       "publisher": "University of Maryland Extension",
       "title": "Fertilizer for Indoor Plants",
       "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-lacy-tree-philodendron",
+      "publisher": "ASPCA",
+      "title": "Lacy Tree Philodendron (Philodendron selloum) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lacy-tree-philodendron",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-horsehead",
+      "publisher": "ASPCA",
+      "title": "Horsehead Philodendron (Lacy Tree Philodendron) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/horsehead",
       "accessed": "2026-12-05"
     },
     {

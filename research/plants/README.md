@@ -144,4 +144,6 @@ as `epipremnum-aureum`). The import step, not built yet, will:
   peperomia-argyraea cites 4189296 (P. argyreia (Miq.) É.Morren) where the catalogue has 12251984 (P. argyraea W.Bull).
   GBIF accepts both names in each pair. Settle which key each record uses, citing the GBIF page, when batch 2 is next
   touched or at the botanist's review.
+- Batches 1-9 were written before the `ideal_c` ruling (tools/RESEARCHER.md, "Which page sets `ideal_c`"). Check each
+  record whose `ideal_c` is UMD's general 21-27 °C against its species pages when the batch is next touched.
 - A botanist's review of the name rulings and of each record.

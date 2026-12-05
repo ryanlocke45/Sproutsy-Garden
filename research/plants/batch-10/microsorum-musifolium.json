@@ -76,7 +76,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "A tropical, tree-perching (epiphytic) fern with long, glossy, leathery, strap-shaped fronds whose texture reminds people of crocodile skin.",
+      "text": "A tropical, tree-perching (epiphytic) fern with long, strap-shaped fronds whose texture reminds people of crocodile skin.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -110,7 +110,7 @@
         ]
       },
       {
-        "text": "NC State gives the fronds as about 3 to 5.5 inches (8 to 14 cm) wide with wavy edges, glossy, thick and waxy.",
+        "text": "NC State gives the fronds as about 3 to 5.5 inches (8 to 14 cm) wide with wavy edges, glossy, leathery, thick and waxy.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -202,8 +202,8 @@
         }
       ],
       "ideal_c": [
-        16,
-        24
+        21,
+        27
       ],
       "minimum_c": 16,
       "hardiness": {
@@ -276,7 +276,7 @@
           ]
         },
         {
-          "text": "NC State waters when the soil surface starts to feel dry, and prefers rainwater or distilled water.",
+          "text": "NC State prefers rainwater or distilled water.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -413,17 +413,18 @@
           ]
         },
         "action": {
-          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that ferns are sensitive to many spray ingredients, though horticultural oil is tolerated if the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
-            "umd-mealybugs"
+            "umd-mealybugs",
+            "umd-scale"
           ]
         }
       },
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts and adds that a heavy infestation on a fern may show few symptoms.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed. UMD adds that ferns sometimes tolerate large populations with few symptoms.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -438,7 +439,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -492,7 +493,7 @@
         }
       },
       {
-        "name": "Fungal leaf spot",
+        "name": "Leaf spot",
         "signs": {
           "text": "UMD's general description of fungal leaf spots: many tan, reddish-brown or black roughly circular spots that can run together, with leaf drop and dieback in severe cases.",
           "basis": "single-source",
@@ -501,7 +502,7 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State links it to poor air circulation or to wetting the leaves.",
+          "text": "NC State says fungal or bacterial infections can cause leaf spot, which it links to poor air circulation or to wetting the leaves.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -564,22 +565,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "Missouri Botanical Garden reports no serious insect or disease problems.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -662,7 +654,7 @@
         "mbg",
         "umd-temp"
       ],
-      "resolution": "minimum_c is 16 (safety first: the low end of NC State's preferred range and UMD's night range); the 10 C cold limit is reported in the summary."
+      "resolution": "minimum_c is 16 (safety first: the low end of NC State's preferred range and UMD's night range); ideal_c is UMD's general 21 to 27 C day range, in place of NC State's preferred 16 to 24 C, which is reported in the summary; the 10 C cold limit is reported in the summary too."
     },
     {
       "field": "taxonomy.name_status",

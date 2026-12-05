@@ -63,7 +63,7 @@
   "cultivars": [],
   "identification": {
     "summary": {
-      "text": "A small, clumping palm with slender, cane-like green stems that have bamboo-like nodes, topped by arching pinnate fronds.",
+      "text": "A small, clumping palm with slender, cane-like green stems that have bamboo-like nodes, topped by pinnate fronds.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -99,7 +99,7 @@
         ]
       },
       {
-        "text": "NC State says the end leaflets are fused at the base and sometimes larger.",
+        "text": "NC State says the end leaflets are fused at the base and sometimes larger, and that each frond has 5 to 15 lance-shaped leaflets per side.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -129,10 +129,25 @@
     },
     "flowers": [
       {
-        "text": "Small yellow flowers, with the sexes on different plants (dioecious).",
+        "text": "Small yellow flowers.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the male and the female flowers sit on separate plants.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says each sex has its own flower clusters (inflorescences).",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       },
@@ -146,7 +161,7 @@
       }
     ],
     "mature_size_indoors": {
-      "text": "NC State gives up to about 7 ft (2.1 m) tall; Missouri Botanical Garden gives 7 to 10 ft (2.1 to 3 m) tall and 3 to 6 ft wide; the RHS gives up to 2 m. None of these is an indoor figure.",
+      "text": "NC State gives up to about 7 ft (2.1 m) tall; Missouri Botanical Garden gives 7 to 10 ft (2.1 to 3 m) tall and 3 to 6 ft wide; the RHS gives a maximum height of 1.5 to 2.5 m. None of these is an indoor figure.",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -235,7 +250,7 @@
     "temperature": {
       "summary": [
         {
-          "text": "Missouri Botanical Garden says the roots are hardy into USDA zone 9 but frost can damage the fronds.",
+          "text": "Missouri Botanical Garden says the roots are hardy into USDA zone 9.",
           "basis": "single-source",
           "sources": [
             "mbg"
@@ -263,18 +278,17 @@
           ]
         },
         {
-          "text": "NC State gives USDA zones 10a to 12b; Missouri Botanical Garden gives zones 10 to 11.",
-          "basis": "confirmed",
+          "text": "NC State gives USDA zones 10a to 12b.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "mbg"
+            "ncsu"
           ]
         },
         {
-          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages (safety first).",
+          "text": "Missouri Botanical Garden gives USDA zones 10 to 11.",
           "basis": "single-source",
           "sources": [
-            "umd-temp"
+            "mbg"
           ]
         }
       ]
@@ -346,13 +360,6 @@
           "sources": [
             "rhs"
           ]
-        },
-        {
-          "text": "NC State links too much water to root rot and stem rot.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
         }
       ],
       "check_before_watering": {
@@ -392,9 +399,11 @@
       ]
     },
     "pruning": {
-      "text": "No source used describes pruning this palm.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "No source used describes repotting this palm.",
@@ -434,11 +443,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "Missouri Botanical Garden says frost can damage the fronds, so in cold climates container plants are brought inside or into a heated greenhouse for winter.",
-      "basis": "single-source",
-      "sources": [
-        "mbg"
-      ]
+      "text": "No source used gives seasonal care beyond the frost note and the winter watering advice recorded elsewhere in this record.",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -493,7 +500,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -509,7 +516,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -630,22 +637,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "The RHS describes it as generally disease-free.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -688,12 +686,10 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Chamaedorea seifrizii or C. erumpens. The only Chamaedorea entries are for C. elegans (parlor palm), which are non-toxic for dogs and cats (horses on the Bamboo Palm entry), but a finding for a related species is not a finding for this one, so no animal is marked non-toxic. NC State tags this palm's pages with 'bamboo palm', 'parlor palm' and 'reed palm', and the RHS and Missouri Botanical Garden use 'bamboo palm'; the ASPCA's entries with those names are for C. elegans. The names also clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (same animals; liver failure, death); 'bamboo' with Heavenly Bamboo (Nandina domestica, cyanogenic glycosides, toxic to dogs, cats and horses; signs weakness, seizures, coma); 'good luck' names with Oxalis (soluble calcium oxalates, toxic to dogs, cats and horses) and the Snake Plant (saponins, toxic to dogs and cats). The ASPCA's Bamboo (Phyllostachys aurea) is non-toxic but is a true bamboo.",
+      "description": "The ASPCA has no entry for Chamaedorea seifrizii or C. erumpens. The only Chamaedorea entries are for C. elegans (parlor palm), which are non-toxic for dogs and cats (horses on the Bamboo Palm entry), but a finding for a related species is not a finding for this one, so no animal is marked non-toxic. NC State tags this palm's pages with 'bamboo palm', 'parlor palm' and 'reed palm', and the RHS and Missouri Botanical Garden use 'bamboo palm'; the ASPCA's entries with those names are for C. elegans. The names also clash with TOXIC ASPCA plants: 'palm' with the Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (same animals; liver failure, death); 'bamboo' with Heavenly Bamboo (Nandina domestica, cyanogenic glycosides, toxic to dogs, cats and horses; signs weakness, seizures, coma). The ASPCA's Bamboo (Phyllostachys aurea) is non-toxic but is a true bamboo.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
-        "aspca-snake-plant",
-        "aspca-good-luck-plant",
         "aspca-heavenly-bamboo",
         "aspca-bamboo",
         "aspca-bamboo-palm-e"
@@ -712,8 +708,19 @@
       "resolution": "The names are recorded because NC State gives them, but no page about C. elegans is cited for a fact about this species."
     },
     {
+      "field": "growing_conditions.temperature",
+      "description": "RHS rates it H1C (minimum about 5 to 10 C); NC State gives USDA zones 10a to 12b and Missouri Botanical Garden zones 10 to 11; UMD's general night range is 16 to 20 C. No cited page gives an indoor temperature range for this palm.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range for foliage houseplants and the highest minimum among the cited pages; ideal_c is UMD's 21 to 27 C day range. The hardiness ratings are reported separately and are not indoor limits."
+    },
+    {
       "field": "identification.mature_size_indoors",
-      "description": "NC State: up to about 7 ft. Missouri Botanical Garden: 7 to 10 ft tall. RHS: up to 2 m.",
+      "description": "NC State: up to about 7 ft. Missouri Botanical Garden: 7 to 10 ft tall. RHS: 1.5 to 2.5 m",
       "sources": [
         "ncsu",
         "mbg",
@@ -816,20 +823,6 @@
       "publisher": "ASPCA",
       "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
-      "accessed": "2026-12-05"
-    },
-    {
-      "id": "aspca-snake-plant",
-      "publisher": "ASPCA",
-      "title": "Snake Plant (Sansevieria trifasciata; also called Good Luck Plant) (ASPCA Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
-      "accessed": "2026-12-05"
-    },
-    {
-      "id": "aspca-good-luck-plant",
-      "publisher": "ASPCA",
-      "title": "Good Luck Plant (Oxalis spp.) (ASPCA Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/good-luck-plant",
       "accessed": "2026-12-05"
     },
     {

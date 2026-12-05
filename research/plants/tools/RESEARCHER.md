@@ -181,6 +181,10 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
 - **Day and night ranges.** When a page gives separate day and night temperatures (UMD's general pages: about 70–80 °F
   by day, 60–68 °F at night), `minimum_c` comes from the night range's low end (16 °C) and `ideal_c` from the day range.
   The preferred-range rule above is for pages that give one range only.
+- **Which page sets `ideal_c` (ruling, batch 10).** `ideal_c` comes from the plant's own page when one gives a
+  range (NC State, MBG, the RHS or Penn State on this species). UMD's general day range fills `ideal_c` only when no
+  page about this plant gives one. Record the other ranges as their own claims in the temperature summary, with a
+  conflict only if they truly disagree. `minimum_c` is unchanged: safety first, the highest minimum any cited page gives.
 - **`clinical_signs` holds clinical signs only.** "Keep away from pets" is a remark, and it goes in the safety.aspca
   conflicts entry.
 - **Quote descriptive words exactly as the page gives them** (longitudinal or horizontal, herbaceous or woody). Two

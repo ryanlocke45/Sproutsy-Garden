@@ -32,12 +32,6 @@
           "rhs",
           "wfo-phan"
         ]
-      },
-      {
-        "name": "Cyrtomium falcatum (L.f.) Copel",
-        "sources": [
-          "gbif-syn"
-        ]
       }
     ],
     "sources": [
@@ -131,10 +125,17 @@
         ]
       },
       {
-        "text": "NC State says it can self-spread from spores and has naturalised in parts of the south-eastern United States; Missouri Botanical Garden says the same.",
+        "text": "It has escaped cultivation and naturalised in parts of the south-eastern United States.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says wind carries the spores easily.",
+        "basis": "single-source",
+        "sources": [
           "mbg"
         ]
       }
@@ -150,16 +151,17 @@
         ]
       },
       {
-        "text": "NC State gives fronds about 2 ft (60 cm) long with 3 to 11 pairs of leaflets 3 to 4 inches long.",
+        "text": "NC State says each frond has 3 to 11 pairs of leaflets 3 to 4 inches (8 to 10 cm) long.",
         "basis": "single-source",
         "sources": [
           "ncsu"
         ]
       },
       {
-        "text": "Missouri Botanical Garden gives fronds 1 to 2.5 ft (30 to 75 cm) long, and the RHS gives fronds to 70 cm.",
-        "basis": "conflicting",
+        "text": "Fronds are about 1 to 2.5 ft (30 to 75 cm) long: NC State says about 2 ft, Missouri Botanical Garden 1 to 2.5 ft and the RHS up to 70 cm.",
+        "basis": "confirmed",
         "sources": [
+          "ncsu",
           "mbg",
           "rhs"
         ]
@@ -364,24 +366,15 @@
   },
   "care": {
     "watering": {
-      "approach": [
-        {
-          "text": "Keep the soil moist but well drained; it does not tolerate drought.",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg",
-            "rhs"
-          ]
-        },
-        {
-          "text": "NC State says drought-weakened plants are the ones mealybugs and mites go for.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        }
-      ],
+      "approach": {
+        "text": "Keep the soil moist but well drained; it does not tolerate drought.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
       "check_before_watering": {
         "text": "UMD's general method for houseplants is to push a finger about 2 inches (5 cm) into the mix, or to lift the pot and judge its weight.",
         "basis": "single-source",
@@ -414,24 +407,14 @@
       "basis": "unknown",
       "sources": []
     },
-    "pruning": [
-      {
-        "text": "It needs no pruning.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      },
-      {
-        "text": "Frost-damaged fronds may be cut off to tidy the plant; the RHS says to do this in spring.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      }
-    ],
+    "pruning": {
+      "text": "It needs no pruning.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
     "repotting": {
       "text": "No source used describes repotting this fern.",
       "basis": "unknown",
@@ -482,7 +465,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts and adds that a heavy infestation on a fern may show few symptoms.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed. UMD adds that ferns sometimes tolerate large populations with few symptoms.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -497,7 +480,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label. UMD cautions that many spray ingredients harm ferns; it says horticultural oil is tolerated provided the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -521,10 +504,11 @@
           ]
         },
         "action": {
-          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control.",
+          "text": "UMD: isolate the plant; dab light infestations with household alcohol on a cotton swab (keep it off the leaves, which it can damage); for heavy infestations spray with insecticidal soap or a houseplant spray that lists the plant and pest on its label; discard heavily infested plants, since mealybugs are very hard to control. UMD's scale page cautions that ferns are sensitive to many spray ingredients, though horticultural oil is tolerated if the plant stays in shade until the spray has dried.",
           "basis": "single-source",
           "sources": [
-            "umd-mealybugs"
+            "umd-mealybugs",
+            "umd-scale"
           ]
         }
       },
@@ -649,22 +633,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "The RHS describes it as generally pest-free and disease-free.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -707,11 +682,14 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Five ASPCA entries (Aspidium falcatum, Fish Tail Fern, Holly Fern, Japanese Holly Fern, Polystichum Falcatum) are all Cyrtomium falcatum and list dogs and cats as non-toxic; only the Aspidium falcatum entry also lists horses (non-toxic). NC State's tags agree. The common names 'holly', 'fern holly' and 'Japanese holly' clash with real hollies: the ASPCA's American Holly (Ilex opaca) and English Holly (Ilex aquifolium) entries are TOXIC to dogs, cats and horses (principle saponins; signs vomiting, diarrhea and depression), and the same entries are listed under 'Oregon holly'. The ASPCA's Giant Holly Fern (Polystichum munitum) is a different fern, non-toxic, and its finding must not be carried over.",
+      "description": "Five ASPCA entries (Aspidium falcatum, Fish Tail Fern, Holly Fern, Japanese Holly Fern, Polystichum Falcatum) are all Cyrtomium falcatum and list dogs and cats as non-toxic; only the Aspidium falcatum entry also lists horses (non-toxic). NC State's tags agree. The common names 'holly', 'fern holly' and 'Japanese holly' clash with real hollies: the ASPCA's American Holly (Ilex opaca) and English Holly (Ilex aquifolium) entries are TOXIC to dogs, cats and horses (principle saponins; signs vomiting, diarrhea and depression), and the same entries are listed under 'Oregon holly'. The ASPCA's Giant Holly Fern (Polystichum munitum) is a different fern, non-toxic, and its finding must not be carried over. 'Oregon holly' is also an alternative name in the ASPCA's Creeping Mahonia entry (Mahonia aquifolium, non-toxic), and 'fish tail' is also part of 'Miniature Fish Tail Dwarf Palm' in the ASPCA's Chamaedorea elegans entries such as Bamboo Palm and Miniature Fish Tail (non-toxic); both are different plants whose findings must not be carried over.",
       "sources": [
         "aspca-american-holly",
         "aspca-english-holly",
         "aspca-giant-holly-fern",
+        "aspca-creeping-mahonia",
+        "aspca-bamboo-palm",
+        "aspca-miniature-fish-tail",
         "aspca-aspidium",
         "aspca-holly-fern",
         "ncsu"
@@ -741,16 +719,6 @@
         "mbg"
       ],
       "resolution": "The record follows Kew's checklist; the extra regions in Missouri Botanical Garden's text are not repeated as native range."
-    },
-    {
-      "field": "identification.leaves",
-      "description": "Missouri Botanical Garden gives fronds 1 to 2.5 ft long, NC State about 2 ft, and the RHS up to 70 cm (about 2.3 ft).",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ],
-      "resolution": "Both ranges are given."
     },
     {
       "field": "identification.mature_size_indoors",
@@ -843,6 +811,13 @@
       "accessed": "2026-12-05"
     },
     {
+      "id": "aspca-bamboo-palm",
+      "publisher": "ASPCA",
+      "title": "Bamboo Palm (Chamaedorea elegans) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm",
+      "accessed": "2026-12-05"
+    },
+    {
       "id": "aspca-american-holly",
       "publisher": "ASPCA",
       "title": "American Holly (Ilex opaca) (ASPCA Toxic and Non-Toxic Plant List)",
@@ -861,6 +836,20 @@
       "publisher": "ASPCA",
       "title": "Giant Holly Fern (Polystichum munitum) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-holly-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-creeping-mahonia",
+      "publisher": "ASPCA",
+      "title": "Creeping Mahonia (Mahonia aquifolium; also called Oregon Holly) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/creeping-mahonia",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-miniature-fish-tail",
+      "publisher": "ASPCA",
+      "title": "Miniature Fish Tail (Chamaedorea elegans) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/miniature-fish-tail",
       "accessed": "2026-12-05"
     },
     {
@@ -896,13 +885,6 @@
       "publisher": "GBIF",
       "title": "Cyrtomium falcatum, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650829",
-      "accessed": "2026-12-05"
-    },
-    {
-      "id": "gbif-syn",
-      "publisher": "GBIF",
-      "title": "Synonyms of Cyrtomium falcatum, GBIF Backbone Taxonomy",
-      "url": "https://api.gbif.org/v1/species/2650829/synonyms?limit=100",
       "accessed": "2026-12-05"
     },
     {

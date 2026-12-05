@@ -60,7 +60,7 @@
       ]
     },
     "growth_habit": {
-      "text": "The RHS describes a single-stemmed, evergreen palm with a stout trunk and a bushy habit.",
+      "text": "The RHS describes a single-stemmed, evergreen palm with a bushy habit.",
       "basis": "single-source",
       "sources": [
         "rhs"
@@ -143,22 +143,13 @@
         27
       ],
       "minimum_c": 16,
-      "hardiness": [
-        {
-          "text": "The RHS rates it H2, meaning it survives low temperatures short of freezing (about 1 to 5 C).",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
-        },
-        {
-          "text": "minimum_c is 16: this is the low end of the night range given for foliage houseplants, the highest minimum among the cited pages (safety first).",
-          "basis": "single-source",
-          "sources": [
-            "umd-temp"
-          ]
-        }
-      ]
+      "hardiness": {
+        "text": "The RHS rates it H2, meaning it survives low temperatures short of freezing (about 1 to 5 C).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
     },
     "humidity": {
       "text": "UMD's general advice for raising humidity: a tray of wet pebbles, grouping plants or a humidifier.",
@@ -261,11 +252,9 @@
       }
     ],
     "seasonal_care": {
-      "text": "The RHS describes growing it in containers that spend summer outdoors, with less water in winter.",
-      "basis": "single-source",
-      "sources": [
-        "rhs"
-      ]
+      "text": "No source used gives seasonal care beyond the points recorded under temperature, containers and watering.",
+      "basis": "unknown",
+      "sources": []
     }
   },
   "health": {
@@ -293,7 +282,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -307,7 +296,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -317,22 +306,13 @@
     ],
     "diseases": [],
     "disorders": [],
-    "prevention": [
-      {
-        "text": "The RHS describes it as generally disease-free.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -370,6 +350,15 @@
         "aspca-fan-tufted-palm"
       ],
       "resolution": "All three animals are 'not-listed', which is not the same as safe. The app must say the ASPCA does not list this palm, look it up by scientific name, and not carry over any finding from another palm."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "The RHS rates it H2 (about 1 to 5 C minimum) and gives no indoor temperature; UMD's general night range is 16 to 20 C.",
+      "sources": [
+        "rhs",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range for foliage houseplants and the highest minimum among the cited pages; ideal_c is UMD's 21 to 27 C day range. The hardiness ratings are reported separately and are not indoor limits."
     },
     {
       "field": "identification.native_range",

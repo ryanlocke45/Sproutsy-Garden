@@ -99,7 +99,7 @@
   "cultivars": [],
   "identification": {
     "summary": {
-      "text": "A slow-growing, single-stemmed palm with arching, dark green pinnate fronds, grown for generations as a tough houseplant.",
+      "text": "A single-stemmed palm with dark green pinnate fronds, grown as a houseplant.",
       "basis": "confirmed",
       "sources": [
         "ncsu",
@@ -116,6 +116,13 @@
         ]
       },
       {
+        "text": "NC State gives its growth rate as slow, calls it a tough houseplant and describes arching fronds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
         "text": "NC State says it does not sucker: pots holding several plants grow more slowly than single plants.",
         "basis": "single-source",
         "sources": [
@@ -125,11 +132,18 @@
     ],
     "leaves": [
       {
-        "text": "Arching, dark green, leathery pinnate fronds with narrow, drooping leaflets.",
+        "text": "Dark green pinnate fronds.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State describes arching, feather-shaped fronds with drooping leaflets.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -188,12 +202,11 @@
       }
     ],
     "native_range": {
-      "text": "Endemic to Lord Howe Island, Australia (NC State, RHS). Kew's checklist (via GBIF) files the native rows under the region it labels 'Norfolk Is.'.",
-      "basis": "conflicting",
+      "text": "Endemic to Lord Howe Island, Australia.",
+      "basis": "confirmed",
       "sources": [
         "ncsu",
-        "rhs",
-        "kew-wcvp"
+        "rhs"
       ]
     },
     "look_alikes": [
@@ -213,7 +226,7 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "NC State says it needs little light and suits moderate light indoors; the RHS says bright light with protection from the sun.",
+        "text": "NC State says it requires little light, suits moderate light indoors and can adapt to sunny locations (its tags include 'full sun tolerant'); the RHS says bright light with protection from the sun.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -221,10 +234,9 @@
         ]
       },
       {
-        "text": "Keep it out of direct sun (NC State: heat is tolerated only if direct sunlight is avoided; RHS: protection from the sun).",
-        "basis": "confirmed",
+        "text": "The RHS says to protect it from the sun.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "rhs"
         ]
       }
@@ -264,13 +276,6 @@
           "basis": "single-source",
           "sources": [
             "rhs"
-          ]
-        },
-        {
-          "text": "minimum_c is 16: this night low for foliage houseplants is the highest minimum among the cited pages.",
-          "basis": "single-source",
-          "sources": [
-            "umd-temp"
           ]
         }
       ]
@@ -398,9 +403,11 @@
       }
     ],
     "pruning": {
-      "text": "No source used describes pruning this palm.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
     },
     "repotting": {
       "text": "No source used describes repotting this palm.",
@@ -461,7 +468,7 @@
       {
         "name": "Scale insects",
         "signs": {
-          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts.",
+          "text": "UMD says soft scale mostly shows up as sticky honeydew on the leaves or on whatever sits beneath the plant, with leaf yellowing, early leaf shed, stunting and possibly dieback. Fern scale, an armoured scale, has white male and brown female protective covers; UMD names ferns and palms among its hosts. When males are numerous they leave the plant surface looking white, flecked or snowy; a moderate infestation causes yellow spots on the foliage and possibly early leaf shed.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -476,7 +483,7 @@
           ]
         },
         "action": {
-          "text": "UMD: quarantine plants with scale and discard heavily infested ones; choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
+          "text": "UMD: first remove scale by hand, since the insects come away when rubbed with a nail, a toothpick, a swab or a soft brush; quarantine plants with scale and discard heavily infested ones; if spraying, choose an oil, a soap or a systemic (only effective on soft brown scale), whichever carries an indoor-plant label.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -645,22 +652,13 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "The RHS describes it as generally disease-free.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
-        "basis": "single-source",
-        "sources": [
-          "umd-root-rot"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "UMD's general guidance: inspect new plants before placing them near others, and avoid excess water.",
+      "basis": "single-source",
+      "sources": [
+        "umd-root-rot"
+      ]
+    }
   },
   "safety": {
     "aspca": {
@@ -699,10 +697,14 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Three ASPCA entries (titled Kentia Palm, Paradise Palm and Forster Sentry Palm) are for Howea forsteriana and list dogs and cats as non-toxic; only the Forster Sentry Palm entry also lists horses. NC State's tags agree. The ASPCA's separate Belmore Sentry Palm entry (Howea belmoreana, a different species that NC State says is often confused with this one) is also non-toxic, but its finding is not used here. The name 'palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death).",
+      "description": "Three ASPCA entries (titled Kentia Palm, Paradise Palm and Forster Sentry Palm) are for Howea forsteriana and list dogs and cats as non-toxic; only the Forster Sentry Palm entry also lists horses. NC State's tags agree. The ASPCA's separate Belmore Sentry Palm entry (Howea belmoreana, a different species that NC State says is often confused with this one) is also non-toxic, but its finding is not used here. The name 'palm' clashes with the TOXIC Sago Palm (Cycas revoluta, Zamia; cycasin; toxic to dogs, cats and horses; signs include vomiting, melena, liver damage and death) and Cycads (liver failure, death). 'Paradise palm' also contains the word 'paradise', which clashes with TOXIC ASPCA plants: Bird of Paradise (Caesalpinia gilliesii, also filed as Poinciana gilliesii; toxic to dogs and cats), Bird of Paradise Flower (Strelitzia reginae; toxic to dogs, cats and horses) and the Bead Tree and Chinaberry Tree entries, which list 'Paradise Tree' (Melia azedarach; toxic to dogs, cats and horses). They are different plants and their findings do not apply to this palm.",
       "sources": [
         "aspca-sago-palm",
         "aspca-cycads",
+        "aspca-bird-paradise",
+        "aspca-bird-paradise-flower",
+        "aspca-bead-tree",
+        "aspca-chinaberry",
         "aspca-belmore",
         "aspca-forster",
         "aspca-kentia",
@@ -722,22 +724,32 @@
     },
     {
       "field": "identification.native_range",
-      "description": "NC State and the RHS say Lord Howe Island. Kew's checklist (via GBIF) lists the native range under 'Norfolk Is.', its label for the region.",
+      "description": "NC State and the RHS say Lord Howe Island. Kew's checklist (via GBIF) lists the native range under 'Norfolk Is.', which is the label of the region in Kew's scheme (TDWG NFK), not a claim that the palm is native to Norfolk Island itself.",
       "sources": [
         "ncsu",
         "rhs",
         "kew-wcvp"
       ],
-      "resolution": "The record says Lord Howe Island, the place the two plant pages name."
+      "resolution": "No publisher disagrees: the record says Lord Howe Island, the place the two plant pages name."
     },
     {
       "field": "growing_conditions.light",
-      "description": "NC State says it requires little light and suits moderate light indoors; the RHS says bright light with protection from the sun.",
+      "description": "NC State says it requires little light, suits moderate light indoors and can adapt to sunny locations; its light attributes list dappled sunlight and partial shade (2 to 6 hours of direct sun) and its tags include 'full sun tolerant'. The RHS says bright light with protection from the sun.",
       "sources": [
         "ncsu",
         "rhs"
       ],
-      "resolution": "The app advises moderate to bright, indirect light and no hot direct sun."
+      "resolution": "The app advises moderate to bright, indirect light and notes that NC State says it can adapt to sunny spots while the RHS advises protection from the sun."
+    },
+    {
+      "field": "growing_conditions.temperature",
+      "description": "RHS rates it H1A (minimum above about 15 C); NC State gives USDA zones 9b to 11b and no indoor floor, only temperatures comfortable for people; UMD's general night range is 16 to 20 C.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "umd-temp"
+      ],
+      "resolution": "minimum_c is 16, the low end of UMD's general night range for foliage houseplants and the highest minimum among the cited pages; ideal_c is UMD's 21 to 27 C day range. The hardiness ratings are reported separately and are not indoor limits."
     },
     {
       "field": "care.fertilising",
@@ -829,6 +841,34 @@
       "publisher": "ASPCA",
       "title": "Cycads (Cycas and Zamia species) (ASPCA Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bird-paradise",
+      "publisher": "ASPCA",
+      "title": "Bird of Paradise (Caesalpinia gilliesii) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bird-paradise-flower",
+      "publisher": "ASPCA",
+      "title": "Bird of Paradise Flower (Strelitzia reginae) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bead-tree",
+      "publisher": "ASPCA",
+      "title": "Bead Tree (Melia azedarach; also called Paradise Tree) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bead-tree",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chinaberry",
+      "publisher": "ASPCA",
+      "title": "Chinaberry Tree (Melia azedarach; also called Paradise Tree) (ASPCA Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinaberry-tree",
       "accessed": "2026-12-05"
     },
     {
