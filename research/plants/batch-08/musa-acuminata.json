@@ -105,15 +105,32 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "A fast-growing, suckering, evergreen perennial with huge paddle-shaped leaves whose overlapping bases form a trunk-like false stem; many of the ornamental bananas in garden centres derive from it, either as selections or as one parent of a hybrid.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs-dc"
-      ]
-    },
+    "summary": [
+      {
+        "text": "A fast-growing, suckering, evergreen perennial with huge paddle-shaped leaves whose overlapping bases form a trunk-like false stem.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs-dc"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden say many of the ornamental bananas sold in garden centres belong to this species.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden adds that others are hybrids with this species as one parent.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
     "growth_habit": [
       {
         "text": "Erect and suckering; the false stem dies after fruiting while the roots send up new shoots.",
@@ -500,7 +517,7 @@
     ],
     "seasonal_care": [
       {
-        "text": "Missouri Botanical Garden lists four ways to overwinter an outdoor plant: bring a container indoors as a houseplant in a sunny room with less water and feeding; cut the foliage back and keep the container cool, dark and frost-free with just a little moisture; or lift the plant and store it wrapped, cool and dark and frost-free.",
+        "text": "Missouri Botanical Garden lists four ways to overwinter an outdoor plant: bring a container indoors as a houseplant in a sunny room with less water and feeding; cut the foliage back to 6 to 8 inches and keep the container cool, dark and frost-free with just a little moisture; remove a too-heavy plant from its container, wrap the roots in plastic and store them cool, dark and frost-free; or, for a plant growing in the ground, dig it up, wrap the roots, trim the leaves and store it the same way.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -518,20 +535,30 @@
   "health": {
     "pests": [
       {
-        "name": "Aphids, spider mites, mealybugs and scale",
+        "name": "Aphids and spider mites",
         "signs": {
           "text": "No source used here describes the signs on this plant.",
           "basis": "unknown",
           "sources": []
         },
-        "likely_causes": {
-          "text": "Both NC State and Missouri Botanical Garden name aphids, spider mites, mealybugs and scale as things to look out for when it is grown indoors.",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "NC State and Missouri Botanical Garden name aphids and spider mites as things to watch for on houseplants.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS names glasshouse red spider mite and aphids as possible trouble, chiefly in a glasshouse.",
+            "basis": "single-source",
+            "sources": [
+              "rhs-dc",
+              "rhs-z"
+            ]
+          }
+        ],
         "action": {
           "text": "No source used here gives treatment for these pests on this plant.",
           "basis": "unknown",
@@ -548,7 +575,7 @@
           ]
         },
         "likely_causes": {
-          "text": "Listed as a pest of this plant by NC State, Missouri Botanical Garden and the RHS.",
+          "text": "NC State and Missouri Botanical Garden name mealybugs for houseplants, and the RHS lists them as possible trouble, chiefly in a glasshouse.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -574,7 +601,7 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden list scale as a pest to watch for.",
+          "text": "NC State and Missouri Botanical Garden list scale as a pest to watch for on houseplants.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -588,27 +615,6 @@
             "umd-scale"
           ]
         }
-      },
-      {
-        "name": "Glasshouse red spider mite",
-        "signs": {
-          "text": "No source used here describes the signs on this plant.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "likely_causes": {
-          "text": "The RHS says this mite, along with mealybugs and aphids, can cause trouble, above all in a glasshouse.",
-          "basis": "single-source",
-          "sources": [
-            "rhs-dc",
-            "rhs-z"
-          ]
-        },
-        "action": {
-          "text": "No source used here gives treatment for this pest on this plant.",
-          "basis": "unknown",
-          "sources": []
-        }
       }
     ],
     "diseases": [
@@ -620,13 +626,11 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden say the plant is susceptible to anthracnose, wilt and mosaic virus; the RHS calls both cultivars generally disease-free.",
-          "basis": "conflicting",
+          "text": "NC State and Missouri Botanical Garden say the plant is susceptible to anthracnose, wilt and mosaic virus.",
+          "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg",
-            "rhs-dc",
-            "rhs-z"
+            "mbg"
           ]
         },
         "action": {
@@ -645,7 +649,7 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names root rot for this plant.",
+          "text": "UMD names soil fungi such as Pythium, Phytophthora and Rhizoctonia as the most common causes of root rot in indoor plants and advises avoiding excess water; no species page names root rot for this plant.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -657,6 +661,29 @@
           "sources": [
             "umd-root-rot"
           ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State reports no known insect or disease problems, Missouri Botanical Garden no serious ones, and the RHS calls both cultivars generally disease-free.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs-dc",
+            "rhs-z"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -820,17 +847,6 @@
         "mbg"
       ],
       "resolution": "Southeast Asia is the confirmed part; the rest is recorded as disputed."
-    },
-    {
-      "field": "health.diseases",
-      "description": "NC State and Missouri Botanical Garden list anthracnose, wilt and mosaic virus; the RHS calls both cultivars generally disease-free.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs-dc",
-        "rhs-z"
-      ],
-      "resolution": "Both views are recorded."
     },
     {
       "field": "growing_conditions.temperature.summary",

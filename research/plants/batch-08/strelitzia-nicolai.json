@@ -236,8 +236,8 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "A bright position out of the hottest sun: NC State says bright indirect light, and the RHS wants strong light but shaded from midsummer heat.",
-        "basis": "confirmed",
+        "text": "NC State's text says bright, indirect light, but its light attribute says partial shade with direct sun for 2 to 6 hours; the RHS wants full light shaded from hot sun and lists full sun or partial shade as the position.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "rhs"
@@ -273,6 +273,13 @@
           "sources": [
             "rhs"
           ]
+        },
+        {
+          "text": "UMD's general figures for foliage houseplants are 70 to 80 °F (21 to 27 °C) by day and 60 to 68 °F (16 to 20 °C) at night; this plant's own figures come from NC State.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
         }
       ],
       "ideal_c": [
@@ -289,8 +296,8 @@
           ]
         },
         {
-          "text": "USDA zones 10 to 11 (NC State) and 9B to 11 (UF).",
-          "basis": "confirmed",
+          "text": "USDA zones differ: NC State lists 10a to 11b, and UF grows it outdoors in zones 9B to 11.",
+          "basis": "conflicting",
           "sources": [
             "ncsu",
             "uf"
@@ -460,13 +467,6 @@
         "sources": [
           "ncsu"
         ]
-      },
-      {
-        "text": "UMD's general ranges for foliage plants are 70 to 80 °F by day and 60 to 68 °F at night; this plant's own figures come from NC State.",
-        "basis": "single-source",
-        "sources": [
-          "umd-temp"
-        ]
       }
     ]
   },
@@ -482,10 +482,11 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State lists scale as a pest to watch for.",
-          "basis": "single-source",
+          "text": "NC State lists scale as a pest to watch for, and the RHS says the plant may be susceptible to scale insects.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "rhs"
           ]
         },
         "action": {
@@ -506,10 +507,11 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State lists mealybugs as a pest to watch for.",
-          "basis": "single-source",
+          "text": "NC State lists mealybugs as a pest to watch for, and the RHS says the plant may be susceptible to them.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "rhs"
           ]
         },
         "action": {
@@ -527,13 +529,22 @@
           "basis": "unknown",
           "sources": []
         },
-        "likely_causes": {
-          "text": "NC State says to monitor for spider mites and aphids.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "NC State says to monitor for spider mites and aphids.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS names glasshouse red spider mite.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
         "action": {
           "text": "No source used here gives treatment for these pests on this plant.",
           "basis": "unknown",
@@ -574,13 +585,11 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD links root rots to excess water and poor drainage; NC State asks for well-drained soil but names no disease for this plant.",
-          "basis": "estimated",
+          "text": "UMD names soil fungi such as Pythium, Phytophthora and Rhizoctonia as the most common causes of root rot in indoor plants and advises avoiding excess water; no species page names a disease for this plant.",
+          "basis": "single-source",
           "sources": [
-            "umd-root-rot",
-            "ncsu"
-          ],
-          "reasoning": "Inferred: NC State says there are no significant known diseases for this plant, so the cause is UMD's general account only."
+            "umd-root-rot"
+          ]
         },
         "action": {
           "text": "UMD's general advice: avoid excess water, use clean pots and sterile potting mix, separate infected plants, and discard severely infected ones.",
@@ -588,6 +597,27 @@
           "sources": [
             "umd-root-rot"
           ]
+        }
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State reports no significant known diseases, and the RHS calls the plant generally disease-free.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -700,8 +730,8 @@
       "listed": true,
       "match": "related-species",
       "listed_as": [
-        "Bird of Paradise Flower",
-        "Bird's Tongue Flower"
+        "Bird of Paradise Flower (listed as Strelitzia reginae, a different species)",
+        "Bird's Tongue Flower (listed as Strelitzia reginae, a different species)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -712,7 +742,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "GI irritants, as the ASPCA gives them for Strelitzia reginae; there is no ASPCA entry for S. nicolai itself.",
+      "text": "GI irritants (as given for Strelitzia reginae).",
       "basis": "single-source",
       "sources": [
         "aspca-bop-flower"
@@ -756,6 +786,24 @@
       "sources": [
         "ncsu",
         "rhs"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright, indirect light while its light attribute says partial shade with direct sun for 2 to 6 hours; the RHS wants full light shaded from hot sun and lists full sun or partial shade.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "growing_conditions.temperature.hardiness",
+      "description": "NC State lists USDA zones 10a to 11b; UF says it is grown outdoors in zones 9B to 11.",
+      "sources": [
+        "ncsu",
+        "uf"
       ],
       "resolution": "Both are recorded."
     },

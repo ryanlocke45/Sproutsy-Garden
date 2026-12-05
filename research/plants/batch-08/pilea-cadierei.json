@@ -98,11 +98,17 @@
     ],
     "leaves": [
       {
-        "text": "Dark green leaves, oval to egg-shaped with serrated edges, each marked by four lines of raised silver patches; this look explains the name aluminum plant.",
+        "text": "The deep green, saw-edged leaves are elliptic to obovate and carry four rows of raised silver patches, which explains the name aluminum plant.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Penn State calls the foliage elliptic, with silvery-white stripes.",
+        "basis": "single-source",
+        "sources": [
           "psu"
         ]
       },
@@ -201,9 +207,11 @@
         ]
       },
       {
-        "text": "The RHS lists full to partial shade.",
-        "basis": "single-source",
+        "text": "The wider position settings are darker than that: NC State's light attribute lists dappled sunlight and deep shade (under 2 hours of direct sun), Missouri Botanical Garden's sun line says part shade, and the RHS lists full or partial shade.",
+        "basis": "conflicting",
         "sources": [
+          "ncsu",
+          "mbg",
           "rhs"
         ]
       }
@@ -325,22 +333,13 @@
           "mbg"
         ]
       },
-      "signs_of_overwatering": [
-        {
-          "text": "NC State says overwatering or poor drainage commonly causes root rot.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
-          "basis": "single-source",
-          "sources": [
-            "umd-overwatered"
-          ]
-        }
-      ],
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
       "signs_of_underwatering": {
         "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
         "basis": "single-source",
@@ -515,13 +514,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the plant generally pest-free; NC State, Missouri Botanical Garden and Penn State list common houseplant pests.",
-          "basis": "conflicting",
+          "text": "The RHS calls the plant generally pest-free.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
-            "ncsu",
-            "mbg",
-            "psu"
+            "rhs"
           ]
         },
         "action": {
@@ -542,7 +538,7 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State says overwatering or poor drainage commonly causes root rot; Missouri Botanical Garden also says stem rot may occur.",
+          "text": "NC State says overwatering or poor drainage commonly causes root rot.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -554,6 +550,26 @@
           "sources": [
             "umd-root-rot"
           ]
+        }
+      },
+      {
+        "name": "Stem rot",
+        "signs": {
+          "text": "No source used here describes the signs on this plant.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "Missouri Botanical Garden says stem rot may occur.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives treatment.",
+          "basis": "unknown",
+          "sources": []
         }
       },
       {
@@ -589,14 +605,22 @@
             "psu"
           ]
         },
-        "likely_causes": {
-          "text": "Missouri Botanical Garden says leaf spots may occur; Penn State links bacterial leaf spot to overly high humidity.",
-          "basis": "confirmed",
-          "sources": [
-            "mbg",
-            "psu"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "Missouri Botanical Garden says leaf spots may occur.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          },
+          {
+            "text": "Penn State links bacterial leaf spot to overly high humidity.",
+            "basis": "single-source",
+            "sources": [
+              "psu"
+            ]
+          }
+        ],
         "action": [
           {
             "text": "Penn State says to remove and throw away affected leaves promptly, lower the humidity and improve air circulation.",
@@ -622,13 +646,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the plant generally disease-free; NC State, Missouri Botanical Garden and Penn State describe several diseases.",
-          "basis": "conflicting",
+          "text": "The RHS calls the plant generally disease-free.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
-            "ncsu",
-            "mbg",
-            "psu"
+            "rhs"
           ]
         },
         "action": {
@@ -665,12 +686,13 @@
             ]
           },
           {
-            "text": "NC State and Missouri Botanical Garden say pinching stem tips keeps the plant compact.",
-            "basis": "confirmed",
+            "text": "Pinch the stem tips to encourage a compact, bushy plant.",
+            "basis": "estimated",
             "sources": [
               "ncsu",
               "mbg"
-            ]
+            ],
+            "reasoning": "NC State and Missouri Botanical Garden give pinching as routine advice for compactness; neither names it as the remedy for leggy growth."
           }
         ]
       },
@@ -778,26 +800,15 @@
       "resolution": "Both are recorded."
     },
     {
-      "field": "health.pests",
-      "description": "The RHS says generally pest-free; NC State, Missouri Botanical Garden and Penn State list typical houseplant pests.",
+      "field": "growing_conditions.light",
+      "description": "NC State, Missouri Botanical Garden and Penn State say bright, indirect light in their text, while NC State's light attribute (dappled sunlight, deep shade), Missouri Botanical Garden's sun line (part shade) and the RHS position (full or partial shade) are darker.",
       "sources": [
-        "rhs",
         "ncsu",
         "mbg",
-        "psu"
+        "psu",
+        "rhs"
       ],
-      "resolution": "Both are recorded."
-    },
-    {
-      "field": "health.diseases",
-      "description": "The RHS says generally disease-free; NC State, Missouri Botanical Garden and Penn State name root rot, mildew, leaf spots or stem rot.",
-      "sources": [
-        "rhs",
-        "ncsu",
-        "mbg",
-        "psu"
-      ],
-      "resolution": "Both are recorded."
+      "resolution": "Both are recorded; the claim is marked conflicting."
     },
     {
       "field": "growing_conditions.temperature.summary",

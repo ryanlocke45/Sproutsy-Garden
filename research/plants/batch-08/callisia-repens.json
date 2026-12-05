@@ -110,14 +110,31 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "A low, trailing, mat-forming evergreen perennial with tiny, slightly fleshy leaves and purple stems that root at the nodes; grown in hanging baskets and containers.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "rhs"
-      ]
-    },
+    "summary": [
+      {
+        "text": "A low, trailing, mat-forming evergreen perennial with tiny, slightly fleshy leaves and stems that root at the nodes.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Both pages describe it as a hanging-basket or container plant.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State calls it a trailing succulent with purple stems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "growth_habit": [
       {
         "text": "Creeping, cascading and dense, with stems that root where they touch the ground.",
@@ -145,11 +162,18 @@
         ]
       },
       {
-        "text": "Leaf size differs: NC State says up to about 1.5 inches (4 cm) long and 0.75 inch wide; the RHS says up to 4 cm.",
-        "basis": "conflicting",
+        "text": "Leaves reach about 4 cm (1.5 inches) long; NC State adds up to 0.75 inch wide.",
+        "basis": "confirmed",
         "sources": [
           "ncsu",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State's attribute list gives leaf length as 1 to 3 inches, wider than its own description.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -169,11 +193,18 @@
     },
     "flowers": [
       {
-        "text": "Small white (NC State: or pink) flowers in the leaf axils in late spring to early summer, followed by capsules of seed.",
+        "text": "Clusters of tiny white flowers in the leaf axils in late spring to early summer.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State adds that flowers may also be pink and are followed by seed capsules.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       }
     ],
@@ -189,7 +220,7 @@
     ],
     "native_range": [
       {
-        "text": "Tropical America, from the southern United States (Texas) south through Mexico, Central America and the Caribbean to northern and eastern South America.",
+        "text": "Tropical America, from south-east Texas through Mexico, Central America and the Caribbean into South America, including Peru, Bolivia, Paraguay and northern Argentina.",
         "basis": "confirmed",
         "sources": [
           "kew",
@@ -197,11 +228,25 @@
         ]
       },
       {
-        "text": "Introduced in Florida, Louisiana, Bangladesh and south-east China (NC State), and also California (Kew).",
+        "text": "Kew also lists Mississippi without an introduced mark.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
+        ]
+      },
+      {
+        "text": "Introduced in Florida, Louisiana, Bangladesh and south-east China.",
         "basis": "confirmed",
         "sources": [
           "kew",
           "ncsu"
+        ]
+      },
+      {
+        "text": "Kew also marks California as introduced.",
+        "basis": "single-source",
+        "sources": [
+          "kew"
         ]
       }
     ],
@@ -220,8 +265,8 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "Bright, indirect or filtered light and part shade.",
-        "basis": "confirmed",
+        "text": "NC State's text says bright, indirect sunlight, but its light attribute says partial shade with direct sun for only part of the day (2 to 6 hours); the RHS says partial shade as position and bright filtered light in cultivation.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "rhs"
@@ -275,11 +320,9 @@
       ]
     },
     "humidity": {
-      "text": "UMD's general advice: nearly all indoor plants benefit from extra humidity, for example from a pebble-and-water tray, grouping plants, or a humidifier.",
-      "basis": "single-source",
-      "sources": [
-        "umd-temp"
-      ]
+      "text": "No species page gives humidity advice. UMD's general humidity advice excludes succulents, which NC State calls this plant, so it is not used.",
+      "basis": "unknown",
+      "sources": []
     },
     "soil": [
       {
@@ -329,33 +372,22 @@
         }
       ],
       "check_before_watering": {
-        "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
-        "basis": "single-source",
-        "sources": [
-          "umd-watering"
-        ]
+        "text": "No species page gives a check. UMD's finger test names succulents as an exception, and NC State calls this plant a succulent, so it is not used.",
+        "basis": "unknown",
+        "sources": []
       },
       "seasonal_adjustment": {
         "text": "No page used here gives winter watering advice for this plant.",
         "basis": "unknown",
         "sources": []
       },
-      "signs_of_overwatering": [
-        {
-          "text": "NC State warns that excess water can bring on root rot or fungal problems.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
-          "basis": "single-source",
-          "sources": [
-            "umd-overwatered"
-          ]
-        }
-      ],
+      "signs_of_overwatering": {
+        "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
+        "basis": "single-source",
+        "sources": [
+          "umd-overwatered"
+        ]
+      },
       "signs_of_underwatering": {
         "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
         "basis": "single-source",
@@ -518,11 +550,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the plant generally pest-free, while NC State lists spider mites, aphids and mealybugs.",
-          "basis": "conflicting",
+          "text": "The RHS calls the plant generally pest-free.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
-            "ncsu"
+            "rhs"
           ]
         },
         "action": {
@@ -565,11 +596,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the plant generally disease-free, while NC State names root rot and fungal diseases after overwatering.",
-          "basis": "conflicting",
+          "text": "The RHS calls the plant generally disease-free.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
-            "ncsu"
+            "rhs"
           ]
         },
         "action": {
@@ -597,12 +627,13 @@
           ]
         },
         "action": {
-          "text": "Keep it in bright, indirect or filtered light.",
-          "basis": "confirmed",
+          "text": "Move it out of intense direct sun into bright, indirect or filtered light.",
+          "basis": "estimated",
           "sources": [
             "ncsu",
             "rhs"
-          ]
+          ],
+          "reasoning": "Inferred from the cause NC State gives (intense direct sun) and the light both pages recommend; no page names this as the remedy."
         }
       },
       {
@@ -622,22 +653,13 @@
             "umd-low-light"
           ]
         },
-        "action": [
-          {
-            "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
-            "basis": "single-source",
-            "sources": [
-              "umd-low-light"
-            ]
-          },
-          {
-            "text": "NC State says pruning controls growth.",
-            "basis": "single-source",
-            "sources": [
-              "ncsu"
-            ]
-          }
-        ]
+        "action": {
+          "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
+          "basis": "single-source",
+          "sources": [
+            "umd-low-light"
+          ]
+        }
       }
     ],
     "prevention": {
@@ -661,11 +683,9 @@
       "sources": []
     },
     "toxic_principles": {
-      "text": "Calcium oxalate crystals.",
-      "basis": "single-source",
-      "sources": [
-        "ncsu"
-      ]
+      "text": "The ASPCA has no entry for this plant, so no toxic principle is given for pets.",
+      "basis": "unknown",
+      "sources": []
     },
     "clinical_signs": {
       "text": "The ASPCA has no entry for this plant, so it gives no clinical signs.",
@@ -683,7 +703,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Callisia repens, its synonyms (Tradescantia repens, Tradescantia callisia, Hapalanthus repens) or its common names (turtle vine, creeping inch plant, creeping basket plant). Not listed is not the same as safe. NC State, however, calls the plant toxic to children and pets when swallowed, that the sap may irritate the skin of people and pets, and tags it a problem for cats and dogs. 'Inch plant' is also the ASPCA's name for Tradescantia fluminensis (Inch Plant, Variegated Inch Plant, Variegated Laurel), listed as toxic to dogs, cats and horses, and the ASPCA lists Tahitian Bridal Veil (Gibasis geniculata, filed as Tradescantia multiflora) as toxic to dogs and cats. The ASPCA's Giant White Inch Plant (Albiflora) is non-toxic to dogs, cats and horses.",
+      "description": "The ASPCA has no entry for Callisia repens, its synonyms (Tradescantia repens, Tradescantia callisia, Hapalanthus repens) or its common names (turtle vine, creeping inch plant, creeping basket plant). Not listed is not the same as safe. NC State, however, warns that swallowing the plant is harmful to pets and children, that the sap may irritate the skin of people and pets, and tags it a problem for cats and dogs; its poison section names calcium oxalate crystals as the principle (in the flowers, leaves, sap and stems) and names nausea, vomiting, diarrhoea, poor appetite, a swollen throat and breathing or swallowing difficulty in young people and animals. 'Inch plant' is also the ASPCA's name for Tradescantia fluminensis (Inch Plant, Variegated Inch Plant, Variegated Laurel), listed as toxic to dogs, cats and horses, and the ASPCA lists Tahitian Bridal Veil (Gibasis geniculata, filed as Tradescantia multiflora) as toxic to dogs and cats. The ASPCA's Giant White Inch Plant (Albiflora) is non-toxic to dogs, cats and horses.",
       "sources": [
         "ncsu",
         "aspca-inch",
@@ -695,13 +715,13 @@
       "resolution": "The ASPCA fields stay not-listed. The Tradescantia results are not carried over because WFO and GBIF place this plant in Callisia, a different genus. The app should show the NC State caution and must not show a safe label for this plant, and must look up by scientific name so 'inch plant' results are not mixed up."
     },
     {
-      "field": "identification.leaves",
-      "description": "Leaf length is up to about 1.5 inches (NC State) or 4 cm (RHS); the figures are close but not the same.",
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright, indirect sunlight; its light attribute says partial shade, with direct sunlight for part of the day (2 to 6 hours). The RHS gives partial shade as the position and bright filtered light in its cultivation note.",
       "sources": [
         "ncsu",
         "rhs"
       ],
-      "resolution": "Both are recorded."
+      "resolution": "Both are recorded; the claim is marked conflicting."
     },
     {
       "field": "identification.mature_size_indoors",
@@ -711,24 +731,6 @@
         "rhs"
       ],
       "resolution": "Both are shown, labelled as general figures."
-    },
-    {
-      "field": "health.pests",
-      "description": "The RHS says generally pest-free; NC State lists spider mites, aphids and mealybugs.",
-      "sources": [
-        "rhs",
-        "ncsu"
-      ],
-      "resolution": "Both are recorded."
-    },
-    {
-      "field": "health.diseases",
-      "description": "The RHS says generally disease-free; NC State names root rot and fungal diseases after overwatering.",
-      "sources": [
-        "rhs",
-        "ncsu"
-      ],
-      "resolution": "Both are recorded."
     },
     {
       "field": "growing_conditions.temperature.summary",
@@ -785,13 +787,6 @@
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
-    },
-    {
-      "id": "umd-temp",
-      "publisher": "University of Maryland Extension",
-      "title": "Temperature and Humidity for Indoor Plants",
-      "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
       "accessed": "2026-12-04"
     },
     {

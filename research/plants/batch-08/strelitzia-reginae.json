@@ -358,15 +358,31 @@
   },
   "care": {
     "watering": {
-      "approach": {
-        "text": "Water generously while the plant is growing.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      },
+      "approach": [
+        {
+          "text": "Water generously while the plant is growing.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden lists drought among the things it tolerates, and says an established plant can survive with very little water.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "UF credits it with drought tolerance.",
+          "basis": "single-source",
+          "sources": [
+            "uf"
+          ]
+        }
+      ],
       "check_before_watering": {
         "text": "UMD's general method for houseplants: push a finger about 2 inches (5 cm) into the mix, or lift the pot and judge its weight, instead of watering on a calendar.",
         "basis": "single-source",
@@ -622,6 +638,29 @@
         }
       },
       {
+        "name": "Pest risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "NC State calls it usually pest- and disease-free, and UF says major pest issues are rare.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "uf"
+            ]
+          }
+        ],
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
         "name": "Other pests listed by UF (landscape)",
         "signs": {
           "text": "UF names the pests but does not describe their signs.",
@@ -678,6 +717,27 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Disease risk overall",
+        "signs": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State calls it usually pest- and disease-free, and the RHS calls it generally disease-free.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "Not described.",
+          "basis": "unknown",
+          "sources": []
+        }
       },
       {
         "name": "Root rot",
@@ -804,10 +864,10 @@
     },
     "toxic_principles": {
       "text": "GI irritants.",
-      "basis": "confirmed",
+      "basis": "single-source",
       "sources": [
         "aspca-bop-flower",
-        "ncsu"
+        "aspca-birds-tongue"
       ]
     },
     "clinical_signs": {
@@ -819,7 +879,7 @@
       ]
     },
     "people": {
-      "text": "NC State rates the poison severity low and lists mild nausea, vomiting and drowsiness, mainly from the fruit and seeds; it says the plant does not cause contact dermatitis.",
+      "text": "NC State rates the poison severity low and lists mild nausea, vomiting and drowsiness, mainly from the fruit and seeds; it names GI irritants as the principle and says the plant does not cause contact dermatitis.",
       "basis": "single-source",
       "sources": [
         "ncsu"
@@ -829,7 +889,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "'Bird of paradise' is also the ASPCA's name for a different plant, Caesalpinia gilliesii (also filed as Poinciana gilliesii, with the names Poinciana, Brazilwood, Barbados Pride and Pride of Barbados). Those entries list dogs and cats as toxic (the 'Poinciana' entry adds horses) and describe oral irritation, burning of the mouth, drooling, vomiting, diarrhoea and incoordination, with deaths in rabbits reported. The ASPCA's own Strelitzia entries say it must not be confused with that plant, which is more toxic. Strelitzia reginae is listed as toxic to dogs, cats and horses, with mild signs.",
+      "description": "'Bird of paradise' is also the ASPCA's name for a different plant, Caesalpinia gilliesii (also filed as Poinciana gilliesii, with the names Poinciana, Brazilwood, Barbados Pride and Pride of Barbados). Those entries list dogs and cats as toxic (the 'Poinciana' entry adds horses) and describe oral irritation, burning of the mouth, drooling, vomiting, diarrhoea and incoordination, with deaths in rabbits reported. The ASPCA's own Strelitzia entries say it must not be confused with that plant, which is more toxic. Strelitzia reginae is listed as toxic to dogs, cats and horses, with mild signs. NC State's own page calls it harmful to cats, dogs and horses and tags it a problem for all three, which agrees with the ASPCA.",
       "sources": [
         "aspca-bop-flower",
         "aspca-birds-tongue",
@@ -837,7 +897,8 @@
         "aspca-bop-2",
         "aspca-poinciana",
         "aspca-barbados-2",
-        "aspca-brazilwood"
+        "aspca-brazilwood",
+        "ncsu"
       ],
       "resolution": "The record uses only the two Strelitzia reginae entries. The app must look the answer up by scientific name and must never show the Caesalpinia result under this plant, or this plant's milder signs under Caesalpinia."
     },

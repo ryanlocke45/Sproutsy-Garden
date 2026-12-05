@@ -89,15 +89,25 @@
     }
   ],
   "identification": {
-    "summary": {
-      "text": "A vigorous evergreen vine from tropical America that climbs by forked tendrils and carries glossy, dark green leaves split into three toothed leaflets; sold as a houseplant mostly under the name Cissus rhombifolia.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "summary": [
+      {
+        "text": "A vigorous evergreen vine from tropical America that climbs by forked tendrils and carries glossy, dark green leaves split into three toothed leaflets.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State and Missouri Botanical Garden say it is also known as Cissus rhombifolia.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      }
+    ],
     "growth_habit": [
       {
         "text": "A climbing, cascading vine; it suits hanging baskets and trellises.",
@@ -141,14 +151,23 @@
         ]
       }
     ],
-    "stems_and_roots": {
-      "text": "Young stems are yellowish with reddish hairs.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "Young stems carry reddish hairs.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State says young stems are yellow.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "flowers": [
       {
         "text": "Small greenish flowers that are not showy and seldom appear on cultivated plants, sometimes followed by dark berries.",
@@ -212,7 +231,7 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "Bright, indirect or filtered light, though it tolerates a range of lighting.",
+        "text": "Bright, indirect or filtered light.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -221,12 +240,25 @@
         ]
       },
       {
-        "text": "NC State and Missouri Botanical Garden say it tolerates heavy shade; the RHS lists full sun or partial shade for the species outdoors and partial shade for 'Ellen Danica'.",
+        "text": "NC State and Missouri Botanical Garden say it tolerates a range of lighting, including heavy shade.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
-          "mbg",
-          "rhs",
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State's light attribute lists dappled sunlight or partial shade with direct sun for part of the day (2 to 6 hours), and the RHS lists full sun or partial shade as the species position; these are wider than the bright indirect or filtered light both give in their text.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS lists partial shade as the position for 'Ellen Danica'.",
+        "basis": "single-source",
+        "sources": [
           "rhs-ed"
         ]
       }
@@ -305,8 +337,7 @@
         "text": "The RHS suggests a peat-free, loam-based compost.",
         "basis": "single-source",
         "sources": [
-          "rhs",
-          "rhs-ed"
+          "rhs"
         ]
       }
     ],
@@ -353,8 +384,7 @@
         "sources": [
           "ncsu",
           "mbg",
-          "rhs",
-          "rhs-ed"
+          "rhs"
         ]
       },
       "signs_of_overwatering": [
@@ -393,8 +423,8 @@
     },
     "fertilising": [
       {
-        "text": "A balanced liquid feed each month (RHS); NC State says four feeds a year in the growing season.",
-        "basis": "confirmed",
+        "text": "Feeding frequency differs: the RHS says a balanced liquid feed every month (also for 'Ellen Danica'), NC State quarterly in the growing months.",
+        "basis": "conflicting",
         "sources": [
           "ncsu",
           "rhs",
@@ -453,26 +483,27 @@
             ]
           },
           {
-            "text": "The RHS says to take hardwood or greenwood cuttings in summer, and semi-ripe cuttings of 'Ellen Danica' in summer.",
+            "text": "The RHS says to take hardwood or greenwood cuttings in summer.",
             "basis": "single-source",
             "sources": [
-              "rhs",
+              "rhs"
+            ]
+          },
+          {
+            "text": "For 'Ellen Danica' the RHS says semi-ripe cuttings in summer.",
+            "basis": "single-source",
+            "sources": [
               "rhs-ed"
             ]
           }
         ]
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "Reduce watering in winter and keep the plant above 50 °F (10 °C).",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "No page used here gives seasonal care beyond the winter watering and minimum temperature recorded above.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "health": {
     "pests": [
@@ -654,11 +685,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the species generally disease-free, which conflicts with NC State and Missouri Botanical Garden listing mildew, leaf spots and rots.",
-          "basis": "conflicting",
+          "text": "The RHS calls the species generally disease-free, and Missouri Botanical Garden reports no serious insect or disease problems.",
+          "basis": "confirmed",
           "sources": [
             "rhs",
-            "ncsu",
             "mbg"
           ]
         },
@@ -689,12 +719,13 @@
           ]
         },
         "action": {
-          "text": "Adjust watering: keep the mix steadily moist from spring to fall and cut back in winter.",
-          "basis": "confirmed",
+          "text": "Correct the watering: keep the mix steadily moist from spring to fall and cut back in winter.",
+          "basis": "estimated",
           "sources": [
             "ncsu",
             "mbg"
-          ]
+          ],
+          "reasoning": "Inferred from the cause both pages give (soil too wet, or too dry) and their general watering advice; neither names this as the remedy for leaf drop."
         }
       },
       {
@@ -769,22 +800,25 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA's Grape Ivy entry (also called Venezuela treebine) names Cissus rhombifolia, which WFO and GBIF place as a synonym of Cissus alata, so it is this plant. It lists dogs, cats and horses as non-toxic; NC State's tags agree. Several other 'ivy' names are toxic and unrelated: English Ivy and its cultivar names (Hedera helix), Devils Ivy (Epipremnum aureum) and Australian Ivy Palm (Schefflera) are each listed as toxic to dogs, cats and horses. Non-toxic ivy names include Kenilworth Ivy and Poison Ivy (listed with all three animals non-toxic). The ASPCA's entry for Cissus discolor (Climbing Begonia, Rex Begonia) is non-toxic, but a different species is not carried over.",
+      "description": "The ASPCA's Grape Ivy entry (also called Venezuela treebine) names Cissus rhombifolia, which WFO and GBIF place as a synonym of Cissus alata, so it is this plant. It lists dogs, cats and horses as non-toxic; NC State's tags agree. Several other 'ivy' names are toxic and unrelated: English Ivy and its cultivar names (Hedera helix), Devils Ivy (Epipremnum aureum), Australian Ivy Palm (Schefflera) and Laurel (Kalmia latifolia, whose names include Mountain Ivy and Ivy Bush) are each listed as toxic to dogs, cats and horses. Non-toxic ivy names include Kenilworth Ivy, Poison Ivy, Spider Ivy (Chlorophytum comosum) and Ivy Peperomia (Peperomia griseoargentea), listed with all three animals non-toxic for the first two and with dogs and cats non-toxic for the last two. The ASPCA's entry for Cissus discolor (Climbing Begonia, Rex Begonia) is non-toxic, but a different species is not carried over.",
       "sources": [
         "aspca-grape-ivy",
         "ncsu",
         "aspca-english-ivy",
         "aspca-devils-ivy",
         "aspca-australian-ivy-palm",
+        "aspca-laurel",
         "aspca-kenilworth",
         "aspca-poison-ivy",
+        "aspca-spider-ivy",
+        "aspca-ivy-peperomia",
         "aspca-begonia-climbing"
       ],
       "resolution": "The record uses only the Grape Ivy entry. The app must look the answer up by scientific name and never apply an English ivy or pothos result to this plant."
     },
     {
       "field": "taxonomy.synonyms",
-      "description": "NC State and Missouri Botanical Garden list Rhoicissus rhombifolia as a former name, but neither WFO nor GBIF has that name (the nearest matches are the separate species Rhoicissus rhomboidea and the genus). The RHS lists Cissus rhomboidea as a synonym for the 'Ellen Danica' cultivar, but GBIF places Cissus rhomboidea under Rhoicissus rhomboidea, a different species. The RHS profile is filed under Cissus rhombifolia, which WFO and GBIF treat as a synonym of Cissus alata.",
+      "description": "NC State and Missouri Botanical Garden list Rhoicissus rhombifolia as a former name, but neither WFO nor GBIF has that name (the nearest matches are the separate species Rhoicissus rhomboidea and the genus). The RHS species page lists Cissus rhomboidea as a synonym, and its 'Ellen Danica' cultivar page lists Rhoicissus rhomboidea 'Ellen Danica', so the cultivar may belong to Rhoicissus; GBIF places Cissus rhomboidea under Rhoicissus rhomboidea, a different species. The RHS profile is filed under Cissus rhombifolia, which WFO and GBIF treat as a synonym of Cissus alata.",
       "sources": [
         "ncsu",
         "mbg",
@@ -797,7 +831,7 @@
         "wfo-rh",
         "gbif-rh"
       ],
-      "resolution": "Only Cissus rhombifolia Vahl is recorded as a synonym. The Rhoicissus names are not recorded, and RHS facts for Cissus rhombifolia are used because WFO and GBIF place that name here."
+      "resolution": "Only Cissus rhombifolia Vahl is recorded as a synonym. The Rhoicissus names are not recorded. RHS facts for Cissus rhombifolia are used because WFO and GBIF place that name here, but the 'Ellen Danica' page is used only for claims about that cultivar."
     },
     {
       "field": "identification.mature_size_indoors",
@@ -810,14 +844,24 @@
       "resolution": "All are shown; the app must label them as general figures."
     },
     {
-      "field": "health.diseases",
-      "description": "The RHS calls the species generally disease-free; NC State and Missouri Botanical Garden list mildew, leaf spots and rots.",
+      "field": "growing_conditions.light",
+      "description": "NC State's light attribute (dappled sunlight, or partial shade with direct sun for 2 to 6 hours a day) and the RHS position (full sun or partial shade) are wider than the bright indirect or filtered light that NC State, Missouri Botanical Garden and the RHS give in their text. Missouri Botanical Garden's sun line says part shade.",
       "sources": [
-        "rhs",
         "ncsu",
+        "rhs",
         "mbg"
       ],
-      "resolution": "Both views are recorded."
+      "resolution": "Both are recorded; the claim is marked conflicting."
+    },
+    {
+      "field": "care.fertilising",
+      "description": "The RHS says a balanced liquid feed monthly; NC State says quarterly in the growing months.",
+      "sources": [
+        "rhs",
+        "rhs-ed",
+        "ncsu"
+      ],
+      "resolution": "Both are recorded as each source's advice."
     },
     {
       "field": "growing_conditions.temperature.summary",
@@ -957,7 +1001,7 @@
     {
       "id": "wfo",
       "publisher": "World Flora Online",
-      "title": "Cissus alata Jacq. (wfo-0000605974): WFO name matching service, classification 2026-06",
+      "title": "Cissus alata Jacq. (wfo-0000605974): WFO name matching service, classification 2026-06 (the plain-name match is null; Cissus alata Jacq. is one of two candidates, the other being Cissus alata Blanco under Cayratia)",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cissus%20alata",
       "accessed": "2026-12-04"
     },
@@ -1050,6 +1094,27 @@
       "publisher": "ASPCA",
       "title": "Poison Ivy (Toxicodendron) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poison-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-laurel",
+      "publisher": "ASPCA",
+      "title": "Laurel (Kalmia latifolia; names include Mountain Ivy and Ivy Bush) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/laurel",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spider-ivy",
+      "publisher": "ASPCA",
+      "title": "Spider Ivy (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-ivy",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-ivy-peperomia",
+      "publisher": "ASPCA",
+      "title": "Ivy Peperomia (Peperomia griseoargentea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ivy-peperomia",
       "accessed": "2026-12-04"
     },
     {

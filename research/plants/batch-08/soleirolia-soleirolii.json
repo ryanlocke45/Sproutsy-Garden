@@ -217,14 +217,38 @@
         ]
       }
     ],
-    "stems_and_roots": {
-      "text": "Slender, rooting stems, pink or green (RHS), that are fragile and branching (Missouri Botanical Garden).",
-      "basis": "confirmed",
-      "sources": [
-        "mbg",
-        "rhs"
-      ]
-    },
+    "stems_and_roots": [
+      {
+        "text": "Slender, rooting stems that creep along the ground.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the fleshy, branching stems have stinging hairs.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the stems are fragile and many-branched.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says the stems are pink or green.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
     "flowers": [
       {
         "text": "Tiny flowers without petals that are not showy.",
@@ -247,7 +271,7 @@
     ],
     "mature_size_indoors": [
       {
-        "text": "No indoor figure is given. NC State says 3 to 6 inches tall and 3 to 6 feet wide, Missouri Botanical Garden 3 to 6 inches (sometimes taller) and 3 to 6 feet wide, and the RHS up to 10 cm tall and 0.5 to 1 m wide.",
+        "text": "No indoor figure is given. NC State says 3 to 6 inches tall and 3 to 6 feet wide. Missouri Botanical Garden's header says 0.25 to 0.5 feet tall, while its text gives upward growth of only 1 to 2 inches, sometimes to 5 inches, and a spread of 3 to 6 feet. The RHS says up to 10 cm tall and 0.5 to 1 m wide.",
         "basis": "conflicting",
         "sources": [
           "ncsu",
@@ -297,17 +321,27 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says part to full shade and that it does well indoors in low light.",
+        "text": "Part to full shade (Missouri Botanical Garden's sun line; NC State's light attribute lists dappled sunlight, deep shade and partial shade).",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden adds that it does well indoors because it thrives in low light.",
         "basis": "single-source",
         "sources": [
           "mbg"
         ]
       },
       {
-        "text": "The RHS says full light shaded from hot sun, or partial shade.",
-        "basis": "single-source",
+        "text": "The RHS says full light shaded from hot sun, or partial shade, and lists full sun or partial shade as its position, which is brighter than NC State and Missouri Botanical Garden allow for it.",
+        "basis": "conflicting",
         "sources": [
-          "rhs"
+          "rhs",
+          "ncsu",
+          "mbg"
         ]
       }
     ],
@@ -342,7 +376,7 @@
       "minimum_c": 10,
       "hardiness": [
         {
-          "text": "USDA zones 9 to 11 (NC State, Missouri Botanical Garden); evergreen in zones 10 and 11 and deciduous in zone 9 in frost.",
+          "text": "USDA zones 9 to 11; evergreen in zones 10 and 11, and it dies back in zone 9 frost before regrowing.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -488,24 +522,14 @@
     "propagation": [
       {
         "method": "division",
-        "how": [
-          {
-            "text": "NC State names division as the recommended method, and the RHS lists division too.",
-            "basis": "confirmed",
-            "sources": [
-              "ncsu",
-              "rhs"
-            ]
-          },
-          {
-            "text": "NC State and Missouri Botanical Garden say pieces of stem left behind can regrow.",
-            "basis": "confirmed",
-            "sources": [
-              "ncsu",
-              "mbg"
-            ]
-          }
-        ]
+        "how": {
+          "text": "NC State names division as the recommended method, and the RHS lists division too.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
       },
       {
         "method": "seed",
@@ -520,10 +544,16 @@
     ],
     "seasonal_care": [
       {
-        "text": "Missouri Botanical Garden says it can be grown as an annual where winters are cold, and the RHS says it turns deciduous in frost-prone areas.",
-        "basis": "confirmed",
+        "text": "Missouri Botanical Garden says it may be grown as an annual where winters are cold.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says it turns deciduous in frost-prone areas.",
+        "basis": "single-source",
+        "sources": [
           "rhs"
         ]
       }
@@ -583,8 +613,8 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS says generally pest-free and NC State and Missouri Botanical Garden say no serious insect problems, but NC State lists aphids, whiteflies and scale as possible.",
-          "basis": "conflicting",
+          "text": "The RHS says generally pest-free, and NC State and Missouri Botanical Garden say no serious insect problems.",
+          "basis": "confirmed",
           "sources": [
             "rhs",
             "ncsu",
@@ -609,7 +639,7 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names a disease for this plant.",
+          "text": "UMD names soil fungi such as Pythium, Phytophthora and Rhizoctonia as the most common causes of root rot in indoor plants and advises avoiding excess water; no species page names a disease for this plant.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -658,7 +688,7 @@
           ]
         },
         "likely_causes": {
-          "text": "Direct sun; Missouri Botanical Garden adds high temperatures and drought.",
+          "text": "Direct sun.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -666,36 +696,13 @@
           ]
         },
         "action": {
-          "text": "Keep it in bright indirect light or shade.",
-          "basis": "confirmed",
+          "text": "Move it out of direct sun into bright indirect light or shade.",
+          "basis": "estimated",
           "sources": [
             "ncsu",
             "mbg"
-          ]
-        }
-      },
-      {
-        "name": "Frost damage and leaf loss",
-        "signs": {
-          "text": "Leaves are lost in winter in the colder part of its range.",
-          "basis": "confirmed",
-          "sources": [
-            "mbg",
-            "rhs"
-          ]
-        },
-        "likely_causes": {
-          "text": "Frost; Missouri Botanical Garden says it does not tolerate frost.",
-          "basis": "confirmed",
-          "sources": [
-            "mbg",
-            "rhs"
-          ]
-        },
-        "action": {
-          "text": "No source gives a remedy beyond keeping it frost-free.",
-          "basis": "unknown",
-          "sources": []
+          ],
+          "reasoning": "Inferred from the cause both pages give (direct sun) and the bright indirect light and shade they recommend; neither names this as the remedy for scorch."
         }
       },
       {
@@ -707,14 +714,22 @@
             "umd-low-light"
           ]
         },
-        "likely_causes": {
-          "text": "Insufficient light; Missouri Botanical Garden says this plant copes with low light, so this is UMD's general account.",
-          "basis": "confirmed",
-          "sources": [
-            "umd-low-light",
-            "mbg"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "Insufficient light, in UMD's general account.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says this plant thrives in low light, so the general account may not apply to it.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ],
         "action": {
           "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
           "basis": "single-source",
@@ -770,11 +785,13 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Several of this plant's names are also used for other plants in the ASPCA list. The toxic ones come first: 'Mother of Millions' (a different name from the RHS's 'mother of thousands') is the ASPCA's name for Kalanchoe tubiflora, toxic to dogs and cats (Kalanchoe spp. is listed as toxic to dogs and cats). The ASPCA's own 'Mother of Thousands' is Tolmiea menziesii (Piggy Back Plant), non-toxic to dogs and cats. Non-toxic clashes: 'Baby's Tears' is the ASPCA's name for Hypoestes phyllostachya (Polka Dot Plant), non-toxic to dogs, cats and horses, with mild vomiting and diarrhoea noted; 'Purple Baby Tears' is Frithia pulchra, non-toxic; 'Irish Moss' and 'Japanese Moss' are Selaginella kraussiana, non-toxic; 'Friendship Plant' is Pilea involucrata, non-toxic. The ASPCA's entry for this plant is Paddys Wig (Soleirolia soleirolii), which lists baby tears, angel's tears, Irish moss, Japanese moss, Corsican carpet, mind-your-own-business, peace-in-the-home and Pollyanna vine as names, and lists dogs, cats and horses as non-toxic.",
+      "description": "Several of this plant's names are also used for other plants in the ASPCA list. The toxic ones come first: 'Mother of Millions' (a different name from the RHS's 'mother of thousands') is the ASPCA's name for Kalanchoe tubiflora. The Chandelier Plant entry for it is toxic to dogs, cats and horses; the Mother of Millions, Devil's Backbone, Mother-In-Law Plant and Kalanchoe spp. entries are toxic to dogs and cats. The ASPCA's own 'Mother of Thousands' is Tolmiea menziesii (Piggy Back Plant), non-toxic to dogs and cats. Non-toxic clashes: 'Hardy Baby Tears' is Sedum album (Stonecrop), non-toxic to dogs and cats; 'Baby's Tears' is the ASPCA's name for Hypoestes phyllostachya (Polka Dot Plant), non-toxic to dogs, cats and horses, with mild vomiting and diarrhoea noted; 'Purple Baby Tears' is Frithia pulchra, non-toxic; 'Irish Moss' and 'Japanese Moss' are Selaginella kraussiana, non-toxic; 'Friendship Plant' is Pilea involucrata, non-toxic. The ASPCA's entry for this plant is Paddys Wig (Soleirolia soleirolii), which lists baby tears, angel's tears, Irish moss, Japanese moss, Corsican carpet, mind-your-own-business, peace-in-the-home and Pollyanna vine as names, and lists dogs, cats and horses as non-toxic.",
       "sources": [
         "aspca-paddys-wig",
+        "aspca-chandelier",
         "aspca-mother-millions",
         "aspca-kalanchoe",
+        "aspca-hardy-baby-tears",
         "aspca-piggy-back",
         "aspca-babys-tears",
         "aspca-polka-dot",
@@ -808,6 +825,16 @@
       "resolution": "Not recorded as a synonym."
     },
     {
+      "field": "growing_conditions.light",
+      "description": "NC State and Missouri Botanical Garden say bright indirect light and warn that direct sun scorches the leaves; the RHS recommends strong light screened from hot sun, or partial shade, and lists full sun or partial shade as the position.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both are recorded; the claim is marked conflicting."
+    },
+    {
       "field": "identification.flowers",
       "description": "Flower colour is creamy white (NC State, Missouri Botanical Garden) or pinkish-white (RHS); bloom time is spring and summer (NC State), May to June (Missouri Botanical Garden) or summer (RHS).",
       "sources": [
@@ -826,16 +853,6 @@
         "rhs"
       ],
       "resolution": "All are shown; the app must label them as general figures."
-    },
-    {
-      "field": "health.pests",
-      "description": "The RHS says generally pest-free, NC State and Missouri Botanical Garden say no serious insect problems, and NC State also lists aphids, whiteflies and scale as possible.",
-      "sources": [
-        "rhs",
-        "ncsu",
-        "mbg"
-      ],
-      "resolution": "Both views are recorded."
     },
     {
       "field": "growing_conditions.temperature.summary",
@@ -1039,6 +1056,20 @@
       "publisher": "ASPCA",
       "title": "Kalanchoe (Kalanchoe spp.) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-chandelier",
+      "publisher": "ASPCA",
+      "title": "Chandelier Plant (Kalanchoe tubiflora; names include Mother of Millions) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chandelier-plant",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "aspca-hardy-baby-tears",
+      "publisher": "ASPCA",
+      "title": "Hardy Baby Tears (Sedum album) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hardy-baby-tears",
       "accessed": "2026-12-04"
     },
     {

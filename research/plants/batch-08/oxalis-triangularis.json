@@ -242,10 +242,16 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden names Brazil and Paraguay for its subspecies page, and the RHS gives Peru to Brazil and northern Argentina.",
-        "basis": "confirmed",
+        "text": "Missouri Botanical Garden names Brazil and Paraguay for its subspecies page.",
+        "basis": "single-source",
         "sources": [
-          "mbg",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives Peru to Brazil and northern Argentina.",
+        "basis": "single-source",
+        "sources": [
           "rhs"
         ]
       }
@@ -283,13 +289,6 @@
           "basis": "single-source",
           "sources": [
             "umd-temp"
-          ]
-        },
-        {
-          "text": "NC State says heat or dryness can push the plant into dormancy.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
           ]
         },
         {
@@ -386,11 +385,9 @@
         ]
       },
       "seasonal_adjustment": {
-        "text": "NC State says to reduce watering during dormancy and wait for regrowth.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
+        "text": "No page used here gives winter watering advice; NC State's advice for the resting phase is under seasonal care.",
+        "basis": "unknown",
+        "sources": []
       },
       "signs_of_overwatering": {
         "text": "UMD's general signs: wilting or yellowing of the lower and inner leaves, which can progress to scorch and leaf drop.",
@@ -399,22 +396,13 @@
           "umd-overwatered"
         ]
       },
-      "signs_of_underwatering": [
-        {
-          "text": "NC State says a plant that gets too dry can die back into dormancy.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
-          "basis": "single-source",
-          "sources": [
-            "umd-drought"
-          ]
-        }
-      ]
+      "signs_of_underwatering": {
+        "text": "UMD's general signs: wilting and leaf curl, and with prolonged dryness yellowing, scorch, browning, leaf drop and stunted growth.",
+        "basis": "single-source",
+        "sources": [
+          "umd-drought"
+        ]
+      }
     },
     "fertilising": [
       {
@@ -430,22 +418,13 @@
         ]
       }
     ],
-    "pruning": [
-      {
-        "text": "The RHS says no pruning is needed.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      },
-      {
-        "text": "Missouri Botanical Garden says to prune off and discard foliage with rust.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      }
-    ],
+    "pruning": {
+      "text": "The RHS says no pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
     "repotting": {
       "text": "No page used here gives repotting advice.",
       "basis": "unknown",
@@ -537,14 +516,22 @@
           "basis": "unknown",
           "sources": []
         },
-        "likely_causes": {
-          "text": "NC State reports no serious insect problems; Missouri Botanical Garden says deer and rabbits tend to avoid it.",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "NC State reports no serious insect problems.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says deer and rabbits tend to avoid it.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ],
         "action": {
           "text": "Not described.",
           "basis": "unknown",
@@ -586,7 +573,7 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names root rot for this plant.",
+          "text": "UMD names soil fungi such as Pythium, Phytophthora and Rhizoctonia as the most common causes of root rot in indoor plants and advises avoiding excess water; no species page names root rot for this plant.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -608,12 +595,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State reports no serious insect or disease problems, while Missouri Botanical Garden and the RHS name rust.",
-          "basis": "conflicting",
+          "text": "NC State reports no serious insect or disease problems.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
-            "mbg",
-            "rhs"
+            "ncsu"
           ]
         },
         "action": {
@@ -624,30 +609,6 @@
       }
     ],
     "disorders": [
-      {
-        "name": "Leaves die back",
-        "signs": {
-          "text": "The foliage dies down and the plant seems to disappear.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        "likely_causes": {
-          "text": "NC State says autumn, heat or dryness can send the plant into a resting phase.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        "action": {
-          "text": "NC State advises giving less water and waiting for the plant to regrow.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        }
-      },
       {
         "name": "Poor growth in low light",
         "signs": {
@@ -689,8 +650,8 @@
       "listed": true,
       "match": "genus",
       "listed_as": [
-        "Shamrock Plant",
-        "Good Luck Plant"
+        "Shamrock Plant (genus entry, Oxalis spp.)",
+        "Good Luck Plant (genus entry, Oxalis spp.)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -701,12 +662,11 @@
       ]
     },
     "toxic_principles": {
-      "text": "Soluble calcium oxalates.",
-      "basis": "confirmed",
+      "text": "Soluble calcium oxalates, from the ASPCA's genus-level entries for Oxalis spp.; no entry names this species.",
+      "basis": "single-source",
       "sources": [
         "aspca-shamrock",
-        "aspca-goodluck",
-        "ncsu"
+        "aspca-goodluck"
       ]
     },
     "clinical_signs": [
@@ -727,7 +687,7 @@
     ],
     "people": [
       {
-        "text": "NC State rates the poison severity low and lists every plant part (flowers, fruits, leaves, roots, sap, seeds and stems); it says the same calcium oxalate principle applies, that serious effects usually need a large amount, and that it does not cause contact dermatitis.",
+        "text": "NC State rates the poison severity low and lists every plant part (flowers, fruits, leaves, roots, sap, seeds and stems); it names soluble calcium oxalates as the principle, says serious effects usually need a large amount, and that it does not cause contact dermatitis.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -745,17 +705,17 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Oxalis triangularis or its names. Its two entries for Oxalis spp. (Shamrock Plant, Good Luck Plant) list dogs, cats and horses as toxic, so the result is carried over as a genus match; NC State's tags (problem for cats, dogs and horses) agree. Other ASPCA entries use names that overlap with this plant's: 'Good Luck Plant' is also used for Cordyline terminalis (Baby Doll Ti Plant) and Sansevieria trifasciata (Snake Plant), toxic to dogs and cats (the Ti plant also horses), and for the non-toxic Good Luck Palm (Chamaedorea elegans); 'Sorrel' is also the ASPCA's name for Rumex (Dock, Sorrel), toxic to dogs, cats and horses; Alsike Clover (Trifolium hybridum), the plant that 'shamrock' sometimes means, is listed as toxic to horses only.",
+      "description": "The ASPCA has no entry for Oxalis triangularis or its names. Its two entries for Oxalis spp. (Shamrock Plant, Good Luck Plant) list dogs, cats and horses as toxic, so the result is carried over as a genus match; NC State's tags (problem for cats, dogs and horses) agree. Other ASPCA entries use names that overlap with this plant's: 'Good Luck Plant' is also used for Cordyline terminalis (Baby Doll Ti Plant, toxic to dogs, cats and horses) and for Sansevieria trifasciata (Golden Birds Nest, toxic to dogs, cats and horses; Snake Plant, toxic to dogs and cats), and for the non-toxic Good Luck Palm (Chamaedorea elegans); 'Sorrel' is also the ASPCA's name for Rumex (Dock, Sorrel), toxic to dogs, cats and horses.",
       "sources": [
         "aspca-shamrock",
         "aspca-goodluck",
         "ncsu",
         "aspca-ti",
+        "aspca-golden-birds-nest",
         "aspca-snake",
         "aspca-goodluck-palm",
         "aspca-dock",
-        "aspca-sorrel",
-        "aspca-alsike"
+        "aspca-sorrel"
       ],
       "resolution": "Toxic to dogs, cats and horses stands, flagged as a genus-level result. Look up by scientific name; never show the Rumex, Cordyline, Sansevieria or Chamaedorea results under this plant."
     },
@@ -768,16 +728,6 @@
         "rhs"
       ],
       "resolution": "Not reconciled; no single season is given."
-    },
-    {
-      "field": "health.diseases",
-      "description": "NC State reports no serious problems; Missouri Botanical Garden and the RHS name rust.",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ],
-      "resolution": "Both are recorded."
     },
     {
       "field": "growing_conditions.temperature.summary",
@@ -972,10 +922,10 @@
       "accessed": "2026-12-04"
     },
     {
-      "id": "aspca-alsike",
+      "id": "aspca-golden-birds-nest",
       "publisher": "ASPCA",
-      "title": "Alsike Clover (Trifolium hybridum) (Toxic and Non-Toxic Plant List)",
-      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alsike-clover",
+      "title": "Golden Birds Nest (Sansevieria trifasciata; Good Luck Plant) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest",
       "accessed": "2026-12-04"
     }
   ]

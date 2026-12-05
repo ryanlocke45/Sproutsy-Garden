@@ -53,7 +53,7 @@
   ],
   "identification": {
     "summary": {
-      "text": "A low, trailing, mat-forming evergreen perennial from southern Africa, with rounded, coarsely toothed leaves that are purple underneath, grown as a foliage plant in baskets and containers.",
+      "text": "A low, trailing, mat-forming evergreen perennial from southern Africa, with rounded, coarsely toothed leaves that are purple underneath, grown as a foliage plant in beds or in a container (RHS).",
       "basis": "single-source",
       "sources": [
         "rhs",
@@ -165,10 +165,16 @@
       },
       {
         "text": "UF says indoors it prefers bright light but outdoors needs shade because direct sun burns the leaves, and that dull, drooping leaves mean too much light.",
-        "basis": "conflicting",
+        "basis": "single-source",
         "sources": [
-          "uf",
-          "rhs"
+          "uf"
+        ]
+      },
+      {
+        "text": "UF adds that year-round it wants ordinary room warmth and middling light.",
+        "basis": "single-source",
+        "sources": [
+          "uf"
         ]
       }
     ],
@@ -187,10 +193,20 @@
           "sources": [
             "rhs"
           ]
+        },
+        {
+          "text": "UMD's general figures for foliage houseplants: best at about 70 to 80 °F (21 to 27 °C) by day and 60 to 68 °F (16 to 20 °C) at night; no page gives an indoor range for this species.",
+          "basis": "single-source",
+          "sources": [
+            "umd-temp"
+          ]
         }
       ],
-      "ideal_c": null,
-      "minimum_c": 5,
+      "ideal_c": [
+        21,
+        27
+      ],
+      "minimum_c": 16,
       "hardiness": {
         "text": "RHS H2 for the species and 'Barberton'.",
         "basis": "single-source",
@@ -324,10 +340,16 @@
         "method": "stem cuttings",
         "how": [
           {
-            "text": "Stem-tip cuttings: the RHS says they can be taken at any time of year; UF says they root within about a month in clean rooting mix.",
-            "basis": "confirmed",
+            "text": "The RHS says stem-tip cuttings can be taken at any time of year.",
+            "basis": "single-source",
             "sources": [
-              "rhs",
+              "rhs"
+            ]
+          },
+          {
+            "text": "UF says stem-tip cuttings root within about a month in clean rooting mix.",
+            "basis": "single-source",
+            "sources": [
               "uf"
             ]
           }
@@ -412,12 +434,11 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the species and 'Barberton' generally pest-free, while UF lists mealybugs and spider mites for the plant it calls Swedish ivy.",
-          "basis": "conflicting",
+          "text": "The RHS calls the species and 'Barberton' generally pest-free.",
+          "basis": "single-source",
           "sources": [
             "rhs",
-            "rhs-b",
-            "uf"
+            "rhs-b"
           ]
         },
         "action": {
@@ -557,28 +578,46 @@
       "listed": true,
       "match": "related-species",
       "listed_as": [
-        "Swedish Ivy",
-        "White Edged Swedish Ivy",
-        "Prostrate Coleus"
+        "Coleus (listed as Coleus ampoinicus, i.e. Coleus amboinicus, syn. Plectranthus amboinicus; a different species)",
+        "Bread and Butter Plant (listed as Coleus ampoinicus, i.e. Coleus amboinicus, syn. Plectranthus amboinicus; a different species)",
+        "Indian Borage (listed as Coleus ampoinicus, i.e. Coleus amboinicus, syn. Plectranthus amboinicus; a different species)",
+        "Spanish Thyme (listed as Coleus ampoinicus, i.e. Coleus amboinicus, syn. Plectranthus amboinicus; a different species)",
+        "Swedish Ivy (listed as Plectranthus australis, a different species; non-toxic, does not override the toxic entries)",
+        "White Edged Swedish Ivy (listed as Plectranthus australis, a different species; non-toxic, does not override the toxic entries)",
+        "Prostrate Coleus (listed as Plectranthus oetendahlii, a different species; non-toxic, does not override the toxic entries)"
       ],
-      "dogs": "not-stated",
-      "cats": "not-stated",
-      "horses": "not-stated",
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
       "sources": [
+        "aspca-coleus",
+        "aspca-bread-butter",
+        "aspca-indian-borage",
+        "aspca-spanish-thyme",
         "aspca-swedish-ivy",
         "aspca-white-edged",
         "aspca-prostrate-coleus"
       ]
     },
     "toxic_principles": {
-      "text": "The ASPCA entries for related plants say non-toxic, and none is for this species.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Essential oils, as the ASPCA gives them for Coleus amboinicus (syn. Plectranthus amboinicus), a related species; there is no ASPCA entry for P. verticillatus itself.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-coleus",
+        "aspca-bread-butter",
+        "aspca-indian-borage",
+        "aspca-spanish-thyme"
+      ]
     },
     "clinical_signs": {
-      "text": "No ASPCA entry for this species or its genus gives clinical signs.",
-      "basis": "unknown",
-      "sources": []
+      "text": "From the ASPCA's entries for Coleus amboinicus (syn. Plectranthus amboinicus), not for this species: vomiting, diarrhoea, depression, loss of appetite, and occasionally bloody diarrhoea or vomiting.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-coleus",
+        "aspca-bread-butter",
+        "aspca-indian-borage",
+        "aspca-spanish-thyme"
+      ]
     },
     "people": {
       "text": "No page used here has a poison section for this plant.",
@@ -589,24 +628,29 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Plectranthus verticillatus. Its Swedish Ivy and White Edged Swedish Ivy entries name Plectranthus australis (non-toxic to dogs, cats and horses); the RHS calls P. australis a misapplied name for this plant, and WFO places the real P. australis under Coleus australis. Its Prostrate Coleus entry (Plectranthus oertendahlii, the same genus) and Candle Plant entry (Plectranthus coleoides, placed under Coleus paniculatus in WFO) are also non-toxic. A non-toxic result for a relative is never carried over, so each animal is not-stated. The ASPCA also lists Coleus ampoinicus (whose entries also go by Indian Borage, Spanish Thyme and Bread and Butter Plant) as toxic to dogs, cats and horses. WFO and GBIF place that plant in Coleus, where Plectranthus amboinicus is a synonym, and place this plant in Plectranthus, so the toxic result was not carried over as a genus match. 'Creeping Charlie' and 'Swedish Ivy (Plectranthus)' are also given in ASPCA entries for Pilea nummulariifolia, listed as non-toxic.",
+      "description": "The ASPCA has no entry for Plectranthus verticillatus. Its four Coleus entries (Coleus, Bread and Butter Plant, Indian Borage and Spanish Thyme) all give the scientific name 'Coleus ampoinicus' (a misspelling of Coleus amboinicus, formerly Plectranthus amboinicus) and list it as toxic to dogs, cats and horses, with essential oils as the principle. GBIF's match for that spelling is the accepted Coleus amboinicus Lour. (key 5341313), whose synonyms include Plectranthus amboinicus, and WFO's candidate is Coleus amboinicus Lour.; so the plant is, or was, in the same genus as this one, and its toxic result carries over as a related-species match, for all three animals. The ASPCA's non-toxic Plectranthus entries are for other species and cannot override a toxic entry: Swedish Ivy and White Edged Swedish Ivy (given as Plectranthus australis, which the RHS calls a misapplied name for this plant and WFO places under Coleus australis), Prostrate Coleus (Plectranthus oetendahlii) and Candle Plant (Plectranthus coleoides, which WFO and GBIF place under Coleus paniculatus). Creeping Charlie and Creeping Pilea (Pilea nummulariifolia, with 'Swedish Ivy (Plectranthus)' as a name) are non-toxic and are a different plant.",
       "sources": [
-        "aspca-swedish-ivy",
-        "aspca-white-edged",
-        "aspca-prostrate-coleus",
-        "aspca-candle-plant",
         "aspca-coleus",
         "aspca-bread-butter",
         "aspca-indian-borage",
         "aspca-spanish-thyme",
+        "wfo-cole",
+        "gbif-cole",
+        "gbif-cole-syn",
+        "wfo-amb",
+        "gbif-amb",
+        "aspca-swedish-ivy",
+        "aspca-white-edged",
+        "aspca-prostrate-coleus",
+        "aspca-candle-plant",
+        "wfo-candle",
+        "gbif-candle",
         "aspca-creeping-charlie",
         "aspca-creeping-pilea",
         "rhs",
-        "wfo-aus",
-        "wfo-amb",
-        "gbif-amb"
+        "wfo-aus"
       ],
-      "resolution": "Every animal stays not-stated, which is not a statement that the plant is safe. Whether the toxic Coleus entries should apply to Plectranthus plants, which are close relatives and were long classed together, is a judgement for the human reviewer. Until then, the app should show 'not listed for this species' with a caution, not a safe label."
+      "resolution": "Toxic to dogs, cats and horses, carried over from Coleus amboinicus under the related-species rule. The app should show toxic and flag it as carried over from a related species, with no entry for this species itself."
     },
     {
       "field": "taxonomy.synonyms",
@@ -619,15 +663,6 @@
       "resolution": "Not recorded as a synonym. UF's facts are kept as single-source claims with this doubt."
     },
     {
-      "field": "growing_conditions.light",
-      "description": "The RHS says partial shade; UF says bright light indoors, shade outdoors, for a plant it names P. australis.",
-      "sources": [
-        "rhs",
-        "uf"
-      ],
-      "resolution": "Both are recorded; the plants may not be the same."
-    },
-    {
       "field": "identification.flowers",
       "description": "The RHS says summer flowers; UF says white or light purple flowers on and off throughout the year, for the plant it names P. australis.",
       "sources": [
@@ -637,28 +672,19 @@
       "resolution": "Both are recorded."
     },
     {
-      "field": "health.pests",
-      "description": "The RHS calls the species generally pest-free; UF lists mealybugs and spider mites for the plant it names P. australis.",
-      "sources": [
-        "rhs",
-        "rhs-b",
-        "uf"
-      ],
-      "resolution": "Both are recorded."
-    },
-    {
       "field": "growing_conditions.temperature.summary",
-      "description": "RHS H2 implies a minimum of about 1 to 5 °C, UF tolerates 40 °F (about 4 °C). NC State has no page for this species, and its page for P. parviflorus (which it also files under Plectranthus australis) is not used.",
+      "description": "RHS H2 implies a minimum of about 1 to 5 °C and UF tolerates 40 °F (about 4 °C) for short spells, while UMD's general foliage-plant figures are 70 to 80 °F by day and 60 to 68 °F at night. NC State has no page for this species.",
       "sources": [
         "rhs",
-        "uf"
+        "uf",
+        "umd-temp"
       ],
-      "resolution": "minimum_c is 5, the highest minimum given. No day range is cited, so ideal_c is null."
+      "resolution": "minimum_c is 16 and ideal_c 21 to 27, UMD's general night and day figures under the day-and-night ruling; the RHS and UF figures are short-term cold tolerance, not a recommended indoor minimum."
     }
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "The name is verified in WFO and GBIF, but the rest rests on thin pages. NC State and Missouri Botanical Garden have no page for this species, the RHS gives a short profile, and UF's Swedish ivy page names Plectranthus australis, which the RHS calls misapplied here, so its facts are single-source and doubted. The ASPCA has no entry for this species (related-species match, non-toxic results not carried over, every animal not-stated), and the toxic Coleus entries are described in a conflict for the reviewer. Water, winter care, humidity and fertiliser rest on UF or UMD general pages."
+    "reason": "The name is verified in WFO and GBIF, but the rest rests on thin pages. NC State and Missouri Botanical Garden have no page for this species, the RHS gives a short profile, and UF's Swedish ivy page names Plectranthus australis, which the RHS calls misapplied here, so its facts are single-source and doubted. The ASPCA has no entry for this species; its toxic Coleus entries (Coleus amboinicus, formerly Plectranthus amboinicus) carry over as a related-species match, so dogs, cats and horses are toxic, with the principle and signs taken from those entries. The minimum temperature and the water, winter care, humidity and fertiliser advice rest on UF or UMD general pages."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -792,6 +818,41 @@
       "publisher": "GBIF",
       "title": "Plectranthus amboinicus, GBIF name match (synonym of Coleus amboinicus)",
       "url": "https://api.gbif.org/v1/species/match?name=Plectranthus%20amboinicus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-cole",
+      "publisher": "World Flora Online",
+      "title": "Coleus ampoinicus (the ASPCA's spelling): WFO name matching service, no exact match; candidate Coleus amboinicus Lour.",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Coleus%20ampoinicus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-cole",
+      "publisher": "GBIF",
+      "title": "Coleus ampoinicus, GBIF name match (fuzzy match to the accepted Coleus amboinicus Lour., key 5341313)",
+      "url": "https://api.gbif.org/v1/species/match?name=Coleus%20ampoinicus",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-cole-syn",
+      "publisher": "GBIF",
+      "title": "Coleus amboinicus (GBIF 5341313): synonym list",
+      "url": "https://api.gbif.org/v1/species/5341313/synonyms?limit=100",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-candle",
+      "publisher": "World Flora Online",
+      "title": "Plectranthus coleoides Benth. (wfo-0000275329): WFO name matching service, placed under Coleus paniculatus",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Plectranthus%20coleoides",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-candle",
+      "publisher": "GBIF",
+      "title": "Plectranthus coleoides, GBIF name match (synonym of Coleus paniculatus)",
+      "url": "https://api.gbif.org/v1/species/match?name=Plectranthus%20coleoides",
       "accessed": "2026-12-04"
     },
     {

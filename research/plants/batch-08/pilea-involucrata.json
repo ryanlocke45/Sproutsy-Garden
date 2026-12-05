@@ -17,6 +17,13 @@
           "ncsu",
           "wfo-urt"
         ]
+      },
+      {
+        "name": "Pilea pubescens var. involucrata (Sims) Wedd.",
+        "sources": [
+          "ncsu",
+          "wfo-var"
+        ]
       }
     ],
     "sources": [
@@ -62,18 +69,38 @@
       "name": "'Moon Valley'",
       "description": [
         {
-          "text": "NC State describes puckered, multicoloured leaves in bronze, burgundy and green; the RHS describes strongly puckered, bronze-purple, toothed leaves, often with light green margins, on a plant to about 30 cm.",
-          "basis": "confirmed",
+          "text": "NC State describes textured, variegated leaves in bronze, burgundy and green.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS describes strongly puckered, bronze-purple, toothed leaves, often with light green margins, on a plant to about 30 cm.",
+          "basis": "single-source",
+          "sources": [
             "rhs-mv"
           ]
         },
         {
-          "text": "Penn State, quoting Missouri Botanical Garden, says it is also sold as a cultivar of Pilea mollis and that its identity has not been settled.",
+          "text": "Penn State files it as Pilea mollis 'Moon Valley', a 12-inch mounding cultivar, and says plant labels mix up P. mollis and P. involucrata for it.",
           "basis": "single-source",
           "sources": [
             "psu"
+          ]
+        },
+        {
+          "text": "Penn State quotes Missouri Botanical Garden: trade sources also offer it as a selection of Pilea involucrata, though the two names have not been firmly equated.",
+          "basis": "single-source",
+          "sources": [
+            "psu"
+          ]
+        },
+        {
+          "text": "The RHS says its 'Moon Valley' profile may be susceptible to powdery mildews, and gives propagation by seed, division or detached rosettes in spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-mv"
           ]
         }
       ]
@@ -498,13 +525,12 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the species and its 'Moon Valley' cultivar generally pest-free, and NC State says there are no serious pest problems, yet each also lists some common pests.",
-          "basis": "conflicting",
+          "text": "The RHS calls the species and its 'Moon Valley' cultivar generally pest-free, and NC State says there are no serious pest problems.",
+          "basis": "confirmed",
           "sources": [
             "rhs",
             "rhs-mv",
-            "ncsu",
-            "mbg"
+            "ncsu"
           ]
         },
         "action": {
@@ -568,7 +594,7 @@
           ]
         },
         "likely_causes": {
-          "text": "UMD links root rots in indoor plants to excess water and poorly drained mix; no species page names root rot for this plant.",
+          "text": "UMD names soil fungi such as Pythium, Phytophthora and Rhizoctonia as the most common causes of root rot in indoor plants and advises avoiding excess water; no species page names root rot for this plant.",
           "basis": "single-source",
           "sources": [
             "umd-root-rot"
@@ -590,12 +616,10 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "The RHS calls the species generally disease-free, while NC State and Missouri Botanical Garden name leaf spots and stem rot.",
-          "basis": "conflicting",
+          "text": "The RHS calls the species generally disease-free.",
+          "basis": "single-source",
           "sources": [
-            "rhs",
-            "ncsu",
-            "mbg"
+            "rhs"
           ]
         },
         "action": {
@@ -723,16 +747,20 @@
   "conflicts": [
     {
       "field": "taxonomy.name_check",
-      "description": "WFO accepts Pilea involucrata, authored by Sims and then Wright and Dewar (wfo-0000510037), but GBIF has no accepted species of that name: its match falls back to the genus Pilea, and the only GBIF species record with this name, Pilea involucrata Urb. (key 5361843), is a heterotypic synonym of Pilea pubescens. GBIF also places Pilea pubescens var. involucrata, which WFO places under this plant, under Pilea ovalis. The RHS marks its name status for this species as unresolved. The catalogue's GBIF key is the genus key, so none is recorded here.",
+      "description": "WFO accepts Pilea involucrata, combined by Wright and Dewar from Sims's Urtica (wfo-0000510037), and accepts Pilea ovalis Griseb. (wfo-0001260895) as a separate species. GBIF does the opposite: its record 7698424, for the same name and authors, is a heterotypic synonym of Pilea ovalis Griseb. (5669908, accepted), and GBIF also places Urtica involucrata Sims and Pilea pubescens var. involucrata under Pilea ovalis. The only other GBIF species record with this epithet, Pilea involucrata Urb. (5361843), is a synonym of Pilea pubescens. The RHS marks its name status for this species as unresolved. A plain GBIF match for the name falls back to the genus, which is why it first looked as if GBIF had no record.",
       "sources": [
         "wfo",
         "gbif",
+        "gbif-syn",
+        "gbif-ovalis",
+        "gbif-urt",
+        "wfo-ovalis",
         "gbif-urb",
         "gbif-var",
         "wfo-var",
         "rhs"
       ],
-      "resolution": "Provisional ruling (tools/name-decisions.tsv): use Pilea involucrata, a single-list confirmation from WFO. gbif_key is null. Only Urtica involucrata Sims is recorded as a synonym; Pilea pubescens var. involucrata is not, because GBIF places it elsewhere. A human reviewer should confirm the name."
+      "resolution": "Provisional ruling: use Pilea involucrata, following WFO. gbif_key is null because the only GBIF record under this name is a synonym of another species; whether to record 7698424 is a botanist's call. Pilea ovalis is kept out of the synonyms because WFO accepts it separately. Urtica involucrata Sims and Pilea pubescens var. involucrata are recorded as synonyms because WFO and NC State place them here, although GBIF places them under Pilea ovalis. A human reviewer should confirm the name."
     },
     {
       "field": "safety.aspca",
@@ -755,27 +783,6 @@
       "resolution": "All are shown, as general figures."
     },
     {
-      "field": "health.pests",
-      "description": "The RHS says generally pest-free and NC State says no serious pests, but both pages also list common pests.",
-      "sources": [
-        "rhs",
-        "rhs-mv",
-        "ncsu",
-        "mbg"
-      ],
-      "resolution": "Both views are recorded."
-    },
-    {
-      "field": "health.diseases",
-      "description": "The RHS says generally disease-free; NC State and Missouri Botanical Garden name leaf spots and stem rot.",
-      "sources": [
-        "rhs",
-        "ncsu",
-        "mbg"
-      ],
-      "resolution": "Both views are recorded."
-    },
-    {
       "field": "growing_conditions.temperature.summary",
       "description": "The RHS rating H1A implies a minimum of about 15 °C; Penn State's genus-level article gives nights above 55 °F (13 °C) and days of 65 to 75 °F. NC State and Missouri Botanical Garden give no figure.",
       "sources": [
@@ -787,7 +794,7 @@
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "The name rests on a provisional ruling: WFO accepts Pilea involucrata, but GBIF has no species record, so only one list confirms it, and the RHS marks the name unresolved. The ASPCA lists the species directly (Friendship Plant and Panamiga: non-toxic to dogs, cats and horses). Light, humidity, soil, watering, pinching, cuttings and the leaf form are confirmed by two or more publishers. Weak points: temperature uses Penn State's genus-level Pilea figures and the RHS band; pests and diseases are partly disputed; there is no Kew range, and UMD supplies the general signs for watering, rot and pests."
+    "reason": "The name rests on a provisional ruling: WFO accepts Pilea involucrata, but GBIF treats it as a synonym of Pilea ovalis (which WFO accepts separately), and the RHS marks the name unresolved. The ASPCA lists the species directly (Friendship Plant and Panamiga: non-toxic to dogs, cats and horses). Light, humidity, soil, watering, pinching, cuttings and the leaf form are confirmed by two or more publishers. Weak points: temperature uses Penn State's genus-level Pilea figures and the RHS band; there is no Kew range, and UMD supplies the general signs for watering, rot and pests."
   },
   "last_verified": "2026-12-04",
   "provenance": {
@@ -905,7 +912,7 @@
     {
       "id": "gbif",
       "publisher": "GBIF",
-      "title": "Pilea involucrata, GBIF name match (matched the genus Pilea only; no accepted species record)",
+      "title": "Pilea involucrata, GBIF name match (plain match falls back to the genus Pilea; see GBIF 7698424 for the synonym record)",
       "url": "https://api.gbif.org/v1/species/match?name=Pilea%20involucrata",
       "accessed": "2026-12-04"
     },
@@ -928,6 +935,34 @@
       "publisher": "GBIF",
       "title": "Pilea pubescens var. involucrata, GBIF name match (synonym of Pilea ovalis)",
       "url": "https://api.gbif.org/v1/species/match?name=Pilea%20pubescens%20var.%20involucrata",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Pilea involucrata (Sims) C.H.Wright & Dewar, GBIF record 7698424 (heterotypic synonym of Pilea ovalis Griseb.)",
+      "url": "https://api.gbif.org/v1/species/7698424",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-ovalis",
+      "publisher": "GBIF",
+      "title": "Pilea ovalis Griseb., GBIF record 5669908 (accepted species)",
+      "url": "https://api.gbif.org/v1/species/5669908",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbif-urt",
+      "publisher": "GBIF",
+      "title": "Urtica involucrata Sims, GBIF record 5669805 (synonym of Pilea ovalis)",
+      "url": "https://api.gbif.org/v1/species/5669805",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "wfo-ovalis",
+      "publisher": "World Flora Online",
+      "title": "Pilea ovalis Griseb. (wfo-0001260895): WFO name matching service, accepted as its own species",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pilea%20ovalis",
       "accessed": "2026-12-04"
     },
     {
