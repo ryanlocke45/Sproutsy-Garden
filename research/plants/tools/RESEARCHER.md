@@ -219,6 +219,23 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
   fact twice, and `listed_as` entries for another species left unmarked. Re-read those sections before writing each
   record, not once per batch.
 
+## Lessons from the batch-9 check (apply every time)
+
+- **Paraphrase a page only from that page.** Six records gave UMD's overwatering page "soggy mix" and "a rotten smell
+  from the roots", which it doesn't say. Five gave UMD's scale page the "alcohol-dipped swab", which is on its mealybug
+  page. Before writing a claim, find the sentence it rests on in the cited page's text.
+- **Keep a source's warnings with its remedy.** UMD's scale page says ferns are sensitive to many spray ingredients,
+  though horticultural oil can be tolerated, and advises quarantining or discarding badly infested plants. A remedy
+  for a fern without that warning could kill it. When a page qualifies its advice for a group of plants, the
+  qualification goes into the same claim.
+- **Name only the publishers a claim cites,** and never write that two publishers agree unless both are cited.
+- **"Non-flowering" is a fact, not `unknown`.** Record what a source says, including that a plant doesn't flower.
+- **Descriptions can contradict each other too** (pale green and arching fronds against erect, dark green ones).
+  Record the conflict.
+- **A ruling that a page may be cited means its facts count fully,** including toward `confirmed`. Don't weaken
+  claims below what the sources allow, and don't drop a cited page's facts.
+- **Cite every ASPCA entry for the plant,** including cultivar entries ("Fluffy Ruffles").
+
 ## What to report back
 
 For each plant, report:
