@@ -364,7 +364,7 @@
           ]
         },
         {
-          "text": "The RHS says to water moderately while the plant is growing.",
+          "text": "For 'Ellen Danica' the RHS says to water moderately while the plant is growing.",
           "basis": "single-source",
           "sources": [
             "rhs-ed"
@@ -548,7 +548,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -593,7 +593,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use (read the label, because not all houseplants tolerate every pesticide), and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -737,14 +737,22 @@
             "umd-low-light"
           ]
         },
-        "likely_causes": {
-          "text": "Insufficient light; NC State says this plant tolerates heavy shade, so this is UMD's general account.",
-          "basis": "confirmed",
-          "sources": [
-            "umd-low-light",
-            "ncsu"
-          ]
-        },
+        "likely_causes": [
+          {
+            "text": "Insufficient light, in UMD's general account.",
+            "basis": "single-source",
+            "sources": [
+              "umd-low-light"
+            ]
+          },
+          {
+            "text": "NC State says this plant tolerates heavy shade, so the general account may not apply to it.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
         "action": {
           "text": "UMD's general remedy for low light: relocate the plant nearer a light source, or supplement with artificial light.",
           "basis": "single-source",
@@ -800,7 +808,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA's Grape Ivy entry (also called Venezuela treebine) names Cissus rhombifolia, which WFO and GBIF place as a synonym of Cissus alata, so it is this plant. It lists dogs, cats and horses as non-toxic; NC State's tags agree. Several other 'ivy' names are toxic and unrelated: English Ivy and its cultivar names (Hedera helix), Devils Ivy (Epipremnum aureum), Australian Ivy Palm (Schefflera) and Laurel (Kalmia latifolia, whose names include Mountain Ivy and Ivy Bush) are each listed as toxic to dogs, cats and horses. Non-toxic ivy names include Kenilworth Ivy, Poison Ivy, Spider Ivy (Chlorophytum comosum) and Ivy Peperomia (Peperomia griseoargentea), listed with all three animals non-toxic for the first two and with dogs and cats non-toxic for the last two. The ASPCA's entry for Cissus discolor (Climbing Begonia, Rex Begonia) is non-toxic, but a different species is not carried over.",
+      "description": "The ASPCA's Grape Ivy entry (also called Venezuela treebine) names Cissus rhombifolia, which WFO and GBIF place as a synonym of Cissus alata, so it is this plant. It lists dogs, cats and horses as non-toxic; NC State's tags agree. Several other 'ivy' names are toxic and unrelated: English Ivy and its cultivar names (Hedera helix), Devils Ivy (Epipremnum aureum), Australian Ivy Palm (Schefflera) and Laurel (Kalmia latifolia, whose names include Mountain Ivy and Ivy Bush) are each listed as toxic to dogs, cats and horses. Non-toxic ivy names include Kenilworth Ivy, Poison Ivy, Spider Ivy (Chlorophytum comosum) and Ivy Peperomia (Peperomia griseoargentea), listed with all three animals non-toxic for the first two, with dogs and cats non-toxic for Spider Ivy, and with dogs, cats and horses non-toxic for Ivy Peperomia. The ASPCA's entry for Cissus discolor (Climbing Begonia, Rex Begonia) is non-toxic, but a different species is not carried over.",
       "sources": [
         "aspca-grape-ivy",
         "ncsu",
@@ -876,9 +884,9 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and the ASPCA's Grape Ivy entry names the species through its synonym Cissus rhombifolia (non-toxic to dogs, cats and horses; toxic ivy names are recorded in a conflict). Light, soil, winter watering, cuttings, the growth habit, the leaf form and the pests are each confirmed by two or more publishers. Weak points: the trade name Cissus rhombifolia differs from the accepted name and its Rhoicissus synonyms cannot be verified in WFO or GBIF; no indoor size; watering and diseases partly conflict (the RHS says generally disease-free); there is no UF or Penn State page; and UMD supplies the general signs for pests, rot and low light."
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA's Grape Ivy entry names the species through its synonym Cissus rhombifolia (non-toxic to dogs, cats and horses; toxic ivy names are recorded in a conflict). Soil, winter watering, cuttings, the growth habit, the leaf form, the pests and the bright indirect or filtered light are each stated by two or more publishers. Weak points: the trade name Cissus rhombifolia differs from the accepted name and its Rhoicissus synonyms cannot be verified in WFO or GBIF; no indoor size; the light settings (NC State attribute, RHS position) and the feeding interval conflict between pages; the RHS cultivar page may belong to Rhoicissus; there is no UF or Penn State page; and UMD supplies the general signs for pests, rot and low light."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,
@@ -1101,21 +1109,21 @@
       "publisher": "ASPCA",
       "title": "Laurel (Kalmia latifolia; names include Mountain Ivy and Ivy Bush) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/laurel",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-spider-ivy",
       "publisher": "ASPCA",
       "title": "Spider Ivy (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-ivy",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-ivy-peperomia",
       "publisher": "ASPCA",
       "title": "Ivy Peperomia (Peperomia griseoargentea) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ivy-peperomia",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-kenilworth",

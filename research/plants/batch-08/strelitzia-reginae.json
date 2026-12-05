@@ -369,17 +369,18 @@
           ]
         },
         {
-          "text": "Missouri Botanical Garden lists drought among the things it tolerates, and says an established plant can survive with very little water.",
-          "basis": "single-source",
+          "text": "It tolerates drought (Missouri Botanical Garden lists it among its tolerances, and UF credits the plant with drought tolerance).",
+          "basis": "confirmed",
           "sources": [
-            "mbg"
+            "mbg",
+            "uf"
           ]
         },
         {
-          "text": "UF credits it with drought tolerance.",
+          "text": "Missouri Botanical Garden adds that an established plant can survive with very little water.",
           "basis": "single-source",
           "sources": [
-            "uf"
+            "mbg"
           ]
         }
       ],
@@ -950,7 +951,7 @@
     "level": "medium",
     "reason": "The name is verified in WFO and GBIF, and the ASPCA names the species (two entries, toxic to dogs, cats and horses; a different plant, Caesalpinia gilliesii, shares the name 'bird of paradise' and is recorded in a conflict). Light, watering approach, winter watering, soil, pests, division and native range are each confirmed by two or more publishers. Weak points: leaf colour and length, size and bloom time differ between pages; humidity has no source; feeding intervals, repotting and seed sowing rest on one publisher each; UF's page is for outdoor landscapes; no UF or Penn State houseplant page exists for this plant, and UMD supplies the general signs for watering, pests and rot."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

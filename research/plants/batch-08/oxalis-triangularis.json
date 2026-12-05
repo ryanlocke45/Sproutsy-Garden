@@ -745,7 +745,7 @@
     "level": "medium",
     "reason": "The name is verified in WFO and GBIF. The ASPCA has no species entry but lists the genus (Oxalis spp.) as toxic to dogs, cats and horses, which carries over, and NC State agrees; other 'good luck' and 'sorrel' name clashes are recorded. Light, soil, division and the leaf form are confirmed by two or more publishers. Weak points: no indoor temperature, feeding or repotting source (UMD's general foliage range is used for temperature); bloom time differs between pages; dormancy rests on NC State alone and is described as that page describes it; there is no UF or Penn State page; and UMD supplies the general signs for watering and rot."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,
@@ -926,7 +926,7 @@
       "publisher": "ASPCA",
       "title": "Golden Birds Nest (Sansevieria trifasciata; Good Luck Plant) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     }
   ]
 }

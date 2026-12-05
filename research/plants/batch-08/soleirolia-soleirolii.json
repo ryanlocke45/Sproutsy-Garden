@@ -562,7 +562,7 @@
   "health": {
     "pests": [
       {
-        "name": "Aphids, whiteflies and scale",
+        "name": "Aphids and whiteflies",
         "signs": {
           "text": "No source used here describes the signs on this plant.",
           "basis": "unknown",
@@ -598,7 +598,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use (read the label, because not all houseplants tolerate every pesticide), and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -790,6 +790,8 @@
         "aspca-paddys-wig",
         "aspca-chandelier",
         "aspca-mother-millions",
+        "aspca-devils-backbone",
+        "aspca-mother-law-plant",
         "aspca-kalanchoe",
         "aspca-hardy-baby-tears",
         "aspca-piggy-back",
@@ -866,9 +868,9 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the species (Paddys Wig) as non-toxic to dogs, cats and horses; the many shared names ('baby's tears', 'Irish moss', 'mother of millions' and others) are recorded in conflicts. Light, humidity, soil, winter watering and the habit are stated by two or more publishers. Weak points: no indoor size, feeding or repotting source; temperature rests on Missouri Botanical Garden alone, with the RHS hardiness band disagreeing; bloom colour and timing differ; no UF or Penn State page; and UMD supplies the general signs for watering, rot and light."
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the species (Paddys Wig) as non-toxic to dogs, cats and horses; the many shared names ('baby's tears', 'Irish moss', 'mother of millions' and others) are recorded in conflicts. Humidity, soil, winter watering, the habit and the scorching effect of direct sun are stated by two or more publishers. Weak points: the RHS gives brighter light than NC State and Missouri Botanical Garden allow; no indoor size, feeding or repotting source; temperature rests on Missouri Botanical Garden alone, with the RHS hardiness band disagreeing; bloom colour and timing differ; no UF or Penn State page; and UMD supplies the general signs for watering, rot and light."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,
@@ -1063,14 +1065,28 @@
       "publisher": "ASPCA",
       "title": "Chandelier Plant (Kalanchoe tubiflora; names include Mother of Millions) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chandelier-plant",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-hardy-baby-tears",
       "publisher": "ASPCA",
       "title": "Hardy Baby Tears (Sedum album) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hardy-baby-tears",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-devils-backbone",
+      "publisher": "ASPCA",
+      "title": "Devil's Backbone (Kalanchoe tubiflora; names include Mother of Millions) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-backbone",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-law-plant",
+      "publisher": "ASPCA",
+      "title": "Mother-In-Law Plant (Kalanchoe tubiflora; names include Mother of Millions) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-law-plant",
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-piggy-back",

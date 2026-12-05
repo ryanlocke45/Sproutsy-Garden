@@ -480,7 +480,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -496,18 +496,20 @@
         },
         "likely_causes": [
           {
-            "text": "NC State and Missouri Botanical Garden list spider mites.",
+            "text": "NC State, Missouri Botanical Garden and Penn State name spider mites.",
             "basis": "confirmed",
             "sources": [
               "ncsu",
-              "mbg"
+              "mbg",
+              "psu"
             ]
           },
           {
-            "text": "NC State also lists aphids.",
-            "basis": "single-source",
+            "text": "NC State and Penn State name aphids.",
+            "basis": "confirmed",
             "sources": [
-              "ncsu"
+              "ncsu",
+              "psu"
             ]
           }
         ],
@@ -678,13 +680,14 @@
             ]
           },
           {
-            "text": "Pinching the growing tips keeps the plant compact.",
-            "basis": "confirmed",
+            "text": "Pinch out the growing tips to encourage a compact, bushy plant.",
+            "basis": "estimated",
             "sources": [
               "ncsu",
               "mbg",
               "rhs"
-            ]
+            ],
+            "reasoning": "NC State, Missouri Botanical Garden and the RHS give pinching as routine advice for compactness or bushiness; none names it as the remedy for leggy growth."
           }
         ]
       }
@@ -796,7 +799,7 @@
     "level": "low",
     "reason": "The name rests on a provisional ruling: WFO accepts Pilea involucrata, but GBIF treats it as a synonym of Pilea ovalis (which WFO accepts separately), and the RHS marks the name unresolved. The ASPCA lists the species directly (Friendship Plant and Panamiga: non-toxic to dogs, cats and horses). Light, humidity, soil, watering, pinching, cuttings and the leaf form are confirmed by two or more publishers. Weak points: temperature uses Penn State's genus-level Pilea figures and the RHS band; there is no Kew range, and UMD supplies the general signs for watering, rot and pests."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,
@@ -942,28 +945,28 @@
       "publisher": "GBIF",
       "title": "Pilea involucrata (Sims) C.H.Wright & Dewar, GBIF record 7698424 (heterotypic synonym of Pilea ovalis Griseb.)",
       "url": "https://api.gbif.org/v1/species/7698424",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-ovalis",
       "publisher": "GBIF",
       "title": "Pilea ovalis Griseb., GBIF record 5669908 (accepted species)",
       "url": "https://api.gbif.org/v1/species/5669908",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-urt",
       "publisher": "GBIF",
       "title": "Urtica involucrata Sims, GBIF record 5669805 (synonym of Pilea ovalis)",
       "url": "https://api.gbif.org/v1/species/5669805",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-ovalis",
       "publisher": "World Flora Online",
       "title": "Pilea ovalis Griseb. (wfo-0001260895): WFO name matching service, accepted as its own species",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pilea%20ovalis",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-urb",

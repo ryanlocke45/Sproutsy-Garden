@@ -112,7 +112,7 @@
   "identification": {
     "summary": [
       {
-        "text": "A low, trailing, mat-forming evergreen perennial with tiny, slightly fleshy leaves and stems that root at the nodes.",
+        "text": "A low, trailing, mat-forming perennial with tiny, slightly fleshy leaves and stems that root at the nodes.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
@@ -120,10 +120,9 @@
         ]
       },
       {
-        "text": "Both pages describe it as a hanging-basket or container plant.",
-        "basis": "confirmed",
+        "text": "The RHS calls it evergreen.",
+        "basis": "single-source",
         "sources": [
-          "ncsu",
           "rhs"
         ]
       },
@@ -162,11 +161,18 @@
         ]
       },
       {
-        "text": "Leaves reach about 4 cm (1.5 inches) long; NC State adds up to 0.75 inch wide.",
+        "text": "Leaves reach about 4 cm (1.5 inches) long.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State gives the width as up to 0.75 inch.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       },
       {
@@ -319,11 +325,20 @@
         }
       ]
     },
-    "humidity": {
-      "text": "No species page gives humidity advice. UMD's general humidity advice excludes succulents, which NC State calls this plant, so it is not used.",
-      "basis": "unknown",
-      "sources": []
-    },
+    "humidity": [
+      {
+        "text": "NC State lists humidity among the challenges the plant resists (its page words it as resistance to drought, heat and humidity).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "No page gives humidity advice. UMD's general humidity advice excludes succulents, which NC State calls this plant, so it is not used.",
+        "basis": "unknown",
+        "sources": []
+      }
+    ],
     "soil": [
       {
         "text": "Well-drained, sandy or gritty mix: NC State suggests moist sandy soil or potting mix with perlite at pH 5.0 to 6.5, and the RHS two parts loam-based compost to one part grit.",
@@ -535,7 +550,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -744,9 +759,9 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and its three former names are placed under it by both. The ASPCA has no entry (not-listed, not safe); NC State lists the plant as toxic (calcium oxalate, medium severity) and that remark is in a conflict, with the 'inch plant' name clash. Light, soil, stem cuttings and the habit are confirmed by NC State and the RHS. Weak points: only two species publishers, no Missouri Botanical Garden, UF or Penn State page; pests and diseases conflict between the RHS and NC State; winter watering, repotting and any indoor size have no source; and UMD supplies the general watering, humidity and pest detail."
+    "reason": "The name is verified in WFO and GBIF, and its three former names are placed under it by both. The ASPCA has no entry (not-listed, not safe); NC State lists the plant as toxic (calcium oxalate, medium severity) and that remark is in a conflict, with the 'inch plant' name clash. Soil, stem cuttings and the habit are confirmed by NC State and the RHS. Weak points: only two species publishers, no Missouri Botanical Garden, UF or Penn State page; light and indoor size conflict between the two; humidity, winter watering, repotting and any indoor size have no usable source (UMD's humidity and finger-test advice excludes succulents, which NC State calls this plant); and UMD supplies only the general overwatering, underwatering and pest detail."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

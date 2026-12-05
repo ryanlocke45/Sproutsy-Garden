@@ -434,7 +434,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -449,11 +449,12 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State and Missouri Botanical Garden say to watch for spider mites.",
+          "text": "NC State, Missouri Botanical Garden and Penn State name spider mites.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
-            "mbg"
+            "mbg",
+            "psu"
           ]
         },
         "action": {
@@ -472,14 +473,15 @@
           ]
         },
         "likely_causes": {
-          "text": "NC State lists scale among the pests to monitor.",
-          "basis": "single-source",
+          "text": "NC State and Penn State list scale among the pests to monitor.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "psu"
           ]
         },
         "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use (read the label, because not all houseplants tolerate every pesticide), and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -494,10 +496,11 @@
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State says to monitor for aphids.",
-          "basis": "single-source",
+          "text": "NC State and Penn State name aphids.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "psu"
           ]
         },
         "action": {
@@ -822,9 +825,9 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the plant, under a misspelling, as non-toxic to dogs, cats and horses (two entries; the misspelling is recorded in a conflict). Light, humidity, soil, watering, pinching, cuttings, size and the habit are confirmed by two or more publishers. Weak points: the temperature figures are Penn State's genus-level Pilea advice; the RHS says generally pest- and disease-free while the other pages list several; fertiliser, repotting and the clinical signs have no species source; and UMD supplies the general signs for watering, scale and mealybugs."
+    "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the plant, under a misspelling, as non-toxic to dogs, cats and horses (two entries; the misspelling is recorded in a conflict). Humidity, soil, watering, pinching, cuttings, size and the habit are confirmed by two or more publishers, and the pests are named by NC State, Missouri Botanical Garden and Penn State. Weak points: the light settings conflict (the texts say bright indirect light, while NC State's attribute, Missouri Botanical Garden's sun line and the RHS position are darker); the temperature figures are Penn State's genus-level Pilea advice; the RHS says generally pest- and disease-free while the other pages list several named pests and diseases; fertiliser, repotting and the clinical signs have no species source; and UMD supplies the general signs for watering, scale and mealybugs."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

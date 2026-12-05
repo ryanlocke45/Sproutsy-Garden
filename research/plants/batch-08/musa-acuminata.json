@@ -517,7 +517,7 @@
     ],
     "seasonal_care": [
       {
-        "text": "Missouri Botanical Garden lists four ways to overwinter an outdoor plant: bring a container indoors as a houseplant in a sunny room with less water and feeding; cut the foliage back to 6 to 8 inches and keep the container cool, dark and frost-free with just a little moisture; remove a too-heavy plant from its container, wrap the roots in plastic and store them cool, dark and frost-free; or, for a plant growing in the ground, dig it up, wrap the roots, trim the leaves and store it the same way.",
+        "text": "Missouri Botanical Garden lists four ways to overwinter an outdoor plant: (1) a houseplant indoors, with the reduced water and feeding noted under watering; (2) the cut-back, cool, dark, frost-free storage described under pruning; (3) remove a too-heavy plant from its container, wrap the roots in plastic and store them cool, dark and frost-free; or (4) for a plant growing in the ground, dig it up, wrap the roots, trim the leaves and store it the same way.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -584,7 +584,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -609,7 +609,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use (read the label, because not all houseplants tolerate every pesticide), and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -863,7 +863,7 @@
     "level": "medium",
     "reason": "The name is verified in WFO and GBIF, and the ASPCA lists the species directly in three entries as non-toxic to dogs, cats and horses (a Hosta name clash is recorded). Light, soil, moisture, feeding, suckers and the pests are each stated by two or more publishers. Weak points: no species page gives an indoor temperature, so minimum_c and ideal_c are UMD's general foliage figures; leaf and plant sizes differ and none is an indoor size; the native range differs between pages; the RHS pages cover only two cultivars; no UF or Penn State page; and UMD supplies the general watering signs and pest detail."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

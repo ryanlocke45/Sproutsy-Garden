@@ -490,7 +490,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use, and discard heavily infested plants.",
+          "text": "UMD's general advice: quarantine the plant, use only treatments labelled for indoor use (read the label, because not all houseplants tolerate every pesticide), and discard heavily infested plants.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
@@ -515,7 +515,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -681,10 +681,17 @@
         },
         "likely_causes": [
           {
-            "text": "NC State says a plant can take five to six years to flower; the RHS says it blooms only with enough light and feeding.",
+            "text": "NC State and the RHS both say a plant can take years to flower (NC State: five to six).",
             "basis": "confirmed",
             "sources": [
               "ncsu",
+              "rhs"
+            ]
+          },
+          {
+            "text": "The RHS says it blooms only if given enough light and feed.",
+            "basis": "single-source",
+            "sources": [
               "rhs"
             ]
           },
@@ -848,9 +855,9 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for this species, so the toxic result for dogs, cats and horses is carried over from its Strelitzia reginae entries as a related-species match (NC State agrees) and the Caesalpinia name clash is recorded. Light, soil, feeding, division and the native range have two or more publishers. Weak points: no UF or Penn State houseplant page exists, UF's text is a short landscape section, no indoor size is given, leaf size, bloom time and native range differ between pages, watering has no confirmed claim, and UMD supplies the general signs for pests, rot and low light."
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for this species, so the toxic result for dogs, cats and horses is carried over from its Strelitzia reginae entries as a related-species match (NC State agrees) and the Caesalpinia name clash is recorded. Soil, feeding, division, slow flowering, the scale and mealybug pests and the Botswana, Mozambique, Zimbabwe and KwaZulu-Natal range have two or more publishers. Weak points: the light advice conflicts (NC State's text and attribute differ, and the RHS gives a brighter position), UF's text is a short landscape section about the related S. reginae for pests, no indoor size is given, leaf size, bloom time, hardiness zones and the RHS range differ between pages, watering has no confirmed claim, and UMD supplies the general signs for pests, rot and low light."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

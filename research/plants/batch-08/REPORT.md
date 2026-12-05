@@ -28,16 +28,16 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 
 | Record | Sources used | c | s | x | e | u | Conflicts | Confidence |
 |---|---|---|---|---|---|---|---|---|
-| callisia-repens | ASPCA 5, GBIF 4, Kew, NC State, RHS, UMD 8, WFO 4 | 13 | 44 | 2 | 2 | 13 | 4 | medium |
-| cissus-alata | ASPCA 10, GBIF 4, Kew, MBG, NC State, RHS 2, UMD 11, WFO 4 | 28 | 41 | 3 | 2 | 10 | 6 | medium |
+| callisia-repens | ASPCA 5, GBIF 4, Kew, NC State, RHS, UMD 8, WFO 4 | 12 | 47 | 2 | 2 | 13 | 4 | medium |
+| cissus-alata | ASPCA 10, GBIF 4, Kew, MBG, NC State, RHS 2, UMD 11, WFO 4 | 27 | 43 | 3 | 2 | 10 | 6 | medium |
 | musa-acuminata | ASPCA 6, GBIF 2, Kew, MBG, NC State, RHS 2, UMD 9, WFO | 27 | 40 | 3 | 1 | 9 | 6 | medium |
 | oxalis-triangularis | ASPCA 8, GBIF 2, Kew, MBG, NC State, RHS 2, UMD 8, WFO 2 | 15 | 45 | 1 | 1 | 10 | 3 | medium |
-| pilea-cadierei | ASPCA 5, GBIF 2, Kew, MBG, NC State, PSU, RHS, UMD 11, WFO | 21 | 45 | 2 | 2 | 14 | 4 | medium |
-| pilea-involucrata | ASPCA 2, GBIF 6, MBG, NC State, PSU, RHS 2, UMD 9, WFO 4 | 24 | 39 | 1 | 1 | 10 | 4 | low |
+| pilea-cadierei | ASPCA 5, GBIF 2, Kew, MBG, NC State, PSU, RHS, UMD 11, WFO | 23 | 43 | 2 | 2 | 14 | 4 | medium |
+| pilea-involucrata | ASPCA 2, GBIF 6, MBG, NC State, PSU, RHS 2, UMD 9, WFO 4 | 24 | 38 | 1 | 2 | 10 | 4 | low |
 | plectranthus-verticillatus | ASPCA 10, GBIF 5, Kew, RHS 2, UF, UMD 9, WFO 5 | 2 | 54 | 1 | 1 | 9 | 4 | low |
-| soleirolia-soleirolii | ASPCA 12, GBIF 3, Kew, MBG, NC State, RHS, UMD 8, WFO 3 | 19 | 38 | 3 | 2 | 11 | 7 | medium |
-| strelitzia-nicolai | ASPCA 7, GBIF 3, Kew, NC State, RHS, UF, UMD 10, WFO 3 | 15 | 52 | 6 | 1 | 6 | 8 | medium |
-| strelitzia-reginae | ASPCA 7, GBIF 2, Kew, MBG, NC State, RHS 2, UF, UMD 10, WFO 2 | 29 | 50 | 3 | 1 | 9 | 5 | medium |
+| soleirolia-soleirolii | ASPCA 14, GBIF 3, Kew, MBG, NC State, RHS, UMD 8, WFO 3 | 19 | 38 | 3 | 2 | 11 | 7 | medium |
+| strelitzia-nicolai | ASPCA 7, GBIF 3, Kew, NC State, RHS, UF, UMD 10, WFO 3 | 15 | 53 | 6 | 1 | 6 | 8 | medium |
+| strelitzia-reginae | ASPCA 7, GBIF 2, Kew, MBG, NC State, RHS 2, UF, UMD 10, WFO 2 | 30 | 49 | 3 | 1 | 9 | 5 | medium |
 
 (The ASPCA count includes entries cited only in a conflict. UMD counts are general shared pages.)
 
@@ -52,7 +52,7 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 - **oxalis-triangularis**: ASPCA genus match (Shamrock Plant, Good Luck Plant: Oxalis spp.), toxic carried over with a conflict; the clinical signs are labelled as genus-level. Dormancy is described in seasonal_care only as the sources describe it, with no schedule. Name clashes with Cordyline, Sansevieria (Golden Birds Nest, Snake Plant), Chamaedorea and Rumex. Synonym Oxalis regnellii. minimum_c 16 (UMD general).
 - **pilea-cadierei**: ASPCA species match, filed under the misspelling "Pilea cadieri" (Aluminum Plant, Watermelon Pilea), non-toxic. minimum_c 13 and ideal 18 to 24 C come from Penn State's Pilea genus-level range.
 - **pilea-involucrata**: low confidence. gbif_key null and name_check "conflict": GBIF 7698424 (Pilea involucrata) is a synonym of Pilea ovalis (5669908), which WFO accepts separately; the RHS name status is "Unresolved"; ruling is provisional. Synonyms Urtica involucrata Sims and Pilea pubescens var. involucrata (WFO and NC State; GBIF places both under P. ovalis). ASPCA species match through Friendship Plant and Panamiga, non-toxic. minimum_c 15 (RHS H1A), ideal 18 to 24 C.
-- **soleirolia-soleirolii**: ASPCA species match (Paddys Wig), non-toxic for dogs, cats and horses. Synonym Helxine soleirolii (WFO and GBIF agree); "Soleirolia green" (RHS) is in neither WFO nor GBIF and is a conflicts entry. Name clashes in one safety.aspca conflict, toxic first: Mother of Millions (Kalanchoe tubiflora) and Kalanchoe spp., toxic to dogs and cats; then Baby's Tears (Hypoestes, mild vomiting and diarrhoea), Purple Baby Tears, Irish and Japanese Moss (Selaginella), Friendship Plant (Pilea) and Mother of Thousands (Tolmiea), all non-toxic. Temperature from MBG alone (day 60 to 65 F, night 50 to 55 F): ideal 16 to 18 C, minimum_c 10. Flower colour and timing differ between sources (conflict). No indoor size, feeding or repotting source.
+- **soleirolia-soleirolii**: ASPCA species match (Paddys Wig), non-toxic for dogs, cats and horses. Synonym Helxine soleirolii (WFO and GBIF agree); "Soleirolia green" (RHS) is in neither WFO nor GBIF and is a conflicts entry. Name clashes in one safety.aspca conflict, toxic first: Chandelier Plant (Kalanchoe tubiflora, toxic to dogs, cats and horses), Mother of Millions, Devil's Backbone, Mother-In-Law Plant and Kalanchoe spp. (toxic to dogs and cats); then Baby's Tears (Hypoestes, mild vomiting and diarrhoea), Purple Baby Tears, Irish and Japanese Moss (Selaginella), Friendship Plant (Pilea) and Mother of Thousands (Tolmiea), all non-toxic. Temperature from MBG alone (day 60 to 65 F, night 50 to 55 F): ideal 16 to 18 C, minimum_c 10. Flower colour and timing differ between sources (conflict). No indoor size, feeding or repotting source.
 
 ## Main concerns
 
@@ -103,3 +103,28 @@ Notes on the fix round:
 
 - The shared helper file in the scratchpad was overwritten by another process during this round, so the builder sources were copied to a private folder and the helper rebuilt from the earlier copy; the output records were regenerated from there and re-validated.
 - Not counted in the verifier's list, for the owner: Tradescantia fluminensis and Gibasis geniculata were not checked for a Callisia synonym, as the verifier noted.
+
+## Fix round 2
+
+Source: batch-08/RECHECK.md (3 partial fixes, 13 new findings). All ten records were rebuilt from the helper copy in the scratchpad; validate (10/10 valid), copycheck (0 runs) and `copycheck --n 7` (0 runs) were re-run over batch-08/*.json, and the per-plant table above was recomputed. last_verified is now 2026-12-05 in every record.
+
+- **N1** (cissus): the poor-growth-in-low-light cause is `single-source` (UMD); NC State's heavy-shade tolerance is its own claim beside it.
+- **N2** (strelitzia-nicolai): slow flowering is one `confirmed` claim (NC State, RHS); the RHS condition (enough light and feed) is its own claim.
+- **N3** (callisia): leaf length stays `confirmed`; NC State's width is its own claim. Also split the "evergreen" bundle: the RHS alone says evergreen.
+- **N4** (pilea-involucrata): pinching as a remedy for leggy growth is `estimated`, with reasoning, as in pilea-cadierei.
+- **N5** (strelitzia-reginae): drought tolerance is one `confirmed` claim (MBG, UF); MBG's "very little water once established" is a separate single-source detail.
+- **N6** (cissus): conflicts[0] now says Ivy Peperomia is non-toxic to dogs, cats and horses (Spider Ivy stays dogs and cats).
+- **N7** (cissus): the growing-season watering line is labelled as the RHS advice for 'Ellen Danica' (CA2 residue).
+- **N8** (callisia): humidity holds NC State's single-source claim (humidity among the challenges it resists, in the page's words) plus the note that UMD's humidity advice excludes succulents.
+- **N9**: removed the duplicates. Callisia's container summary line is gone; musa's overwintering options now cross-refer to the watering and pruning entries instead of repeating them; soleirolia's first pest entry is now "Aphids and whiteflies", with scale only in its own entry.
+- **N10** (soleirolia): the Devil's Backbone and Mother-In-Law Plant ASPCA entries are now cited sources in conflicts[0].
+- **N11** (plectranthus): Candle Plant is in `listed_as` and in `safety.aspca.sources`, like Prostrate Coleus. The values are unchanged.
+- **N12**: confidence reasons rewritten from the current claims for callisia, cissus, pilea-cadierei and strelitzia-nicolai. I also updated soleirolia's, for the same reason (its light claim is `conflicting`).
+- **N13**: sources first fetched in fix round 1 or 2 now say `accessed` 2026-12-05 (GBIF 5669805 and 7698424, 5669908, WFO Pilea ovalis, the Coleus amboinicus and Candle Plant name lookups, and the Laurel, Spider Ivy, Ivy Peperomia, Golden Birds Nest, Chandelier Plant, Hardy Baby Tears, Devil's Backbone and Mother-In-Law Plant ASPCA entries). Every other source keeps 2026-12-04, and last_verified is 2026-12-05.
+
+Uncounted notes from the re-check:
+
+- UMD's mealybug warnings now sit in the same claim as the remedy (alcohol damages leaves, very hard to control, discard heavily infested plants), and the UMD scale remedy carries its "read the label, not all houseplants tolerate every pesticide" qualification.
+- Penn State's aphid, spider mite and scale lines are added to the pilea-cadierei pest claims (now `confirmed`) and to the pilea-involucrata aphid and spider-mite claims.
+- This REPORT.md soleirolia line now names the Chandelier Plant entry (dogs, cats and horses).
+- Tradescantia fluminensis, Gibasis geniculata and Tradescantia multiflora were checked on WFO and GBIF. None is placed under Callisia repens: WFO and GBIF both accept T. fluminensis (Austrotradescantia placement in WFO) and Gibasis geniculata as their own species, and WFO places T. multiflora under Tripogandra multiflora while GBIF accepts it. No synonym was added, and they stay out of callisia's `taxonomy.synonyms`.

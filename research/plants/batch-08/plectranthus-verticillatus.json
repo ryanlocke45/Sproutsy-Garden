@@ -395,7 +395,7 @@
           ]
         },
         "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label.",
+          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab, and use an indoor insecticidal soap or registered houseplant spray on heavy ones, following the label. UMD warns that mealybugs are very difficult to control, that alcohol on the leaves can damage them, and that heavily infested plants should be discarded.",
           "basis": "single-source",
           "sources": [
             "umd-mealybugs"
@@ -584,7 +584,8 @@
         "Spanish Thyme (listed as Coleus ampoinicus, i.e. Coleus amboinicus, syn. Plectranthus amboinicus; a different species)",
         "Swedish Ivy (listed as Plectranthus australis, a different species; non-toxic, does not override the toxic entries)",
         "White Edged Swedish Ivy (listed as Plectranthus australis, a different species; non-toxic, does not override the toxic entries)",
-        "Prostrate Coleus (listed as Plectranthus oetendahlii, a different species; non-toxic, does not override the toxic entries)"
+        "Prostrate Coleus (listed as Plectranthus oetendahlii, a different species; non-toxic, does not override the toxic entries)",
+        "Candle Plant (listed as Plectranthus coleoides, a different species; non-toxic, does not override the toxic entries)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -596,7 +597,8 @@
         "aspca-spanish-thyme",
         "aspca-swedish-ivy",
         "aspca-white-edged",
-        "aspca-prostrate-coleus"
+        "aspca-prostrate-coleus",
+        "aspca-candle-plant"
       ]
     },
     "toxic_principles": {
@@ -686,7 +688,7 @@
     "level": "low",
     "reason": "The name is verified in WFO and GBIF, but the rest rests on thin pages. NC State and Missouri Botanical Garden have no page for this species, the RHS gives a short profile, and UF's Swedish ivy page names Plectranthus australis, which the RHS calls misapplied here, so its facts are single-source and doubted. The ASPCA has no entry for this species; its toxic Coleus entries (Coleus amboinicus, formerly Plectranthus amboinicus) carry over as a related-species match, so dogs, cats and horses are toxic, with the principle and signs taken from those entries. The minimum temperature and the water, winter care, humidity and fertiliser advice rest on UF or UMD general pages."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,
@@ -825,35 +827,35 @@
       "publisher": "World Flora Online",
       "title": "Coleus ampoinicus (the ASPCA's spelling): WFO name matching service, no exact match; candidate Coleus amboinicus Lour.",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Coleus%20ampoinicus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-cole",
       "publisher": "GBIF",
       "title": "Coleus ampoinicus, GBIF name match (fuzzy match to the accepted Coleus amboinicus Lour., key 5341313)",
       "url": "https://api.gbif.org/v1/species/match?name=Coleus%20ampoinicus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-cole-syn",
       "publisher": "GBIF",
       "title": "Coleus amboinicus (GBIF 5341313): synonym list",
       "url": "https://api.gbif.org/v1/species/5341313/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-candle",
       "publisher": "World Flora Online",
       "title": "Plectranthus coleoides Benth. (wfo-0000275329): WFO name matching service, placed under Coleus paniculatus",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Plectranthus%20coleoides",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-candle",
       "publisher": "GBIF",
       "title": "Plectranthus coleoides, GBIF name match (synonym of Coleus paniculatus)",
       "url": "https://api.gbif.org/v1/species/match?name=Plectranthus%20coleoides",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-swedish-ivy",
