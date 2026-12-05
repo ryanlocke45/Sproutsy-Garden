@@ -255,6 +255,21 @@ Read `../README.md` (the rules) and `../schema.json` first. Then copy the shape 
 - **A `hardiness` slot holds a hardiness rating**, not the reasoning for `minimum_c`. Put that reasoning in the
   temperature summary.
 
+## Ruling: which name words need a clash note (from the batch-10 re-check)
+
+The app looks pet safety up by the record's id only (README, import step 5), so clash notes are for people reading the
+guide: they warn that a name a person might use also belongs to a plant with a different ASPCA result. Record a clash
+when the shared word could make someone think it is the same plant:
+
+- **the head noun of the name** ("palm", "fern", "jade", "ivy", "tongue"), and
+- **a word that names a plant on its own** in everyday use or on the ASPCA list ("bamboo", "cane", "feather",
+  "paradise", "peace" for peace lily, "jade", "aloe").
+
+Don't record matches on modifiers alone: colours and sizes ("golden", "yellow", "dwarf", "miniature"), places and
+nationalities ("Japanese", "Chinese", "Madagascar", "mountain"), and generic words ("lady", "ground", "ball", "foot",
+"tail", "good luck"). A modifier counts only together with the same head noun ("Madagascar palm" matters for a palm;
+"Madagascar dragon tree" doesn't). Toxic clashes come first.
+
 ## Ruling: spray remedies for ferns (from the batch-9 re-check)
 
 Every spray remedy for a fern (insecticidal soap, horticultural oil, a houseplant insecticide, "use soaps"),
