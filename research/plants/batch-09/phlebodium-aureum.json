@@ -531,7 +531,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Phlebodium or Polypodium, so the match is none and every animal is not-listed, which does not mean safe. Both NC State and the RHS call this plant 'rabbit's foot fern' and 'hare's foot fern', and these names belong to a different plant in the ASPCA list: the Davallia entries (Rabbits Foot Fern, Hare Fern, Ball Fern, all Davallia spp., and Dainty Rabbits-Foot Fern, Davallia fejeensis) are listed as non-toxic to dogs and cats, with horses also non-toxic for two of them. In this catalogue Davallia fejeensis is a separate plant with the common name 'rabbit's foot fern'. No toxic entry carries one of this plant's names whole. One partial match: 'cabbage palm fern' contains 'palm fern', which is another name for the ASPCA's Fern Palm and Cycads entries (Zamia and Cycas species, including the sago palm), toxic to dogs, cats and horses; their toxic principles are cycasin and B-methylamino-l-alanine, and the signs are vomiting, dark stools, jaundice, liver failure and death.",
+      "description": "The ASPCA has no entry for Phlebodium or Polypodium, so the match is none and every animal is not-listed, which does not mean safe. The toxic entries first: 'cabbage palm fern' (an NC State common name) contains 'palm fern', which is another name for the ASPCA's Fern Palm and Cycads entries (Zamia and Cycas species, including the sago palm), toxic to dogs, cats and horses; their toxic principles are cycasin and B-methylamino-l-alanine, and the signs are vomiting, dark stools, jaundice, liver failure and death. Then the non-toxic entries: both NC State and the RHS call this plant 'rabbit's foot fern' and 'hare's foot fern', and these names belong to a different plant in the ASPCA list, the Davallia entries (Rabbits Foot Fern, Hare Fern, Ball Fern, all Davallia spp., and Dainty Rabbits-Foot Fern, Davallia fejeensis), listed as non-toxic to dogs and cats, with horses also non-toxic for two of them. In this catalogue Davallia fejeensis is a separate plant with the common name 'rabbit's foot fern'.",
       "sources": [
         "aspca-fern-palm",
         "aspca-cycads",
@@ -570,7 +570,7 @@
         "ncsu",
         "rhs"
       ],
-      "resolution": "The app should say bright indirect or filtered light and avoid stating that direct sun is wanted; the two pages disagree on direct sun."
+      "resolution": "Both statements are reported as they stand: NC State gives partial sun and the RHS says out of direct sunlight, in partial shade. The record does not settle which is right."
     },
     {
       "field": "growing_conditions.soil",
@@ -705,7 +705,7 @@
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "Only two species pages (NC State and the RHS) were used, so few claims are confirmed and there is no Missouri Botanical Garden page. There is no ASPCA entry for this plant (pet safety is not-listed, which is not the same as safe, and its common names belong to Davallia entries), no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice, and no information about toxicity to people. Size differs between the two sources."
+    "reason": "Only two species pages (NC State and the RHS) were used, so few claims are confirmed and there is no Missouri Botanical Garden page. The two pages disagree on light and soil pH, and on size. There is no ASPCA entry for this plant (pet safety is not-listed, which is not the same as safe, and its common names belong to Davallia entries), no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice, and no information about toxicity to people."
   },
   "last_verified": "2026-12-05",
   "provenance": {

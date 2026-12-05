@@ -337,7 +337,7 @@
       ]
     },
     "native_range": {
-      "text": "The Americas and tropics, with the exact extent disputed: NC State gives tropical and subtropical America, Missouri Botanical Garden's summary says pantropical but its text names Florida, the Caribbean, Mexico, Central and South America, Polynesia and Africa, and the RHS says the tropics. Kew's checklist, via GBIF, marks many places outside the Americas (for example the Canary Islands, India, Tanzania and Australia) as introduced. See conflicts.",
+      "text": "The Americas and tropics, with the exact extent disputed: NC State gives tropical and subtropical America, Missouri Botanical Garden's summary says pantropical but its text names Florida, the Caribbean, Mexico, Central and South America, Polynesia and Africa, and the RHS says the tropics. Kew's checklist, via GBIF, lists Hawaii with no introduced flag, and marks many other places outside the Americas (for example the Canary Islands, India, Tanzania and Australia) as introduced. See conflicts.",
       "basis": "conflicting",
       "sources": [
         "ncsu",
@@ -478,16 +478,10 @@
         ]
       },
       {
-        "text": "NC State suggests placing it near kitchens and bathrooms for more humidity.",
-        "basis": "single-source",
+        "text": "A spot in or near a bathroom or kitchen gives it more humidity.",
+        "basis": "confirmed",
         "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "Missouri Botanical Garden points to spots in or by a bathroom or kitchen as likelier to be humid.",
-        "basis": "single-source",
-        "sources": [
+          "ncsu",
           "mbg"
         ]
       }
@@ -715,10 +709,17 @@
             ]
           },
           {
-            "text": "UMD lists ferns among the hosts of brown soft scale and fern scale, and NC State names fern scale insect as a common problem for this plant.",
+            "text": "UMD lists ferns among the hosts of brown soft scale and fern scale.",
             "basis": "single-source",
             "sources": [
               "umd-scale"
+            ]
+          },
+          {
+            "text": "NC State names the fern scale insect among the common insect problems for this plant.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
             ]
           }
         ],
@@ -762,13 +763,30 @@
             "mbg"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Spider mites",
@@ -847,9 +865,11 @@
           ]
         },
         "action": {
-          "text": "No source used here gives control.",
-          "basis": "unknown",
-          "sources": []
+          "text": "NC State says to reduce watering in winter, when the plant is dormant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
         }
       },
       {
@@ -893,11 +913,12 @@
           ]
         },
         "action": {
-          "text": "Missouri Botanical Garden says the plant prefers high humidity and may like a tray of wet pebbles.",
-          "basis": "single-source",
+          "text": "Raise the humidity, for example with a tray of wet pebbles.",
+          "basis": "estimated",
           "sources": [
             "mbg"
-          ]
+          ],
+          "reasoning": "Missouri Botanical Garden names low humidity as the cause of winter frond-tip browning and, separately, says the plant prefers high humidity and may like a wet-pebble tray; it does not tie the remedy to the browning, so this link is our inference."
         }
       },
       {
@@ -926,9 +947,12 @@
       }
     ],
     "prevention": {
-      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
-      "basis": "unknown",
-      "sources": []
+      "text": "Keep the air humid to discourage scale and mites.",
+      "basis": "estimated",
+      "sources": [
+        "ncsu"
+      ],
+      "reasoning": "NC State links scale and spider mite trouble to air that is too dry, and suggests a spot near kitchens and bathrooms or a tray of wet pebbles for humidity; it does not present this as a prevention step, so the link is our inference."
     }
   },
   "safety": {
@@ -970,10 +994,13 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Names shared with other ASPCA entries. The ASPCA's 'Sword Fern' entry is Nephrolepis biserrata (also Bold Sword Fern and Roosevelt Fern), a different Nephrolepis species, listed as non-toxic to dogs, cats and horses; 'sword fern' is also an RHS and Missouri Botanical Garden name for this species. The entry for 'Boston Fern' lists only dogs and cats, while 'Feather Palm' and 'Dwarf Feather Palm' name this species for dogs, cats and horses. NC State also tags it non-toxic to cats, dogs and horses. The toxic entries first: the ASPCA's toxic 'fern' entries, such as Asparagus fern and the Foxtail and Plumosa names, are asparagus plants, not ferns (the ASPCA's Foxtail entry is Acalypha hispida, toxic to dogs, cats and horses). Further non-toxic clashes: 'sword fern' is also the ASPCA's Western Sword and Giant Holly Fern entries (Polystichum munitum, entered as 'Ploystichum munitum'); the cultivar names 'Dallas', 'Verona' and 'Whitmanii' match the ASPCA's Dallas Fern, Verona Fern and Whitman Fern entries, which are Nephrolepis biserrata; and 'feather palm' also appears among the names of Areca Palm (Dypsis lutescens).",
+      "description": "Names shared with other ASPCA entries, toxic ones first. The ASPCA's toxic 'Asparagus Fern' and 'Plumosa Fern' entries are Asparagus densiflorus (an asparagus plant, not a fern), toxic to dogs and cats (Plumosa Fern also to horses), and its toxic 'Foxtail' entry is a different plant again, Acalypha hispida, toxic to dogs, cats and horses. Then the non-toxic ones. The ASPCA's 'Sword Fern' entry is Nephrolepis biserrata (also Bold Sword Fern and Roosevelt Fern), a different Nephrolepis species, listed as non-toxic to dogs, cats and horses; 'sword fern' is also an RHS and Missouri Botanical Garden name for this species, and it is the ASPCA's Western Sword and Giant Holly Fern entries too (Polystichum munitum, entered as 'Ploystichum munitum'). The cultivar names 'Dallas', 'Verona' and 'Whitmanii' match the ASPCA's Dallas Fern, Verona Fern, Verona Lace Fern and Whitman Fern entries, which are Nephrolepis biserrata; and 'feather palm' also appears among the names of Areca Palm (Dypsis lutescens). The entry for 'Boston Fern' lists only dogs and cats, while 'Feather Palm' and 'Dwarf Feather Palm' name this species for dogs, cats and horses. NC State also tags it non-toxic to cats, dogs and horses.",
       "sources": [
+        "aspca-asparagus-fern",
+        "aspca-plumosa-fern",
         "aspca-foxtail",
         "aspca-sword-fern",
+        "aspca-verona-lace-fern",
         "aspca-western-sword",
         "aspca-giant-holly-fern",
         "aspca-dallas-fern",
@@ -1035,7 +1062,7 @@
     },
     {
       "field": "identification.mature_size_indoors",
-      "description": "NC State and Missouri Botanical Garden give 2 to 3 feet (60 to 90 cm) tall and wide. The RHS gives a height of 0.5 to 1 m and a spread of 1 to 1.5 m. Missouri Botanical Garden says up to 7 feet in its native habitat. NC State's leaf description gives fronds 2 to 3 feet long; the RHS says up to 2 m.",
+      "description": "NC State and Missouri Botanical Garden give 2 to 3 feet (60 to 90 cm) tall and wide. The RHS gives a height of 0.5 to 1 m and a spread of 1 to 1.5 m. Missouri Botanical Garden says up to 7 feet in its native habitat.",
       "sources": [
         "ncsu",
         "mbg",
@@ -1045,7 +1072,7 @@
     },
     {
       "field": "identification.native_range",
-      "description": "NC State gives tropical and subtropical America; Missouri Botanical Garden's summary says pantropical, while its text names Florida, the Caribbean, Mexico, Central and South America, Polynesia and Africa; the RHS says the tropics. Kew's rows, via GBIF, list the Americas without a flag and mark many Old World and island places as introduced.",
+      "description": "NC State gives tropical and subtropical America; Missouri Botanical Garden's summary says pantropical, while its text names Florida, the Caribbean, Mexico, Central and South America, Polynesia and Africa; the RHS says the tropics. Kew's rows, via GBIF, list the Americas and Hawaii without an introduced flag and mark many Old World and island places as introduced.",
       "sources": [
         "ncsu",
         "mbg",
@@ -1247,11 +1274,32 @@
       "title": "Foxtail (Acalypha hispida) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxtail",
       "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-asparagus-fern",
+      "publisher": "ASPCA",
+      "title": "Asparagus Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-plumosa-fern",
+      "publisher": "ASPCA",
+      "title": "Plumosa Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plumosa-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-verona-lace-fern",
+      "publisher": "ASPCA",
+      "title": "Verona Lace Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/verona-lace-fern",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "Light, humidity, the moist-soil approach and the non-toxic ASPCA finding (three entries naming this species) are backed by several sources. Family, native range and size are recorded conflicts, and the indoor temperature comes from one page (NC State). Missouri Botanical Garden's 'Bostoniensis' page was read; the RHS's own page for that cultivar was not. The pests and diseases are brief, and there is no source for repotting."
+    "reason": "Light, humidity, the moist-soil approach and the non-toxic ASPCA finding (four entries naming this species or its cultivar) are backed by several sources. Family, native range, size, frond length, light and the winter-watering amount are recorded conflicts, and the indoor temperature comes from one page (NC State). Missouri Botanical Garden's 'Bostoniensis' page was read; the RHS's own page for that cultivar was not. The pests and diseases are brief, and there is no source for repotting."
   },
   "last_verified": "2026-12-05",
   "provenance": {

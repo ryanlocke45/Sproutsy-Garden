@@ -398,14 +398,6 @@
     ],
     "container_and_drainage": [
       {
-        "text": "Grow it in a container standing in a tray of water, or in standing water.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
-      },
-      {
         "text": "NC State also suggests a water garden.",
         "basis": "single-source",
         "sources": [
@@ -450,7 +442,7 @@
         }
       ],
       "check_before_watering": {
-        "text": "No source used here gives a check method. UMD's general finger test and its advice never to let houseplants sit in water are written for ordinary houseplants, and the sources for this plant do the opposite (see conflicts).",
+        "text": "No source used here gives a check method. UMD's general advice to water when the top two inches are dry, and never to let houseplants sit in water, is written for ordinary houseplants; NC State, the RHS and Missouri Botanical Garden say this plant grows in standing water or in a pot standing in a tray of water, so UMD's method is not applied.",
         "basis": "unknown",
         "sources": []
       },
@@ -696,7 +688,7 @@
         "rhs-misapplied",
         "mbg"
       ],
-      "resolution": "The record follows WFO and GBIF for the accepted name and lists Cyperus involucratus as a synonym, with the RHS disagreement here. Following the coordinator's ruling, pages for C. alternifolius or C. involucratus are all about this plant, so a fact two different publishers state is marked confirmed. The RHS disagreement about the name stays recorded here. No fact is taken from a Cyperus papyrus page."
+      "resolution": "The record follows WFO and GBIF for the accepted name and lists Cyperus involucratus as a synonym, with the RHS disagreement here. Pages for C. alternifolius or C. involucratus are treated as all about this plant, so a fact two different publishers state is marked confirmed. The RHS disagreement about the name stays recorded here. No fact is taken from a Cyperus papyrus page."
     },
     {
       "field": "identification.flowers",
@@ -740,19 +732,8 @@
       "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, both UMD's general figures for foliage houseplants. The outdoor hardiness figures are recorded as hardiness."
     },
     {
-      "field": "care.watering.check_before_watering",
-      "description": "UMD's general advice is to water when the top two inches are dry and never to let houseplants sit in water. NC State, the RHS and Missouri Botanical Garden say this plant grows in standing water or in a pot standing in a tray of water.",
-      "sources": [
-        "umd-watering",
-        "ncsu",
-        "rhs",
-        "mbg"
-      ],
-      "resolution": "UMD's general method is not applied to this plant. The record gives the plant-specific advice and leaves the check method unknown."
-    },
-    {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Cyperus or for 'umbrella grass', 'umbrella sedge' or 'papyrus', so the match is none and every animal is not-listed, which does not mean safe. Names shared with other ASPCA plants: 'umbrella palm' and 'umbrella plant' are also used for Schefflera, and the ASPCA lists Schefflera (Umbrella Tree) as toxic to dogs and cats, and Australian Ivy Palm (Brassaia actinophylla, also called Umbrella Tree) as toxic to dogs, cats and horses. The ASPCA's own 'Umbrella Plant' entry is a different plant, Eriogonum umbellatum (sulfur flower), listed as non-toxic. 'Umbrella' also appears as a name in two other toxic entries, Umbrella Leaf (Podophyllum peltatum) and Texas Umbrella Tree (Melia azedarach), and 'dwarf papyrus grass' (an RHS name for this plant) has no ASPCA entry.",
+      "description": "The ASPCA has no entry for Cyperus or for 'umbrella grass', 'umbrella sedge' or 'papyrus', so the match is none and every animal is not-listed, which does not mean safe. Names shared with other ASPCA plants: 'umbrella palm' and 'umbrella plant' are also used for Schefflera, and the ASPCA lists Schefflera (Umbrella Tree) as toxic to dogs and cats, and Australian Ivy Palm (Brassaia actinophylla, also called Umbrella Tree) as toxic to dogs, cats and horses. 'Umbrella' also appears as a name in two other toxic entries, Umbrella Leaf (Podophyllum peltatum) and Texas Umbrella Tree (Melia azedarach), toxic to dogs, cats and horses. The ASPCA's own 'Umbrella Plant' entry is a different plant, Eriogonum umbellatum (sulfur flower), listed as non-toxic. 'Dwarf papyrus grass' (an RHS name for this plant) has no ASPCA entry.",
       "sources": [
         "aspca-schefflera",
         "aspca-umbrella-tree",
@@ -767,13 +748,6 @@
     }
   ],
   "sources": [
-    {
-      "id": "umd-watering",
-      "publisher": "University of Maryland Extension",
-      "title": "Watering Indoor Plants (UMD Extension)",
-      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-05"
-    },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
@@ -909,8 +883,8 @@
     }
   ],
   "research_confidence": {
-    "level": "low",
-    "reason": "The name is verified in WFO and GBIF, but the plant behind it is disputed (the RHS treats the common houseplant as Cyperus involucratus and says alternifolius is misapplied; WFO places C. involucratus within this species), so the name is a recorded conflict, but facts that two publishers state on pages for either name are treated as about this plant and marked confirmed. There is no ASPCA entry, so pet safety is not-listed (not the same as safe), and toxicity to people is unknown. Missouri Botanical Garden's only page is for the cultivar 'Variegatus'. Light, size and hardiness are recorded conflicts, the indoor temperature comes from UMD's general guidance, and pests, diseases and seasonal watering are not described. Kew's checklist was used via GBIF (only its first 300 rows) rather than Kew's own site."
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF, but the plant behind it is disputed (the RHS treats the common houseplant as Cyperus involucratus and says alternifolius is misapplied; WFO places C. involucratus within this species). Facts that two publishers state on pages for either name are treated as about this plant: watering, soil and container advice are confirmed, but light, size and hardiness are recorded conflicts and most other claims have one source. There is no ASPCA entry, so pet safety is not-listed (not the same as safe), and toxicity to people is unknown. Missouri Botanical Garden's only page is for the cultivar 'Variegatus'. The indoor temperature comes from UMD's general guidance, and pests and diseases are barely described. Kew's checklist was used via GBIF (only its first 300 rows) rather than Kew's own site."
   },
   "last_verified": "2026-12-05",
   "provenance": {

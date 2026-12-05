@@ -334,7 +334,7 @@
         ]
       },
       {
-        "text": "NC State says it needs partial shade to shade, and its light attribute allows 2 to 6 hours of direct sun, which differs from Missouri Botanical Garden's dislike of direct sun. See conflicts.",
+        "text": "NC State says it needs partial shade to shade, and its light attribute allows 2 to 6 hours of direct sun, which differs from its own text, which warns against full sun. See conflicts.",
         "basis": "conflicting",
         "sources": [
           "ncsu"
@@ -491,13 +491,6 @@
           "sources": [
             "rhs"
           ]
-        },
-        {
-          "text": "Missouri Botanical Garden says it can live indoors year-round, though a rest over winter can help.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
         }
       ],
       "signs_of_overwatering": [
@@ -573,11 +566,15 @@
         }
       }
     ],
-    "seasonal_care": {
-      "text": "No source used here gives seasonal care beyond the winter watering and rest notes recorded under watering.",
-      "basis": "unknown",
-      "sources": []
-    }
+    "seasonal_care": [
+      {
+        "text": "Missouri Botanical Garden says it can be grown as a houseplant year round, and that a winter rest can sometimes help it.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ]
   },
   "health": {
     "pests": [
@@ -649,13 +646,30 @@
             "mbg"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Florida fern caterpillar",

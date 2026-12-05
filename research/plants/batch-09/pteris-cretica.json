@@ -119,15 +119,15 @@
     },
     "mature_size_indoors": [
       {
-        "text": "Missouri Botanical Garden says it typically reaches 18 to 24 inches (45 to 60 cm) tall and as wide, and its listing gives a height of 1 to 2 feet (30 to 60 cm).",
-        "basis": "single-source",
+        "text": "Missouri Botanical Garden says it typically reaches 18 to 24 inches (45 to 60 cm) tall and as wide, and its listing gives a height of 1 to 2 feet (30 to 60 cm). See conflicts.",
+        "basis": "conflicting",
         "sources": [
           "mbg"
         ]
       },
       {
-        "text": "The RHS says about 60 cm tall in its description, while its table gives 0.5 to 1 m high and 0.1 to 0.5 m wide.",
-        "basis": "single-source",
+        "text": "The RHS says about 60 cm tall in its description, while its table gives 0.5 to 1 m high and 0.1 to 0.5 m wide. See conflicts.",
+        "basis": "conflicting",
         "sources": [
           "rhs"
         ]
@@ -414,13 +414,30 @@
             "mbg"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Aphids",
@@ -762,7 +779,7 @@
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "NC State has no page for this plant (404), so every care claim rests on Missouri Botanical Garden or the RHS alone and only a few facts (high humidity, scale, native range) have two sources. The ASPCA has only a genus entry (Silver Table Fern), so pet safety is not-stated; 'brake fern' and 'ribbon' names match toxic entries. There is no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice and nothing on toxicity to people. Cultivar pages were not read, so the cultivar list is empty."
+    "reason": "NC State has no page for this plant (404), so most care claims rest on Missouri Botanical Garden or the RHS alone. Only a few facts (high humidity, partial to full shade, scale, native range) have two sources, and frond colour and habit, size and hardiness are recorded conflicts. The ASPCA has only a genus entry (Silver Table Fern), so pet safety is not-stated; 'brake fern' and 'ribbon' names match toxic entries. There is no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice and nothing on toxicity to people. Cultivar pages were not read, so the cultivar list is empty."
   },
   "last_verified": "2026-12-05",
   "provenance": {

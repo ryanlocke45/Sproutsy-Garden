@@ -234,13 +234,6 @@
         "sources": [
           "mbg"
         ]
-      },
-      {
-        "text": "NC State says the large tuberous roots can fill a pot quickly.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
       }
     ],
     "flowers": [
@@ -586,13 +579,30 @@
             "ncsu"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Spider mites",
@@ -896,13 +906,22 @@
         "aspca-sprengeri-fern"
       ]
     },
-    "toxic_principles": {
-      "text": "Sapogenins.",
-      "basis": "single-source",
-      "sources": [
-        "aspca-shatavari"
-      ]
-    },
+    "toxic_principles": [
+      {
+        "text": "The ASPCA's Shatavari entry, which is for Asparagus densiflorus (a related species), names sapogenins as the toxic principle.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-shatavari"
+        ]
+      },
+      {
+        "text": "NC State's poison section for this plant also names sapogenins.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "clinical_signs": {
       "text": "Skin allergy (allergic dermatitis) after repeated contact, and stomach upset (vomiting, abdominal pain or diarrhoea) if the berries are eaten. These signs come from the ASPCA's seven entries for Asparagus densiflorus, a related species, because no entry names Asparagus setaceus.",
       "basis": "single-source",
@@ -944,7 +963,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Asparagus setaceus. It lists Asparagus densiflorus (filed as Asparagus Fern, Emerald Feather, Lace Fern, Plumosa Fern, Racemose Asparagus, Shatavari and Sprengeri Fern) as toxic: dogs and cats in every entry, and horses in all but the Asparagus Fern entry. Its clinical signs name allergic dermatitis and, from berries, gastric upset. NC State tags this plant 'problem for cats' and 'problem for dogs', calls the berries poisonous to people and to pets, and advises keeping it away from children and pets. The RHS says the fruits are harmful if eaten and the plant is a skin allergen.",
+      "description": "The ASPCA has no entry for Asparagus setaceus. It lists Asparagus densiflorus (filed as Asparagus Fern, Emerald Feather, Lace Fern, Plumosa Fern, Racemose Asparagus, Shatavari and Sprengeri Fern) as toxic: dogs and cats in every entry, and horses in all but the Asparagus Fern entry. Its clinical signs name allergic dermatitis and, from berries, gastric upset; the Emerald Feather entry gives its toxic principle as 'Unknown', while the Shatavari entry gives sapogenins. NC State tags this plant 'problem for cats' and 'problem for dogs', calls the berries poisonous to people and to pets, and advises keeping it away from children and pets. The RHS says the fruits are harmful if eaten and the plant is a skin allergen.",
       "sources": [
         "aspca-asparagus-fern",
         "aspca-emerald-feather",
@@ -960,7 +979,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "Several names are shared with other ASPCA plants. 'Plumosa fern' (NC State) and 'lace fern' (NC State and the RHS) are names for this plant, but the ASPCA files 'Plumosa Fern', 'Lace Fern' and 'Emerald Feather' (whose other names include 'Emerald Fern') under Asparagus densiflorus (toxic); neither NC State nor the RHS gives 'emerald fern' for this plant. The ASPCA's 'Asparagus Fern' entry is also Asparagus densiflorus cv sprengeri. In contrast, the ASPCA lists other plants with 'fern' in the name, such as Boston Fern (Nephrolepis, non-toxic to dogs and cats) and Sword Fern (Nephrolepis biserrata, non-toxic), as non-toxic; none of them is an asparagus. 'Plumosa' also appears in two non-toxic entries for other plants: Dwarf Whitman Fern (Nephrolepis cordifolia plumosa) and Celosia Plumosa (a cockscomb).",
+      "description": "Several names are shared with other ASPCA plants. 'Plumosa fern' (NC State) and 'lace fern' (NC State and the RHS) are names for this plant, but the ASPCA files 'Plumosa Fern', 'Lace Fern' and 'Emerald Feather' (whose other names include 'Emerald Fern') under Asparagus densiflorus (toxic); neither NC State nor the RHS gives 'emerald fern' for this plant. The ASPCA's 'Asparagus Fern' entry is also Asparagus densiflorus cv sprengeri. In contrast, the ASPCA lists other plants with 'fern' in the name, such as Boston Fern (Nephrolepis, non-toxic to dogs and cats) and Sword Fern (Nephrolepis biserrata, non-toxic), as non-toxic; none of them is an asparagus. 'Lace fern' also returns the non-toxic Verona Fern, Verona Lace Fern and Whitman Fern entries (Nephrolepis biserrata). 'Plumosa' also appears in two non-toxic entries for other plants: Dwarf Whitman Fern (Nephrolepis cordifolia plumosa) and Celosia Plumosa (a cockscomb).",
       "sources": [
         "aspca-plumosa-fern",
         "aspca-lace-fern",
@@ -968,6 +987,9 @@
         "aspca-asparagus-fern",
         "aspca-boston-fern",
         "aspca-sword-fern",
+        "aspca-verona-fern",
+        "aspca-verona-lace-fern",
+        "aspca-whitman-fern",
         "aspca-dwarf-whitman-fern",
         "aspca-celosia-plumosa",
         "ncsu",
@@ -1228,6 +1250,27 @@
       "publisher": "ASPCA",
       "title": "Celosia Plumosa (Celosia plumosa) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-verona-fern",
+      "publisher": "ASPCA",
+      "title": "Verona Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/verona-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-verona-lace-fern",
+      "publisher": "ASPCA",
+      "title": "Verona Lace Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/verona-lace-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-whitman-fern",
+      "publisher": "ASPCA",
+      "title": "Whitman Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/whitman-fern",
       "accessed": "2026-12-05"
     }
   ],

@@ -511,7 +511,7 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water,.",
+        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -537,13 +537,30 @@
             "mbg"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Spider mites",
@@ -846,7 +863,7 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "'Foxtail fern' is the RHS's name for the cultivar 'Myersii' of this plant, and Missouri Botanical Garden calls it foxtail asparagus. The ASPCA's 'Foxtail' entry is a different plant, Acalypha hispida (chenille plant, red hot cat's tail), toxic to dogs, cats and horses (diterpene esters). The ASPCA files 'Plumosa Fern', 'Lace Fern', 'Emerald Fern' and 'Asparagus Fern' under Asparagus densiflorus, but NC State uses 'plumosa fern', 'lace fern' and 'asparagus fern' for Asparagus setaceus (also toxic, by the carry-over rule). The RHS gives 'emerald fern' for this species. 'Plumosa' also appears in two non-toxic entries for other plants: Dwarf Whitman Fern (Nephrolepis cordifolia plumosa) and Celosia Plumosa (a cockscomb). All of the entries named in this note are toxic, and the ASPCA's non-toxic 'fern' entries (Boston fern, sword fern, staghorn fern and others) are different plants.",
+      "description": "'Foxtail fern' is the RHS's name for the cultivar 'Myersii' of this plant, and Missouri Botanical Garden calls it foxtail asparagus. The ASPCA's 'Foxtail' entry is a different plant, Acalypha hispida (chenille plant, red hot cat's tail), toxic to dogs, cats and horses (diterpene esters). The ASPCA files 'Plumosa Fern', 'Lace Fern', 'Emerald Fern' and 'Asparagus Fern' under Asparagus densiflorus, but NC State uses 'plumosa fern', 'lace fern' and 'asparagus fern' for Asparagus setaceus (also toxic, by the carry-over rule). The RHS gives 'emerald fern' for this species. All of the asparagus entries and the Foxtail entry named here are toxic. 'Plumosa' also appears in two non-toxic entries for other plants, Dwarf Whitman Fern (Nephrolepis cordifolia plumosa) and Celosia Plumosa (a cockscomb), and 'lace fern' also returns the non-toxic Verona Fern, Verona Lace Fern and Whitman Fern (Nephrolepis biserrata). These are different plants, as are the ASPCA's other non-toxic 'fern' entries (Boston fern, sword fern, staghorn fern and others).",
       "sources": [
         "aspca-foxtail",
         "aspca-plumosa-fern",
@@ -855,6 +872,9 @@
         "aspca-asparagus-fern",
         "aspca-dwarf-whitman-fern",
         "aspca-celosia-plumosa",
+        "aspca-verona-fern",
+        "aspca-verona-lace-fern",
+        "aspca-whitman-fern",
         "rhs-myersii",
         "mbg-myersii",
         "ncsu-setaceus"
@@ -1105,6 +1125,27 @@
       "publisher": "ASPCA",
       "title": "Celosia Plumosa (Celosia plumosa) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-verona-fern",
+      "publisher": "ASPCA",
+      "title": "Verona Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/verona-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-verona-lace-fern",
+      "publisher": "ASPCA",
+      "title": "Verona Lace Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/verona-lace-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-whitman-fern",
+      "publisher": "ASPCA",
+      "title": "Whitman Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/whitman-fern",
       "accessed": "2026-12-05"
     }
   ],

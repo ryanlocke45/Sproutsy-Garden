@@ -194,14 +194,15 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says fertile fronds grow to as much as 3 feet (90 cm) long.",
-        "basis": "single-source",
+        "text": "Fertile fronds reach about 3 feet (90 cm) long.",
+        "basis": "confirmed",
         "sources": [
-          "mbg"
+          "mbg",
+          "rhs"
         ]
       },
       {
-        "text": "The RHS gives 0.5 to 1 m tall and wide, with fertile fronds to 90 cm, and 10 to 20 years to maturity.",
+        "text": "The RHS gives 0.5 to 1 m tall and wide, and 10 to 20 years to maturity.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -613,13 +614,30 @@
             "ncsu"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Spider mites and aphids",

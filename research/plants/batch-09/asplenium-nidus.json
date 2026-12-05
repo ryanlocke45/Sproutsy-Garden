@@ -274,7 +274,7 @@
         ]
       },
       {
-        "text": "NC State's light attribute lists partial shade, meaning direct sun for part of the day (2 to 6 hours), which differs from its own text and from Missouri Botanical Garden. See conflicts.",
+        "text": "NC State's light attribute lists partial shade, meaning direct sun for part of the day (2 to 6 hours), which differs from its own text that too much sun may turn the plant yellow. See conflicts.",
         "basis": "conflicting",
         "sources": [
           "ncsu"
@@ -358,7 +358,7 @@
         ]
       },
       {
-        "text": "The RHS says to mist the fronds occasionally for moderate humidity, a lower level than Missouri Botanical Garden's fairly high humidity. See conflicts.",
+        "text": "The RHS says to mist the fronds occasionally for moderate humidity. See conflicts.",
         "basis": "conflicting",
         "sources": [
           "rhs"
@@ -409,6 +409,20 @@
             "mbg",
             "rhs"
           ]
+        },
+        {
+          "text": "The RHS says the compost should not be soggy.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says the plant does not tolerate dry conditions.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
         }
       ],
       "check_before_watering": {
@@ -423,13 +437,6 @@
       },
       "signs_of_overwatering": [
         {
-          "text": "The RHS says to avoid soggy compost.",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
-        },
-        {
           "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
@@ -438,13 +445,6 @@
         }
       ],
       "signs_of_underwatering": [
-        {
-          "text": "NC State says it does not tolerate dry conditions.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
         {
           "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
           "basis": "single-source",
@@ -574,13 +574,30 @@
             "mbg"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: isolate the plant, dab light infestations with alcohol on a cotton swab (keeping it off the leaves), and for heavy ones use insecticidal soap or a houseplant spray, repeating as needed. Heavily infested plants should be thrown out.",
-          "basis": "single-source",
-          "sources": [
-            "umd-mealybugs"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says to isolate the plant, and to dab light infestations with household alcohol on a cotton swab, keeping the alcohol off the leaves.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          },
+          {
+            "text": "For heavy infestations UMD gives insecticidal soap labelled for indoor use, or a houseplant spray that is registered, applied thoroughly with the label checked for the plant and the pest, usually more than once. For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs",
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says mealybugs are very hard to control, and badly infested plants should be thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-mealybugs"
+            ]
+          }
+        ]
       },
       {
         "name": "Slugs and snails",
@@ -664,13 +681,22 @@
             "mbg"
           ]
         },
-        "action": {
-          "text": "Missouri Botanical Garden says to use soaps if a treatment is necessary.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        }
+        "action": [
+          {
+            "text": "For ferns UMD cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "Missouri Botanical Garden says to use soaps if a treatment is necessary.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          }
+        ]
       },
       {
         "name": "Brown frond edges",
@@ -980,7 +1006,7 @@
   ],
   "research_confidence": {
     "level": "medium",
-    "reason": "Light, the moist-soil approach, temperature, fertilising and the main pests are backed by two or three sources. Pet safety is not-stated: the ASPCA has only entries for Asplenium bulbiferum, and its 'bird's nest' name is a toxic snake plant entry. Native range and hardiness have unresolved differences, there is no seasonal watering advice, and toxicity to people and toxic principles are unknown."
+    "reason": "Light, the moist-soil approach, temperature, fertilising and the main pests are backed by two or three sources. Pet safety is not-stated: the ASPCA has only entries for Asplenium bulbiferum, and its 'bird's nest' name is a toxic snake plant entry. Native range, hardiness, light (NC State's attribute against its own text) and humidity level have recorded differences, there is no seasonal watering advice, and toxicity to people and toxic principles are unknown."
   },
   "last_verified": "2026-12-05",
   "provenance": {
