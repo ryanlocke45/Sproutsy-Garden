@@ -1,0 +1,740 @@
+{
+  "schema_version": "1.0",
+  "id": "graptopetalum-paraguayense",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Graptopetalum paraguayense",
+    "authorship": "(N.E.Br.) E.Walther",
+    "family": "Crassulaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000708584",
+    "gbif_key": 7334731,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Sedum weinbergii",
+        "sources": [
+          "gbif-syn",
+          "wfo-sw",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Byrnesia weinbergii",
+        "sources": [
+          "gbif-syn",
+          "wfo-bw",
+          "rhs"
+        ]
+      },
+      {
+        "name": "Graptopetalum weinbergii",
+        "sources": [
+          "gbif-syn",
+          "wfo-gw"
+        ]
+      },
+      {
+        "name": "Cotyledon paraguayensis",
+        "sources": [
+          "gbif-syn",
+          "wfo-cp"
+        ]
+      },
+      {
+        "name": "Sedum paraguayense",
+        "sources": [
+          "gbif-syn",
+          "wfo-sp"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Ghost plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Mother of pearl",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Mother-of-pearl plant",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Dream plant",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "f. variegatum",
+      "description": {
+        "text": "A form with pastel pink, purple, yellow, blue, green and silver tones and a powdery coating.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Peach'",
+      "description": {
+        "text": "Rosettes in silvery white, peach and pink.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Purple Haze'",
+      "description": {
+        "text": "A hybrid of this plant with G. superbum, with pastel grey to lavender rosettes and a powdery coating.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A clump-forming succulent from Mexico that makes rosettes of pointed, fleshy, pale grey-green leaves on trailing stems.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Clumping, with stems that trail or hang.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says growth is medium and that the stems can be pruned to look bushier.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Fleshy, pointed leaves in a rosette, often tinged with pink.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the leaves are 2.5 to 7.5 cm long and 1.3 to 2.5 cm wide, whitish green, turning pink-tinged in hot dry weather or full sun, and blue-grey in part shade or indoors.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the rosettes reach about 10 cm across and the leaves are grey-green.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State describes the stems as round, grey and succulent.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Small, star-shaped flowers in clusters, white or yellow with red marks.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Bloom time: NC State says spring; the RHS says summer.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Sizes are for the plant in general, not indoors: NC State gives 15 to 30 cm tall and 60 to 90 cm wide; the RHS gives 10 to 50 cm tall and 50 to 100 cm wide, reached in 5 to 10 years.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Mexico, in Kew's checklist (via GBIF; north-east Mexico, with the Canary Islands, Spain, Portugal, Italy and Queensland listed as introduced), NC State and the RHS.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Full sun suits it; the RHS says to grow it under glass in full light.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it also grows in partial shade, where the plant gets direct sun for 2 to 6 hours a day.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": {
+        "text": "NC State says it can take temperatures down to about -9 C (15 F) if protected; it gives no range for indoors.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 5,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2: it tolerates low temperatures but not freezing, with a minimum of about 1 to 5 C; the top of the band (5 C) is used as minimum_c.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No source used gives a humidity preference for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "Well-drained is essential: NC State says sandy or shallow rocky soil with good drainage, the RHS says well-drained loam or sand, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "Suits pots and containers; both pages list it for container growing.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "The RHS says to water freely in spring and summer.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State says it is drought tolerant once established.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source about this plant gives a way to tell when it needs water; UMD's general finger test is not used because it does not apply to succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it barely moist in autumn and winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "No source about this plant describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_underwatering": {
+        "text": "No source about this plant describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to feed monthly with a diluted liquid fertiliser that is low in nitrogen.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the stems can be pruned to make the plant bushier.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No source used covers repotting this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "Leaf cuttings are an easy way to propagate it.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State lists stem cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says it can be grown from seed.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says to grow it under glass and keep it barely moist in autumn and winter; NC State says it needs protection from cold.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for aphids.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on plants (usually the first sign), often on leaf undersides, stems and the pot; yellowing, stunting and dieback from sap feeding; sticky honeydew with black sooty mould. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol while keeping alcohol off the leaves, which it can damage, and for heavy infestations spray with insecticidal soap or a houseplant spray whose label lists the plant and the pest, repeating as needed. Heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        }
+      },
+      {
+        "name": "Vine weevil",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to watch for vine weevil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [],
+    "prevention": [
+      {
+        "text": "NC State says it has no significant problems.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says it is generally free of pests and diseases.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Ghost Plant (listed as Sedum weinbergii, a synonym; other name Mother of Pearl)",
+        "Mother of Pearl (listed as Secum weinbergii, the ASPCA's spelling; other name Ghost Plant)"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-ghost-plant",
+        "aspca-mother-pearl"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA lists the plant as non-toxic and names no principle.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists the plant as non-toxic and names no signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State's page has no poison section and the RHS page does not say whether the plant is poisonous to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists this plant under the synonym Sedum weinbergii (Ghost Plant, other name Mother of Pearl; its Mother of Pearl entry is spelled 'Secum weinbergii'). Both entries are non-toxic to dogs and cats and the Ghost Plant entry also to horses. Some of its common-name words appear in toxic entries for other plants: Mother of Millions, Mother-In-Law Plant and the Kalanchoe genus entry (Kalanchoe tubiflora and relatives), and Pink Pearl (a Begonia semperflorens cultivar). Non-toxic entries with other plants also share words: Pearl Plant (Haworthia margaritifera), and the other Sedum entries, Burro's Tail and Hardy Baby Tears. NC State's tags say non-toxic for cats, dogs and horses, which agrees with the ASPCA. The ASPCA has no entry for 'dream plant' or for Graptopetalum.",
+      "sources": [
+        "aspca-ghost-plant",
+        "aspca-mother-pearl",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant",
+        "aspca-kalanchoe",
+        "aspca-pink-pearl",
+        "aspca-pearl-plant",
+        "aspca-burros-tail",
+        "aspca-hardy-baby-tears",
+        "ncsu"
+      ],
+      "resolution": "The ASPCA's species match stands: non-toxic to dogs, cats and horses. The app must not answer from a common name alone, because 'mother of ...' and 'pearl' names also belong to toxic plants; the answer for this plant comes from the Sedum weinbergii entries."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State says the flowers are white with small red dots and open in spring; the RHS says they are yellow and red and open in summer.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are recorded."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: 15 to 30 cm tall, 60 to 90 cm wide. RHS: 10 to 50 cm tall, 50 to 100 cm wide. Neither is an indoor size.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both ranges are recorded."
+    },
+    {
+      "field": "care.seasonal_care",
+      "description": "NC State and the RHS write for different settings: NC State for gardens and containers outdoors, the RHS for glasshouses.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are recorded; the indoor advice rests on the RHS."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State says the plant can tolerate down to about -9 C (15 F) with protection and gives zones 9a to 11b; the RHS rates it H2 (about 1 to 5 C).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 5, the top of the RHS H2 band, which is higher than the NC State figure, so the safer choice; the NC State figure is outdoor with protection and is recorded as hardiness."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA lists it as non-toxic to dogs, cats and horses under the synonym Sedum weinbergii (a species match), and NC State's tags agree. Light, soil, container use and propagation by leaf cuttings are confirmed by two publishers; watering rests on the RHS (glasshouse advice) and NC State, with no way to check dryness, signs of over- or underwatering, humidity, repotting or toxicity to people. No Missouri Botanical Garden or Penn State page was found."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Graptopetalum paraguayense (wfo-0000708584): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Graptopetalum%20paraguayense",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-sw",
+      "publisher": "World Flora Online",
+      "title": "Sedum weinbergii (wfo-0000441243), a synonym of Graptopetalum paraguayense: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Sedum%20weinbergii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-bw",
+      "publisher": "World Flora Online",
+      "title": "Byrnesia weinbergii (wfo-0000576666), a synonym of Graptopetalum paraguayense: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Byrnesia%20weinbergii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-gw",
+      "publisher": "World Flora Online",
+      "title": "Graptopetalum weinbergii (wfo-0000708594), a synonym of Graptopetalum paraguayense: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Graptopetalum%20weinbergii",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-cp",
+      "publisher": "World Flora Online",
+      "title": "Cotyledon paraguayensis (wfo-0000623909), a synonym of Graptopetalum paraguayense: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cotyledon%20paraguayensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-sp",
+      "publisher": "World Flora Online",
+      "title": "Sedum paraguayense (wfo-0000437328), a synonym of Graptopetalum paraguayense: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Sedum%20paraguayense",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Graptopetalum paraguayense (N.E.Br.) Walther, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7334731",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Graptopetalum paraguayense subsp. paraguayense (key 7334732), the accepted subspecies under key 7334731, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/7334732/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 7334731 (Graptopetalum paraguayense)",
+      "url": "https://api.gbif.org/v1/species/7334731/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Graptopetalum paraguayense (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/graptopetalum-paraguayense/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Graptopetalum paraguayense, mother-of-pearl plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/8110/graptopetalum-paraguayense/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealy",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-ghost-plant",
+      "publisher": "ASPCA",
+      "title": "Ghost Plant (Sedum weinbergii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ghost-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-pearl",
+      "publisher": "ASPCA",
+      "title": "Mother of Pearl (Secum weinbergii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-pearl",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-millions",
+      "publisher": "ASPCA",
+      "title": "Mother of Millions (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-millions",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-law-plant",
+      "publisher": "ASPCA",
+      "title": "Mother-In-Law Plant (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-law-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-kalanchoe",
+      "publisher": "ASPCA",
+      "title": "Kalanchoe (Kalanchoe spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pink-pearl",
+      "publisher": "ASPCA",
+      "title": "Pink Pearl (Begonia semperflorens cultivar) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pink-pearl",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pearl-plant",
+      "publisher": "ASPCA",
+      "title": "Pearl Plant (Haworthia margaritifera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pearl-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-burros-tail",
+      "publisher": "ASPCA",
+      "title": "Burro's Tail (Sedum morganianum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-hardy-baby-tears",
+      "publisher": "ASPCA",
+      "title": "Hardy Baby Tears (Sedum album) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hardy-baby-tears",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

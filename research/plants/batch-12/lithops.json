@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.0",
+  "id": "lithops",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Lithops",
+    "authorship": "N.E.Br.",
+    "family": "Aizoaceae",
+    "rank": "genus",
+    "wfo_id": "wfo-4000021986",
+    "gbif_key": 3231652,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Living stones",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "This record covers the genus Lithops, not one species. Lithops, the living stones, are a genus of small succulents in the ice plant family from southern Africa; each plant looks like a pebble, with two thick leaves split by a fissure. NC State counts about 38 species, which vary in shape, markings, colour and texture.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "growth_habit": {
+      "text": "Stemless and very slow growing, usually only about 2.5 cm above the soil, and long lived, up to 40 or 50 years. A plant has one pair of leaves at a time and makes a new pair each year; NC State says the old leaves die in winter and early spring as the new ones form.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "leaves": {
+      "text": "Two thick, fleshy, grey or green leaves that store enough water to last the plant for months without rain, with 'window' cells at the tips that let light into the leaf.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Stemless.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": {
+      "text": "A solitary, daisy-like flower in yellow, pale orange or white, 1.3 to 3.8 cm across, comes out of the fissure between the leaves in autumn and early winter. It opens on sunny days and closes later in the day, and some species are scented. The fruit is a capsule with 4 to 8 chambers and tiny seeds.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "NC State gives 2.5 to 15 cm tall and 2.5 to 7.5 cm wide for the genus, not an indoor size.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "native_range": {
+      "text": "Southern Africa: Botswana, the Cape Provinces, the Free State, Namibia and the Northern Provinces, in both Kew's checklist (via GBIF) and NC State.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu"
+      ]
+    },
+    "look_alikes": [
+      {
+        "name": "Dinteranthus vanzylii",
+        "id": null,
+        "how_to_tell_apart": {
+          "text": "NC State says Lithops is often confused with it, and gives no way to tell them apart.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "NC State's genus page says living stones grow best with 4 to 5 hours of morning sun and partial shade in the afternoon; its attribute list says full sun to partial shade. In their native habitat they are used to full sun.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says they tolerate up to about 32 to 38 C (90 to 100 F) and do well at about 18 to 27 C (65 to 80 F), but cannot take temperatures below about 4 C (40 F) and must be protected from freezing.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": [
+        18,
+        27
+      ],
+      "minimum_c": 4.4,
+      "hardiness": {
+        "text": "NC State gives USDA zones 10a to 11b.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No page about this genus gives a humidity preference.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A fast-draining, gritty mix: NC State says a cactus mix or gritty potting mix for good drainage, with sand or shallow rocky soil, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "NC State says they are small enough for a windowsill or desk and suit containers.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "NC State says to water according to the growth cycle, not by a fixed routine: water in late spring to early summer, hold water while the plant is dormant in summer, and water again from the end of summer while the plant grows and blooms.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "check_before_watering": {
+        "text": "No page about this genus gives a way to tell when it needs water; UMD's general finger test is not used because it does not apply to succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "NC State says to give no water in winter and early spring, when the old leaves die and the new pair forms, and none in the dormant summer months.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State says overwatering may cause yellow, mushy leaves, brown spots, split leaves and root rot.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No page about this genus describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "No page about this genus covers feeding.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "No page about this genus covers pruning.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "repotting": {
+      "text": "No page about this genus covers repotting.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "NC State lists seed.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State describes a yearly cycle: growth and flowering from the end of summer to early winter, a dry rest in winter and early spring while the old leaves are replaced, and dormancy in summer. Keep them away from freezing.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on plants (usually the first sign), often on leaf undersides, stems and the pot; yellowing, stunting and dieback from sap feeding; sticky honeydew with black sooty mould. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol while keeping alcohol off the leaves, which it can damage, and for heavy infestations spray with insecticidal soap or a houseplant spray whose label lists the plant and the pest, repeating as needed. Heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "Honeydew on leaves or on surfaces below is the main sign of soft scale; other signs are yellowing, early leaf loss, stunting and dieback. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for scale.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: quarantine the plant, and lever scale off by hand with a fingernail, a toothpick, a swab or a soft toothbrush; oil sprays, soap sprays or a systemic labelled for indoor use are the sprays it lists, usually needing repeat treatments. UMD warns that not all houseplants tolerate every pesticide, so read the label, and heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Other pests",
+        "signs": {
+          "text": "No page used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for spider mites, thrips, aphids, snails, slugs and also nematodes that attack roots, and that outdoors mice or small animals may eat the plants for their water.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No page used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Yellowing, browning and dieback of leaves, browning or blackening of the crown or roots, poor growth and wilting. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering may cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: avoid excess water, use clean pots and sterile potting mix, keep infected plants away from healthy ones, and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Etiolation",
+        "signs": {
+          "text": "The plant stretches.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too little light, per NC State.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Give it the morning sun NC State describes.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "No page about this genus covers prevention beyond the light and watering advice above.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "related-species",
+      "listed_as": [
+        "Living Stones (listed as Lithops naureeniae, a different species of the genus)"
+      ],
+      "dogs": "not-stated",
+      "cats": "not-stated",
+      "horses": "not-stated",
+      "sources": [
+        "aspca-living-stones"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA's related-species entry lists no toxic principle, and a non-toxic result does not carry over to the genus.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA's related-species entry lists no signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State's genus page has no poison section, and no page used says whether the plants are poisonous to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for the genus Lithops. Its 'Living Stones' entry names one species, Lithops naureeniae, and lists it as non-toxic to dogs, cats and horses; it also gives the other names Kiawe and Mesquite, which do not belong to this plant. NC State's genus page has tags 'non-toxic for cats', 'non-toxic for dogs' and 'non-toxic for horses'. A non-toxic ASPCA result never carries over from one species to others, so this record states none.",
+      "sources": [
+        "aspca-living-stones",
+        "ncsu"
+      ],
+      "resolution": "Match is related-species and every animal is not-stated. The app must say the ASPCA lists one Lithops species, L. naureeniae, as non-toxic and has no entry for the genus or other species, and must not call every Lithops safe."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "The catalogue entry is a genus, with species varying. NC State's page is a genus page and the RHS lists only individual Lithops species, which are not cited here.",
+      "sources": [
+        "ncsu"
+      ],
+      "resolution": "Every claim describes the genus as NC State does; species-level differences are not recorded."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "This record covers the genus Lithops, not one species. The name is verified in WFO and GBIF. Care and identification rest on one publisher, NC State's genus page (UMD's general succulent soil and pest pages add soil, mealybug, scale and root rot guidance). The RHS has only single-species pages and Missouri Botanical Garden has none, so neither is cited. The ASPCA has a related-species entry (Lithops naureeniae, non-toxic) but a non-toxic result never carries over, so every animal is not-stated; toxicity to people is unknown. NC State's fortnightly watering rhythm for the growing period is deliberately left out. Humidity, feeding, pruning and repotting are unknown."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Lithops (wfo-4000021986): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Lithops",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Lithops N.E.Br., GBIF Backbone Taxonomy (genus)",
+      "url": "https://api.gbif.org/v1/species/3231652",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 3231652 (Lithops, genus)",
+      "url": "https://api.gbif.org/v1/species/3231652/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Lithops, living stones, the genus page (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/lithops/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealy",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-living-stones",
+      "publisher": "ASPCA",
+      "title": "Living Stones (Lithops naureeniae) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/living-stones",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "schema_version": "1.0",
+  "id": "portulacaria-afra",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Portulacaria afra",
+    "authorship": "Jacq.",
+    "family": "Didiereaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000799101",
+    "gbif_key": 3084777,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Crassula portulacaria",
+        "sources": [
+          "gbif-syn",
+          "wfo-cp"
+        ]
+      },
+      {
+        "name": "Portulacaria portulacaria",
+        "sources": [
+          "gbif-syn",
+          "wfo-pp"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Elephant bush",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Porkbush",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Rainbow bush",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Spekboom",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Tree purslane",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Mediopicta'",
+      "description": {
+        "text": "Plump round green leaves marked with a cream-white central band, carried on erect reddish-pink stems; foliage may fade to nearly all white. The RHS recommends a bright, warm room.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-mediopicta"
+        ]
+      }
+    },
+    {
+      "name": "'Variegata'",
+      "description": {
+        "text": "A well-branched shrub with pale silvery-green leaves bordered by broad cream margins, on dark red stems; grown as a houseplant, it can reach about 3 m.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-variegata"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An evergreen, shrubby succulent that grows slowly, with tiny glossy green fleshy leaves and reddish young stems.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "growth_habit": {
+      "text": "Bushy and slow growing; the RHS says maturity takes 10 to 20 years.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "leaves": {
+      "text": "Small, fleshy and glossy green.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "stems_and_roots": {
+      "text": "Older stems are covered in grey bark; new stems often have a reddish flush.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "flowers": {
+      "text": "Tiny pale pink saucer-like blooms in clusters at the shoot tips, in summer.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "mature_size_indoors": {
+      "text": "The RHS gives about 1.5 to 2.5 m tall and 1 to 1.5 m wide, but not an indoor size.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Southern and eastern Africa: the Cape Provinces, KwaZulu-Natal and the Northern Provinces of South Africa, Eswatini, Mozambique and Kenya, in Kew's checklist (via GBIF).",
+      "basis": "single-source",
+      "sources": [
+        "kew-wcvp"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "The RHS cultivation note says bright but indirect light; its position field says full sun or partial shade.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "The RHS gives no temperature range. It rates the plant H1B, a band of 10 to 15 C that needs glass protection for most of the year; the top of the band (15 C) is used as the minimum.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 15,
+      "hardiness": {
+        "text": "The RHS rates it H1B (10 to 15 C): it can be grown outside in summer where temperatures stay above about 10 to 15 C.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    },
+    "humidity": {
+      "text": "No source used gives a humidity preference for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A very free-draining cactus-type mix; the RHS says cactus compost, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "rhs",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "No source used describes the pot size or drainage for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "The RHS says to water well from mid-spring to mid-autumn.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "No source used gives a way to tell when this plant needs water; UMD's general finger test is not used because it excludes succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it almost dry outside mid-spring to mid-autumn.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "No source used describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_underwatering": {
+        "text": "No source used describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "No source used covers feeding this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "pruning": {
+      "text": "The RHS says minimal pruning is needed.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No source used covers repotting this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says to root stem sections in spring, using bottom heat.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Water well from mid-spring to mid-autumn and keep it nearly dry the rest of the year.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "Honeydew on leaves or on surfaces below is the main sign of soft scale; other signs are yellowing, early leaf loss, stunting and dieback. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to scale insects.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: quarantine the plant, and lever scale off by hand with a fingernail, a toothpick, a swab or a soft toothbrush; oil sprays, soap sprays or a systemic labelled for indoor use are the sprays it lists, usually needing repeat treatments. UMD warns that not all houseplants tolerate every pesticide, so read the label, and heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [],
+    "disorders": [],
+    "prevention": {
+      "text": "No source used covers prevention for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "listed_as": [],
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for this plant, and no other source used names a toxic principle.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No source used says whether the plant is poisonous to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Portulacaria afra under any name searched (Portulacaria, elephant bush, porkbush, rainbow bush, spekboom, tree purslane). 'Tree purslane' and the genus name resemble the ASPCA's purslane entries, which are Portulaca oleracea (Moss Rose, Portulaca, Purslane, Rock Moss), toxic to dogs, cats and horses, and a different plant.",
+      "sources": [
+        "aspca-purslane",
+        "aspca-moss-rose",
+        "aspca-portulaca",
+        "aspca-rock-moss"
+      ],
+      "resolution": "Not listed is not the same as safe. The app must say the ASPCA has no entry for this plant, and must never answer a pet-safety question from a common name such as elephant bush or tree purslane, which also name toxic plants."
+    },
+    {
+      "field": "taxonomy.synonyms",
+      "description": "GBIF lists Portulaca afra L. and Portulaca afra (L.) Jacq. as synonyms of Portulacaria afra; WFO places Portulaca afra Thunb. under Talinum afrum, a different plant.",
+      "sources": [
+        "gbif-syn",
+        "wfo-pa"
+      ],
+      "resolution": "Portulaca afra is left out of the synonym list, because the name could lead a search to a Portulaca (purslane), whose ASPCA entries are toxic."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "The RHS says bright but indirect light in its cultivation note and full sun or partial shade in its position field.",
+      "sources": [
+        "rhs"
+      ],
+      "resolution": "Both are recorded; the plant is described as liking bright light."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF. Care and identification rest on a single publisher, the RHS (glasshouse advice), apart from soil (confirmed with UMD's general succulent mix note) and the scale remedy from UMD. NC State and Missouri Botanical Garden have no page for this plant (404 or no result) and no Penn State page was found. The ASPCA has no entry, so every animal is not-listed, which is not the same as safe; toxicity to people is unknown. Watering has no test, and humidity, feeding, repotting and container are unknown."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Portulacaria afra (wfo-0000799101): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Portulacaria%20afra",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-pa",
+      "publisher": "World Flora Online",
+      "title": "Portulaca afra (wfo-0000489432), a name WFO places under Talinum afrum, not here: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Portulaca%20afra",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-cp",
+      "publisher": "World Flora Online",
+      "title": "Crassula portulacaria (wfo-0000625358), a synonym of Portulacaria afra: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Crassula%20portulacaria",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-pp",
+      "publisher": "World Flora Online",
+      "title": "Portulacaria portulacaria (wfo-0000799104), a synonym of Portulacaria afra: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Portulacaria%20portulacaria",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Portulacaria afra, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3084777",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Portulacaria afra, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3084777/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 3084777 (Portulacaria afra)",
+      "url": "https://api.gbif.org/v1/species/3084777/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Portulacaria afra, elephant bush (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/13534/portulacaria-afra/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs-mediopicta",
+      "publisher": "Royal Horticultural Society",
+      "title": "Portulacaria afra 'Mediopicta' (v), elephant bush (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/385280/portulacaria-afra-mediopicta-v/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs-variegata",
+      "publisher": "Royal Horticultural Society",
+      "title": "Portulacaria afra 'Variegata' (v), elephant bush (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/237715/portulacaria-afra-variegata-v/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-purslane",
+      "publisher": "ASPCA",
+      "title": "Purslane (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/purslane",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-moss-rose",
+      "publisher": "ASPCA",
+      "title": "Moss Rose (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-portulaca",
+      "publisher": "ASPCA",
+      "title": "Portulaca (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/portulaca",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rock-moss",
+      "publisher": "ASPCA",
+      "title": "Rock Moss (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rock-moss",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

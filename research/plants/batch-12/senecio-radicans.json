@@ -1,0 +1,859 @@
+{
+  "schema_version": "1.0",
+  "id": "senecio-radicans",
+  "group": "trailing",
+  "taxonomy": {
+    "scientific_name": "Senecio radicans",
+    "authorship": "(L.f.) Sch.Bip.",
+    "family": "Asteraceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000075614",
+    "gbif_key": 3107396,
+    "name_check": "conflict",
+    "synonyms": [
+      {
+        "name": "Curio radicans",
+        "sources": [
+          "gbif",
+          "ncsu",
+          "rhs",
+          "wfo-curio"
+        ]
+      },
+      {
+        "name": "Kleinia radicans",
+        "sources": [
+          "gbif-syn",
+          "wfo-kleinia"
+        ]
+      },
+      {
+        "name": "Cacalia radicans",
+        "sources": [
+          "ncsu",
+          "gbif-syn",
+          "wfo-cacalia"
+        ]
+      },
+      {
+        "name": "Kleinia adenocalyx",
+        "sources": [
+          "ncsu",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif",
+      "gbif-sr"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "String of bananas",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Banana vine",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Creeping berry",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Creeping berries",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Necklace plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "String of fishhooks",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A trailing succulent perennial in the daisy family from southern Africa, with thin hanging stems and thick, fleshy, banana-shaped green leaves.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Trailing, with long slender stems that hang or creep.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the stems root along their length, forming mats at the base of trees in the wild, and that growth is fast.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Banana-shaped leaves that are thick, fleshy and green.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State adds that they are glossy, alternate, about 3 cm long and 0.6 cm across, with a translucent line, a leaf window, along each side.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says the stems are thin, wiry, smooth, green to blue-grey-green, winged-angled and root where they touch the ground, and thicker and less delicate than those of string of pearls.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Small white flowers with a cinnamon scent, in clusters.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Bloom time: NC State says late summer to fall; the RHS says late winter to early spring.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says flowers may also be pale mauve, and the fruit is a single-seeded ribbed achene with long white hairs that disperse on the wind.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Stem length is given for plants in general, not indoors: NC State says 30 to 90 cm in its text and up to about 100 cm in its stem description; the RHS says up to 90 cm. NC State says the spread depends on the container.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": [
+      {
+        "text": "Southern Africa, in South Africa: the Cape Provinces, Free State, KwaZulu-Natal and Northern Provinces, with Lesotho and Namibia, per Kew's checklist (via GBIF) and NC State.",
+        "basis": "confirmed",
+        "sources": [
+          "kew-wcvp",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS gives South Africa (Cape).",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "String of pearls (Senecio rowleyanus, which NC State calls Curio rowleyanus)",
+        "id": "senecio-rowleyanus",
+        "how_to_tell_apart": {
+          "text": "NC State says the stems of string of bananas are thicker and less delicate than those of string of pearls, and that the two are related.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light. NC State's text says bright, indirect light for every part of the plant, and that it does not take full sun; its attribute list says partial shade (2 to 6 hours of direct sun). The RHS says full sun, all aspects, and in glasshouse culture full light with good ventilation.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it is not frost tolerant and gives no indoor temperature range; the RHS gives none either and rates it H1C, a band of 5 to 10 C whose top, 10 C, is used as the minimum.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 10a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C (5 to 10 C): it can go outside in summer where temperatures stay above about 5 to 10 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No source used gives a humidity preference for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A well-drained, coarse or sandy mix; NC State says a coarse sandy or cactus medium, the RHS says a gritty loam-based mix, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "NC State says it looks good in a hanging basket, and the spread depends on the pot size.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Let the upper half of the potting mix dry out before watering again; NC State calls the plant drought tolerant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water moderately while the plant is in growth.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "NC State says to check that the top half of the soil is dry before watering.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "seasonal_adjustment": {
+        "text": "Neither NC State nor the RHS says how watering changes with the season; the RHS gives advice only for the growing period.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "signs_of_overwatering": {
+        "text": "Rot: NC State says overwatering brings on root rot and the RHS says stem rots.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No source used describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS recommends feeding in the growing season with a balanced liquid fertiliser diluted to half strength, once a month.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "NC State says to prune in spring or summer to keep growth in check and encourage branching.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No source used covers repotting this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "Stem cuttings are the usual way; NC State calls them the quickest and most common, and the RHS says to root stem sections.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "NC State says it can be grown from seed.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "The RHS says it can be divided.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says it is not frost tolerant.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name aphids as pests of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on plants (usually the first sign), often on leaf undersides, stems and the pot; yellowing, stunting and dieback from sap feeding; sticky honeydew with black sooty mould. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol while keeping alcohol off the leaves, which it can damage, and for heavy infestations spray with insecticidal soap or a houseplant spray whose label lists the plant and the pest, repeating as needed. Heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "Honeydew on leaves or on surfaces below is the main sign of soft scale; other signs are yellowing, early leaf loss, stunting and dieback. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for scale.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: quarantine the plant, and lever scale off by hand with a fingernail, a toothpick, a swab or a soft toothbrush; oil sprays, soap sprays or a systemic labelled for indoor use are the sprays it lists, usually needing repeat treatments. UMD warns that not all houseplants tolerate every pesticide, so read the label, and heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "NC State says to monitor for spider mites.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "The RHS names glasshouse red spider mite.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Whiteflies",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS names glasshouse whitefly.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root and stem rot",
+        "signs": {
+          "text": "Yellowing, browning and dieback of leaves, browning or blackening of the crown or roots, poor growth and wilting. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        },
+        "likely_causes": {
+          "text": "Overwatering: NC State says overwatering gives root rot, and the RHS says stem rots follow overwatering.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: avoid excess water, use clean pots and sterile potting mix, keep infected plants away from healthy ones, and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Sunburn",
+        "signs": {
+          "text": "Brown or reddish leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Sunburn; NC State says the plant does not take full sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Give bright, indirect light instead of full sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Do not overwater, give filtered bright light and a well-drained mix.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Golden Ragwort (listed as Senecio species)",
+        "Groundsel (listed as Senecio species)",
+        "Ragwort (listed as Senecio species)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Pyrrolizidine alkaloids.",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": [
+      {
+        "text": "Groundsel and Ragwort entries (identical text; both list dogs, cats and horses as toxic, and this plant is a Senecio): animals seldom choose the plant but will eat it when nothing else is available, and most poisonings involve fresh plants or contaminated hay. Liver failure is the main effect, called 'walking disease' or 'sleepy staggers'. Reported signs: losing weight, weakness, drowsiness, frequent yawning, poor coordination, yellow-tinged gums and mucous membranes (icterus), and brain-related effects of liver failure such as wandering without purpose, chewing movements and pressing the head against objects. An animal can seem fine and then suddenly fall ill, and the illness then worsens quickly over days to about a week. Further signs listed: liver damage, depression, loss of appetite, vomiting, diarrhoea, muddy-coloured mucous membranes, weakness and ataxia.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-groundsel",
+          "aspca-ragwort"
+        ]
+      },
+      {
+        "text": "Golden Ragwort entry: horses only, liver disease, and it must be eaten in a large amount or over a long period.",
+        "basis": "single-source",
+        "sources": [
+          "aspca-golden-ragwort"
+        ]
+      }
+    ],
+    "people": {
+      "text": "NC State rates the poison severity as low. It says ingestion causes loss of appetite, nausea and vomiting, large amounts can cause irreversible liver disease, and contact with the sap may irritate the skin or bring on a rash; the toxic principle is pyrrolizidine alkaloids, in every plant part.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Senecio radicans or Curio radicans. Its three Senecio species entries (Golden Ragwort, Groundsel, Ragwort) cover the genus and list toxic to dogs, cats and horses; they describe ragwort and groundsel poisoning in grazing animals, and the signs come from those entries, not from this houseplant. NC State's page for this plant says eating it is harmful to people, pets and livestock, and tags it 'problem for cats', 'problem for dogs', 'problem for horses' and 'problem for cattle'.",
+      "sources": [
+        "aspca-golden-ragwort",
+        "aspca-groundsel",
+        "aspca-ragwort",
+        "ncsu"
+      ],
+      "resolution": "A toxic ASPCA finding carries over from the genus, so dogs, cats and horses are toxic. The app must say: the ASPCA lists Senecio species as toxic to dogs, cats and horses, and string of bananas is a Senecio (Curio) in the daisy family with pyrrolizidine alkaloids, per NC State. Non-ASPCA pet remarks never change a value."
+    },
+    {
+      "field": "common_names",
+      "description": "The ASPCA has no entry for 'string of bananas', 'necklace plant' or 'string of fishhooks'. Its banana entries (Banana, Edible Banana, Musa Paradisiaca, Banana Squash) are non-toxic and unrelated; 'berry' appears in Climbing Nightshade (Solanum dulcamara, toxic to dogs, cats and horses); 'banana' is the shared head noun. None is this plant.",
+      "sources": [
+        "aspca-banana",
+        "aspca-edible-banana",
+        "aspca-musa-paradisiaca",
+        "aspca-banana-squash",
+        "aspca-climbing-nightshade"
+      ],
+      "resolution": "These are different plants. The app must not answer a pet-safety question from a common name; the answer for this plant comes from the Senecio genus entries."
+    },
+    {
+      "field": "taxonomy.scientific_name",
+      "description": "WFO accepts Senecio radicans (L.f.) Sch.Bip. GBIF accepts Curio radicans (L.) P.V.Heath and treats Senecio radicans as its synonym. NC State and the RHS use Curio radicans. tools/name-decisions.tsv records a provisional ruling for the catalogue.",
+      "sources": [
+        "wfo",
+        "gbif",
+        "gbif-sr",
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The record follows the catalogue's provisional ruling (rule 7: WFO), so the id and name are Senecio radicans and Curio radicans is the first synonym. The name needs botanist review together with senecio-rowleyanus."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright indirect light, not full sun; its attribute list says partial shade; the RHS, for glasshouses, says full sun.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, indirect light and warns that full sun can burn the leaves (NC State)."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State gives USDA zones 10a to 11b and no temperature; the RHS rates it H1C (about 5 to 10 C).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 10, the top of the RHS H1C band, the only figure given. Zones are recorded as hardiness."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State says it flowers from late summer to fall; the RHS says late winter to early spring.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are recorded; the RHS writes for glasshouses."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: stems 30 to 90 cm in its text and up to about 100 cm in its stem description. RHS: up to 90 cm.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "All figures are recorded; none is an indoor size."
+    },
+    {
+      "field": "safety.people",
+      "description": "NC State's poison line covers humans, pets and livestock in one sentence.",
+      "sources": [
+        "ncsu"
+      ],
+      "resolution": "Only the human symptoms are used in safety.people; pet remarks are recorded in the safety.aspca entry above."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name rests on a provisional ruling: WFO accepts Senecio radicans and GBIF accepts Curio radicans, so name_check is 'conflict' and a botanist should review it. The ASPCA has no entry for the species: toxicity to dogs, cats and horses is carried over from its Senecio genus entries (pyrrolizidine alkaloids). Care rests on NC State (under the Curio name) and the RHS (glasshouse advice): light conflicts, watering and several pests are single-source, and humidity, repotting and the seasonal watering change are unknown. No Missouri Botanical Garden or Penn State page was found."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Senecio radicans (wfo-0000075614): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Senecio%20radicans",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-curio",
+      "publisher": "World Flora Online",
+      "title": "Curio radicans (wfo-0000025443), a synonym of Senecio radicans in WFO: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Curio%20radicans",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-kleinia",
+      "publisher": "World Flora Online",
+      "title": "Kleinia radicans (wfo-0000119577), a synonym of Senecio radicans: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kleinia%20radicans",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-cacalia",
+      "publisher": "World Flora Online",
+      "title": "Cacalia radicans (wfo-0000071441), a synonym of Senecio radicans: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cacalia%20radicans",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Curio radicans (L.) P.V.Heath, the accepted name in the GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3107396",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-sr",
+      "publisher": "GBIF",
+      "title": "Senecio radicans (L.fil.) Sch.Bip., listed by GBIF as a synonym of Curio radicans (key 3107396)",
+      "url": "https://api.gbif.org/v1/species/3107393",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Curio radicans, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/3107396/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 3107396 (Curio radicans, GBIF's accepted name for this plant)",
+      "url": "https://api.gbif.org/v1/species/3107396/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Curio radicans, formerly Senecio radicans (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/curio-radicans/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Curio radicans, creeping berries (RHS Plant Profile; lists Senecio radicans as a synonym)",
+      "url": "https://www.rhs.org.uk/plants/377094/curio-radicans/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealy",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-golden-ragwort",
+      "publisher": "ASPCA",
+      "title": "Golden Ragwort (Senecio species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-ragwort",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-groundsel",
+      "publisher": "ASPCA",
+      "title": "Groundsel (Senecio species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/groundsel",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-ragwort",
+      "publisher": "ASPCA",
+      "title": "Ragwort (Senecio species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ragwort",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-banana",
+      "publisher": "ASPCA",
+      "title": "Banana (Musa acuminata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-edible-banana",
+      "publisher": "ASPCA",
+      "title": "Edible Banana (Musa acuminata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/edible-banana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-musa-paradisiaca",
+      "publisher": "ASPCA",
+      "title": "Musa Paradisiaca (Musa acuminata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/musa-paradisiaca",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-banana-squash",
+      "publisher": "ASPCA",
+      "title": "Banana Squash (Cucurbita maxima var. banana) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana-squash",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-climbing-nightshade",
+      "publisher": "ASPCA",
+      "title": "Climbing Nightshade (Solanum dulcamara) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/climbing-nightshade",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

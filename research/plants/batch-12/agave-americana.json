@@ -1,0 +1,732 @@
+{
+  "schema_version": "1.0",
+  "id": "agave-americana",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Agave americana",
+    "authorship": "L.",
+    "family": "Asparagaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000754119",
+    "gbif_key": 2767031,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Agave gracilispina",
+        "sources": [
+          "rhs",
+          "gbif-ag",
+          "wfo-ag"
+        ]
+      },
+      {
+        "name": "Aloe americana",
+        "sources": [
+          "gbif-syn",
+          "wfo-aa"
+        ]
+      },
+      {
+        "name": "Agave rasconensis",
+        "sources": [
+          "gbif-ar",
+          "wfo-ar"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Century plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "American century plant",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ]
+    },
+    {
+      "name": "American aloe",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Maguey",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Mexican soap plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "var. medio-picta 'Alba'",
+      "description": {
+        "text": "Leaves variegated white and green.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    },
+    {
+      "name": "'Yellow Ribbons'",
+      "description": {
+        "text": "Leaves with yellow stripes.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A large, evergreen rosette succulent with thick, spiny, grey-green leaves, from Mexico and the south-western United States.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Forms a rosette and tends to form clumps with offsets at the base.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "It flowers once, usually after many years, and the main plant then dies while the offsets carry on.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "MBG says indoor plants rarely flower, while outdoor ones usually flower somewhere from year 10 to year 25.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Thick, fleshy, spiny leaves in a rosette, grey-green to blue-green.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "MBG says each leaf has a waxy bloom, a spiny tip and sharp spines along the margins.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "NC State says the rosette is stemless and the flowering stem is thick and 4.5 to 9 m tall.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Greenish-yellow flowers in a branched cluster, on one tall stalk from the middle of the rosette.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says it blooms in summer.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Sizes are for outdoor plants, not indoors: NC State gives 1.8 to 3 m tall and wide, MBG 0.9 to 1.8 m tall and 1.8 to 3 m wide, and the RHS 1 to 1.5 m tall and wide, reached in 10 to 20 years; MBG adds that container plants indoors stay much smaller.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "native_range": {
+      "text": "Mexico and the south-western United States: Kew's checklist (via GBIF) gives Arizona, Texas and several parts of Mexico as native and many other regions as introduced; NC State, MBG and the RHS agree.",
+      "basis": "confirmed",
+      "sources": [
+        "kew-wcvp",
+        "ncsu",
+        "mbg",
+        "rhs"
+      ]
+    },
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Full sun.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says to grow it under glass in bright, filtered light.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": {
+        "text": "No page about this plant gives an indoor temperature range.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "ideal_c": null,
+      "minimum_c": 5,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 8a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "MBG says it is reliably winter hardy in USDA zones 8 to 10.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        },
+        {
+          "text": "The RHS rates it H2: it tolerates low temperatures but not freezing, with a minimum of about 1 to 5 C; the top of the band (5 C) is used as minimum_c.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No page about this plant gives a humidity preference.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A sandy, gritty, sharply draining mix: NC State says sandy soil with good drainage, MBG says gritty cactus-type potting mix for containers, the RHS says standard cactus compost, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "MBG says sharp drainage is important and that it grows well in containers indoors, at a much smaller size.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "The RHS says to water moderately while the plant is growing.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "MBG says it tolerates dry soil and drought.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No page about this plant gives a way to tell when it needs water; UMD's general finger test is not used because it does not apply to succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to keep it almost dry in winter.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "Root rot, which NC State and MBG both say is most likely in soil that drains poorly or stays too wet.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No page about this plant describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to give a balanced liquid feed while the plant is growing.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": [
+      {
+        "text": "The RHS says no pruning is required.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says to remove lower leaves as needed.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "repotting": {
+      "text": "No page about this plant covers repotting.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "offsets",
+        "how": {
+          "text": "Offsets are the usual way to make new plants; the RHS says to take them in spring or autumn.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "It can be grown from seed.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State lists division.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "The RHS says to keep it almost dry in winter.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Agave weevil",
+        "signs": {
+          "text": "No page used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both say the agave weevil can be troublesome.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No page used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "Damage to the leaves.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and MBG both say slugs and snails may damage the foliage.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "No page used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "Honeydew on leaves or on surfaces below is the main sign of soft scale; other signs are yellowing, early leaf loss, stunting and dieback. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to scale insects.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: quarantine the plant, and lever scale off by hand with a fingernail, a toothpick, a swab or a soft toothbrush; oil sprays, soap sprays or a systemic labelled for indoor use are the sprays it lists, usually needing repeat treatments. UMD warns that not all houseplants tolerate every pesticide, so read the label, and heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Yellowing, browning and dieback of leaves, browning or blackening of the crown or roots, poor growth and wilting. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        },
+        "likely_causes": {
+          "text": "Poorly drained or too-wet soil, per NC State and MBG.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: avoid excess water, use clean pots and sterile potting mix, keep infected plants away from healthy ones, and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        }
+      }
+    ],
+    "disorders": [],
+    "prevention": [
+      {
+        "text": "NC State and MBG both say it has no serious insect or disease problems; MBG adds that sharp drainage is important.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS says it is generally free of diseases.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "listed_as": [],
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for this plant. NC State names a principle for people only, and it is recorded under safety.people.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": [
+      {
+        "text": "NC State rates the poison severity as low. It names the sap from the leaves as the poisonous part, gives the toxic principle as calcium oxalate crystals, and says the plant causes contact dermatitis.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says it is a skin irritant and that gloves and other protective gear should be worn when handling it.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Agave, Agave americana, century plant, maguey or Mexican soap plant. The RHS's page says pets (dogs, cats) are harmful if eaten, and refers to the HTA guide, and NC State does not mention pets; neither is the ASPCA. Some words of its common names appear in other ASPCA entries: 'Aloe', which names a plant on its own (toxic: Aloe, Barbados Aloe, True Aloe, Medicine Plant, all Aloe vera; non-toxic: Cushion Aloe, Aloe retusa). None of these is this plant, and 'American aloe' names an Agave, not an Aloe. ASPCA has no entry for 'maguey'.",
+      "sources": [
+        "aspca-aloe",
+        "aspca-barbados-aloe",
+        "aspca-medicine-plant",
+        "aspca-true-aloe",
+        "aspca-cushion-aloe",
+        "rhs"
+      ],
+      "resolution": "Not listed is not the same as safe. The ASPCA's lack of an entry is recorded as not-listed for dogs, cats and horses; the RHS's remark is not an ASPCA finding and changes no value, but the app should show it as a caution. The app must never answer a pet-safety question from a common name such as American aloe."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: 1.8 to 3 m tall and wide. MBG: 0.9 to 1.8 m tall, 1.8 to 3 m spread, much smaller in containers indoors. RHS: 1 to 1.5 m tall and wide.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "All are recorded; none is an indoor figure, though MBG says indoor containers stay much smaller."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "The RHS rates it H2 (about 1 to 5 C); NC State gives zones 8a to 11b and MBG zones 8 to 10, which are outdoor ratings.",
+      "sources": [
+        "rhs",
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "minimum_c is 5, the top of the RHS H2 band, the only protected-plant figure. Zones are recorded as hardiness."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. NC State, MBG and the RHS each have a page for this species: light, native range, propagation and the main pests are confirmed by two or more of them. The ASPCA has no entry, so every animal is not-listed, which is not the same as safe; the RHS says pets are harmful if eaten and NC State says the sap is poisonous to people (low severity, calcium oxalate crystals, contact dermatitis). Watering rests mainly on the RHS (glasshouse advice) and MBG, with no test for dryness; humidity, repotting and indoor temperature are unknown. Sizes are outdoor figures."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Agave americana (wfo-0000754119): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Agave%20americana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-ag",
+      "publisher": "World Flora Online",
+      "title": "Agave gracilispina (wfo-0000771193), a synonym of Agave americana: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Agave%20gracilispina",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-aa",
+      "publisher": "World Flora Online",
+      "title": "Aloe americana (wfo-0000757833), a synonym of Agave americana: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aloe%20americana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-ar",
+      "publisher": "World Flora Online",
+      "title": "Agave rasconensis (wfo-0000754728), a synonym of Agave americana (subsp. americana): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Agave%20rasconensis",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Agave americana L., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2767031",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Agave americana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2767031/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-ag",
+      "publisher": "GBIF",
+      "title": "Agave gracilispina (Rol.-Goss.) Engelm. ex Trel., listed by GBIF as a synonym of Agave americana subsp. americana (key 2767032)",
+      "url": "https://api.gbif.org/v1/species/2767042",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-ar",
+      "publisher": "GBIF",
+      "title": "Agave rasconensis Trel., listed by GBIF as a synonym of Agave americana subsp. americana (key 2767032)",
+      "url": "https://api.gbif.org/v1/species/2767056",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2767031 (Agave americana)",
+      "url": "https://api.gbif.org/v1/species/2767031/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Agave americana (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/agave-americana/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "mbg",
+      "publisher": "Missouri Botanical Garden",
+      "title": "Agave americana (Missouri Botanical Garden Plant Finder)",
+      "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275719&isprofile=1&basic=Agave%20americana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Agave americana, century plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/95075/agave-americana/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-aloe",
+      "publisher": "ASPCA",
+      "title": "Aloe (Aloe vera) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-barbados-aloe",
+      "publisher": "ASPCA",
+      "title": "Barbados Aloe (Aloe barbadensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/barbados-aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-medicine-plant",
+      "publisher": "ASPCA",
+      "title": "Medicine Plant (no scientific name given) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/medicine-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-true-aloe",
+      "publisher": "ASPCA",
+      "title": "True Aloe (Aloe barbadensis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/true-aloe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cushion-aloe",
+      "publisher": "ASPCA",
+      "title": "Cushion Aloe (Aloe retusa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cushion-aloe",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

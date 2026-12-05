@@ -1,0 +1,811 @@
+{
+  "schema_version": "1.0",
+  "id": "kalanchoe-daigremontiana",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Kalanchoe daigremontiana",
+    "authorship": "Raym.-Hamet & H.Perrier",
+    "family": "Crassulaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0001299505",
+    "gbif_key": 2985936,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Bryophyllum daigremontianum",
+        "sources": [
+          "ncsu",
+          "rhs",
+          "wfo-syn",
+          "gbif-syn"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Mother of thousands",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Mexican hat plant",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Devil's backbone",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    {
+      "name": "Alligator plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Maternity plant",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    {
+      "name": "Flopper",
+      "sources": [
+        "rhs"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Pink Butterflies' (K. daigremontiana x K. delagoensis)",
+      "description": {
+        "text": "A variegated hybrid form whose tiny pink plantlets lack chlorophyll and die.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "An upright succulent perennial from Madagascar in the stonecrop family, known for rows of small plantlets that form along the leaf edges, drop off and root.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Upright, with stems that NC State says may be erect or lean over, usually unbranched, brownish and up to about 90 cm tall.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State calls it a monocarpic plant, meaning the plant dies after it flowers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS describes the habit as bushy and evergreen.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Leaves are narrowly triangular or lance-shaped with a row of plantlets along each edge.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State: up to about 20 cm long and 3.5 cm wide on a petiole up to 5 cm, dark green to pinkish- or purplish-green, with purple blotches underneath.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the leaves are grey-green, often spotted brown.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Stems are brownish, simple or with a few branches, up to about 2 cm across.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Pendent pink flowers, borne in late winter or winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the bells are about 2 cm long, with a green to purplish calyx and a pink to lavender corolla, and that houseplants rarely flower.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Flower shape: NC State calls them bell-shaped, the RHS says tubular.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Sizes are for plants in the open, not indoors. NC State says up to about 90 cm tall and 30 to 60 cm wide; the RHS says 50 to 100 cm tall and up to 50 cm wide.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": [
+      {
+        "text": "Madagascar.",
+        "basis": "confirmed",
+        "sources": [
+          "kew-wcvp",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State narrows this to southwest Madagascar, and lists many countries and Alabama, Florida and Texas where it has become established.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Kalanchoe delagoensis (mother of millions)",
+        "id": null,
+        "how_to_tell_apart": [
+          {
+            "text": "NC State says hybrids of this plant with K. delagoensis have narrower leaves with brownish variegation.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "NC State's genus page gives K. delagoensis leaves that range from reddish to grayish green with rust-brown spotting and reddish-orange tubular flowers, against this plant's dark green leaves, purple-blotched underneath, and pink to lavender flowers.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu",
+              "ncsu-kalanchoe"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": {
+      "text": "Bright light. NC State's text says bright, indirect light or partial shade, tolerating some direct sun but not hot midday sun; its attribute list allows full sun to partial shade; the RHS (glasshouse advice) says full sun.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "temperature": {
+      "summary": {
+        "text": "NC State says it prefers about 65 to 75 F (18 to 24 C) and is not frost tolerant.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "ideal_c": [
+        18,
+        24
+      ],
+      "minimum_c": 18,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 9a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1B: protected under glass most of the year, outdoors only in summer when it stays above about 10 to 15 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No source used gives a humidity preference for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A well-drained sandy or gritty mix; NC State recommends a cactus potting mix indoors, the RHS adds sharp sand or grit to a loam-based compost, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "No source used describes the pot size or drainage for this plant.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Water sparingly and let the soil dry out between waterings; the plant tolerates drought and dry soil.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS (glasshouse advice) says to water moderately all year, with less in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used gives a way to tell when this plant needs water; UMD's general finger test is not used because it excludes succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": [
+        {
+          "text": "NC State says to cut back on watering during the plant's dormant period.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says to water more sparingly in winter.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "signs_of_overwatering": {
+        "text": "Root rot.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No source used describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS advises feeding with a balanced liquid feed two or three times while the plant is growing.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No source used covers repotting this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "plantlets",
+        "how": {
+          "text": "NC State says it is easy to propagate by lifting the plantlets off the leaf edges and potting them in free-draining soil; spring is the best time.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "offsets",
+        "how": {
+          "text": "The RHS says to propagate by offsets.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed at 19 to 21 C in early spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "NC State says it is not frost tolerant and, where winters are cold, suits life as a houseplant.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on plants (usually the first sign), often on leaf undersides, stems and the pot; yellowing, stunting and dieback from sap feeding; sticky honeydew with black sooty mould. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name mealybugs as pests of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol while keeping alcohol off the leaves, which it can damage, and for heavy infestations spray with insecticidal soap or a houseplant spray whose label lists the plant and the pest, repeating as needed. Heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        }
+      },
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both name aphids as pests of this plant.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says to monitor for spider mites.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Yellowing, browning and dieback of leaves, browning or blackening of the crown or roots, poor growth and wilting. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State says overwatering can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: avoid excess water, use clean pots and sterile potting mix, keep infected plants away from healthy ones, and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        }
+      },
+      {
+        "name": "Powdery mildew and rust",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State and the RHS both say powdery mildew and a rust can occur.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "Scorched leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Long spells of direct sun, or intense afternoon sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "NC State advises avoiding hot midday sun.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Avoid overwatering, which NC State links to root rot, and keep it out of prolonged direct or intense afternoon sun.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "genus",
+      "listed_as": [
+        "Kalanchoe (listed as Kalanchoe spp, which covers the genus)"
+      ],
+      "dogs": "toxic",
+      "cats": "toxic",
+      "horses": "toxic",
+      "sources": [
+        "aspca-kalanchoe",
+        "aspca-chandelier-plant",
+        "aspca-devils-backbone",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant"
+      ]
+    },
+    "toxic_principles": {
+      "text": "Bufodienolides, as the ASPCA spells it (NC State spells it bufadienolides).",
+      "basis": "confirmed",
+      "sources": [
+        "aspca-kalanchoe",
+        "aspca-chandelier-plant",
+        "aspca-devils-backbone",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant",
+        "ncsu"
+      ]
+    },
+    "clinical_signs": {
+      "text": "Vomiting, diarrhea and abnormal heart rhythm (listed as rare). These are the signs on the ASPCA's Kalanchoe entry (genus, dogs and cats) and its Kalanchoe tubiflora entries, which give the same list; the Chandelier Plant entry is the one that adds horses.",
+      "basis": "single-source",
+      "sources": [
+        "aspca-kalanchoe",
+        "aspca-chandelier-plant",
+        "aspca-devils-backbone",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant"
+      ]
+    },
+    "people": {
+      "text": "NC State rates the poison severity as medium. If eaten, the symptoms are nausea, vomiting, diarrhea, irregular heartbeat, seizures, drooling and loss of appetite, and the sap can cause contact dermatitis. The toxic principle is bufadienolides, found in every part, and NC State advises gloves when handling it.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists Kalanchoe spp (the genus) as toxic to dogs and cats and has no entry for K. daigremontiana (or its old name Bryophyllum daigremontianum). Its four Kalanchoe tubiflora entries (Chandelier Plant, Devil's Backbone, Mother of Millions, Mother-In-Law Plant) are also toxic; only Chandelier Plant adds horses. GBIF treats K. tubiflora as a synonym of K. delagoensis, the related plant NC State calls mother of millions. Other sources: NC State tags this plant 'problem for cats' and 'problem for dogs', says that a pet eating the plant faces a possibly fatal emergency, and its genus page says the genus is toxic to humans and pets if eaten.",
+      "sources": [
+        "aspca-kalanchoe",
+        "aspca-chandelier-plant",
+        "aspca-devils-backbone",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant",
+        "gbif-tub",
+        "ncsu",
+        "ncsu-kalanchoe"
+      ],
+      "resolution": "A toxic ASPCA finding carries over, so dogs and cats are toxic, and horses are toxic through the related-species Chandelier Plant entry. The app must say: the ASPCA lists kalanchoes (Kalanchoe spp) as toxic to dogs and cats, and K. tubiflora as toxic to horses too. Non-ASPCA pet remarks never change a value."
+    },
+    {
+      "field": "common_names",
+      "description": "Mother of thousands is also a name the ASPCA gives to the piggy back plant (Tolmiea menziesii, Saxifragaceae), listed as non-toxic to dogs and cats. The ASPCA's Kalanchoe entries use the neighbouring name 'mother of millions' (K. tubiflora), and its 'Devil's Backbone' entry is that same K. tubiflora, toxic to dogs and cats; NC State and the RHS also give devil's backbone as a name for this plant.",
+      "sources": [
+        "aspca-piggy-back-plant",
+        "aspca-chandelier-plant",
+        "aspca-devils-backbone",
+        "aspca-mother-millions",
+        "aspca-mother-law-plant"
+      ],
+      "resolution": "Mother of thousands is not specific to this plant: it also names a non-toxic Tolmiea, so the app must not use the common name to answer a pet-safety question. For this plant the ASPCA answer is the Kalanchoe genus entry, which is toxic. The devil's backbone and mother of millions entries are toxic and belong to a relative."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright, indirect light or partial shade and avoid hot midday sun; its attribute list allows full sun; the RHS, writing for glasshouses, says full sun.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright light and says hot midday sun can scorch the leaves (NC State)."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State prefers about 65 to 75 F (18 to 24 C). The RHS rates it H1B (10 to 15 C), which read at the top of the band is 15 C.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 18, the low end of NC State's preferred range, which is higher than the top of the RHS H1B band (15 C) and so wins. The RHS band is recorded as hardiness."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State says leaves are dark green to pinkish- or purplish-green with purple blotches underneath; the RHS says grey-green, often spotted brown.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both descriptions are recorded."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State: up to about 90 cm tall and 30 to 60 cm wide. RHS: 50 to 100 cm tall and up to 50 cm wide.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both ranges are recorded; neither source gives an indoor size."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State calls the flowers bell-shaped; the RHS calls them tubular.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both words are recorded as each page gives them."
+    },
+    {
+      "field": "safety.people",
+      "description": "NC State's genus page says the genus is toxic to humans and pets if eaten and calls for gloves; its species page says the same of this plant for humans.",
+      "sources": [
+        "ncsu",
+        "ncsu-kalanchoe"
+      ],
+      "resolution": "Consistent; recorded only to show the pet remark comes from NC State, not the ASPCA."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry for this species: toxicity to dogs, cats and horses is carried over from the genus (Kalanchoe spp) and from K. tubiflora entries, and the name 'mother of thousands' also belongs to a non-toxic Tolmiea. Care rests on NC State and the RHS (glasshouse advice): light conflicts; watering, temperature, propagation and fertilising are mostly single-source. There is no test for when to water; repotting, humidity and container are unknown. No Missouri Botanical Garden or Penn State page was found."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Kalanchoe daigremontiana (wfo-0001299505): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Kalanchoe%20daigremontiana",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-syn",
+      "publisher": "World Flora Online",
+      "title": "Bryophyllum daigremontianum (wfo-0000573168), a synonym of Kalanchoe daigremontiana: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Bryophyllum%20daigremontianum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Kalanchoe daigremontiana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2985936",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-syn",
+      "publisher": "GBIF",
+      "title": "Synonyms of Kalanchoe daigremontiana, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2985936/synonyms?limit=100",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-tub",
+      "publisher": "GBIF",
+      "title": "Kalanchoe tubiflora (Harv.) Raym.-Hamet, GBIF Backbone Taxonomy (a synonym of Kalanchoe delagoensis, key 2985940)",
+      "url": "https://api.gbif.org/v1/species/2985943",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2985936 (Kalanchoe daigremontiana)",
+      "url": "https://api.gbif.org/v1/species/2985936/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Kalanchoe daigremontiana (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/kalanchoe-daigremontiana/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu-kalanchoe",
+      "publisher": "NC State Extension",
+      "title": "Kalanchoe, the genus page (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/kalanchoe/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Kalanchoe daigremontiana, Mexican hat plant (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/9674/kalanchoe-daigremontiana/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealy",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-kalanchoe",
+      "publisher": "ASPCA",
+      "title": "Kalanchoe (Kalanchoe spp) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chandelier-plant",
+      "publisher": "ASPCA",
+      "title": "Chandelier Plant (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chandelier-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-devils-backbone",
+      "publisher": "ASPCA",
+      "title": "Devil's Backbone (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-backbone",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-millions",
+      "publisher": "ASPCA",
+      "title": "Mother of Millions (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-millions",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-law-plant",
+      "publisher": "ASPCA",
+      "title": "Mother-In-Law Plant (Kalanchoe tubiflora) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-law-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-piggy-back-plant",
+      "publisher": "ASPCA",
+      "title": "Piggy Back Plant (Tolmeia menziesii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/piggy-back-plant",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

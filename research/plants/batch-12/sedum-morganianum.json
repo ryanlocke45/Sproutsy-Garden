@@ -1,0 +1,945 @@
+{
+  "schema_version": "1.0",
+  "id": "sedum-morganianum",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Sedum morganianum",
+    "authorship": "E.Walther",
+    "family": "Crassulaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000437238",
+    "gbif_key": 5690408,
+    "name_check": "verified",
+    "synonyms": [],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Burro's tail",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-burros-tail"
+      ]
+    },
+    {
+      "name": "Donkey's tail",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-burros-tail"
+      ]
+    },
+    {
+      "name": "Horse's tail",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-burros-tail"
+      ]
+    },
+    {
+      "name": "Lamb's tail",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "aspca-burros-tail"
+      ]
+    },
+    {
+      "name": "Stonecrop",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  ],
+  "cultivars": [
+    {
+      "name": "'Burrito'",
+      "description": [
+        {
+          "text": "Trailing stems packed with plump, blue-green leaves and pink flowers at the stem tips.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs-burrito"
+          ]
+        },
+        {
+          "text": "NC State describes the leaves as bluish- to grayish-green and the flowers as pink to red, opening in spring.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS says it blooms in summer and lists 'Burrito' as a synonym of Sedum burrito, with hardiness rating H2.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-burrito"
+          ]
+        }
+      ]
+    }
+  ],
+  "identification": {
+    "summary": {
+      "text": "A trailing succulent perennial from Mexico in the stonecrop family, with stems that hang down covered in overlapping, fleshy blue-green leaves, so they look braided, and clusters of pink flowers.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Trailing; the stems cascade, which suits hanging pots.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State adds that it is a creeping, spreading perennial that rarely flowers indoors.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Fleshy, overlapping, blue-green leaves that curve inward.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "The leaf shape differs: NC State's description calls them triangular in one place and lance-shaped in another, while the RHS says lance-shaped.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the leaves carry a silvery bloom that rubs off on touch, and that they are fragile and snap off easily when handled.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "Stems are many, sparsely branched, prostrate to hanging; NC State says they bear whorled leaves that form braided 'tails'.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    },
+    "flowers": [
+      {
+        "text": "Clusters of small, starry pink flowers in summer.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says they are deep pink with five petals, on pendent clusters at the stem tips, and rarely appear on houseplants.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says the colour runs from pale pink to reddish-purple and that they open in spring and summer.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "Sizes are not given for indoor plants. NC State says stems up to about 60 cm in its text and up to 90 cm in its stem description, and 30 to 120 cm tall and 30 to 90 cm wide as an overall size; the RHS says trailing stems to 30 cm or longer.",
+      "basis": "conflicting",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "native_range": [
+      {
+        "text": "Mexico.",
+        "basis": "confirmed",
+        "sources": [
+          "kew-wcvp",
+          "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Kew's checklist (via GBIF) gives central, Gulf and southeast Mexico, and NC State names Veracruz, Puebla and Chiapas.",
+        "basis": "confirmed",
+        "sources": [
+          "kew-wcvp",
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State's text also calls the Dominican Republic part of its native range; Kew's checklist lists it there as introduced.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu",
+          "kew-wcvp"
+        ]
+      }
+    ],
+    "look_alikes": [
+      {
+        "name": "Jade plant (Crassula ovata)",
+        "id": "crassula-ovata",
+        "how_to_tell_apart": {
+          "text": "NC State says burro's tail is often confused with Crassula ovata, but no source used describes how to tell them apart.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ]
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Bright light. NC State says a sill that gets at least part sun; the RHS says full sun, in bright filtered light under glass.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": [
+        {
+          "text": "NC State says outdoors in cooler climates it tolerates temperatures down to 40 F (4 C).",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C: it can go outside in summer where temperatures stay above about 5 to 10 C, and the top of that band (10 C) is used as the minimum.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "NC State gives USDA zones 10a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS rates it H1C, a band of 5 to 10 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No source used gives a humidity preference for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": {
+      "text": "A well-drained, gritty mix; NC State says dry soil and tolerates rocky, poor soil, the RHS says a loam-based compost with grit, and UMD says cacti and succulents need a high proportion of sand.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs",
+        "umd-pot"
+      ]
+    },
+    "container_and_drainage": {
+      "text": "NC State says shallow pots, and a hanging container to show off the trailing stems.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": [
+        {
+          "text": "Water with tepid water and let the soil dry out between waterings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS (glasshouse advice) says to water freely during the growing season.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "check_before_watering": {
+        "text": "No source used gives a way to tell when this plant needs water; UMD's general finger test is not used because it excludes succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "Water less in winter.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "rhs"
+        ]
+      },
+      "signs_of_overwatering": [
+        {
+          "text": "NC State says pest and disease problems can follow overwatering and to avoid wet or poorly drained conditions.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        {
+          "text": "The RHS names rotting of the crown and roots, from fungi and bacteria.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      ],
+      "signs_of_underwatering": {
+        "text": "No source used describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": [
+      {
+        "text": "NC State says a light feed once or twice in the growing season is enough.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS says to feed monthly in the growing season with a liquid fertiliser at half strength.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "pruning": {
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No source used covers repotting this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "NC State says cuttings root easily.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "leaf cuttings",
+        "how": {
+          "text": "NC State says dropped leaves root easily.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "Division is a recommended method.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed at 15 to 18 C in early spring.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": {
+      "text": "Reduce watering in winter.",
+      "basis": "confirmed",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ]
+    }
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on plants (usually the first sign), often on leaf undersides, stems and the pot; yellowing, stunting and dieback from sap feeding; sticky honeydew with black sooty mould. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to mealybugs.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol while keeping alcohol off the leaves, which it can damage, and for heavy infestations spray with insecticidal soap or a houseplant spray whose label lists the plant and the pest, repeating as needed. Heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "Honeydew on leaves or on surfaces below is the main sign of soft scale; other signs are yellowing, early leaf loss, stunting and dieback. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "The RHS says it may be susceptible to scale insects.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: quarantine the plant, and lever scale off by hand with a fingernail, a toothpick, a swab or a soft toothbrush; oil sprays, soap sprays or a systemic labelled for indoor use are the sprays it lists, usually needing repeat treatments. UMD warns that not all houseplants tolerate every pesticide, so read the label, and heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Vine weevil grubs",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "The RHS lists vine weevil grubs as a possible pest.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Slugs and snails",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State says occasional slugs and snails are its only pest problem.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Crown and root rots",
+        "signs": {
+          "text": "Yellowing, browning and dieback of leaves, browning or blackening of the crown or roots, poor growth and wilting. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "The RHS lists crown and root rots caused by fungi and bacteria as a possible problem.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State links problems to overwatering and wet or poorly drained conditions.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
+        "action": {
+          "text": "UMD's general guidance for houseplants: avoid excess water, use clean pots and sterile potting mix, keep infected plants away from healthy ones, and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        }
+      },
+      {
+        "name": "Southern blight",
+        "signs": {
+          "text": "No source used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State's page links to southern blight as a disease of this plant.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "No source used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaves breaking off",
+        "signs": {
+          "text": "Leaves snap off easily.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "likely_causes": {
+          "text": "Handling or foot traffic; the leaves are fragile.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        },
+        "action": {
+          "text": "Handle the plant as little as possible; NC State notes that dropped leaves can be rooted.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu"
+          ]
+        }
+      }
+    ],
+    "prevention": {
+      "text": "Avoid wet or poorly drained conditions.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "safety": {
+    "aspca": {
+      "listed": true,
+      "match": "species",
+      "listed_as": [
+        "Burro's Tail (Sedum morganianum), with the additional names Horse's Tail, Donkey's Tail and Lamb's Tail"
+      ],
+      "dogs": "non-toxic",
+      "cats": "non-toxic",
+      "horses": "non-toxic",
+      "sources": [
+        "aspca-burros-tail"
+      ]
+    },
+    "toxic_principles": {
+      "text": "The ASPCA entry gives no toxic principle, and no other source used names one.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA lists this plant as non-toxic and gives no clinical signs.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "NC State says the plant is edible, though a large amount may upset the stomach.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA lists Burro's Tail (Sedum morganianum) as non-toxic to dogs, cats and horses; NC State's tags agree. NC State says this plant is often confused with Crassula ovata, the jade plant, which the ASPCA lists as toxic to dogs, cats and horses (Jade Plant, listed as Crassula argentea; Chinese Jade, Crassula arborescens). The ASPCA's names for burro's tail also overlap with other plants: 'stonecrop' is Hardy Baby Tears (Sedum album, non-toxic to dogs and cats), and 'horse's tail' sounds like Field Horsetail and Scouring Rush (Equisetum arvense, toxic to horses). 'Tail', the head noun of all four of its tail names, also appears in toxic entries (Foxtail, Acalypha hispida, with 'cat's tail' as a name; the Anthurium scherzeranum entries Flamingo Flower, Oilcloth Flower, Painter's Pallette, Pigtail Plant and Tail Flower) and in non-toxic ones (Pony Tail and Bottle Palm; Fish Tail Fern; the Chamaedorea parlor palm entries called miniature fish tail). 'Donkey', 'lamb' and 'burro' match only the burro's tail entry.",
+      "sources": [
+        "aspca-burros-tail",
+        "aspca-jade-plant",
+        "aspca-chinese-jade",
+        "aspca-hardy-baby-tears",
+        "aspca-field-horsetail",
+        "aspca-flamingo-flower",
+        "aspca-foxtail",
+        "aspca-oilcloth-flower",
+        "aspca-painters-pallette",
+        "aspca-pigtail-plant",
+        "aspca-tail-flower",
+        "aspca-aspidium-falcatum",
+        "aspca-bamboo-palm",
+        "aspca-bottle-palm",
+        "aspca-bottle-palm-2",
+        "aspca-chamaedorea",
+        "aspca-collinia-elegans",
+        "aspca-fish-tail-fern",
+        "aspca-miniature-fish-tail",
+        "aspca-parlor-palm",
+        "aspca-pony-tail",
+        "aspca-reed-palm",
+        "ncsu"
+      ],
+      "resolution": "The ASPCA value for this plant stands. The app must warn that a look-alike jade plant is toxic, and must answer pet-safety questions from this record only, never from a common name such as stonecrop or horse's tail."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State's text calls the leaves triangular, its leaf description calls them lance-shaped, and the RHS calls them lance-shaped.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both words are recorded as the pages give them."
+    },
+    {
+      "field": "identification.native_range",
+      "description": "NC State's text puts its native range in Mexico plus the Dominican Republic; Kew's checklist (via GBIF) lists the Dominican Republic as introduced and gives only Mexico as native.",
+      "sources": [
+        "ncsu",
+        "kew-wcvp"
+      ],
+      "resolution": "The record follows Kew: Mexico."
+    },
+    {
+      "field": "identification.mature_size_indoors",
+      "description": "NC State gives stems up to 60 cm in its text and up to 90 cm in its stem description; the RHS says 30 cm or longer.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "All figures are recorded; none is an indoor size."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "NC State says it tolerates 40 F (4 C) outdoors; the RHS rates it H1C (about 5 to 10 C).",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "minimum_c is 10, the top of the RHS H1C band, which is higher than NC State's 4 C. Both are recorded in the summary."
+    },
+    {
+      "field": "cultivars",
+      "description": "NC State treats 'Burrito' as a cultivar of Sedum morganianum that blooms in spring; the RHS lists it as a synonym of Sedum burrito and says it blooms in summer.",
+      "sources": [
+        "ncsu",
+        "rhs-burrito"
+      ],
+      "resolution": "'Burrito' is kept as a cultivar here, as NC State has it, with the RHS naming recorded."
+    }
+  ],
+  "research_confidence": {
+    "level": "medium",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has a species entry (non-toxic to dogs, cats and horses), but no toxic principle or signs, and the plant is often confused with the toxic jade plant. Care rests on NC State and the RHS (glasshouse advice): light and winter watering are confirmed, but the watering approach, feeding, temperature and the pests are single-source, there is no test for when to water, and humidity and repotting are unknown. No Missouri Botanical Garden or Penn State page was found."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Sedum morganianum (wfo-0000437238): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Sedum%20morganianum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Sedum morganianum, GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/5690408",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 5690408 (Sedum morganianum)",
+      "url": "https://api.gbif.org/v1/species/5690408/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu",
+      "publisher": "NC State Extension",
+      "title": "Sedum morganianum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/sedum-morganianum/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Sedum morganianum, burro's tail (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/16969/sedum-morganianum/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs-burrito",
+      "publisher": "Royal Horticultural Society",
+      "title": "Sedum morganianum 'Burrito', baby donkey tail (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/506699/sedum-morganianum-burrito/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealy",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-burros-tail",
+      "publisher": "ASPCA",
+      "title": "Burro's Tail (Sedum morganianum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-hardy-baby-tears",
+      "publisher": "ASPCA",
+      "title": "Hardy Baby Tears (Sedum album) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hardy-baby-tears",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-field-horsetail",
+      "publisher": "ASPCA",
+      "title": "Field Horsetail (Equisetum arvense) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/field-horsetail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-jade-plant",
+      "publisher": "ASPCA",
+      "title": "Jade Plant (Crassula argentea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chinese-jade",
+      "publisher": "ASPCA",
+      "title": "Chinese Jade (Crassula arborescens) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-jade",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-flamingo-flower",
+      "publisher": "ASPCA",
+      "title": "Flamingo Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-foxtail",
+      "publisher": "ASPCA",
+      "title": "Foxtail (Acalypha hispida) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxtail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-oilcloth-flower",
+      "publisher": "ASPCA",
+      "title": "Oilcloth Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oilcloth-flower",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-painters-pallette",
+      "publisher": "ASPCA",
+      "title": "Painter's Pallette (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/painters-pallette",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pigtail-plant",
+      "publisher": "ASPCA",
+      "title": "Pigtail Plant (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pigtail-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-tail-flower",
+      "publisher": "ASPCA",
+      "title": "Tail Flower (Anthurium scherzeranum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tail-flower",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-aspidium-falcatum",
+      "publisher": "ASPCA",
+      "title": "Aspidium falcatum (Cyrtomium falcatum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aspidium-falcatum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bamboo-palm",
+      "publisher": "ASPCA",
+      "title": "Bamboo Palm (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bottle-palm",
+      "publisher": "ASPCA",
+      "title": "Bottle Palm (Beaucarnea recurvata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottle-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-bottle-palm-2",
+      "publisher": "ASPCA",
+      "title": "Bottle Palm 2 (Nolina tuberculata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottle-palm-2",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-chamaedorea",
+      "publisher": "ASPCA",
+      "title": "Chamaedorea (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chamaedorea",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-collinia-elegans",
+      "publisher": "ASPCA",
+      "title": "Collinia Elegans (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/collinia-elegans",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fish-tail-fern",
+      "publisher": "ASPCA",
+      "title": "Fish Tail Fern (Cyrtomium falcatum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fish-tail-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-miniature-fish-tail",
+      "publisher": "ASPCA",
+      "title": "Miniature Fish Tail (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/miniature-fish-tail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-parlor-palm",
+      "publisher": "ASPCA",
+      "title": "Parlor Palm (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pony-tail",
+      "publisher": "ASPCA",
+      "title": "Pony Tail (Beaucarnea recurvata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-reed-palm",
+      "publisher": "ASPCA",
+      "title": "Reed Palm (Chamaedorea elegans) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/reed-palm",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}

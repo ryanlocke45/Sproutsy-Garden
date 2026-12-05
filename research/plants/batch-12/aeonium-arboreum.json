@@ -1,0 +1,876 @@
+{
+  "schema_version": "1.0",
+  "id": "aeonium-arboreum",
+  "group": "succulents-cacti",
+  "taxonomy": {
+    "scientific_name": "Aeonium arboreum",
+    "authorship": "(L.) Webb & Berthel.",
+    "family": "Crassulaceae",
+    "rank": "species",
+    "wfo_id": "wfo-0000521607",
+    "gbif_key": 2985682,
+    "name_check": "verified",
+    "synonyms": [
+      {
+        "name": "Sempervivum arboreum",
+        "sources": [
+          "gbif-sa",
+          "wfo-sa"
+        ]
+      }
+    ],
+    "sources": [
+      "wfo",
+      "gbif"
+    ]
+  },
+  "common_names": [
+    {
+      "name": "Houseleek tree",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Irish rose",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Tree houseleek",
+      "sources": [
+        "ncsu-genus"
+      ]
+    }
+  ],
+  "cultivars": [],
+  "identification": {
+    "summary": {
+      "text": "A sparsely branched, evergreen succulent subshrub with a rosette of fleshy, spoon-shaped leaves at the tip of each stem and yellow flowers.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "growth_habit": [
+      {
+        "text": "Bushy and sparsely branched, reaching maturity in 5 to 10 years.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's page for the Aeonium genus says growth is slow and that most aeoniums flower once and the flowering rosette then dies; branching species keep growing afterwards.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "leaves": [
+      {
+        "text": "Fleshy, spoon-shaped leaves in terminal rosettes.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's Aeonium genus page lists A. arboreum as a variable species with shiny green spoon-shaped leaves with copper shades.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "stems_and_roots": {
+      "text": "No page about this plant describes the stems or roots.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "flowers": [
+      {
+        "text": "Large conical clusters of small yellow flowers, in spring.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's genus page says aeonium flowers are small and star-shaped, in a pyramid-shaped cluster rising from the centre of the rosette, in winter or spring.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "mature_size_indoors": {
+      "text": "The RHS gives up to 1 to 1.5 m tall and wide, but not an indoor size.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "native_range": [
+      {
+        "text": "The Canary Islands and Morocco in Kew's checklist (via GBIF), which lists many other places as introduced.",
+        "basis": "single-source",
+        "sources": [
+          "kew-wcvp"
+        ]
+      },
+      {
+        "text": "The RHS gives Gran Canaria.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ],
+    "look_alikes": []
+  },
+  "growing_conditions": {
+    "light": [
+      {
+        "text": "Full sun, in a sheltered west- or south-facing spot, and under glass in full light.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's Aeonium genus page says full sun to partial shade, a well-lit place, and that the leaves scorch if the sun is too strong.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "temperature": {
+      "summary": {
+        "text": "NC State's Aeonium genus page says to bring the plants indoors before night temperatures fall to about 4 C (40 F).",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      },
+      "ideal_c": null,
+      "minimum_c": 10,
+      "hardiness": [
+        {
+          "text": "The RHS rates it H1C (5 to 10 C): it can go outside in summer where temperatures stay above about 5 to 10 C, and the top of the band (10 C) is used as the minimum.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        {
+          "text": "NC State's Aeonium genus page gives USDA zones 9a to 11b.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      ]
+    },
+    "humidity": {
+      "text": "No page about this plant gives a humidity preference.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "soil": [
+      {
+        "text": "A well-drained, gritty mix: the RHS says a loam-based compost with extra grit, and UMD says cacti and succulents need a high proportion of sand.",
+        "basis": "confirmed",
+        "sources": [
+          "rhs",
+          "umd-pot"
+        ]
+      },
+      {
+        "text": "NC State's Aeonium genus page says loam or sand with an acid to neutral pH, and a cactus mix in containers.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ],
+    "container_and_drainage": {
+      "text": "NC State's Aeonium genus page says a cactus mix in containers gives enough drainage, and that the plants suit pots, which can be brought indoors for winter.",
+      "basis": "single-source",
+      "sources": [
+        "ncsu-genus"
+      ]
+    }
+  },
+  "care": {
+    "watering": {
+      "approach": {
+        "text": "The RHS says to water moderately while the plant is growing.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      "check_before_watering": {
+        "text": "No page about this plant gives a way to tell when it needs water; UMD's general finger test is not used because it does not apply to succulents.",
+        "basis": "unknown",
+        "sources": []
+      },
+      "seasonal_adjustment": {
+        "text": "The RHS says to stop watering entirely while the plant is dormant; NC State's Aeonium genus page says to give just enough in winter to stop the leaves fading.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs",
+          "ncsu-genus"
+        ]
+      },
+      "signs_of_overwatering": {
+        "text": "NC State's Aeonium genus page says overwatering can cause root rot.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      },
+      "signs_of_underwatering": {
+        "text": "No page about this plant describes the signs.",
+        "basis": "unknown",
+        "sources": []
+      }
+    },
+    "fertilising": {
+      "text": "The RHS says to feed with a balanced liquid fertiliser two or three times during the growing season.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "pruning": {
+      "text": "The RHS says no pruning is required.",
+      "basis": "single-source",
+      "sources": [
+        "rhs"
+      ]
+    },
+    "repotting": {
+      "text": "No page about this plant covers repotting.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "propagation": [
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS says to sow seed in spring at 19 to 24 C.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "stem cuttings",
+        "how": {
+          "text": "The RHS says to root cuttings of rosettes at about 18 C, kept barely moist until they root.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        }
+      },
+      {
+        "method": "division",
+        "how": {
+          "text": "NC State's Aeonium genus page says aeoniums can be propagated in spring or summer through seed, division or cuttings.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      }
+    ],
+    "seasonal_care": [
+      {
+        "text": "NC State's Aeonium genus page says to bring the plants indoors before nights reach about 4 C and to acclimatise them gradually to sun before putting them outside in late spring.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      },
+      {
+        "text": "The RHS says to grow it under glass.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      }
+    ]
+  },
+  "health": {
+    "pests": [
+      {
+        "name": "Aphids",
+        "signs": {
+          "text": "No page used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": [
+          {
+            "text": "The RHS says it may be susceptible to aphids.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State's Aeonium genus page says to monitor for aphids.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu-genus"
+            ]
+          }
+        ],
+        "action": {
+          "text": "No page used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Mealybugs",
+        "signs": {
+          "text": "White cottony wax on plants (usually the first sign), often on leaf undersides, stems and the pot; yellowing, stunting and dieback from sap feeding; sticky honeydew with black sooty mould. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        },
+        "likely_causes": [
+          {
+            "text": "The RHS says it may be susceptible to mealybugs.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State's Aeonium genus page says to monitor for mealybugs.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu-genus"
+            ]
+          }
+        ],
+        "action": {
+          "text": "UMD's general guidance for houseplants: isolate the plant, dab light infestations with a cotton swab dipped in household alcohol while keeping alcohol off the leaves, which it can damage, and for heavy infestations spray with insecticidal soap or a houseplant spray whose label lists the plant and the pest, repeating as needed. Heavily infested plants are best thrown out.",
+          "basis": "single-source",
+          "sources": [
+            "umd-mealy"
+          ]
+        }
+      },
+      {
+        "name": "Scale insects",
+        "signs": {
+          "text": "Honeydew on leaves or on surfaces below is the main sign of soft scale; other signs are yellowing, early leaf loss, stunting and dieback. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State's Aeonium genus page says to monitor for scale.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: quarantine the plant, and lever scale off by hand with a fingernail, a toothpick, a swab or a soft toothbrush; oil sprays, soap sprays or a systemic labelled for indoor use are the sprays it lists, usually needing repeat treatments. UMD warns that not all houseplants tolerate every pesticide, so read the label, and heavily infested plants are best discarded.",
+          "basis": "single-source",
+          "sources": [
+            "umd-scale"
+          ]
+        }
+      },
+      {
+        "name": "Spider mites",
+        "signs": {
+          "text": "No page used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State's Aeonium genus page says to monitor for spider mites.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "No page used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Ants",
+        "signs": {
+          "text": "No page used describes the signs.",
+          "basis": "unknown",
+          "sources": []
+        },
+        "likely_causes": {
+          "text": "NC State's Aeonium genus page says to monitor for ants.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "No page used gives a remedy.",
+          "basis": "unknown",
+          "sources": []
+        }
+      }
+    ],
+    "diseases": [
+      {
+        "name": "Root rot",
+        "signs": {
+          "text": "Yellowing, browning and dieback of leaves, browning or blackening of the crown or roots, poor growth and wilting. UMD's general guidance for houseplants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        },
+        "likely_causes": {
+          "text": "NC State's Aeonium genus page says overwatering can cause root rot.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "UMD's general guidance for houseplants: avoid excess water, use clean pots and sterile potting mix, keep infected plants away from healthy ones, and throw away severely infected plants.",
+          "basis": "single-source",
+          "sources": [
+            "umd-root"
+          ]
+        }
+      }
+    ],
+    "disorders": [
+      {
+        "name": "Leaf scorch",
+        "signs": {
+          "text": "Scorched leaves.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "likely_causes": {
+          "text": "Too much sun, per NC State's Aeonium genus page.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        },
+        "action": {
+          "text": "NC State's Aeonium genus page says to acclimatise plants slowly to sun before moving them outside.",
+          "basis": "single-source",
+          "sources": [
+            "ncsu-genus"
+          ]
+        }
+      }
+    ],
+    "prevention": [
+      {
+        "text": "The RHS says it is generally free of diseases.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State's Aeonium genus page says aeoniums are normally free of any serious pest or disease trouble.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu-genus"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "aspca": {
+      "listed": false,
+      "match": "none",
+      "listed_as": [],
+      "dogs": "not-listed",
+      "cats": "not-listed",
+      "horses": "not-listed",
+      "sources": []
+    },
+    "toxic_principles": {
+      "text": "The ASPCA has no entry for this plant, and no other source used names a toxic principle.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "clinical_signs": {
+      "text": "The ASPCA has no entry for this plant.",
+      "basis": "unknown",
+      "sources": []
+    },
+    "people": {
+      "text": "No page used says whether the plant is poisonous to people.",
+      "basis": "unknown",
+      "sources": []
+    }
+  },
+  "conflicts": [
+    {
+      "field": "safety.aspca",
+      "description": "The ASPCA has no entry for Aeonium, Aeonium arboreum, Sempervivum, 'houseleek', 'houseleek tree' or 'Irish rose' (searched also under Greenovia and Megalonium). Whole words of its common names do appear in other ASPCA entries: 'rose', which names a plant on its own (Moss Rose, Portulaca and Purslane, Christmas Rose, Desert Rose, Oleander as Rose-Bay: toxic; Copper Rose, an Echeveria: non-toxic). These are different plants.",
+      "sources": [
+        "aspca-christmas-rose",
+        "aspca-desert-azalea",
+        "aspca-desert-rose",
+        "aspca-easter-rose",
+        "aspca-garlic",
+        "aspca-hellebore",
+        "aspca-impala-lily",
+        "aspca-kudu-lily",
+        "aspca-lenten-rose",
+        "aspca-mock-azalea",
+        "aspca-moss-rose",
+        "aspca-oleander",
+        "aspca-portulaca",
+        "aspca-purslane",
+        "aspca-rock-moss",
+        "aspca-sabi-star",
+        "aspca-blue-echeveria",
+        "aspca-copper-rose",
+        "aspca-dwarf-rose-stripe-star",
+        "aspca-hibiscus",
+        "aspca-maroon",
+        "aspca-maroon-chenille-plant",
+        "aspca-painted-lady",
+        "aspca-pink-starlite",
+        "aspca-rose",
+        "aspca-rose-china",
+        "aspca-rose-sharon",
+        "aspca-wax-rosette"
+      ],
+      "resolution": "Not listed is not the same as safe. The app must say the ASPCA has no entry for this plant, and must never answer a pet-safety question from a common name such as Irish rose."
+    },
+    {
+      "field": "care.watering.seasonal_adjustment",
+      "description": "The RHS says to give no water at all when the plant is dormant; NC State's Aeonium genus page says to cut winter water back to the minimum that keeps the leaves from fading.",
+      "sources": [
+        "rhs",
+        "ncsu-genus"
+      ],
+      "resolution": "Both are recorded. They differ on whether to stop entirely, and the RHS does not say which season is the dormant one, so the app should not give a timing."
+    },
+    {
+      "field": "growing_conditions.temperature.minimum_c",
+      "description": "The RHS rates it H1C (about 5 to 10 C); NC State's Aeonium genus page says to bring plants indoors before nights reach 4 C and gives zones 9a to 11b.",
+      "sources": [
+        "rhs",
+        "ncsu-genus"
+      ],
+      "resolution": "minimum_c is 10, the top of the RHS H1C band, higher than NC State's 4 C."
+    }
+  ],
+  "research_confidence": {
+    "level": "low",
+    "reason": "The name is verified in WFO and GBIF. The ASPCA has no entry, so every animal is not-listed, which is not the same as safe, and toxicity to people is unknown. Only the RHS has a page for this species; NC State has no page for Aeonium arboreum (404), so its Aeonium genus page, which lists A. arboreum among typical members, supplies genus-level facts that are labelled as such. Missouri Botanical Garden and Penn State pages were not found. Watering has no test; humidity and repotting are unknown. Soil is confirmed only with UMD's general succulent mix note."
+  },
+  "sources": [
+    {
+      "id": "wfo",
+      "publisher": "World Flora Online",
+      "title": "Aeonium arboreum (wfo-0000521607): WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Aeonium%20arboreum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "wfo-sa",
+      "publisher": "World Flora Online",
+      "title": "Sempervivum arboreum (wfo-0001300710), a synonym of Aeonium arboreum: WFO name matching service, classification 2026-06",
+      "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Sempervivum%20arboreum",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif",
+      "publisher": "GBIF",
+      "title": "Aeonium arboreum (L.) Webb & Berthel., GBIF Backbone Taxonomy",
+      "url": "https://api.gbif.org/v1/species/2985682",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "gbif-sa",
+      "publisher": "GBIF",
+      "title": "Sempervivum arboreum L., listed by GBIF as a synonym of Aeonium arboreum subsp. arboreum (key 7334148)",
+      "url": "https://api.gbif.org/v1/species/4201702",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "kew-wcvp",
+      "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
+      "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2985682 (Aeonium arboreum)",
+      "url": "https://api.gbif.org/v1/species/2985682/distributions?limit=300",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "rhs",
+      "publisher": "Royal Horticultural Society",
+      "title": "Aeonium arboreum, houseleek tree (RHS Plant Profile)",
+      "url": "https://www.rhs.org.uk/plants/498/aeonium-arboreum/details",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "ncsu-genus",
+      "publisher": "NC State Extension",
+      "title": "Aeonium, the genus page listing Aeonium arboreum (North Carolina Extension Gardener Plant Toolbox)",
+      "url": "https://plants.ces.ncsu.edu/plants/aeonium/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-mealy",
+      "publisher": "University of Maryland Extension",
+      "title": "Mealybugs on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-scale",
+      "publisher": "University of Maryland Extension",
+      "title": "Scale Insects on Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-root",
+      "publisher": "University of Maryland Extension",
+      "title": "Root Rots of Indoor Plants (UMD Extension)",
+      "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "umd-pot",
+      "publisher": "University of Maryland Extension",
+      "title": "Potting and Repotting Indoor Plants (UMD Extension), cacti and succulents section",
+      "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-christmas-rose",
+      "publisher": "ASPCA",
+      "title": "Christmas Rose (Helleborus niger) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-desert-azalea",
+      "publisher": "ASPCA",
+      "title": "Desert Azalea (Adenium obesum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-azalea",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-desert-rose",
+      "publisher": "ASPCA",
+      "title": "Desert Rose (Adenium obesum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-easter-rose",
+      "publisher": "ASPCA",
+      "title": "Easter Rose (Helleborus niger) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/easter-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-garlic",
+      "publisher": "ASPCA",
+      "title": "Garlic (Allium sativum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/garlic",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-hellebore",
+      "publisher": "ASPCA",
+      "title": "Hellebore (Helleborus niger) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hellebore",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-impala-lily",
+      "publisher": "ASPCA",
+      "title": "Impala Lily (Adenium obesum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/impala-lily",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-kudu-lily",
+      "publisher": "ASPCA",
+      "title": "Kudu Lily (Adenium obesum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kudu-lily",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-lenten-rose",
+      "publisher": "ASPCA",
+      "title": "Lenten Rose (Helleborus niger) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lenten-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mock-azalea",
+      "publisher": "ASPCA",
+      "title": "Mock Azalea (Adenium obesum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mock-azalea",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-moss-rose",
+      "publisher": "ASPCA",
+      "title": "Moss Rose (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-oleander",
+      "publisher": "ASPCA",
+      "title": "Oleander (Nerium oleander) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-portulaca",
+      "publisher": "ASPCA",
+      "title": "Portulaca (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/portulaca",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-purslane",
+      "publisher": "ASPCA",
+      "title": "Purslane (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/purslane",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rock-moss",
+      "publisher": "ASPCA",
+      "title": "Rock Moss (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rock-moss",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-sabi-star",
+      "publisher": "ASPCA",
+      "title": "Sabi Star (Adenium obesum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sabi-star",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-blue-echeveria",
+      "publisher": "ASPCA",
+      "title": "Blue Echeveria (Echeveria glauca) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/blue-echeveria",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-copper-rose",
+      "publisher": "ASPCA",
+      "title": "Copper Rose (Echeveria multicaulis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/copper-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dwarf-rose-stripe-star",
+      "publisher": "ASPCA",
+      "title": "Dwarf Rose-Stripe Star (Cryptanthus bivattus minor) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-rose-stripe-star",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-hibiscus",
+      "publisher": "ASPCA",
+      "title": "Hibiscus (Hibiscus syriacus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hibiscus",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-maroon",
+      "publisher": "ASPCA",
+      "title": "Maroon (Echeveria multicaulis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/maroon",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-maroon-chenille-plant",
+      "publisher": "ASPCA",
+      "title": "Maroon Chenille Plant (Echeveria derenbergii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/maroon-chenille-plant",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-painted-lady",
+      "publisher": "ASPCA",
+      "title": "Painted Lady (Echeveria multicaulis) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/painted-lady",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-pink-starlite",
+      "publisher": "ASPCA",
+      "title": "Pink Starlite (Cryptanthus bivattus minor) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pink-starlite",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rose",
+      "publisher": "ASPCA",
+      "title": "Rose (Rosa Species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rose-china",
+      "publisher": "ASPCA",
+      "title": "Rose of China (Hibiscus syriacus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose-china",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rose-sharon",
+      "publisher": "ASPCA",
+      "title": "Rose of Sharon (Hibiscus syriacus) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose-sharon",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-wax-rosette",
+      "publisher": "ASPCA",
+      "title": "Wax Rosette (Echeveria gilva) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wax-rosette",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "last_verified": "2026-12-05",
+  "provenance": {
+    "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
+    "human_reviewed": false,
+    "reviewer": null,
+    "reviewed_on": null
+  }
+}
