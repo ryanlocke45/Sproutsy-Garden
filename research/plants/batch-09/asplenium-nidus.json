@@ -166,10 +166,19 @@
         ]
       },
       {
-        "text": "NC State and Missouri Botanical Garden both say spore clusters on the underside run in straight black lines in a herringbone pattern from the midrib to the edge.",
-        "basis": "single-source",
+        "text": "Spore clusters on the underside run in straight black lines in a herringbone pattern from the midrib to the edge.",
+        "basis": "confirmed",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Fronds on outdoor plants can reach 4 to 5 feet (120 to 150 cm) long and about 8 inches (20 cm) wide.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
         ]
       },
       {
@@ -177,6 +186,13 @@
         "basis": "single-source",
         "sources": [
           "mbg"
+        ]
+      },
+      {
+        "text": "The RHS gives fronds up to 1.5 m long.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
         ]
       }
     ],
@@ -233,15 +249,38 @@
     "look_alikes": []
   },
   "growing_conditions": {
-    "light": {
-      "text": "Bright but not direct light: bright filtered or indirect, and a north-facing window suits it. NC State says too much sun can turn it yellow or stop growth, and Missouri Botanical Garden says to avoid direct sun and dense shade.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "light": [
+      {
+        "text": "Bright but not direct light: bright filtered or indirect, and a north-facing window suits it.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says too much sun can turn it yellow or stop growth.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says to avoid direct sun and dense shade.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State's light attribute lists partial shade, meaning direct sun for part of the day (2 to 6 hours), which differs from its own text and from Missouri Botanical Garden. See conflicts.",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "temperature": {
       "summary": [
         {
@@ -319,8 +358,8 @@
         ]
       },
       {
-        "text": "The RHS says to mist the fronds occasionally for moderate humidity.",
-        "basis": "single-source",
+        "text": "The RHS says to mist the fronds occasionally for moderate humidity, a lower level than Missouri Botanical Garden's fairly high humidity. See conflicts.",
+        "basis": "conflicting",
         "sources": [
           "rhs"
         ]
@@ -363,19 +402,12 @@
     "watering": {
       "approach": [
         {
-          "text": "Keep the mix moist; the RHS adds that it should not be soggy.",
+          "text": "Keep the mix moist.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
             "mbg",
             "rhs"
-          ]
-        },
-        {
-          "text": "NC State says the plant does not tolerate dry conditions.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
           ]
         }
       ],
@@ -398,7 +430,7 @@
           ]
         },
         {
-          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
@@ -466,34 +498,32 @@
         }
       }
     ],
-    "seasonal_care": [
-      {
-        "text": "Missouri Botanical Garden says winter indoor humidity can be hard to keep high enough.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "NC State says to keep it away from direct heat and drafts.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      }
-    ]
+    "seasonal_care": {
+      "text": "No source used here gives seasonal care beyond the winter humidity and draft notes recorded elsewhere.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "health": {
     "pests": [
       {
         "name": "Scale insects",
-        "signs": {
-          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
+        "signs": [
+          {
+            "text": "UMD says soft scale mainly shows as honeydew on the foliage or on surfaces beneath the plant, with yellowing leaves, early leaf shed, stunted growth and possibly dieback.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says fern scale, an armoured scale, shows as white flecking or snowy flocking on the plant; ferns sometimes tolerate large populations with few symptoms, while moderate ones cause yellow spotting and possibly early leaf shed.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
         "likely_causes": {
           "text": "Scale insects are listed as a possible pest.",
           "basis": "confirmed",
@@ -503,13 +533,29 @@
             "rhs"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says scale can be removed by hand, since it should flake off under light pressure from a fingernail, a toothpick, a cotton swab or a soft toothbrush.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD lists three treatment kinds, each needing an indoor label: oil from horticulture, soap sold as insecticide, and a systemic product that only works against brown soft scale. For ferns it cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD advises quarantining any plant with scale, and says badly infested plants are best thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ]
       },
       {
         "name": "Mealybugs",
@@ -727,10 +773,11 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The common name 'bird's nest' belongs to a toxic ASPCA plant. The ASPCA's 'Snake Plant' and 'Golden Birds Nest' entries (Sansevieria trifasciata, also Mother-in-Law's Tongue) are toxic to dogs and cats, and one adds horses; their toxic principle is saponins, with nausea, vomiting and diarrhoea. The ASPCA has no entry for Asplenium nidus; its only Asplenium entries are five names for Asplenium bulbiferum (Mother Spleenwort and four other names), listed as non-toxic to dogs and cats, and for two of them horses as well.",
+      "description": "The common name 'bird's nest' belongs to a toxic ASPCA plant. The ASPCA's 'Snake Plant', 'Golden Birds Nest' and 'Mother-in-Law's Tongue' entries (all Sansevieria trifasciata) are toxic to dogs and cats, and one adds horses; their toxic principle is saponins, with nausea, vomiting and diarrhoea. The ASPCA has no entry for Asplenium nidus; its only Asplenium entries are five names for Asplenium bulbiferum (Mother Spleenwort and four other names), listed as non-toxic to dogs and cats, and for two of them horses as well.",
       "sources": [
         "aspca-golden-birds-nest",
         "aspca-snake-plant",
+        "aspca-mother-laws-tongue",
         "aspca-mother-spleenwort",
         "aspca-king-and-queen-fern",
         "aspca-parsley-fern",
@@ -738,6 +785,25 @@
         "aspca-mother-fern"
       ],
       "resolution": "The match is related-species, and a non-toxic finding never carries over from another species, so every animal is 'not-stated' (not 'safe'). The app must look pet safety up by scientific name and must not read the snake plant's 'bird's nest' name as this fern."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright light or light shade and that too much sun may turn the plant yellow, but its light attribute lists partial shade, defined as direct sun for only part of the day (2 to 6 hours). Missouri Botanical Garden says to avoid direct sun.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The app gives bright, indirect light with no direct sun, as the text of both pages says."
+    },
+    {
+      "field": "growing_conditions.humidity",
+      "description": "Missouri Botanical Garden says fairly high humidity is needed. NC State says a pebble tray may be needed. The RHS says occasional misting gives moderate humidity.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app should say a humid spot suits it; the pages give no number, so none is stated."
     },
     {
       "field": "identification.native_range",
@@ -776,140 +842,147 @@
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-mealybugs",
       "publisher": "University of Maryland Extension",
       "title": "Mealybugs on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-scale",
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Asplenium nidus L. (wfo-0001108020): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asplenium%20nidus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Asplenium nidus, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650676",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650676",
       "url": "https://api.gbif.org/v1/species/2650676/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Asplenium nidus, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650676/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Asplenium nidus (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/asplenium-nidus/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Asplenium nidus (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285707",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Asplenium nidus, bird's nest fern (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/1728/asplenium-nidus/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-mother-spleenwort",
       "publisher": "ASPCA",
       "title": "Mother Spleenwort (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-spleenwort",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-king-and-queen-fern",
       "publisher": "ASPCA",
       "title": "King and Queen Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/king-and-queen-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-parsley-fern",
       "publisher": "ASPCA",
       "title": "Parsley Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-hen-and-chickens-fern",
       "publisher": "ASPCA",
       "title": "Hen and Chickens Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hen-and-chickens-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-mother-fern",
       "publisher": "ASPCA",
       "title": "Mother Fern (Asplenium bulbiferum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-golden-birds-nest",
       "publisher": "ASPCA",
       "title": "Golden Birds Nest (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-snake-plant",
       "publisher": "ASPCA",
       "title": "Snake Plant (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-mother-laws-tongue",
+      "publisher": "ASPCA",
+      "title": "Mother-in-Law's Tongue (Sansevieria trifasciata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mother-laws-tongue",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "medium",
     "reason": "Light, the moist-soil approach, temperature, fertilising and the main pests are backed by two or three sources. Pet safety is not-stated: the ASPCA has only entries for Asplenium bulbiferum, and its 'bird's nest' name is a toxic snake plant entry. Native range and hardiness have unresolved differences, there is no seasonal watering advice, and toxicity to people and toxic principles are unknown."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

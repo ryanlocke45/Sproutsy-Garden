@@ -107,6 +107,13 @@
         "sources": [
           "rhs"
         ]
+      },
+      {
+        "text": "The RHS describes it as generally free of pests and disease.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
       }
     ],
     "growth_habit": [
@@ -186,15 +193,15 @@
   "growing_conditions": {
     "light": [
       {
-        "text": "NC State says partial sun, and lists dappled sun, partial shade or deep shade.",
-        "basis": "single-source",
+        "text": "NC State's text gives ideal growing conditions as partial sun, and its light attribute lists dappled sunlight, partial shade (direct sun for 2 to 6 hours) and deep shade.",
+        "basis": "conflicting",
         "sources": [
           "ncsu"
         ]
       },
       {
-        "text": "The RHS says to keep it out of direct sunlight, in partial shade.",
-        "basis": "single-source",
+        "text": "The RHS says it is best grown out of direct sunlight, in partial shade.",
+        "basis": "conflicting",
         "sources": [
           "rhs"
         ]
@@ -257,15 +264,15 @@
     ],
     "soil": [
       {
-        "text": "NC State wants an open, humus-rich growing medium that is acidic.",
-        "basis": "single-source",
+        "text": "NC State wants an open, humus-rich growing medium that is acidic (below pH 6.0).",
+        "basis": "conflicting",
         "sources": [
           "ncsu"
         ]
       },
       {
-        "text": "The RHS lists loam, neutral pH, moist but well-drained.",
-        "basis": "single-source",
+        "text": "The RHS lists loam, a neutral pH, and moist but well-drained soil.",
+        "basis": "conflicting",
         "sources": [
           "rhs"
         ]
@@ -320,28 +327,14 @@
       },
       "signs_of_overwatering": [
         {
-          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
           ]
-        },
-        {
-          "text": "NC State lists crown rot and root rot as potential diseases.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
         }
       ],
       "signs_of_underwatering": [
-        {
-          "text": "NC State names curled fronds as a usual symptom of dry air or too little water.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
         {
           "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
           "basis": "single-source",
@@ -504,15 +497,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "The RHS describes it as generally free of pests and disease.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -542,8 +531,10 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Phlebodium or Polypodium, so the match is none and every animal is not-listed, which does not mean safe. Both NC State and the RHS call this plant 'rabbit's foot fern' and 'hare's foot fern', and these names belong to a different plant in the ASPCA list: the Davallia entries (Rabbits Foot Fern, Hare Fern, Ball Fern, all Davallia spp., and Dainty Rabbits-Foot Fern, Davallia fejeensis) are listed as non-toxic to dogs and cats, with horses also non-toxic for two of them. In this catalogue Davallia fejeensis is a separate plant with the common name 'rabbit's foot fern'. No toxic entry shares a name with this plant.",
+      "description": "The ASPCA has no entry for Phlebodium or Polypodium, so the match is none and every animal is not-listed, which does not mean safe. Both NC State and the RHS call this plant 'rabbit's foot fern' and 'hare's foot fern', and these names belong to a different plant in the ASPCA list: the Davallia entries (Rabbits Foot Fern, Hare Fern, Ball Fern, all Davallia spp., and Dainty Rabbits-Foot Fern, Davallia fejeensis) are listed as non-toxic to dogs and cats, with horses also non-toxic for two of them. In this catalogue Davallia fejeensis is a separate plant with the common name 'rabbit's foot fern'. No toxic entry carries one of this plant's names whole. One partial match: 'cabbage palm fern' contains 'palm fern', which is another name for the ASPCA's Fern Palm and Cycads entries (Zamia and Cycas species, including the sago palm), toxic to dogs, cats and horses; their toxic principles are cycasin and B-methylamino-l-alanine, and the signs are vomiting, dark stools, jaundice, liver failure and death.",
       "sources": [
+        "aspca-fern-palm",
+        "aspca-cycads",
         "aspca-rabbits-foot-fern",
         "aspca-hare-fern",
         "aspca-ball-fern",
@@ -573,135 +564,150 @@
       "resolution": "minimum_c is 16 and ideal_c 21 to 27 C, UMD's general figures for foliage houseplants, not species-specific. Outdoor hardiness is in hardiness."
     },
     {
-      "field": "care.watering.approach",
-      "description": "NC State says the plant tolerates drying out between waterings and wants a substrate that is moist but not soggy. The RHS says to water generously once the pot starts to dry, until water drains out. UMD's general advice is to water thoroughly when the top two inches are dry.",
+      "field": "growing_conditions.light",
+      "description": "NC State's text says ideal growing conditions include partial sun, and its attributes list dappled sunlight, deep shade and partial shade (direct sun for only part of the day, 2 to 6 hours). The RHS says the plant is best grown out of direct sunlight, in partial shade.",
       "sources": [
         "ncsu",
-        "rhs",
-        "umd-watering"
+        "rhs"
       ],
-      "resolution": "The record gives each statement in its own claim and states no schedule."
+      "resolution": "The app should say bright indirect or filtered light and avoid stating that direct sun is wanted; the two pages disagree on direct sun."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State gives an acid pH (below 6.0) in its attributes and text; the RHS lists a neutral pH.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are reported; the app should not give a pH."
     }
   ],
   "sources": [
-    {
-      "id": "umd-watering",
-      "publisher": "University of Maryland Extension",
-      "title": "Watering Indoor Plants (UMD Extension)",
-      "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
-    },
     {
       "id": "umd-overwatered",
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-temp",
       "publisher": "University of Maryland Extension",
       "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Phlebodium aureum (L.) J.Sm. (wfo-0001109224): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Phlebodium%20aureum",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-poly",
       "publisher": "World Flora Online",
       "title": "Polypodium aureum (two candidates; Polypodium aureum L. is placed by WFO under Phlebodium aureum, Polypodium aureum D.Don elsewhere): WFO name matching service",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Polypodium%20aureum",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Phlebodium aureum, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650479",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650479",
       "url": "https://api.gbif.org/v1/species/2650479/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Phlebodium aureum, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650479/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Phlebodium aureum (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/phlebodium-aureum/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Phlebodium aureum, hare's foot fern (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/12689/phlebodium-aureum/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-rabbits-foot-fern",
       "publisher": "ASPCA",
       "title": "Rabbits Foot Fern (Davallia spp.) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rabbits-foot-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-hare-fern",
       "publisher": "ASPCA",
       "title": "Hare Fern (Davallia spp.) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hare-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-ball-fern",
       "publisher": "ASPCA",
       "title": "Ball Fern (Davallia spp.) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ball-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-dainty-rabbits-foot-fern",
       "publisher": "ASPCA",
       "title": "Dainty Rabbits-Foot Fern (Davallia fejeensis) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dainty-rabbits-foot-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fern-palm",
+      "publisher": "ASPCA",
+      "title": "Fern Palm (Zamia spp.) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fern-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cycads",
+      "publisher": "ASPCA",
+      "title": "Cycads (Cycas and Zamia species) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cycads",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "low",
     "reason": "Only two species pages (NC State and the RHS) were used, so few claims are confirmed and there is no Missouri Botanical Garden page. There is no ASPCA entry for this plant (pet safety is not-listed, which is not the same as safe, and its common names belong to Davallia entries), no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice, and no information about toxicity to people. Size differs between the two sources."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

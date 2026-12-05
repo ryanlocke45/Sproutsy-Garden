@@ -215,7 +215,7 @@
         ]
       },
       {
-        "text": "The RHS describes bright green, densely feathery fronds that drape downwards with age.",
+        "text": "The RHS describes bright green, densely feathery fronds.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -264,11 +264,12 @@
       }
     ],
     "mature_size_indoors": {
-      "text": "Missouri Botanical Garden gives 1 to 3 feet (30 to 90 cm) tall and 3 to 4 feet (90 to 120 cm) wide; the RHS gives 10 to 50 cm tall and 50 to 100 cm wide. See conflicts.",
+      "text": "Missouri Botanical Garden's summary gives 2 to 3 feet (60 to 90 cm) tall and 3 to 4 feet (90 to 120 cm) wide, and its text 1 to 3 feet; the RHS species page gives 10 to 50 cm tall and 50 to 100 cm wide. For the Sprengeri Group the RHS text says to 60 cm while its table says 0.5 to 1 m. See conflicts.",
       "basis": "conflicting",
       "sources": [
         "mbg",
-        "rhs"
+        "rhs",
+        "rhs-sprengeri"
       ]
     },
     "native_range": {
@@ -366,7 +367,7 @@
     ],
     "soil": [
       {
-        "text": "Moist but well-drained.",
+        "text": "Well-drained.",
         "basis": "confirmed",
         "sources": [
           "mbg",
@@ -408,7 +409,7 @@
   "care": {
     "watering": {
       "approach": {
-        "text": "Keep the mix moist but well-drained.",
+        "text": "Keep the mix evenly moist.",
         "basis": "confirmed",
         "sources": [
           "mbg",
@@ -431,17 +432,10 @@
       },
       "signs_of_overwatering": [
         {
-          "text": "UMD's general signs for houseplants: lower and inner leaves wilt or yellow, and more drought-like symptoms follow if the excess continues.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
-          ]
-        },
-        {
-          "text": "Missouri Botanical Garden says root or crown rot may occur.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
           ]
         }
       ],
@@ -517,7 +511,7 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water, and that leaves can drop indoors in winter.",
+        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water,.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -641,28 +635,53 @@
         }
       },
       {
-        "name": "Fern scale (an armoured scale)",
-        "signs": {
-          "text": "UMD's signs for fern scale: white flecking or a snowy look on plant surfaces from the male covers, brown female covers, and yellow spotting on the foliage in moderate infestations.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
+        "name": "Scale insects",
+        "signs": [
+          {
+            "text": "UMD says soft scale mainly shows as honeydew on the foliage or on surfaces beneath the plant, with yellowing leaves, early leaf shed, stunted growth and possibly dieback.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says fern scale, an armoured scale, shows as white flecking or snowy flocking on the plant; ferns sometimes tolerate large populations with few symptoms, while moderate ones cause yellow spotting and possibly early leaf shed.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
         "likely_causes": {
-          "text": "UMD names asparagus fern (the genus Asparagus) among the foliage plants fern scale infests; it does not name this species.",
+          "text": "UMD names asparagus fern (the genus Asparagus) among the foliage plants that fern scale infests, and ferns among the hosts of brown soft scale; it does not name this species.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
           ]
         },
-        "action": {
-          "text": "UMD's general advice for scale: quarantine affected plants, use only treatments labelled for indoor use, and discard heavily infested plants.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says scale can be removed by hand, since it should flake off under light pressure from a fingernail, a toothpick, a cotton swab or a soft toothbrush.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD lists three treatment kinds, each needing an indoor label: oil from horticulture, soap sold as insecticide, and a systemic product that only works against brown soft scale. For ferns it cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD advises quarantining any plant with scale, and says badly infested plants are best thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ]
       }
     ],
     "diseases": [
@@ -827,13 +846,15 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "'Foxtail fern' is the RHS's name for the cultivar 'Myersii' of this plant, and Missouri Botanical Garden calls it foxtail asparagus. The ASPCA's 'Foxtail' entry is a different plant, Acalypha hispida (chenille plant, red hot cat's tail), toxic to dogs, cats and horses (diterpene esters). The ASPCA files 'Plumosa Fern', 'Lace Fern', 'Emerald Fern' and 'Asparagus Fern' under Asparagus densiflorus, but NC State uses 'plumosa fern', 'lace fern' and 'asparagus fern' for Asparagus setaceus (also toxic, by the carry-over rule). The RHS gives 'emerald fern' for this species. All of the entries named in this note are toxic, and the ASPCA's non-toxic 'fern' entries (Boston fern, sword fern, staghorn fern and others) are different plants.",
+      "description": "'Foxtail fern' is the RHS's name for the cultivar 'Myersii' of this plant, and Missouri Botanical Garden calls it foxtail asparagus. The ASPCA's 'Foxtail' entry is a different plant, Acalypha hispida (chenille plant, red hot cat's tail), toxic to dogs, cats and horses (diterpene esters). The ASPCA files 'Plumosa Fern', 'Lace Fern', 'Emerald Fern' and 'Asparagus Fern' under Asparagus densiflorus, but NC State uses 'plumosa fern', 'lace fern' and 'asparagus fern' for Asparagus setaceus (also toxic, by the carry-over rule). The RHS gives 'emerald fern' for this species. 'Plumosa' also appears in two non-toxic entries for other plants: Dwarf Whitman Fern (Nephrolepis cordifolia plumosa) and Celosia Plumosa (a cockscomb). All of the entries named in this note are toxic, and the ASPCA's non-toxic 'fern' entries (Boston fern, sword fern, staghorn fern and others) are different plants.",
       "sources": [
         "aspca-foxtail",
         "aspca-plumosa-fern",
         "aspca-lace-fern",
         "aspca-emerald-feather",
         "aspca-asparagus-fern",
+        "aspca-dwarf-whitman-fern",
+        "aspca-celosia-plumosa",
         "rhs-myersii",
         "mbg-myersii",
         "ncsu-setaceus"
@@ -842,10 +863,11 @@
     },
     {
       "field": "identification.mature_size_indoors",
-      "description": "Missouri Botanical Garden gives a height of 1 to 3 feet (30 to 90 cm) and a spread of 3 to 4 feet (90 to 120 cm). The RHS species page gives 0.1 to 0.5 m tall and 0.5 to 1 m wide.",
+      "description": "Missouri Botanical Garden's summary lists a height of 2 to 3 feet (60 to 90 cm) but its description says 1 to 3 feet (30 to 90 cm), with a spread of 3 to 4 feet (90 to 120 cm). The RHS species page gives 0.1 to 0.5 m tall and 0.5 to 1 m wide. The RHS Sprengeri Group page says 'to 60cm' in its text but 0.5 to 1 m in its size table.",
       "sources": [
         "mbg",
-        "rhs"
+        "rhs",
+        "rhs-sprengeri"
       ],
       "resolution": "The record reports both ranges. Neither says whether the figure is for a pot or open ground."
     },
@@ -866,217 +888,231 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-overwatered",
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-temp",
       "publisher": "University of Maryland Extension",
       "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-root-rot",
       "publisher": "University of Maryland Extension",
       "title": "Root Rots of Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-fertilizer",
       "publisher": "University of Maryland Extension",
       "title": "Fertilizer for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-mealybugs",
       "publisher": "University of Maryland Extension",
       "title": "Mealybugs on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-scale",
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-leaf-spot",
       "publisher": "University of Maryland Extension",
       "title": "Fungal Leaf Spots on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Asparagus densiflorus (Kunth) Jessop (wfo-0000632151): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20densiflorus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-sprengeri",
       "publisher": "World Flora Online",
       "title": "Asparagus sprengeri Regel (wfo-0000634896), a synonym of Asparagus densiflorus: WFO name matching service",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20sprengeri",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Asparagus densiflorus, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2768503",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2768503",
       "url": "https://api.gbif.org/v1/species/2768503/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Asparagus densiflorus, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2768503/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Asparagus densiflorus (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=262991",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg-sprengeri",
       "publisher": "Missouri Botanical Garden",
       "title": "Asparagus densiflorus 'Sprengeri' (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=241942",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg-myersii",
       "publisher": "Missouri Botanical Garden",
       "title": "Asparagus densiflorus 'Myersii' (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=241940",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Asparagus densiflorus, emerald fern (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/1692/asparagus-densiflorus/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs-myersii",
       "publisher": "Royal Horticultural Society",
       "title": "Asparagus densiflorus 'Myersii', plume asparagus (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/28198/asparagus-densiflorus-myersii/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs-sprengeri",
       "publisher": "Royal Horticultural Society",
       "title": "Asparagus densiflorus Sprengeri Group, emerald feather (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/28199/asparagus-densiflorus-sprengeri-group/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu-setaceus",
       "publisher": "NC State Extension",
       "title": "Asparagus setaceus (NC State Extension Plant Toolbox), cited only for its look-alike and common-name lists",
       "url": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-asparagus-fern",
       "publisher": "ASPCA",
       "title": "Asparagus Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-emerald-feather",
       "publisher": "ASPCA",
       "title": "Emerald Feather (Asparagus densiflorus) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-feather",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-lace-fern",
       "publisher": "ASPCA",
       "title": "Lace Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lace-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-plumosa-fern",
       "publisher": "ASPCA",
       "title": "Plumosa Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plumosa-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-racemose-asparagus",
       "publisher": "ASPCA",
       "title": "Racemose Asparagus (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/racemose-asparagus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-shatavari",
       "publisher": "ASPCA",
       "title": "Shatavari (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/shatavari",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-sprengeri-fern",
       "publisher": "ASPCA",
       "title": "Sprengeri Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sprengeri-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-foxtail",
       "publisher": "ASPCA",
       "title": "Foxtail (Acalypha hispida) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxtail",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dwarf-whitman-fern",
+      "publisher": "ASPCA",
+      "title": "Dwarf Whitman Fern (Nephrolepsis cordifolia plumosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-whitman-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-celosia-plumosa",
+      "publisher": "ASPCA",
+      "title": "Celosia Plumosa (Celosia plumosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "medium",
     "reason": "The name is verified in WFO and GBIF. Toxicity is a species-level match in seven ASPCA entries (toxic to dogs, cats and horses; berries are the stated gastric hazard), and the RHS says the fruits are harmful. NC State has no page for this species (404). Light, soil, watering approach, flowers and propagation are confirmed by Missouri Botanical Garden and the RHS. Size is a recorded conflict; humidity, fertilising, repotting and most pest and disease advice rest on single pages or UMD's general houseplant guidance, and no ideal indoor temperature range comes from a page about this species. Kew's checklist was used via GBIF rather than Kew's own site."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

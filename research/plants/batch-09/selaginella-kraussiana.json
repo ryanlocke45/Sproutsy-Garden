@@ -163,10 +163,24 @@
   "identification": {
     "summary": [
       {
-        "text": "A low, mat-forming evergreen perennial with a fern-like look, grown as a houseplant for terrariums and dish gardens.",
+        "text": "A low, mat-forming evergreen perennial with a fern-like look, grown as a houseplant for terrariums.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State also lists dish gardens as a use.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "The RHS also lists bottle gardens as a use.",
+        "basis": "single-source",
+        "sources": [
           "rhs"
         ]
       },
@@ -188,7 +202,7 @@
         ]
       },
       {
-        "text": "Fast growing; trimming it back keeps the spread under control.",
+        "text": "Fast growing.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -394,14 +408,6 @@
         "sources": [
           "ncsu"
         ]
-      },
-      {
-        "text": "Well suited to terrariums and bottle gardens, and NC State adds dish gardens.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "rhs"
-        ]
       }
     ]
   },
@@ -456,7 +462,7 @@
           ]
         },
         {
-          "text": "UMD's general signs for houseplants: lower and inner leaves wilt or yellow, and more drought-like symptoms follow if the excess continues.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
@@ -480,7 +486,7 @@
     },
     "pruning": [
       {
-        "text": "Trim it back to control its rapid spread; the trimmings root easily.",
+        "text": "Trim it back to control its spread; NC State says the trimmings root easily.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -495,13 +501,6 @@
       }
     ],
     "repotting": [
-      {
-        "text": "NC State notes shallow pots suit it because the roots are shallow.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
       {
         "text": "UMD's general repotting steps: leave an inch or two of headroom between the root ball and the new pot's edge, firm the mix gently around it and water thoroughly.",
         "basis": "single-source",
@@ -714,7 +713,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "All six ASPCA entries for Selaginella kraussiana (filed as Club Moss, Moss Fern, Tropical Moss, Cushion Moss, Irish Moss and Japanese Moss) list dogs, cats and horses as non-toxic, and 'Krauss' Spikemoss' and 'Spreading Club Moss' appear among their other names. NC State's tags also say non-toxic for cats, dogs and horses. No ASPCA entry under 'spikemoss' or 'club moss' is a different plant. The ASPCA does list Moss Rose and Rock Moss (Portulaca oleracea) as toxic to dogs, cats and horses (soluble calcium oxalates). Those are not names of this plant, but the word 'moss' could lead a person to them.",
+      "description": "All six ASPCA entries for Selaginella kraussiana (filed as Club Moss, Moss Fern, Tropical Moss, Cushion Moss, Irish Moss and Japanese Moss) list dogs, cats and horses as non-toxic, and 'Krauss' Spikemoss' and 'Spreading Club Moss' appear among their other names. NC State's tags also say non-toxic for cats, dogs and horses. No ASPCA entry under 'spikemoss' or 'club moss' is a different plant. The ASPCA does list Moss Rose and Rock Moss (Portulaca oleracea) as toxic to dogs, cats and horses (soluble calcium oxalates). Those are not names of this plant, but the word 'moss' could lead a person to them. 'Irish moss' and 'Japanese moss' are also names in the ASPCA's Paddys Wig entry, which is Soleirolia soleirolii (another plant, listed as non-toxic to dogs, cats and horses), so those two names point to two different plants.",
       "sources": [
         "aspca-club-moss",
         "aspca-cushion-moss",
@@ -722,9 +721,12 @@
         "aspca-japanese-moss",
         "aspca-moss-fern",
         "aspca-tropical-moss",
+        "aspca-moss-rose",
+        "aspca-rock-moss",
+        "aspca-paddys-wig",
         "ncsu"
       ],
-      "resolution": "The ASPCA species-level non-toxic finding stands. The app must look up pet safety by the scientific name only and must not treat 'moss rose' or 'rock moss' as this plant."
+      "resolution": "The ASPCA species-level non-toxic finding stands for Selaginella kraussiana. The app must look up pet safety by the scientific name only and must not treat 'moss rose', 'rock moss' (toxic) or the Soleirolia entry (a different plant) as this plant."
     }
   ],
   "sources": [
@@ -733,140 +735,161 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-overwatered",
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-temp",
       "publisher": "University of Maryland Extension",
       "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-root-rot",
       "publisher": "University of Maryland Extension",
       "title": "Root Rots of Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-fertilizer",
       "publisher": "University of Maryland Extension",
       "title": "Fertilizer for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Selaginella kraussiana (Kunze) A.Braun (wfo-0001109648): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Selaginella%20kraussiana",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Selaginella kraussiana, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2688189",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2688189",
       "url": "https://api.gbif.org/v1/species/2688189/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Selaginella kraussiana (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/selaginella-kraussiana/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Selaginella kraussiana, Kraus's clubmoss (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/17035/selaginella-kraussiana/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-club-moss",
       "publisher": "ASPCA",
       "title": "Club Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/club-moss",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-cushion-moss",
       "publisher": "ASPCA",
       "title": "Cushion Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cushion-moss",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-irish-moss",
       "publisher": "ASPCA",
       "title": "Irish Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/irish-moss",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-japanese-moss",
       "publisher": "ASPCA",
       "title": "Japanese Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-moss",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-moss-fern",
       "publisher": "ASPCA",
       "title": "Moss Fern (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-tropical-moss",
       "publisher": "ASPCA",
       "title": "Tropical Moss (Selaginella kraussiana) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tropical-moss",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-moss-rose",
+      "publisher": "ASPCA",
+      "title": "Moss Rose (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-rose",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-rock-moss",
+      "publisher": "ASPCA",
+      "title": "Rock Moss (Portulaca oleracea) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rock-moss",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-paddys-wig",
+      "publisher": "ASPCA",
+      "title": "Paddys Wig (Soleirolia soleirolii) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/paddys-wig",
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Selaginella kraussiana, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2688189/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "low",
     "reason": "The name is verified in WFO and GBIF. Toxicity is a species match in six ASPCA entries (non-toxic to dogs, cats and horses). Only two care publishers, NC State and the RHS, describe this plant, and there is no Missouri Botanical Garden, Penn State or UF page. Light is conflicting, most care claims are single-source, and fertilising, repotting and the sickness advice rest on UMD's general houseplant pages. Seasonal watering and seasonal care are unknown, pests are not described, and toxicity to people is unknown. Kew's checklist was used via GBIF rather than Kew's own site."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

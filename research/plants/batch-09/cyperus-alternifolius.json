@@ -12,7 +12,7 @@
     "name_check": "verified",
     "synonyms": [
       {
-        "name": "Cyperus involucratus",
+        "name": "Cyperus involucratus Rottb.",
         "sources": [
           "ncsu",
           "wfo-involucratus"
@@ -67,7 +67,14 @@
       "name": "Umbrella sedge",
       "sources": [
         "ncsu",
-        "gbif"
+        "gbif",
+        "rhs-misapplied"
+      ]
+    },
+    {
+      "name": "Dwarf papyrus grass",
+      "sources": [
+        "rhs-misapplied"
       ]
     },
     {
@@ -113,6 +120,15 @@
   "identification": {
     "summary": [
       {
+        "text": "Reported to have no serious pest or disease problems.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
         "text": "NC State describes a grass-like sedge whose tall stems each end in a ring of grass-like bracts spread like umbrella spokes.",
         "basis": "single-source",
         "sources": [
@@ -136,10 +152,18 @@
     ],
     "growth_habit": [
       {
-        "text": "NC State says it forms an erect, multi-stemmed clump that spreads by rhizomes and self-seeds, and can become weedy or invasive in some places. The stems can grow long enough to flop over and root, and may need support.",
+        "text": "NC State says it forms an erect, multi-stemmed clump that spreads by rhizomes, and can become weedy or invasive in some places. The stems can grow long enough to flop over and root, and may need support.",
         "basis": "single-source",
         "sources": [
           "ncsu"
+        ]
+      },
+      {
+        "text": "It self-seeds.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
         ]
       },
       {
@@ -205,10 +229,11 @@
     ],
     "flowers": [
       {
-        "text": "NC State calls the flowering head not ornamental.",
-        "basis": "single-source",
+        "text": "NC State calls the flowering head not ornamental, while Missouri Botanical Garden lists the flower as showy (see conflicts).",
+        "basis": "conflicting",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "mbg"
         ]
       },
       {
@@ -271,10 +296,11 @@
     "temperature": {
       "summary": [
         {
-          "text": "NC State calls it frost tender and a tender perennial, and gives USDA zones 8a to 11b.",
-          "basis": "single-source",
+          "text": "It is frost tender.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
+            "ncsu",
+            "mbg"
           ]
         },
         {
@@ -331,6 +357,13 @@
         ]
       },
       {
+        "text": "The RHS, on its page for the plant it says this name is misapplied to, says to maintain high humidity.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-misapplied"
+        ]
+      },
+      {
         "text": "UMD's general advice: most indoor air is too dry for houseplants other than cacti and succulents, and a pebble tray of water, grouping plants or a humidifier helps; misting is doubtful.",
         "basis": "single-source",
         "sources": [
@@ -340,21 +373,23 @@
     ],
     "soil": [
       {
-        "text": "NC State says fertile soil is preferred, in loam or sand, acid to neutral, and that it stands in water.",
+        "text": "Wet or poorly drained soil.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "NC State says fertile soil is preferred, in loam or sand, acid to neutral.",
         "basis": "single-source",
         "sources": [
           "ncsu"
         ]
       },
       {
-        "text": "Missouri Botanical Garden says wet, boggy soil.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "The RHS suggests a loam-based, peat-free compost in a pot, in poorly drained soil, acid, alkaline or neutral.",
+        "text": "The RHS suggests a loam-based, peat-free compost in a pot, acid, alkaline or neutral.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -363,17 +398,18 @@
     ],
     "container_and_drainage": [
       {
-        "text": "NC State says to grow it as a houseplant in a container standing on a tray of water, or in a water garden.",
-        "basis": "single-source",
+        "text": "Grow it in a container standing in a tray of water, or in standing water.",
+        "basis": "confirmed",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "rhs"
         ]
       },
       {
-        "text": "The RHS says to stand the container in a shallow tray of water.",
+        "text": "NC State also suggests a water garden.",
         "basis": "single-source",
         "sources": [
-          "rhs"
+          "ncsu"
         ]
       },
       {
@@ -382,6 +418,13 @@
         "sources": [
           "mbg"
         ]
+      },
+      {
+        "text": "The RHS, on its page for the plant it says this name is misapplied to, says it may also be grown outdoors in a bog or at a pond edge.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-misapplied"
+        ]
       }
     ]
   },
@@ -389,23 +432,19 @@
     "watering": {
       "approach": [
         {
-          "text": "NC State says to keep the mix wet, or to grow in standing water, and that the roots should stay wet at all times.",
-          "basis": "single-source",
+          "text": "Keep the roots wet at all times: NC State says they must stay wet, and the RHS says to keep moisture ample.",
+          "basis": "confirmed",
           "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "The RHS says to keep the pot in a shallow tray of water so moisture is always ample.",
-          "basis": "single-source",
-          "sources": [
+            "ncsu",
             "rhs"
           ]
         },
         {
-          "text": "Missouri Botanical Garden says it wants wet or boggy soil and tolerates standing water.",
-          "basis": "single-source",
+          "text": "Stand the pot in a tray of water, or grow in standing water.",
+          "basis": "confirmed",
           "sources": [
+            "ncsu",
+            "rhs",
             "mbg"
           ]
         }
@@ -416,9 +455,11 @@
         "sources": []
       },
       "seasonal_adjustment": {
-        "text": "No source used here gives a seasonal change in watering for this plant.",
-        "basis": "unknown",
-        "sources": []
+        "text": "The RHS, on its page for the plant it says this name is misapplied to, says to water freely in summer.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-misapplied"
+        ]
       },
       "signs_of_overwatering": {
         "text": "No source used here describes overwatering of this plant; the sources want it wet.",
@@ -449,13 +490,22 @@
         "rhs"
       ]
     },
-    "pruning": {
-      "text": "The RHS says to trim off dead or dying stems.",
-      "basis": "single-source",
-      "sources": [
-        "rhs"
-      ]
-    },
+    "pruning": [
+      {
+        "text": "The RHS says to trim off dead or dying stems.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS, on its page for the plant it says this name is misapplied to, says to cut back dead material in autumn.",
+        "basis": "single-source",
+        "sources": [
+          "rhs-misapplied"
+        ]
+      }
+    ],
     "repotting": {
       "text": "UMD's general repotting steps: leave an inch or two of headroom below the pot's edge, firm the mix gently, and water thoroughly. No page used names this plant.",
       "basis": "single-source",
@@ -466,31 +516,24 @@
     "propagation": [
       {
         "method": "division",
-        "how": [
-          {
-            "text": "NC State lists division as a way to propagate it.",
-            "basis": "single-source",
-            "sources": [
-              "ncsu"
-            ]
-          },
-          {
-            "text": "The RHS says to propagate by division.",
-            "basis": "single-source",
-            "sources": [
-              "rhs"
-            ]
-          }
-        ]
+        "how": {
+          "text": "Propagate by division.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "rhs"
+          ]
+        }
       },
       {
         "method": "stem cuttings",
         "how": [
           {
-            "text": "NC State lists stem cuttings as a way to propagate it.",
-            "basis": "single-source",
+            "text": "Propagate from a cut stem.",
+            "basis": "confirmed",
             "sources": [
-              "ncsu"
+              "ncsu",
+              "rhs"
             ]
           },
           {
@@ -501,6 +544,16 @@
             ]
           }
         ]
+      },
+      {
+        "method": "seed",
+        "how": {
+          "text": "The RHS, on its page for the plant it says this name is misapplied to, says to sow seed in spring, at 18 to 21 C, in seed compost that is kept constantly damp.",
+          "basis": "single-source",
+          "sources": [
+            "rhs-misapplied"
+          ]
+        }
       }
     ],
     "seasonal_care": [
@@ -509,13 +562,6 @@
         "basis": "single-source",
         "sources": [
           "mbg"
-        ]
-      },
-      {
-        "text": "NC State says it is frost tender.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
         ]
       }
     ]
@@ -550,13 +596,22 @@
       },
       {
         "name": "Scorched bracts",
-        "signs": {
-          "text": "Missouri Botanical Garden says the leaves scorch in full sun or in hot, drying wind. NC State says the bracts can be damaged by strong sun and harsh wind.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        },
+        "signs": [
+          {
+            "text": "Missouri Botanical Garden says the leaves scorch in full sun or in hot, drying wind.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          },
+          {
+            "text": "NC State says the bracts can be damaged by strong sun and harsh wind.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
         "likely_causes": {
           "text": "Full sun and strong, drying wind.",
           "basis": "confirmed",
@@ -598,29 +653,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State reports no serious problems.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "Missouri Botanical Garden reports no serious insect or disease problems.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "The RHS describes it as generally free of pests and diseases.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the disorder entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -659,7 +696,16 @@
         "rhs-misapplied",
         "mbg"
       ],
-      "resolution": "The record follows WFO and GBIF for the accepted name and lists Cyperus involucratus as a synonym, with the RHS disagreement here. Because any NC State or Missouri Botanical Garden page may describe the plant the RHS calls Cyperus involucratus, no claim about this plant is marked 'confirmed' from those pages. No fact is taken from a Cyperus papyrus page."
+      "resolution": "The record follows WFO and GBIF for the accepted name and lists Cyperus involucratus as a synonym, with the RHS disagreement here. Following the coordinator's ruling, pages for C. alternifolius or C. involucratus are all about this plant, so a fact two different publishers state is marked confirmed. The RHS disagreement about the name stays recorded here. No fact is taken from a Cyperus papyrus page."
+    },
+    {
+      "field": "identification.flowers",
+      "description": "NC State says the inflorescence is non-ornamental; Missouri Botanical Garden's summary lists the flower as showy.",
+      "sources": [
+        "ncsu",
+        "mbg"
+      ],
+      "resolution": "The record reports both; the app should not call the flowers a feature."
     },
     {
       "field": "identification.mature_size_indoors",
@@ -706,13 +752,16 @@
     },
     {
       "field": "safety.aspca",
-      "description": "The ASPCA has no entry for Cyperus or for 'umbrella grass', 'umbrella sedge' or 'papyrus', so the match is none and every animal is not-listed, which does not mean safe. Names shared with other ASPCA plants: 'umbrella palm' and 'umbrella plant' are also used for Schefflera, and the ASPCA lists Schefflera (Umbrella Tree) as toxic to dogs and cats, and Australian Ivy Palm (Brassaia actinophylla, also called Umbrella Tree) as toxic to dogs, cats and horses. The ASPCA's own 'Umbrella Plant' entry is a different plant, Eriogonum umbellatum (sulfur flower), listed as non-toxic.",
+      "description": "The ASPCA has no entry for Cyperus or for 'umbrella grass', 'umbrella sedge' or 'papyrus', so the match is none and every animal is not-listed, which does not mean safe. Names shared with other ASPCA plants: 'umbrella palm' and 'umbrella plant' are also used for Schefflera, and the ASPCA lists Schefflera (Umbrella Tree) as toxic to dogs and cats, and Australian Ivy Palm (Brassaia actinophylla, also called Umbrella Tree) as toxic to dogs, cats and horses. The ASPCA's own 'Umbrella Plant' entry is a different plant, Eriogonum umbellatum (sulfur flower), listed as non-toxic. 'Umbrella' also appears as a name in two other toxic entries, Umbrella Leaf (Podophyllum peltatum) and Texas Umbrella Tree (Melia azedarach), and 'dwarf papyrus grass' (an RHS name for this plant) has no ASPCA entry.",
       "sources": [
         "aspca-schefflera",
         "aspca-umbrella-tree",
         "aspca-australian-ivy-palm",
+        "aspca-umbrella-leaf",
+        "aspca-texas-umbrella-tree",
         "aspca-umbrella-plant",
-        "ncsu"
+        "ncsu",
+        "rhs-misapplied"
       ],
       "resolution": "No pet-safety value is taken from any of these entries. The app must say that this plant is not on the ASPCA list, and must look pet safety up by scientific name only."
     }
@@ -723,133 +772,147 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-temp",
       "publisher": "University of Maryland Extension",
       "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Cyperus alternifolius L. (wfo-0000367583): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cyperus%20alternifolius",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-involucratus",
       "publisher": "World Flora Online",
       "title": "Cyperus involucratus Rottb. (wfo-0000375418), placed by WFO under Cyperus alternifolius subsp. flabelliformis: WFO name matching service",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Cyperus%20involucratus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Cyperus alternifolius, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2714156",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2714156",
       "url": "https://api.gbif.org/v1/species/2714156/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Cyperus alternifolius, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2714156/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-match-involucratus",
       "publisher": "GBIF",
       "title": "GBIF name match for Cyperus involucratus (matched only at genus rank)",
       "url": "https://api.gbif.org/v1/species/match?name=Cyperus%20involucratus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Cyperus alternifolius (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/cyperus-alternifolius/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Cyperus alternifolius 'Variegatus' (Missouri Botanical Garden Plant Finder; species text and cultivar)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=255129",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Cyperus alternifolius L., umbrella plant (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/158275/cyperus-alternifolius-l/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs-misapplied",
       "publisher": "Royal Horticultural Society",
       "title": "Cyperus alternifolius misapplied [1], umbrella plant, a synonym of Cyperus involucratus (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/30989/cyperus-alternifolius-misapplied-1/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-umbrella-plant",
       "publisher": "ASPCA",
       "title": "Umbrella Plant (Eriogonum umbellatum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-plant",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-schefflera",
       "publisher": "ASPCA",
       "title": "Schefflera (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-umbrella-tree",
       "publisher": "ASPCA",
       "title": "Umbrella Tree (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-tree",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-australian-ivy-palm",
       "publisher": "ASPCA",
       "title": "Australian Ivy Palm (Brassaia actinophylla) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/australian-ivy-palm",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-umbrella-leaf",
+      "publisher": "ASPCA",
+      "title": "Umbrella Leaf (Podophyllum peltatum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/umbrella-leaf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-texas-umbrella-tree",
+      "publisher": "ASPCA",
+      "title": "Texas Umbrella Tree (Melia azedarach) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/texas-umbrella-tree",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "low",
-    "reason": "The name is verified in WFO and GBIF, but the plant behind it is disputed (the RHS treats the common houseplant as Cyperus involucratus and says alternifolius is misapplied; WFO places C. involucratus within this species), so no care claim is marked confirmed. There is no ASPCA entry, so pet safety is not-listed (not the same as safe), and toxicity to people is unknown. Missouri Botanical Garden's only page is for the cultivar 'Variegatus'. Light, size and hardiness are recorded conflicts, the indoor temperature comes from UMD's general guidance, and pests, diseases and seasonal watering are not described. Kew's checklist was used via GBIF (only its first 300 rows) rather than Kew's own site."
+    "reason": "The name is verified in WFO and GBIF, but the plant behind it is disputed (the RHS treats the common houseplant as Cyperus involucratus and says alternifolius is misapplied; WFO places C. involucratus within this species), so the name is a recorded conflict, but facts that two publishers state on pages for either name are treated as about this plant and marked confirmed. There is no ASPCA entry, so pet safety is not-listed (not the same as safe), and toxicity to people is unknown. Missouri Botanical Garden's only page is for the cultivar 'Variegatus'. Light, size and hardiness are recorded conflicts, the indoor temperature comes from UMD's general guidance, and pests, diseases and seasonal watering are not described. Kew's checklist was used via GBIF (only its first 300 rows) rather than Kew's own site."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

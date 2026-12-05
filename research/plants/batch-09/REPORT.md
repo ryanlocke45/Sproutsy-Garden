@@ -72,3 +72,45 @@ Claim counts by basis (c = confirmed, s = single-source, x = conflicting, e = es
 6. **Low-confidence records**: cyperus-alternifolius, phlebodium-aureum, pteris-cretica and selaginella-kraussiana are not ready for the app.
 7. **Source oddities**: the RHS gives different sizes in its description and table (Adiantum, Pteris, Phlebodium); MBG's summary and text disagree on zones (Asplenium, Pteris) and native range (Nephrolepis); the ASPCA gives Nephrolepis a Dryopteridaceae family on two entries; the RHS peat line for Selaginella looks like a typo and was not used.
 8. **Not re-verified line by line**: a second reviewer should spot-check `confirmed` claims that mention shape or colour, and the UMD general-page claims that are reused across records.
+
+## Fix round 1
+
+All ten records were regenerated from my private helper folder (not the shared build folder), and `validate` (10/10), `copycheck` (0) and `copycheck --n 7` (0) are clean. The claim-count table near the top of this report is stale. The counts now (confirmed / single-source / conflicting / estimated / unknown) are:
+
+| record | confirmed | single | conflicting | estimated | unknown |
+|---|---|---|---|---|---|
+| selaginella-kraussiana | 8 | 44 | 2 | 2 | 6 |
+| asparagus-setaceus | 19 | 62 | 4 | 1 | 9 |
+| asparagus-densiflorus | 13 | 58 | 1 | 1 | 11 |
+| cyperus-alternifolius | 12 | 49 | 3 | 0 | 6 |
+| nephrolepis-exaltata | 7 | 76 | 5 | 0 | 15 |
+| asplenium-nidus | 15 | 52 | 4 | 0 | 13 |
+| adiantum-raddianum | 11 | 59 | 3 | 1 | 8 |
+| platycerium-bifurcatum | 9 | 56 | 2 | 0 | 10 |
+| phlebodium-aureum | 2 | 34 | 5 | 0 | 14 |
+| pteris-cretica | 4 | 38 | 5 | 0 | 16 |
+
+Shared findings:
+- R1 (overwatering): every record now uses one claim built from UMD's overwatering page (lower and inner leaves wilt or yellow; more drought-like symptoms follow). "Soggy mix" and "rotten smell" are gone. The RHS "avoid soggy compost" stays only as an RHS claim.
+- R2 (scale): rebuilt from the UMD scale page alone, with one shared helper: removal tools it names, the three treatment kinds, the fern-sensitivity warning kept in the same claim as the oil remedy, and quarantine or discard. No alcohol on any scale claim. The alcohol swab stays on mealybug claims.
+- R3: nephrolepis humidity and container claims split by publisher; asplenium leaves[1] is now `confirmed` (ncsu + mbg); platycerium temperature summary split, and look_alikes now cites wfo-alcicorne and the RHS "misapplied".
+- R4: all scale entries now give soft-scale and fern-scale signs. platycerium's separate fern scale entry is merged into pests[0].
+- R5: bundled claims split (nephrolepis diseases, adiantum disorders, and the cyperus, selaginella and setaceus items done earlier).
+- R6: repeated facts merged or removed in every record named.
+- R7: "no problems" lines moved to the summary; `prevention` is `unknown` in adiantum, phlebodium, platycerium, pteris and nephrolepis.
+- R8: name clashes added to the safety.aspca conflicts, toxic ones first: Plumosa and Celosia, Western Sword, Giant Holly Fern, Dallas, Verona and Whitman, Areca Palm, Foxtail and Fluffy Ruffles (nephrolepis); Mother-in-Law's Tongue (asplenium); Cliff Brake (pteris); Fern Palm and Cycads (phlebodium); Paddys Wig for Irish moss and Japanese moss (selaginella); Umbrella Leaf and Texas Umbrella Tree (cyperus).
+- R9: NC State light attribute against text recorded as a conflict in nephrolepis, asplenium and adiantum.
+- R10: disease entries removed from the overwatering signs (densiflorus, phlebodium).
+
+Per record:
+- asparagus-setaceus, asparagus-densiflorus, selaginella-kraussiana, cyperus-alternifolius (AS1 to AS7, AD1, CA1 to CA4 and the selaginella findings): fixed as the coordinator ruled. Every setaceus `listed_as` entry is marked A. densiflorus, a different species. Selaginella has the Irish moss and Japanese moss clashes and the bundled claim split. Cyperus applies the ruling: C. involucratus facts that two publishers state are `confirmed`; the RHS summer watering, seed at 18 to 21 C, autumn cut-back and "dwarf papyrus grass" were restored; nothing comes from a C. papyrus page.
+- nephrolepis-exaltata: NE1 to NE5 fixed. Fluffy Ruffles is cited as an ASPCA entry (now four non-toxic species entries). Frond length (NC State 2 to 3 ft, RHS 2 m) and rhizome facts added with a conflict. The winter-watering amounts are recorded as a conflict. Foxtail and Plumosa names now point to Acalypha hispida. Hawaii is added to the native range conflict. A summary typo is fixed.
+- asplenium-nidus: AN1 (humidity conflict added) and AN2 (frond length 4 to 5 ft added, with the indoor and RHS figures) fixed.
+- adiantum-raddianum: AR1 (mealybugs and scale cite ncsu, `confirmed`), AR2 (light conflict rewritten as NC State's 2 to 6 hour attribute against MBG's dislike of direct sun), AR3 (siting remedy now `estimated` with reasoning) and AR4 ("roseate maidenhair fern" added) fixed.
+- platycerium-bifurcatum: PB1 (detaching plantlets is RHS-only), PB2 (black spot removed from overwatering signs), PB3 (soak follows MBG: occasional, several minutes, no interval), PB4 (drought resistance conflict added), PB5 (advice removed from the underwatering signs) and PB6 (RHS common names, pH conflict, MBG 3 ft fertile fronds added) fixed.
+- phlebodium-aureum: PA1 (light marked `conflicting` with a conflicts entry), PA2 (pH conflict) and PA3 (compatible watering "conflict" removed) fixed.
+- pteris-cretica: PC1 (frond colour and habit marked `conflicting`, with entries for leaves and summary), PC2 (flowers: MBG "Non-flowering", single-source) and PC3 (height 1 to 2 ft added; shade merged as `confirmed`) fixed.
+
+Not changed: none. I agree with every finding.
+
+Note: this folder is not a git repository, so `git diff` is not available; instead every record was regenerated and re-validated from the private helper, and nothing outside batch-09 was edited.

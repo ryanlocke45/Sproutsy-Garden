@@ -52,6 +52,24 @@
         "rhs",
         "gbif"
       ]
+    },
+    {
+      "name": "Antelope ears",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Australian elk's horn fern",
+      "sources": [
+        "rhs"
+      ]
+    },
+    {
+      "name": "Common stag's horn fern",
+      "sources": [
+        "rhs"
+      ]
     }
   ],
   "cultivars": [
@@ -84,6 +102,20 @@
       },
       {
         "text": "The RHS describes a tree-dwelling evergreen fern: sterile fronds shaped like hearts, and grey-green fertile fronds that arch and split into strap-like parts.",
+        "basis": "single-source",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden reports no serious insect or disease problems, apart from scale.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "The RHS describes it as generally free of disease.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -136,13 +168,6 @@
         "sources": [
           "ncsu"
         ]
-      },
-      {
-        "text": "Missouri Botanical Garden describes the root ball as a unit that can be tied to a mount.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
       }
     ],
     "flowers": {
@@ -166,6 +191,13 @@
         "basis": "single-source",
         "sources": [
           "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says fertile fronds grow to as much as 3 feet (90 cm) long.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
         ]
       },
       {
@@ -198,13 +230,29 @@
       {
         "name": "Platycerium alcicorne",
         "id": null,
-        "how_to_tell_apart": {
-          "text": "Missouri Botanical Garden says this plant is sometimes sold under that name, and WFO treats it as a separate species, but no source used describes how to tell them apart.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        }
+        "how_to_tell_apart": [
+          {
+            "text": "Missouri Botanical Garden says this plant is synonymous with, and sometimes sold as, that name.",
+            "basis": "single-source",
+            "sources": [
+              "mbg"
+            ]
+          },
+          {
+            "text": "The RHS lists Platycerium alcicorne as a misapplied name for this plant.",
+            "basis": "single-source",
+            "sources": [
+              "rhs"
+            ]
+          },
+          {
+            "text": "WFO treats Platycerium alcicorne as a separate species. No source used describes how to tell them apart.",
+            "basis": "single-source",
+            "sources": [
+              "wfo-alcicorne"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -230,10 +278,17 @@
     "temperature": {
       "summary": [
         {
-          "text": "NC State says it can be grown outdoors in zone 10; Missouri Botanical Garden says to grow it indoors in a warm, humid place.",
+          "text": "NC State says it can be grown outdoors in zone 10.",
           "basis": "single-source",
           "sources": [
             "ncsu"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says to grow it indoors in a warm, humid environment.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
           ]
         },
         {
@@ -314,10 +369,11 @@
         ]
       },
       {
-        "text": "NC State says it needs good drainage, with an acid soil reaction.",
-        "basis": "single-source",
+        "text": "NC State lists an acid soil reaction (below pH 6.0), while the RHS lists a neutral pH; NC State also says it needs good drainage. See conflicts.",
+        "basis": "conflicting",
         "sources": [
-          "ncsu"
+          "ncsu",
+          "rhs"
         ]
       }
     ],
@@ -351,10 +407,19 @@
           ]
         },
         {
-          "text": "For a mounted plant, Missouri Botanical Garden describes dunking the entire root ball briefly (a few minutes, keeping the spore-bearing fronds out of the water) and then draining it. This is a cultural method; the page gives no interval.",
+          "text": "For a mounted plant, Missouri Botanical Garden describes an occasional soak: the whole root ball, but not the spore-bearing fronds, goes into water for several minutes before it is drained. The page gives no interval.",
           "basis": "single-source",
           "sources": [
             "mbg"
+          ]
+        },
+        {
+          "text": "The RHS table lists drought resistance as yes, while Missouri Botanical Garden says the roots must never dry out and NC State says never to let them dry out completely. See conflicts.",
+          "basis": "conflicting",
+          "sources": [
+            "rhs",
+            "mbg",
+            "ncsu"
           ]
         },
         {
@@ -381,14 +446,7 @@
       ],
       "signs_of_overwatering": [
         {
-          "text": "NC State warns that black spot can develop when humidity is too high.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
@@ -396,13 +454,6 @@
         }
       ],
       "signs_of_underwatering": [
-        {
-          "text": "Missouri Botanical Garden says the roots should never dry out completely.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        },
         {
           "text": "UMD's general signs: wilting and curling leaves, later yellowing, scorch and leaf drop.",
           "basis": "single-source",
@@ -437,10 +488,9 @@
       {
         "method": "plantlets",
         "how": {
-          "text": "Detach the plantlets (pups).",
-          "basis": "confirmed",
+          "text": "The RHS says to detach plantlets.",
+          "basis": "single-source",
           "sources": [
-            "ncsu",
             "rhs"
           ]
         }
@@ -489,28 +539,63 @@
     "pests": [
       {
         "name": "Scale insects",
-        "signs": {
-          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
-        "likely_causes": {
-          "text": "Scale insects are listed as a possible pest.",
-          "basis": "confirmed",
-          "sources": [
-            "mbg",
-            "rhs"
-          ]
-        },
-        "action": {
-          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
+        "signs": [
+          {
+            "text": "UMD says soft scale mainly shows as honeydew on the foliage or on surfaces beneath the plant, with yellowing leaves, early leaf shed, stunted growth and possibly dieback.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says fern scale, an armoured scale, shows as white flecking or snowy flocking on the plant; ferns sometimes tolerate large populations with few symptoms, while moderate ones cause yellow spotting and possibly early leaf shed.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
+        "likely_causes": [
+          {
+            "text": "Scale insects are listed as a possible pest.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State names the fern scale insect among the common insect problems for this plant.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "text": "UMD says scale can be removed by hand, since it should flake off under light pressure from a fingernail, a toothpick, a cotton swab or a soft toothbrush.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD lists three treatment kinds, each needing an indoor label: oil from horticulture, soap sold as insecticide, and a systemic product that only works against brown soft scale. For ferns it cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD advises quarantining any plant with scale, and says badly infested plants are best thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ]
       },
       {
         "name": "Mealybugs",
@@ -545,26 +630,6 @@
         },
         "likely_causes": {
           "text": "NC State says to monitor for spider mites and aphids.",
-          "basis": "single-source",
-          "sources": [
-            "ncsu"
-          ]
-        },
-        "action": {
-          "text": "No source used here gives control.",
-          "basis": "unknown",
-          "sources": []
-        }
-      },
-      {
-        "name": "Fern scale insect",
-        "signs": {
-          "text": "No source used here describes the damage.",
-          "basis": "unknown",
-          "sources": []
-        },
-        "likely_causes": {
-          "text": "NC State lists the fern scale insect as a common insect problem.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -623,22 +688,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "Missouri Botanical Garden reports no serious insect or disease problems, apart from scale.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
-      },
-      {
-        "text": "The RHS describes it as generally free of disease.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -693,6 +747,25 @@
       "resolution": "Platycerium alcicorne is not listed as a synonym. The disagreement is reported here."
     },
     {
+      "field": "care.watering.approach",
+      "description": "The RHS table lists drought resistance as yes. Missouri Botanical Garden warns against letting the roots dry out at all, and NC State says to let them dry slightly but never completely.",
+      "sources": [
+        "rhs",
+        "mbg",
+        "ncsu"
+      ],
+      "resolution": "The app follows the two care pages: let the roots dry only a little, never fully. The RHS table entry is reported but not used."
+    },
+    {
+      "field": "growing_conditions.soil",
+      "description": "NC State's attribute list gives an acid soil reaction (below pH 6.0); the RHS lists a neutral pH.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both are reported; the app should not give a pH."
+    },
+    {
       "field": "growing_conditions.temperature.minimum_c",
       "description": "No page about this plant gives an indoor temperature range. NC State, Missouri Botanical Garden and the RHS give only outdoor hardiness (zones 9a to 13b; zones 9 to 12; H1B). UMD's general night low for foliage houseplants is 60 F (16 C).",
       "sources": [
@@ -710,112 +783,112 @@
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-temp",
       "publisher": "University of Maryland Extension",
       "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-mealybugs",
       "publisher": "University of Maryland Extension",
       "title": "Mealybugs on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-scale",
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Platycerium bifurcatum (Cav.) C.Chr. (wfo-0001227002): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Platycerium%20bifurcatum",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-alcicorne",
       "publisher": "World Flora Online",
       "title": "Platycerium alcicorne (two candidates, both placed by WFO under Platycerium alcicorne, not under P. bifurcatum): WFO name matching service",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Platycerium%20alcicorne",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Platycerium bifurcatum, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/7126767",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 7126767",
       "url": "https://api.gbif.org/v1/species/7126767/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Platycerium bifurcatum (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/platycerium-bifurcatum/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Platycerium bifurcatum (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291406",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Platycerium bifurcatum, elkhorn fern (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/13234/platycerium-bifurcatum/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-common-staghorn-fern",
       "publisher": "ASPCA",
       "title": "Common Staghorn Fern (Platycerium bifurcatum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/common-staghorn-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-platycerium-alcicorne",
       "publisher": "ASPCA",
       "title": "Platycerium Alcicorne (Platycerium alcicorne) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/platycerium-alcicorne",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "medium",
     "reason": "Pet safety is backed by the ASPCA's own species entry (non-toxic for dogs, cats and horses), and light, soil mix, mounting and watering approach are backed by two or three sources. There is no species-specific indoor temperature (UMD's general figures are used), toxicity to people is unknown, and the staghorn name Platycerium alcicorne is treated differently by the sources. Watering of a mounted plant is described as a method only, with no schedule."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

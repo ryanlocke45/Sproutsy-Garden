@@ -257,7 +257,7 @@
         ]
       },
       {
-        "text": "The RHS describes an evergreen fern a large clump of slim, arching, pale green fronds, divided like the rungs of a ladder, which often sends out runners that make young plants.",
+        "text": "The RHS describes an evergreen fern forming a large clump of slim, arching, pale green fronds, divided like the rungs of a ladder, which often sends out runners that make young plants.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -296,9 +296,10 @@
         ]
       },
       {
-        "text": "The RHS gives fronds up to 2 m long with narrowly oblong or sickle-shaped leaflets.",
-        "basis": "single-source",
+        "text": "NC State gives fronds 2 to 3 feet (60 to 90 cm) long; the RHS gives fronds up to 2 m long with narrowly oblong or sickle-shaped leaflets. See conflicts.",
+        "basis": "conflicting",
         "sources": [
+          "ncsu",
           "rhs"
         ]
       }
@@ -309,6 +310,13 @@
         "basis": "single-source",
         "sources": [
           "rhs"
+        ]
+      },
+      {
+        "text": "NC State says the rhizomes are short and nearly upright, with slender stolons.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       }
     ],
@@ -375,15 +383,31 @@
     ]
   },
   "growing_conditions": {
-    "light": {
-      "text": "Bright, indirect or filtered light. Missouri Botanical Garden adds no direct sun, and says it tolerates some shade.",
-      "basis": "confirmed",
-      "sources": [
-        "ncsu",
-        "mbg",
-        "rhs"
-      ]
-    },
+    "light": [
+      {
+        "text": "Bright, indirect or filtered light.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden adds no direct sun, and says it tolerates some shade.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
+        ]
+      },
+      {
+        "text": "NC State's light attribute lists dappled sunlight and deep shade, which differs from its text (see conflicts).",
+        "basis": "conflicting",
+        "sources": [
+          "ncsu"
+        ]
+      }
+    ],
     "temperature": {
       "summary": [
         {
@@ -454,10 +478,17 @@
         ]
       },
       {
-        "text": "Both NC State and Missouri Botanical Garden suggest bathrooms or kitchens, where the air is more humid.",
+        "text": "NC State suggests placing it near kitchens and bathrooms for more humidity.",
         "basis": "single-source",
         "sources": [
           "ncsu"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden points to spots in or by a bathroom or kitchen as likelier to be humid.",
+        "basis": "single-source",
+        "sources": [
+          "mbg"
         ]
       }
     ],
@@ -486,14 +517,14 @@
     ],
     "container_and_drainage": [
       {
-        "text": "Missouri Botanical Garden and NC State both rate it as best for a hanging basket or a pedestal.",
+        "text": "Missouri Botanical Garden suggests a pedestal or hanging basket suits it.",
         "basis": "single-source",
         "sources": [
           "mbg"
         ]
       },
       {
-        "text": "NC State describes it as good in a hanging basket or container.",
+        "text": "NC State describes it as a good form for a hanging basket or a container.",
         "basis": "single-source",
         "sources": [
           "ncsu"
@@ -527,7 +558,7 @@
       },
       "seasonal_adjustment": [
         {
-          "text": "Cut back watering somewhat in winter.",
+          "text": "Water less in winter.",
           "basis": "confirmed",
           "sources": [
             "ncsu",
@@ -536,30 +567,18 @@
           ]
         },
         {
-          "text": "NC State explains that the plant rests in winter and that heavy watering then risks rotting the roots.",
-          "basis": "single-source",
+          "text": "The amount differs: NC State says to reduce watering in winter, when the plant is dormant; Missouri Botanical Garden says only a slight reduction, from fall to late winter; the RHS says to water sparingly in winter. See conflicts.",
+          "basis": "conflicting",
           "sources": [
-            "ncsu"
-          ]
-        },
-        {
-          "text": "Missouri Botanical Garden says to reduce watering only slightly, from fall to late winter.",
-          "basis": "single-source",
-          "sources": [
-            "mbg"
-          ]
-        },
-        {
-          "text": "The RHS says to water sparingly in winter.",
-          "basis": "single-source",
-          "sources": [
+            "ncsu",
+            "mbg",
             "rhs"
           ]
         }
       ],
       "signs_of_overwatering": [
         {
-          "text": "NC State warns that too much water in winter can cause root rot.",
+          "text": "NC State warns that overwatering in winter can lead to root rot.",
           "basis": "single-source",
           "sources": [
             "ncsu"
@@ -573,7 +592,7 @@
           ]
         },
         {
-          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
@@ -652,18 +671,9 @@
     ],
     "seasonal_care": [
       {
-        "text": "NC State says to cut watering in winter, as the plant rests.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
-        "text": "Missouri Botanical Garden says frond tips may brown in winter where the air is dry.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
-        ]
+        "text": "No source used here gives seasonal care beyond the winter watering and winter dry-air notes recorded elsewhere.",
+        "basis": "unknown",
+        "sources": []
       }
     ]
   },
@@ -671,29 +681,70 @@
     "pests": [
       {
         "name": "Scale insects",
-        "signs": {
-          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
-        "likely_causes": {
-          "text": "Scale insects, which NC State links with air that is too dry; they are listed as a possible pest.",
-          "basis": "confirmed",
-          "sources": [
-            "ncsu",
-            "mbg",
-            "rhs"
-          ]
-        },
-        "action": {
-          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
+        "signs": [
+          {
+            "text": "UMD says soft scale mainly shows as honeydew on the foliage or on surfaces beneath the plant, with yellowing leaves, early leaf shed, stunted growth and possibly dieback.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says fern scale, an armoured scale, shows as white flecking or snowy flocking on the plant; ferns sometimes tolerate large populations with few symptoms, while moderate ones cause yellow spotting and possibly early leaf shed.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
+        "likely_causes": [
+          {
+            "text": "Scale insects are listed as a possible pest.",
+            "basis": "confirmed",
+            "sources": [
+              "ncsu",
+              "mbg",
+              "rhs"
+            ]
+          },
+          {
+            "text": "NC State links scale problems to air that is too dry.",
+            "basis": "single-source",
+            "sources": [
+              "ncsu"
+            ]
+          },
+          {
+            "text": "UMD lists ferns among the hosts of brown soft scale and fern scale, and NC State names fern scale insect as a common problem for this plant.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "text": "UMD says scale can be removed by hand, since it should flake off under light pressure from a fingernail, a toothpick, a cotton swab or a soft toothbrush.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD lists three treatment kinds, each needing an indoor label: oil from horticulture, soap sold as insecticide, and a systemic product that only works against brown soft scale. For ferns it cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD advises quarantining any plant with scale, and says badly infested plants are best thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ]
       },
       {
         "name": "Mealybugs",
@@ -760,21 +811,21 @@
         }
       },
       {
-        "name": "Florida fern caterpillar and fern scale",
+        "name": "Florida fern caterpillar",
         "signs": {
           "text": "No source used here describes the damage.",
           "basis": "unknown",
           "sources": []
         },
         "likely_causes": {
-          "text": "NC State lists the Florida fern caterpillar and the fern scale insect as common insect problems.",
+          "text": "NC State lists the Florida fern caterpillar as a common insect problem.",
           "basis": "single-source",
           "sources": [
             "ncsu"
           ]
         },
         "action": {
-          "text": "No source used here gives control for these pests.",
+          "text": "No source used here gives control.",
           "basis": "unknown",
           "sources": []
         }
@@ -782,27 +833,45 @@
     ],
     "diseases": [
       {
-        "name": "Root rot and frond rot",
+        "name": "Root rot",
         "signs": {
-          "text": "Fronds can rot if kept too wet (RHS), and NC State links winter overwatering with rotting roots.",
-          "basis": "single-source",
-          "sources": [
-            "rhs"
-          ]
+          "text": "No source used here describes the symptoms.",
+          "basis": "unknown",
+          "sources": []
         },
         "likely_causes": {
-          "text": "Too much water; NC State says it is a risk when the plant is dormant in winter.",
+          "text": "NC State says overwatering in winter, when the plant is dormant, can lead to root rot.",
           "basis": "single-source",
           "sources": [
             "ncsu"
           ]
         },
         "action": {
-          "text": "Water less in winter and keep the fronds from staying wet, per the RHS and NC State.",
+          "text": "No source used here gives control.",
+          "basis": "unknown",
+          "sources": []
+        }
+      },
+      {
+        "name": "Frond rot",
+        "signs": {
+          "text": "The RHS says fronds can rot.",
           "basis": "single-source",
           "sources": [
             "rhs"
           ]
+        },
+        "likely_causes": {
+          "text": "Fronds that stay too wet.",
+          "basis": "single-source",
+          "sources": [
+            "rhs"
+          ]
+        },
+        "action": {
+          "text": "No source used here gives action.",
+          "basis": "unknown",
+          "sources": []
         }
       }
     ],
@@ -856,15 +925,11 @@
         }
       }
     ],
-    "prevention": [
-      {
-        "text": "NC State says to place the plant near a kitchen or bathroom, or on a pebble tray, to avoid dry air that invites mites and scale.",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -873,7 +938,8 @@
       "listed_as": [
         "Boston Fern (Nephrolepis exalta bostoniensis)",
         "Feather Palm (Nephrolepis exaltata)",
-        "Dwarf Feather Palm (Nephrolepis exalta)"
+        "Dwarf Feather Palm (Nephrolepis exalta)",
+        "Fluffy Ruffles (Nephrolepsis exalta)"
       ],
       "dogs": "non-toxic",
       "cats": "non-toxic",
@@ -881,7 +947,8 @@
       "sources": [
         "aspca-boston-fern",
         "aspca-feather-palm",
-        "aspca-dwarf-feather-palm"
+        "aspca-dwarf-feather-palm",
+        "aspca-fluffy-ruffles"
       ]
     },
     "toxic_principles": {
@@ -903,15 +970,52 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Names shared with other ASPCA entries. The ASPCA's 'Sword Fern' entry is Nephrolepis biserrata (also Bold Sword Fern and Roosevelt Fern), a different Nephrolepis species, listed as non-toxic to dogs, cats and horses; 'sword fern' is also an RHS and Missouri Botanical Garden name for this species. The entry for 'Boston Fern' lists only dogs and cats, while 'Feather Palm' and 'Dwarf Feather Palm' name this species for dogs, cats and horses. NC State also tags it non-toxic to cats, dogs and horses. The ASPCA's toxic 'fern' entries, such as Asparagus fern and the Foxtail and Plumosa names, are asparagus plants, not ferns.",
+      "description": "Names shared with other ASPCA entries. The ASPCA's 'Sword Fern' entry is Nephrolepis biserrata (also Bold Sword Fern and Roosevelt Fern), a different Nephrolepis species, listed as non-toxic to dogs, cats and horses; 'sword fern' is also an RHS and Missouri Botanical Garden name for this species. The entry for 'Boston Fern' lists only dogs and cats, while 'Feather Palm' and 'Dwarf Feather Palm' name this species for dogs, cats and horses. NC State also tags it non-toxic to cats, dogs and horses. The toxic entries first: the ASPCA's toxic 'fern' entries, such as Asparagus fern and the Foxtail and Plumosa names, are asparagus plants, not ferns (the ASPCA's Foxtail entry is Acalypha hispida, toxic to dogs, cats and horses). Further non-toxic clashes: 'sword fern' is also the ASPCA's Western Sword and Giant Holly Fern entries (Polystichum munitum, entered as 'Ploystichum munitum'); the cultivar names 'Dallas', 'Verona' and 'Whitmanii' match the ASPCA's Dallas Fern, Verona Fern and Whitman Fern entries, which are Nephrolepis biserrata; and 'feather palm' also appears among the names of Areca Palm (Dypsis lutescens).",
       "sources": [
+        "aspca-foxtail",
         "aspca-sword-fern",
+        "aspca-western-sword",
+        "aspca-giant-holly-fern",
+        "aspca-dallas-fern",
+        "aspca-verona-fern",
+        "aspca-whitman-fern",
+        "aspca-areca-palm",
         "aspca-boston-fern",
         "aspca-feather-palm",
         "aspca-dwarf-feather-palm",
+        "aspca-fluffy-ruffles",
         "ncsu"
       ],
-      "resolution": "The non-toxic finding stands for this species, on three ASPCA entries naming Nephrolepis exaltata. The app must look pet safety up by scientific name, not by 'fern', and not treat other Nephrolepis species as covered."
+      "resolution": "The non-toxic finding stands for this species, on four ASPCA entries (Feather Palm, Dwarf Feather Palm, Boston Fern and the Fluffy Ruffles cultivar). The app must look pet safety up by scientific name, not by 'fern', and not treat other Nephrolepis species as covered."
+    },
+    {
+      "field": "care.watering.seasonal_adjustment",
+      "description": "All three say to water less in winter, but by different amounts: NC State says to reduce watering because the plant is dormant, Missouri Botanical Garden says only a slight reduction from fall to late winter, and the RHS says to water sparingly.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Only 'water less in winter' is confirmed; the amounts are reported separately and no schedule is given."
+    },
+    {
+      "field": "growing_conditions.light",
+      "description": "NC State's text says bright, indirect light, but its light attribute lists dappled sunlight and deep shade. Missouri Botanical Garden asks for bright light that is indirect, away from direct sun, and the RHS says bright filtered light.",
+      "sources": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "The app recommends bright, indirect or filtered light with no direct sun, which the text of all three allows."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "NC State gives fronds 2 to 3 feet (60 to 90 cm) long; the RHS gives fronds up to 2 m long.",
+      "sources": [
+        "ncsu",
+        "rhs"
+      ],
+      "resolution": "Both ranges are reported; the app should not state a single frond length."
     },
     {
       "field": "taxonomy.family",
@@ -931,7 +1035,7 @@
     },
     {
       "field": "identification.mature_size_indoors",
-      "description": "NC State and Missouri Botanical Garden give 2 to 3 feet (60 to 90 cm) tall and wide. The RHS gives a height of 0.5 to 1 m and a spread of 1 to 1.5 m. Missouri Botanical Garden says up to 7 feet in its native habitat.",
+      "description": "NC State and Missouri Botanical Garden give 2 to 3 feet (60 to 90 cm) tall and wide. The RHS gives a height of 0.5 to 1 m and a spread of 1 to 1.5 m. Missouri Botanical Garden says up to 7 feet in its native habitat. NC State's leaf description gives fronds 2 to 3 feet long; the RHS says up to 2 m.",
       "sources": [
         "ncsu",
         "mbg",
@@ -967,133 +1071,189 @@
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-mealybugs",
       "publisher": "University of Maryland Extension",
       "title": "Mealybugs on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-scale",
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Nephrolepis exaltata (L.) Schott (wfo-0001109173): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Nephrolepis%20exaltata",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-bostoniensis",
       "publisher": "World Flora Online",
       "title": "Nephrolepis bostoniensis Anon. (wfo-0000147510), placed by WFO under Nephrolepis exaltata subsp. exaltata: WFO name matching service",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Nephrolepis%20bostoniensis",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Nephrolepis exaltata, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650927",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2650927",
       "url": "https://api.gbif.org/v1/species/2650927/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Nephrolepis exaltata, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2650927/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Nephrolepis exaltata (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/nephrolepis-exaltata/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Nephrolepis exaltata (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285753",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg-bost",
       "publisher": "Missouri Botanical Garden",
       "title": "Nephrolepis exaltata 'Bostoniensis' (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=250750",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Nephrolepis exaltata, sword fern (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/11508/nephrolepis-exaltata/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-boston-fern",
       "publisher": "ASPCA",
       "title": "Boston Fern (Nephrolepis exalta bostoniensis) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-feather-palm",
       "publisher": "ASPCA",
       "title": "Feather Palm (Nephrolepis exaltata) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/feather-palm",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-dwarf-feather-palm",
       "publisher": "ASPCA",
       "title": "Dwarf Feather Palm (Nephrolepis exalta) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-feather-palm",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-sword-fern",
       "publisher": "ASPCA",
       "title": "Sword Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-fluffy-ruffles",
+      "publisher": "ASPCA",
+      "title": "Fluffy Ruffles (Nephrolepsis exalta) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fluffy-ruffles",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dallas-fern",
+      "publisher": "ASPCA",
+      "title": "Dallas Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dallas-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-verona-fern",
+      "publisher": "ASPCA",
+      "title": "Verona Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/verona-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-whitman-fern",
+      "publisher": "ASPCA",
+      "title": "Whitman Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/whitman-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-western-sword",
+      "publisher": "ASPCA",
+      "title": "Western Sword (Ploystichum munitum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/western-sword",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-giant-holly-fern",
+      "publisher": "ASPCA",
+      "title": "Giant Holly Fern (Ploystichum munitum) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/giant-holly-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-areca-palm",
+      "publisher": "ASPCA",
+      "title": "Areca Palm (Dypsis lutescens) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-foxtail",
+      "publisher": "ASPCA",
+      "title": "Foxtail (Acalypha hispida) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxtail",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "medium",
     "reason": "Light, humidity, the moist-soil approach and the non-toxic ASPCA finding (three entries naming this species) are backed by several sources. Family, native range and size are recorded conflicts, and the indoor temperature comes from one page (NC State). Missouri Botanical Garden's 'Bostoniensis' page was read; the RHS's own page for that cultivar was not. The pests and diseases are brief, and there is no source for repotting."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

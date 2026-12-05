@@ -164,11 +164,25 @@
         ]
       },
       {
-        "text": "It has become weedy in some warm regions; birds eat the berries and spread the seed.",
+        "text": "It has become weedy in some places.",
         "basis": "confirmed",
         "sources": [
           "ncsu",
           "mbg"
+        ]
+      },
+      {
+        "text": "NC State says it counts as invasive in several countries (Australia, New Zealand, Cuba, and Hawaii) and is a species of caution in Florida, where it needs managing to stop further escape.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
+      },
+      {
+        "text": "NC State says birds eat the berries and spread the seeds.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
         ]
       }
     ],
@@ -207,7 +221,15 @@
         ]
       },
       {
-        "text": "Missouri Botanical Garden says mature stems turn woody over time and grow sharp spines.",
+        "text": "The stems turn woody as they mature.",
+        "basis": "confirmed",
+        "sources": [
+          "ncsu",
+          "mbg"
+        ]
+      },
+      {
+        "text": "Missouri Botanical Garden says the mature stems grow sharp spines.",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -386,13 +408,6 @@
         ]
       },
       {
-        "text": "The large tuberous roots can fill the pot quickly (NC State).",
-        "basis": "single-source",
-        "sources": [
-          "ncsu"
-        ]
-      },
-      {
         "text": "UMD's general advice: water until it runs freely from the drainage holes and empty saucers, so plants never stand in water.",
         "basis": "single-source",
         "sources": [
@@ -420,15 +435,24 @@
           "umd-watering"
         ]
       },
-      "seasonal_adjustment": {
-        "text": "Water regularly through the growing season, from spring to autumn, and more sparingly in winter.",
-        "basis": "confirmed",
-        "sources": [
-          "ncsu",
-          "mbg",
-          "rhs"
-        ]
-      },
+      "seasonal_adjustment": [
+        {
+          "text": "Water regularly through the growing season, from spring to autumn, and more sparingly in winter.",
+          "basis": "confirmed",
+          "sources": [
+            "ncsu",
+            "mbg",
+            "rhs"
+          ]
+        },
+        {
+          "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water over the winter months.",
+          "basis": "single-source",
+          "sources": [
+            "mbg"
+          ]
+        }
+      ],
       "signs_of_overwatering": [
         {
           "text": "NC State says overwatering or poor drainage causes yellowing leaves, and overwatering can lead to root rot.",
@@ -438,7 +462,7 @@
           ]
         },
         {
-          "text": "UMD's general signs for houseplants: lower and inner leaves wilt or yellow.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
@@ -540,13 +564,6 @@
         "sources": [
           "mbg",
           "ncsu"
-        ]
-      },
-      {
-        "text": "Missouri Botanical Garden says it does not need winter dormancy but appreciates a rest with less water over the winter months.",
-        "basis": "single-source",
-        "sources": [
-          "mbg"
         ]
       }
     ]
@@ -670,28 +687,53 @@
         }
       },
       {
-        "name": "Fern scale (an armoured scale)",
-        "signs": {
-          "text": "UMD's signs for fern scale: white flecking or a snowy look on plant surfaces from the male covers, brown female covers, and yellow spotting on the foliage in moderate infestations.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
+        "name": "Scale insects",
+        "signs": [
+          {
+            "text": "UMD says soft scale mainly shows as honeydew on the foliage or on surfaces beneath the plant, with yellowing leaves, early leaf shed, stunted growth and possibly dieback.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says fern scale, an armoured scale, shows as white flecking or snowy flocking on the plant; ferns sometimes tolerate large populations with few symptoms, while moderate ones cause yellow spotting and possibly early leaf shed.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
         "likely_causes": {
-          "text": "UMD names asparagus fern among the foliage plants fern scale infests.",
+          "text": "UMD names asparagus fern among the foliage plants that fern scale infests, and ferns among the hosts of brown soft scale.",
           "basis": "single-source",
           "sources": [
             "umd-scale"
           ]
         },
-        "action": {
-          "text": "UMD's general advice for scale: quarantine affected plants, use only treatments labelled for indoor use, and discard heavily infested plants.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says scale can be removed by hand, since it should flake off under light pressure from a fingernail, a toothpick, a cotton swab or a soft toothbrush.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD lists three treatment kinds, each needing an indoor label: oil from horticulture, soap sold as insecticide, and a systemic product that only works against brown soft scale. For ferns it cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD advises quarantining any plant with scale, and says badly infested plants are best thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ]
       }
     ],
     "diseases": [
@@ -813,11 +855,12 @@
           ]
         },
         "action": {
-          "text": "NC State says a humidifier or a pebble tray of water raises humidity.",
-          "basis": "single-source",
+          "text": "Raise the humidity, for example with a humidifier or a pebble tray of water.",
+          "basis": "estimated",
           "sources": [
             "ncsu"
-          ]
+          ],
+          "reasoning": "NC State names low humidity as the cause of brown tips and, separately, suggests a humidifier or pebble tray for humidity; it does not tie the remedy to the tips, so this link is our inference."
         }
       }
     ],
@@ -832,13 +875,13 @@
       "listed": true,
       "match": "related-species",
       "listed_as": [
-        "Asparagus Fern",
-        "Emerald Feather",
-        "Lace Fern",
-        "Plumosa Fern",
-        "Racemose Asparagus",
-        "Shatavari",
-        "Sprengeri Fern"
+        "Asparagus Fern (listed as Asparagus densiflorus cv sprengeri, a different species)",
+        "Emerald Feather (listed as Asparagus densiflorus, a different species)",
+        "Lace Fern (listed as Asparagus densiflorus cv sprengeri, a different species)",
+        "Plumosa Fern (listed as Asparagus densiflorus cv sprengeri, a different species)",
+        "Racemose Asparagus (listed as Asparagus densiflorus cv sprengeri, a different species)",
+        "Shatavari (listed as Asparagus densiflorus cv sprengeri, a different species)",
+        "Sprengeri Fern (listed as Asparagus densiflorus cv sprengeri, a different species)"
       ],
       "dogs": "toxic",
       "cats": "toxic",
@@ -854,7 +897,7 @@
       ]
     },
     "toxic_principles": {
-      "text": "Sapogenins, according to the ASPCA's Shatavari entry, which is for Asparagus densiflorus. Its Emerald Feather entry gives the principle as unknown, and the other entries give none.",
+      "text": "Sapogenins.",
       "basis": "single-source",
       "sources": [
         "aspca-shatavari"
@@ -888,6 +931,13 @@
         "sources": [
           "ncsu"
         ]
+      },
+      {
+        "text": "NC State says that if the berries are eaten they can cause abdominal pain, vomiting and diarrhoea in people and pets.",
+        "basis": "single-source",
+        "sources": [
+          "ncsu"
+        ]
       }
     ]
   },
@@ -910,7 +960,7 @@
     },
     {
       "field": "safety.aspca",
-      "description": "Several names are shared with other ASPCA plants. 'Plumosa fern', 'lace fern' and 'emerald fern' are NC State and RHS names for this plant, but the ASPCA files 'Plumosa Fern', 'Lace Fern' and 'Emerald Feather' under Asparagus densiflorus (toxic). The ASPCA's 'Asparagus Fern' entry is also Asparagus densiflorus cv sprengeri. In contrast, the ASPCA lists other plants with 'fern' in the name, such as Boston Fern (Nephrolepis, non-toxic to dogs and cats) and Sword Fern (Nephrolepis biserrata, non-toxic), as non-toxic; none of them is an asparagus.",
+      "description": "Several names are shared with other ASPCA plants. 'Plumosa fern' (NC State) and 'lace fern' (NC State and the RHS) are names for this plant, but the ASPCA files 'Plumosa Fern', 'Lace Fern' and 'Emerald Feather' (whose other names include 'Emerald Fern') under Asparagus densiflorus (toxic); neither NC State nor the RHS gives 'emerald fern' for this plant. The ASPCA's 'Asparagus Fern' entry is also Asparagus densiflorus cv sprengeri. In contrast, the ASPCA lists other plants with 'fern' in the name, such as Boston Fern (Nephrolepis, non-toxic to dogs and cats) and Sword Fern (Nephrolepis biserrata, non-toxic), as non-toxic; none of them is an asparagus. 'Plumosa' also appears in two non-toxic entries for other plants: Dwarf Whitman Fern (Nephrolepis cordifolia plumosa) and Celosia Plumosa (a cockscomb).",
       "sources": [
         "aspca-plumosa-fern",
         "aspca-lace-fern",
@@ -918,6 +968,8 @@
         "aspca-asparagus-fern",
         "aspca-boston-fern",
         "aspca-sword-fern",
+        "aspca-dwarf-whitman-fern",
+        "aspca-celosia-plumosa",
         "ncsu",
         "rhs"
       ],
@@ -980,196 +1032,210 @@
       "publisher": "University of Maryland Extension",
       "title": "Watering Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/watering-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-overwatered",
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-root-rot",
       "publisher": "University of Maryland Extension",
       "title": "Root Rots of Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/root-rots-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-fertilizer",
       "publisher": "University of Maryland Extension",
       "title": "Fertilizer for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/fertilizer-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-mealybugs",
       "publisher": "University of Maryland Extension",
       "title": "Mealybugs on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-scale",
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-leaf-spot",
       "publisher": "University of Maryland Extension",
       "title": "Fungal Leaf Spots on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Asparagus setaceus (Kunth) Jessop (wfo-0000634742): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20setaceus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo-plumosus",
       "publisher": "World Flora Online",
       "title": "Asparagus plumosus Baker (wfo-0000634329), a synonym of Asparagus setaceus: WFO name matching service",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Asparagus%20plumosus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Asparagus setaceus, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2768686",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 2768686",
       "url": "https://api.gbif.org/v1/species/2768686/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Asparagus setaceus, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/2768686/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "ncsu",
       "publisher": "NC State Extension",
       "title": "Asparagus setaceus (NC State Extension Plant Toolbox)",
       "url": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Asparagus setaceus (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282185",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Asparagus setaceus, fern asparagus (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/27185/asparagus-setaceus/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs-pyramidalis",
       "publisher": "Royal Horticultural Society",
       "title": "Asparagus setaceus 'Pyramidalis', fern asparagus 'Pyramidalis' (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/79155/asparagus-setaceus-pyramidalis/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-asparagus-fern",
       "publisher": "ASPCA",
       "title": "Asparagus Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-emerald-feather",
       "publisher": "ASPCA",
       "title": "Emerald Feather (Asparagus densiflorus) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-feather",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-lace-fern",
       "publisher": "ASPCA",
       "title": "Lace Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lace-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-plumosa-fern",
       "publisher": "ASPCA",
       "title": "Plumosa Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plumosa-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-racemose-asparagus",
       "publisher": "ASPCA",
       "title": "Racemose Asparagus (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/racemose-asparagus",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-shatavari",
       "publisher": "ASPCA",
       "title": "Shatavari (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/shatavari",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-sprengeri-fern",
       "publisher": "ASPCA",
       "title": "Sprengeri Fern (Asparagus densiflorus cv sprengeri) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sprengeri-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-boston-fern",
       "publisher": "ASPCA",
       "title": "Boston Fern (Nephrolepis exalta bostoniensis) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-sword-fern",
       "publisher": "ASPCA",
       "title": "Sword Fern (Nephrolepis biserrata) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-dwarf-whitman-fern",
+      "publisher": "ASPCA",
+      "title": "Dwarf Whitman Fern (Nephrolepsis cordifolia plumosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dwarf-whitman-fern",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-celosia-plumosa",
+      "publisher": "ASPCA",
+      "title": "Celosia Plumosa (Celosia plumosa) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/celosia-plumosa",
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "medium",
     "reason": "The name is verified in WFO and GBIF. Toxicity rests on seven ASPCA entries for a related species, Asparagus densiflorus (not this plant by name), which are toxic to dogs, cats and horses; NC State and the RHS agree that the berries are harmful. Identification and the seasonal watering pattern are confirmed by three publishers. Light, humidity, size and native range are conflicts, repotting and fertilising rest on single pages or UMD's general guidance, and most pest and disease signs or remedies are unknown or from UMD's general pages. Kew's checklist was used via GBIF rather than Kew's own site."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,

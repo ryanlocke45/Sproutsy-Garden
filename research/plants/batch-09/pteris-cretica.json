@@ -48,14 +48,21 @@
   "identification": {
     "summary": [
       {
-        "text": "Missouri Botanical Garden describes a slow-growing evergreen fern with pale green, arching fronds, each bearing one to five pairs of simple or forked leaflets.",
-        "basis": "single-source",
+        "text": "Missouri Botanical Garden describes a slow-growing evergreen fern with pale green, arching fronds, each bearing one to five pairs of simple or forked leaflets. See conflicts.",
+        "basis": "conflicting",
         "sources": [
           "mbg"
         ]
       },
       {
-        "text": "The RHS describes a tufted evergreen fern with long-stalked, upright fronds divided into three to five pairs of narrow, dark green leaflets, narrower on the spore-bearing fronds.",
+        "text": "The RHS describes a tufted evergreen fern with long-stalked, upright fronds divided into three to five pairs of narrow, dark green leaflets, narrower on the spore-bearing fronds. See conflicts.",
+        "basis": "conflicting",
+        "sources": [
+          "rhs"
+        ]
+      },
+      {
+        "text": "The RHS says it is generally pest-free outdoors.",
         "basis": "single-source",
         "sources": [
           "rhs"
@@ -81,14 +88,14 @@
     "leaves": [
       {
         "text": "Missouri Botanical Garden describes pale green, arching fronds.",
-        "basis": "single-source",
+        "basis": "conflicting",
         "sources": [
           "mbg"
         ]
       },
       {
         "text": "The RHS describes dark green leaflets on erect fronds.",
-        "basis": "single-source",
+        "basis": "conflicting",
         "sources": [
           "rhs"
         ]
@@ -104,13 +111,15 @@
       }
     ],
     "flowers": {
-      "text": "No source used here describes flowers or fruit for this plant; the RHS notes spore-bearing fronds.",
-      "basis": "unknown",
-      "sources": []
+      "text": "No flowers: Missouri Botanical Garden lists the bloom time as non-flowering.",
+      "basis": "single-source",
+      "sources": [
+        "mbg"
+      ]
     },
     "mature_size_indoors": [
       {
-        "text": "Missouri Botanical Garden says it typically reaches 18 to 24 inches (45 to 60 cm) tall and as wide.",
+        "text": "Missouri Botanical Garden says it typically reaches 18 to 24 inches (45 to 60 cm) tall and as wide, and its listing gives a height of 1 to 2 feet (30 to 60 cm).",
         "basis": "single-source",
         "sources": [
           "mbg"
@@ -138,17 +147,18 @@
   "growing_conditions": {
     "light": [
       {
+        "text": "Partial shade to full shade.",
+        "basis": "confirmed",
+        "sources": [
+          "mbg",
+          "rhs"
+        ]
+      },
+      {
         "text": "Missouri Botanical Garden says bright indirect light to shade, and to avoid direct sun.",
         "basis": "single-source",
         "sources": [
           "mbg"
-        ]
-      },
-      {
-        "text": "The RHS lists partial or full shade.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
         ]
       }
     ],
@@ -261,7 +271,7 @@
       ],
       "signs_of_overwatering": [
         {
-          "text": "UMD's general signs for houseplants: yellowing, wilting and leaf drop with soggy mix, and a rotten smell from the roots.",
+          "text": "UMD's overwatering page gives the main sign of excess moisture as wilting or yellowing of the lower and inner leaves; if the excess continues, scorch, leaf drop or plant death can follow.",
           "basis": "single-source",
           "sources": [
             "umd-overwatered"
@@ -340,13 +350,22 @@
     "pests": [
       {
         "name": "Scale insects",
-        "signs": {
-          "text": "UMD's general signs: small bumps on stems and leaf undersides, sticky honeydew and sooty mould, yellowing and decline.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        },
+        "signs": [
+          {
+            "text": "UMD says soft scale mainly shows as honeydew on the foliage or on surfaces beneath the plant, with yellowing leaves, early leaf shed, stunted growth and possibly dieback.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD says fern scale, an armoured scale, shows as white flecking or snowy flocking on the plant; ferns sometimes tolerate large populations with few symptoms, while moderate ones cause yellow spotting and possibly early leaf shed.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ],
         "likely_causes": {
           "text": "Scale insects are listed as a possible pest.",
           "basis": "confirmed",
@@ -355,13 +374,29 @@
             "rhs"
           ]
         },
-        "action": {
-          "text": "UMD's general advice: scrape off light infestations with a fingernail or alcohol-dipped swab, and use horticultural oil or insecticidal soap for more serious ones.",
-          "basis": "single-source",
-          "sources": [
-            "umd-scale"
-          ]
-        }
+        "action": [
+          {
+            "text": "UMD says scale can be removed by hand, since it should flake off under light pressure from a fingernail, a toothpick, a cotton swab or a soft toothbrush.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD lists three treatment kinds, each needing an indoor label: oil from horticulture, soap sold as insecticide, and a systemic product that only works against brown soft scale. For ferns it cautions that many ingredients can harm them; horticultural oil is the one that can be tolerated, provided the plants stay shaded until the spray has dried.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          },
+          {
+            "text": "UMD advises quarantining any plant with scale, and says badly infested plants are best thrown away.",
+            "basis": "single-source",
+            "sources": [
+              "umd-scale"
+            ]
+          }
+        ]
       },
       {
         "name": "Mealybugs",
@@ -493,15 +528,11 @@
       }
     ],
     "disorders": [],
-    "prevention": [
-      {
-        "text": "The RHS says it is generally pest-free outdoors.",
-        "basis": "single-source",
-        "sources": [
-          "rhs"
-        ]
-      }
-    ]
+    "prevention": {
+      "text": "No source used here gives a separate prevention routine; the problem entries name the causes.",
+      "basis": "unknown",
+      "sources": []
+    }
   },
   "safety": {
     "aspca": {
@@ -536,16 +567,35 @@
   "conflicts": [
     {
       "field": "safety.aspca",
-      "description": "Names shared with toxic ASPCA entries. 'Brake fern' is also the ASPCA's name for bracken (Pteridium aquilinum), toxic to horses (thiaminase; weight loss, staggering, tremors), and 'ribbon fern' echoes the ASPCA's 'Ribbon Plant' entry for Dracaena, toxic to dogs and cats (saponins; vomiting, depression, drooling). A second 'Ribbon Plant' entry is for the spider plant (Chlorophytum comosum), listed as non-toxic. The ASPCA has no entry for Pteris cretica itself: its only Pteris entry is 'Silver Table Fern' (Pteris sp.), listed as non-toxic to dogs, cats and horses, and 'table fern' is a name used by Missouri Botanical Garden for this plant.",
+      "description": "Names shared with toxic ASPCA entries. 'Brake fern' is also the ASPCA's name for bracken (Pteridium aquilinum), toxic to horses (thiaminase; weight loss, staggering, tremors), and 'ribbon fern' echoes the ASPCA's 'Ribbon Plant' entry for Dracaena, toxic to dogs and cats (saponins; vomiting, depression, drooling). A second 'Ribbon Plant' entry is for the spider plant (Chlorophytum comosum), listed as non-toxic. The ASPCA has no entry for Pteris cretica itself: its only Pteris entry is 'Silver Table Fern' (Pteris sp.), listed as non-toxic to dogs, cats and horses, and 'table fern' is a name used by Missouri Botanical Garden for this plant. 'Brake' also appears in the ASPCA's Cliff Brake entry (Pellaea rotundifolia), a different fern, listed as non-toxic to dogs, cats and horses.",
       "sources": [
         "aspca-brake-fern",
         "aspca-bracken-fern",
         "aspca-ribbon-plant",
         "aspca-ribbon-plant-chlorophytum-comosum",
         "aspca-silver-table-fern",
+        "aspca-cliff-brake",
         "mbg"
       ],
       "resolution": "The match is genus, and a non-toxic finding never carries over from a genus entry, so every animal is 'not-stated' (not 'safe'). The app must look pet safety up by scientific name, and must not read the bracken or Dracaena entries as this fern."
+    },
+    {
+      "field": "identification.summary",
+      "description": "The two summaries describe the fronds differently: Missouri Botanical Garden says pale green and arching, the RHS says upright with dark green leaflets.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both are reported; see the leaves conflict."
+    },
+    {
+      "field": "identification.leaves",
+      "description": "Missouri Botanical Garden describes pale green, arching fronds. The RHS describes long-stalked, erect fronds with dark green leaflets.",
+      "sources": [
+        "mbg",
+        "rhs"
+      ],
+      "resolution": "Both descriptions are reported; the app should not state a frond colour or habit as settled."
     },
     {
       "field": "growing_conditions.temperature.hardiness",
@@ -581,133 +631,140 @@
       "publisher": "University of Maryland Extension",
       "title": "Overwatered Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-drought",
       "publisher": "University of Maryland Extension",
       "title": "Drought Stress to Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/drought-stress-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-temp",
       "publisher": "University of Maryland Extension",
       "title": "Temperature and Humidity for Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/temperature-and-humidity-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-repotting",
       "publisher": "University of Maryland Extension",
       "title": "Potting and Repotting Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/potting-and-repotting-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-mealybugs",
       "publisher": "University of Maryland Extension",
       "title": "Mealybugs on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/mealybugs-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-scale",
       "publisher": "University of Maryland Extension",
       "title": "Scale Insects on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/scale-insects-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "umd-leaf-spot",
       "publisher": "University of Maryland Extension",
       "title": "Fungal Leaf Spots on Indoor Plants (UMD Extension)",
       "url": "https://extension.umd.edu/resource/fungal-leaf-spots-indoor-plants",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "wfo",
       "publisher": "World Flora Online",
       "title": "Pteris cretica L. (wfo-0001107406): WFO name matching service, classification 2026-06",
       "url": "https://list.worldfloraonline.org/matching_rest.php?input_string=Pteris%20cretica",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif",
       "publisher": "GBIF",
       "title": "Pteris cretica, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/5275404",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "kew-wcvp",
       "publisher": "Royal Botanic Gardens, Kew (WCVP, via GBIF)",
       "title": "Distribution rows from The World Checklist of Vascular Plants (Kew), via GBIF species 5275404",
       "url": "https://api.gbif.org/v1/species/5275404/distributions?limit=300",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "gbif-syn",
       "publisher": "GBIF",
       "title": "Synonyms of Pteris cretica, GBIF Backbone Taxonomy",
       "url": "https://api.gbif.org/v1/species/5275404/synonyms?limit=100",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "mbg",
       "publisher": "Missouri Botanical Garden",
       "title": "Pteris cretica (Missouri Botanical Garden Plant Finder)",
       "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285685",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "rhs",
       "publisher": "Royal Horticultural Society",
       "title": "Pteris cretica (RHS Plant Profile)",
       "url": "https://www.rhs.org.uk/plants/100589/pteris-cretica/details",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-silver-table-fern",
       "publisher": "ASPCA",
       "title": "Silver Table Fern (Pteris sp.) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/silver-table-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-brake-fern",
       "publisher": "ASPCA",
       "title": "Brake Fern (Pteridium aquilinum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brake-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-bracken-fern",
       "publisher": "ASPCA",
       "title": "Bracken Fern (Pteridium aquilinum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bracken-fern",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-ribbon-plant",
       "publisher": "ASPCA",
       "title": "Ribbon Plant (Dracaena spp.) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "aspca-cliff-brake",
+      "publisher": "ASPCA",
+      "title": "Cliff Brake (Pellaea rotundifolia) (Toxic and Non-Toxic Plant List)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cliff-brake",
+      "accessed": "2026-12-05"
     },
     {
       "id": "aspca-ribbon-plant-chlorophytum-comosum",
       "publisher": "ASPCA",
       "title": "Ribbon Plant (Chlorophytum comosum) (Toxic and Non-Toxic Plant List)",
       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ribbon-plant-chlorophytum-comosum",
-      "accessed": "2026-12-04"
+      "accessed": "2026-12-05"
     }
   ],
   "research_confidence": {
     "level": "low",
     "reason": "NC State has no page for this plant (404), so every care claim rests on Missouri Botanical Garden or the RHS alone and only a few facts (high humidity, scale, native range) have two sources. The ASPCA has only a genus entry (Silver Table Fern), so pet safety is not-stated; 'brake fern' and 'ribbon' names match toxic entries. There is no species-specific indoor temperature (UMD's general figures are used), no fertiliser advice and nothing on toxicity to people. Cultivar pages were not read, so the cultivar list is empty."
   },
-  "last_verified": "2026-12-04",
+  "last_verified": "2026-12-05",
   "provenance": {
     "compiled_by": "AI research assistant (Claude) for Sproutsy Garden, written in its own words from the cited sources",
     "human_reviewed": false,
